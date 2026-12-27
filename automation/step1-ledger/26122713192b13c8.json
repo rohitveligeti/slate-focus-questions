@@ -1,97 +1,76 @@
 {
  "run": "26122713192b13c8",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:17+00:00",
  "questions": {
-  "rad1-2612261525fd4-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-051": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-033": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-096": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-021": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-008": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-031": {
-   "status": "claimed"
-  },
   "rad1-2612262337178-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peripheral ground-glass opacities in several places, no cause"
   },
   "rad1-261227002793e-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial thickening and ground-glass areas, no cause"
   },
-  "rad1-2612270054d22-076": {
-   "status": "claimed"
+  "rad1-261226232956d-027": {
+   "status": "failed",
+   "note": "Second defensible option: the posterior intercostal arteries arise from the descending aorta and the right-sided ones cross the front of the vertebral bodies within the posterior mediastinum, exactly where this mass lies, so rejecting them because they run along the ribs is wrong for their proximal "
+  },
+  "rad1-26122616190a6-096": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 33%"
+  },
+  "rad1-2612262355530-033": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and fibrin in the alveoli"
+  },
+  "rad1-2612270122d52-006": {
+   "status": "failed",
+   "note": "also defensible: Right superior mediastinal nodes"
+  },
+  "rad1-261226212896b-027": {
+   "status": "failed",
+   "note": "tester chose Malignant spindle or giant cells; also defensible: Neutrophils and fibrin in the alveoli; finding not visible; Left lower opacity on a fibrotic lung could be pneumonia or cancer; the image cannot separate them, so there is no single best answer"
+  },
+  "rad1-2612270122ba6-031": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 45%"
+  },
+  "rad1-26122615209e0-027": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-07",
+   "fact": "pulmonary-fibrosis-438f6a"
+  },
+  "rad1-26122621588e7-069": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-14",
+   "fact": "needle-in-the-breast-6def66"
+  },
+  "rad1-2612262034a81-044": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-12",
+   "fact": "pulmonary-edema-bfde4d"
   },
   "rad1-2612270054d22-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713192b13c8-28",
+   "fact": "bleeding-from-the-axillary-artery-c1c3fc"
   },
-  "rad1-2612270110fdf-016": {
-   "status": "claimed"
+  "rad1-26122621274b9-006": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-08",
+   "fact": "sarcomatoid-carcinoma-of-the-lung-90be30"
+  },
+  "rad1-26122621239dc-051": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-01",
+   "fact": "lung-cancer-in-the-left-upper-lobe-71c9a9"
+  },
+  "rad1-2612270013f13-018": {
+   "status": "used",
+   "question": "step1-26122713192b13c8-22",
+   "fact": "intercostal-artery-pseudoaneurysm-effb8a"
   }
  }
 }

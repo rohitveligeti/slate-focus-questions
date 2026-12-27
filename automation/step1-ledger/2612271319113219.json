@@ -1,97 +1,118 @@
 {
  "run": "2612271319113219",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:16+00:00",
  "questions": {
-  "rad1-2612270128199-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-097": {
-   "status": "claimed"
-  },
   "rad1-261227014824b-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-004": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-022": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-003": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving pattern only, no cause in the caption"
   },
   "rad1-2612262355796-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a B-line score only, no cause"
   },
   "rad1-2612262132f08-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "biopsy in the caption showed diabetic mastopathy, not breast cancer"
   },
   "rad1-261226232956d-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-047": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-055": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-069": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "B-lines only, no cause"
   },
   "rad1-26122702027e8-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-025": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in many organs, no diagnosis and no single place"
   },
   "rad1-26122700592be-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widespread metastases with no place and no primary tumor"
+  },
+  "rad1-26122700546c0-083": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Intercostobrachial nerve; The caption says only that the largest BONE METASTASIS is in the right scapula and also describes a mass in the right lung base, so 'the largest abnormal spot' in the stem is not supported by the caption and could be read as the lung mass; ask about the largest bone metastasis."
+  },
+  "rad1-2612261621f7b-053": {
+   "status": "failed",
+   "note": "also defensible: Blocks clotting factor Xa; 'Blocks clotting factor Xa' is a second defensible answer, because low-molecular-weight heparin, which inhibits factor Xa through antithrombin, is routinely given to patients in hospital with COVID-19; the stem asks only how 'a drug used against this disease' works."
+  },
+  "rad1-2612270028b94-003": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: It holds the trachea and the esophagus; Gas is plain in both the neck soft tissues and the mediastinum, so options 0 and 2 both fit the scan"
+  },
+  "rad1-261227000374e-017": {
+   "status": "failed",
+   "note": "'Largest abnormal spot' is not settled by the caption, which also describes a hypermetabolic left breast mass (SUV 13, size not given); if that is the larger spot, the intercostobrachial nerve becomes the better answer (ask about the node at the red arrow)."
+  },
+  "rad1-2612261915812-097": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 58%"
+  },
+  "rad1-261226161402e-055": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Crackling under the skin of the neck; The trachea is essentially midline on this film, so tracheal shift contradicts the image, while subcutaneous crepitus is an equally defensible association of pneumothorax"
+  },
+  "rad1-2612262237589-078": {
+   "status": "failed",
+   "note": "tester chose Blocks the interleukin-6 receptor; also defensible: Blocks clotting factor Xa; A small subpleural opacity is nonspecific; pulmonary infarct (factor Xa blocker), lung cancer (DNA cross-linker) and COVID-19 (IL-6 receptor blocker) are all defensible"
+  },
+  "rad1-2612270128199-001": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-26122701105c1-094": {
+   "status": "failed",
+   "note": "also defensible: It normally holds a thin film of fluid"
+  },
+  "rad1-261226215676c-029": {
+   "status": "used",
+   "question": "step1-2612271319113219-11",
+   "fact": "pulmonary-fibrosis-uip-pattern-f1b90b"
+  },
+  "rad1-2612261915812-042": {
+   "status": "used",
+   "question": "step1-2612271319113219-20",
+   "fact": "pulmonary-arteriovenous-malformation-07ecd4"
+  },
+  "rad1-26122621150eb-077": {
+   "status": "used",
+   "question": "step1-2612271319113219-12",
+   "fact": "bronchiectasis-bffbcf"
+  },
+  "rad1-261227001218c-022": {
+   "status": "used",
+   "question": "step1-2612271319113219-07",
+   "fact": "pneumomediastinum-e45c85"
   },
   "rad1-2612262356905-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319113219-28",
+   "fact": "breast-implants-in-front-of-the-chest-mu-0e5b2d"
+  },
+  "rad1-2612270042b20-025": {
+   "status": "used",
+   "question": "step1-2612271319113219-24",
+   "fact": "active-axillary-lymph-nodes-c21cdb"
+  },
+  "rad1-26122621264f7-059": {
+   "status": "used",
+   "question": "step1-2612271319113219-15",
+   "fact": "cardiogenic-pulmonary-edema-5cfcbc"
   },
   "rad1-2612262354cff-055": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319113219-29",
+   "fact": "ductal-carcinoma-in-situ-of-the-breast-8e82d9"
+  },
+  "rad1-261226182224c-057": {
+   "status": "used",
+   "question": "step1-2612271319113219-08",
+   "fact": "mycoplasma-pneumoniae-pneumonia-28f3d7"
   }
  }
 }

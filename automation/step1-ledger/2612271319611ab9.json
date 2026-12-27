@@ -1,97 +1,118 @@
 {
  "run": "2612271319611ab9",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:12+00:00",
  "questions": {
-  "rad1-2612261826e3b-015": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-034": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-058": {
-   "status": "claimed"
-  },
   "rad1-2612262337178-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives only deformity with ground-glass look, never names fibrous dysplasia"
   },
   "rad1-26122621150eb-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-014": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "acetabular fracture is too subtle on this image"
   },
   "rad1-261227014824b-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss at the toe tips with no cause given"
   },
-  "rad1-26122701104e8-060": {
-   "status": "claimed"
+  "rad1-2612262124a08-013": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 27%"
   },
-  "rad1-26122617256b0-001": {
-   "status": "claimed"
+  "rad1-2612270033928-058": {
+   "status": "failed",
+   "note": "confidence 62; Sclerotic, collapsed hips are not specific for synovitis; avascular necrosis or secondary osteoarthritis look the same"
+  },
+  "rad1-2612261613755-035": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-261227001218c-046": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612262354373-022": {
+   "status": "failed",
+   "note": "The explanation diagnoses a displaced hip replacement and uses the metal head to reject the medial circumflex femoral artery, but the caption mentions only medial displacement of the acetabulum and femoral head, with no prosthesis."
   },
   "rad1-2612262120163-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; The femoral head is displaced up and out of the socket with a proximal femoral fracture; the sciatic nerve is the classic nerve at risk and is not offered"
   },
-  "rad1-2612262157ca5-081": {
-   "status": "claimed"
+  "rad1-2612262125fd6-003": {
+   "status": "failed",
+   "note": "The caption only reports malaligned fracture ends on a right shoulder view and never names the bone, so the explanation's displaced upper humerus fracture, on which the axillary nerve key depends, goes beyond the caption."
+  },
+  "rad1-2612262030e14-014": {
+   "status": "failed",
+   "note": "also defensible: Medial circumflex femoral artery"
+  },
+  "rad1-2612261513248-014": {
+   "status": "failed",
+   "note": "The caption says only 'Right femur fracture', so the distal, just-above-the-knee site in the explanation goes beyond it, and the popliteal artery key depends on that site (a shaft or proximal fracture would favor the deep femoral artery)."
   },
   "rad1-2612270002330-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319611ab9-26",
+   "fact": "soft-tissue-emphysema-of-the-arm-58166a"
   },
-  "rad1-2612262224c4e-089": {
-   "status": "claimed"
+  "rad1-2612270045296-039": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-11",
+   "fact": "bone-fragments-at-the-tip-of-the-lateral-5d3ea3"
   },
-  "rad1-2612262126cee-099": {
-   "status": "claimed"
+  "rad1-2612262156138-021": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-02",
+   "fact": "periprosthetic-femoral-fracture-e7ee7a"
   },
   "rad1-26122701223de-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319611ab9-29",
+   "fact": "inferior-shoulder-dislocation-f0f946"
+  },
+  "rad1-26122621582d0-060": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-07",
+   "fact": "acromioclavicular-joint-dislocation-4762c5"
+  },
+  "rad1-261226182173b-066": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-06",
+   "fact": "monteggia-fracture-1132c0"
+  },
+  "rad1-2612270128199-044": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-04",
+   "fact": "charcot-foot-a464e1"
+  },
+  "rad1-2612270045296-083": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-20",
+   "fact": "subacromial-spur-87d166"
+  },
+  "rad1-2612261826e3b-015": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-00",
+   "fact": "dislocation-of-the-patella-into-the-knee-afaa28"
+  },
+  "rad1-26122700545a0-034": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-05",
+   "fact": "hypertrophic-nonunion-of-the-distal-tibi-08c411"
+  },
+  "rad1-26122701104e8-060": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-22",
+   "fact": "loose-cup-of-a-hip-replacement-9b1dc7"
+  },
+  "rad1-2612262126cee-099": {
+   "status": "used",
+   "question": "step1-2612271319611ab9-28",
+   "fact": "diffuse-large-b-cell-lymphoma-of-the-hum-0bfddd"
   }
  }
 }

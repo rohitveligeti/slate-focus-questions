@@ -1,97 +1,117 @@
 {
  "run": "2612271319d101ea",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:22+00:00",
  "questions": {
-  "rad1-2612270048b26-063": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-043": {
-   "status": "claimed"
-  },
   "rad1-2612270122af5-099": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-067": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one axial view does not show that the small sac is in the cervix"
   },
   "rad1-2612270122ba6-027": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "retained radiopaque threads"
   },
   "rad1-2612270035faf-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus facts for soft tissue gas are used 3 times"
   },
   "rad1-26122700274d4-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "needle-like foreign body, site unclear"
   },
-  "rad1-2612262333cd6-056": {
-   "status": "claimed"
+  "rad1-2612270148433-077": {
+   "status": "failed",
+   "note": "confidence 66; finding not visible"
   },
-  "rad1-26122700592be-029": {
-   "status": "claimed"
+  "rad1-2612270148bae-078": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Contrast enters the uterine veins; also defensible: Paramesonephric ducts fail to fuse; Contrast in pelvic veins and a two-horned cavity are also visible, so options 0 and 2 can be defended beside option 3"
   },
-  "rad1-2612270005409-044": {
-   "status": "claimed"
+  "rad1-2612262034a81-081": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Uterine muscle around the tube; also defensible: Decidua of the uterine body; Single view does not show the sac's relation to the uterus, ovary or endometrium, so tubal, interstitial and intrauterine sites cannot be told apart"
   },
-  "rad1-2612270148474-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-001": {
-   "status": "claimed"
+  "rad1-2612270110410-068": {
+   "status": "failed",
+   "note": "also defensible: Scraping of the uterine lining; The caption gives no cause for the vessel filling, and 'Scraping of the uterine lining' is a second defensible option because previous intrauterine surgery is a risk factor for contrast intravasation (PubMed 36637120, https://doi.org/10.1002/jum.16179), while the explanation says only that scraping "
   },
   "rad1-26122621274b9-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 32%"
+  },
+  "rad1-2612270048b26-063": {
+   "status": "failed",
+   "note": "finding not visible; Unexplained numbers 1-3 on the image; the finding is hard for a student to identify"
+  },
+  "rad1-261226182224c-067": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Blood lifts the chorion off the uterus; finding not visible"
+  },
+  "rad1-26122621582d0-086": {
+   "status": "failed",
+   "note": "text alone: right at 48% and 42%"
+  },
+  "rad1-2612270028b94-075": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Caseous necrosis in the wall of a tube; also defensible: Contrast pushed in at high pressure"
+  },
+  "rad1-26122617209fb-063": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-26122700286f3-085": {
+   "status": "failed",
+   "note": "tester chose Moves eggs and embryos with its cilia; withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612270034f1f-087": {
+   "status": "failed",
+   "note": "tester chose Caseous necrosis in the wall of a tube"
+  },
+  "rad1-2612270128a91-089": {
+   "status": "failed",
+   "note": "also defensible: One paramesonephric duct fails to grow"
+  },
+  "rad1-2612270148bae-080": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Fibrous scar low in the uterus; finding not visible; Uterine landmarks are not shown, so an intrauterine sac cannot be told from a cesarean scar or other ectopic site"
+  },
+  "rad1-26122700592be-029": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Closed tube end traps fluid in the tube"
+  },
+  "rad1-26122621565ef-067": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-04",
+   "fact": "mature-cystic-teratoma-ea05fa"
+  },
+  "rad1-2612270012e3a-050": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-18",
+   "fact": "venous-intravasation-of-contrast-dafeaf"
+  },
+  "rad1-2612262337178-043": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-02",
+   "fact": "low-lying-placenta-b177c0"
+  },
+  "rad1-2612270148474-087": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-26",
+   "fact": "ulcerated-fallopian-tube-with-a-tufted-e-95582c"
+  },
+  "rad1-2612270005409-044": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-25",
+   "fact": "obliterated-uterine-cavity-d50535"
+  },
+  "rad1-26122700286f3-079": {
+   "status": "used",
+   "question": "step1-2612271319d101ea-08",
+   "fact": "cesarean-scar-pregnancy-d6399c"
   }
  }
 }

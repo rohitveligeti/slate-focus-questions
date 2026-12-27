@@ -1,97 +1,150 @@
 {
  "run": "2612271319cd1382",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:17+00:00",
  "questions": {
   "rad1-2612270110fdf-048": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-072": {
-   "status": "claimed"
-  },
-  "rad1-dx-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-002": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-012": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "its facts on spread to the lung are used 3 times"
   },
   "rad1-2612261621f7b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-094": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "arrows point at lung next to the fluid, not at the effusion"
   },
   "rad1-2612270034181-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "widening of the main bronchi is hard to judge on one image, and no cause is given"
   },
   "rad1-2612270110f7f-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause"
   },
   "rad1-2612270055545-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "miliary nodules and a mass, no cause, two findings"
   },
   "rad1-2612270122ba6-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-060": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates, no cause"
   },
   "rad1-2612270034181-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass and septal thickening, no cause"
   },
   "rad1-26122700484c0-022": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial opacities, no cause"
   },
   "rad1-2612270148fb2-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse lung calcification, no cause"
   },
   "rad1-2612270043fbd-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "part of a name and the scan date are printed"
+  },
+  "rad1-26122700216cd-025": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 26%"
+  },
+  "rad1-2612261616ac3-031": {
+   "status": "failed",
+   "note": "also defensible: Right lower lobe bronchus; text alone: right at 24% and 25%"
+  },
+  "rad1-dx-028": {
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 28% and 38%"
+  },
+  "rad1-261227000371d-007": {
+   "status": "failed",
+   "note": "The caption's main abnormality is an anterior mediastinal mass that involves the sternum, and the mediastinum normally holds lymph nodes, so 'B cells in lymphoid follicles' is a second defensible answer; the stem should ask about the bone involved."
+  },
+  "rad1-2612262037211-002": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 31%"
+  },
+  "rad1-2612261625c75-094": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 30%"
+  },
+  "rad1-26122701224d4-004": {
+   "status": "failed",
+   "note": "also defensible: Left lower lobe bronchus"
+  },
+  "rad1-261226232471b-003": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-06",
+   "fact": "pneumomediastinum-f70c8d"
+  },
+  "rad1-26122616190a6-012": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-05",
+   "fact": "pulmonary-embolism-d11375"
+  },
+  "rad1-2612270122988-066": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-23",
+   "fact": "ground-glass-patch-in-the-left-lower-lob-6aecfd"
+  },
+  "rad1-2612262135cc8-011": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-03",
+   "fact": "hydropneumothorax-913601"
+  },
+  "rad1-2612270122af5-034": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-19",
+   "fact": "mesothelioma-fe1d9f"
+  },
+  "rad1-26122701102e7-086": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-07",
+   "fact": "covid-19-pneumonia-158d41"
+  },
+  "rad1-2612270005409-016": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-13",
+   "fact": "tracheal-stenosis-8f5521"
+  },
+  "rad1-2612270004f09-068": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-11",
+   "fact": "cancer-of-the-lower-esophagus-ef4c05"
+  },
+  "rad1-26122621262b3-093": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-17",
+   "fact": "nodular-left-pleural-thickening-9f4318"
+  },
+  "rad1-2612270128199-060": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-20",
+   "fact": "lymph-node-with-high-tracer-uptake-f91df6"
+  },
+  "rad1-261226232956d-089": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-21",
+   "fact": "right-hilar-lymph-node-enlargement-0e07cc"
+  },
+  "rad1-261227004211d-072": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-01",
+   "fact": "usual-interstitial-pneumonia-9214be"
+  },
+  "rad1-2612261618136-050": {
+   "status": "used",
+   "question": "step1-2612271319cd1382-25",
+   "fact": "complete-collapse-of-the-left-lung-23840d"
   }
  }
 }

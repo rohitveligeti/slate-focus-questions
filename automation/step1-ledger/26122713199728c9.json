@@ -1,97 +1,124 @@
 {
  "run": "26122713199728c9",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:09+00:00",
  "questions": {
-  "rad1-2612261625c75-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-074": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-015": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the free air is two tiny pockets that look like bowel gas"
   },
-  "rad1-2612261614554-082": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-061": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-059": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-045": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-069": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-050": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-090": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-004": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-045": {
-   "status": "claimed"
+  "rad1-2612261625c75-055": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Releases insulin and amylin; finding not visible; The round rimmed lesion can be read as an object in the stomach or duodenum or as a pancreatic cyst, so options 2 and 3 are both defensible"
   },
   "rad1-261226212896b-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
+  },
+  "rad1-2612261630c29-074": {
+   "status": "failed",
+   "note": "tester chose Dead tissue with many neutrophils; Multiple hypodense liver lesions could also be metastases (cells lacking arginase-1); only the drained collection hints at abscess"
+  },
+  "rad1-261226182996d-066": {
+   "status": "failed",
+   "note": "tester chose Kupffer cells in sinusoids; More than one body part is abnormal (liver lesion and a large duodenal/pancreatic region mass), so liver and duodenum answers are both defensible"
+  },
+  "rad1-2612270148148-058": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
+  },
+  "rad1-2612270049603-046": {
+   "status": "failed",
+   "note": "tester chose Midgut; The thickened loop crosses the pelvis toward the left and could be taken for sigmoid colon, which would make hindgut correct"
+  },
+  "rad1-2612261614554-082": {
+   "status": "failed",
+   "note": "also defensible: One gut segment telescopes into the next"
+  },
+  "rad1-26122617150d7-071": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Neutrophil enzymes liquefy tissue; finding not visible; Image reads as a swollen pancreas with fat stranding, i.e. ordinary acute pancreatitis; no trauma is given in the stem and a neck laceration is not clearly visible, so no option is clearly supported"
+  },
+  "rad1-261227001218c-090": {
+   "status": "failed",
+   "note": "also defensible: In the submucosa and subserosa"
+  },
+  "rad1-2612261630c29-070": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Blood spaces lined by endothelium; A single nonspecific low-density splenic lesion could be infarct, abscess, metastasis or hemangioma; image cannot separate them"
+  },
+  "rad1-2612261620821-078": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Makes hepcidin; The organ of origin (spleen, left liver lobe) cannot be settled on this single coronal slice"
+  },
+  "rad1-2612262124fa1-080": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-261226202563a-050": {
+   "status": "failed",
+   "note": "The caption says only 'invasive tumor at the level of transverse colon' and gives no histology or organ of origin, so the explanation's statement that this is a tumor of the transverse colon ('colon cancer') goes beyond the caption."
+  },
+  "rad1-261226212503b-015": {
+   "status": "used",
+   "question": "step1-26122713199728c9-03",
+   "fact": "gas-in-the-wall-of-the-colon-398e92"
+  },
+  "rad1-2612270148d27-004": {
+   "status": "used",
+   "question": "step1-26122713199728c9-23",
+   "fact": "bowel-perforation-with-free-gas-db6073"
   },
   "rad1-2612262125fd6-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713199728c9-26",
+   "fact": "small-bowel-obstruction-62a6a5"
   },
-  "rad1-2612262041548-015": {
-   "status": "claimed"
+  "rad1-26122701481a3-023": {
+   "status": "used",
+   "question": "step1-26122713199728c9-15",
+   "fact": "walled-off-pancreatic-necrosis-4e7e7b"
+  },
+  "rad1-261226182173b-045": {
+   "status": "used",
+   "question": "step1-26122713199728c9-10",
+   "fact": "epiploic-appendagitis-960555"
+  },
+  "rad1-261226182224c-031": {
+   "status": "used",
+   "question": "step1-26122713199728c9-08",
+   "fact": "inguinal-hernia-containing-colon-7361b4"
+  },
+  "rad1-261226201373d-045": {
+   "status": "used",
+   "question": "step1-26122713199728c9-24",
+   "fact": "liver-metastasis-f5bcfd"
+  },
+  "rad1-2612261620821-029": {
+   "status": "used",
+   "question": "step1-26122713199728c9-16",
+   "fact": "psoas-abscess-58b206"
+  },
+  "rad1-2612262120163-013": {
+   "status": "used",
+   "question": "step1-26122713199728c9-19",
+   "fact": "rectus-sheath-hematoma-c705cd"
   },
   "rad1-26122700592be-072": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713199728c9-28",
+   "fact": "hemoperitoneum-around-the-liver-and-sple-3ab953"
   },
-  "rad1-2612261621f7b-078": {
-   "status": "claimed"
+  "rad1-2612262355772-037": {
+   "status": "used",
+   "question": "step1-26122713199728c9-21",
+   "fact": "stomach-perforation-cea4fb"
+  },
+  "rad1-2612262009a3c-069": {
+   "status": "used",
+   "question": "step1-26122713199728c9-12",
+   "fact": "intussusception-df326c"
   }
  }
 }

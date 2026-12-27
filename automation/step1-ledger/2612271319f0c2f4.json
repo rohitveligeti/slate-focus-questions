@@ -1,97 +1,124 @@
 {
  "run": "2612271319f0c2f4",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:11+00:00",
  "questions": {
-  "rad1-261227000374e-091": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-059": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-007": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-030": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-015": {
-   "status": "claimed"
-  },
   "rad1-26122700570b5-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no cause in the caption"
   },
   "rad1-2612262020e1a-061": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-008": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-012": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the artery that feeds the sac cannot be told on this image"
   },
   "rad1-2612262246b51-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right iliac fossa, organ not stated"
+  },
+  "rad1-2612270128199-058": {
+   "status": "failed",
+   "note": "tester chose Blood from the legs; finding not visible; The circled uptake could be in the vena cava or a retroperitoneal lymph node on this low-resolution image, so options 0 and 1 are both defensible"
+  },
+  "rad1-2612262024b44-027": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%; The explanation states 'This is acute pancreatitis', but the caption reports only edematous change in the peripancreatic region; peripancreatic edema also occurs without pancreatitis, for example in shock or after trauma (PMID 34089401, 25173684, 24529327), so the diagnosis and the low-calcium key g"
+  },
+  "rad1-26122621269c7-080": {
+   "status": "failed",
+   "note": "tester chose High immunoglobulin E"
+  },
+  "rad1-2612261616ac3-085": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-2612262021965-066": {
+   "status": "failed",
+   "note": "The explanation diagnoses small bowel obstruction and the key depends on it, but the caption says only 'bowel loop' and never states that the bowel is small bowel."
+  },
+  "rad1-2612261621f7b-059": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Jejunum; finding not visible; The compartment is not clear: the collection fills the pelvis back to the sacrum, so rectus sheath and peritoneal cavity are both arguable"
+  },
+  "rad1-261227001218c-053": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122700216cd-008": {
+   "status": "failed",
+   "note": "also defensible: Low calcium"
+  },
+  "rad1-2612270148148-003": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-20",
+   "fact": "bone-metastases-7befdf"
+  },
+  "rad1-26122621150eb-084": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-01",
+   "fact": "contrast-leaking-around-the-spleen-2275dd"
+  },
+  "rad1-2612261915812-030": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-13",
+   "fact": "splenomegaly-a3f348"
+  },
+  "rad1-26122701104e8-026": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-17",
+   "fact": "gallbladder-polyps-6771f9"
+  },
+  "rad1-2612262246b51-007": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-05",
+   "fact": "gas-in-the-portal-veins-of-the-liver-3a79ab"
+  },
+  "rad1-261227014814c-087": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-04",
+   "fact": "liver-metastasis-ea28f6"
+  },
+  "rad1-2612261915812-045": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-12",
+   "fact": "retroperitoneal-hematoma-399447"
+  },
+  "rad1-26122617209fb-086": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-06",
+   "fact": "liver-abscess-df30b5"
+  },
+  "rad1-261226182173b-035": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-28",
+   "fact": "rectal-cancer-4f9727"
+  },
+  "rad1-2612270017c2a-015": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-15",
+   "fact": "free-air-under-the-diaphragm-79f277"
+  },
+  "rad1-2612261620821-049": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-07",
+   "fact": "splenules-with-no-normal-spleen-21a181"
+  },
+  "rad1-2612262017f26-059": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-24",
+   "fact": "hepatic-artery-pseudoaneurysm-16ca44"
+  },
+  "rad1-2612262027b41-049": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-22",
+   "fact": "common-bile-duct-stones-ae7445"
+  },
+  "rad1-2612270049603-063": {
+   "status": "used",
+   "question": "step1-2612271319f0c2f4-09",
+   "fact": "ascites-d62cbd"
   }
  }
 }

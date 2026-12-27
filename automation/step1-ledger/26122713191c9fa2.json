@@ -1,97 +1,99 @@
 {
  "run": "26122713191c9fa2",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:11+00:00",
  "questions": {
-  "rad1-2612261925fa9-007": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-041": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-007": {
-   "status": "claimed"
-  },
   "rad1-2612262132f08-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very small image, swelling of the pancreas is subtle"
   },
   "rad1-2612270012386-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-001": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no cause in the caption"
   },
   "rad1-2612270148148-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several left retroperitoneal lesions, no single place"
   },
   "rad1-2612270043fbd-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-076": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left pararenal mass, organ not stated"
   },
   "rad1-26122701488a3-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption cannot tell whether the mass arises from the appendix or a Meckel's diverticulum"
   },
-  "rad1-26122621577a8-048": {
-   "status": "claimed"
+  "rad1-2612261620373-050": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Poor absorption of vitamin K; text alone: right at 30% and 38%"
+  },
+  "rad1-2612270003ea2-074": {
+   "status": "failed",
+   "note": "confidence 62"
+  },
+  "rad1-2612262009a3c-007": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 36%"
+  },
+  "rad1-2612270049603-038": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-23",
+   "fact": "cholecystitis-5faee2"
+  },
+  "rad1-26122701488a3-048": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-18",
+   "fact": "mucocele-of-the-appendix-09ca69"
+  },
+  "rad1-2612270034181-004": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-24",
+   "fact": "blood-under-the-liver-capsule-0812f4"
+  },
+  "rad1-2612262355772-067": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-11",
+   "fact": "acute-appendicitis-with-an-appendicolith-f08aeb"
   },
   "rad1-26122621262b3-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713191c9fa2-27",
+   "fact": "mass-in-the-caudate-lobe-955ea2"
+  },
+  "rad1-261226202563a-090": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-14",
+   "fact": "bile-duct-obstruction-ced35f"
+  },
+  "rad1-2612260900aaa-025": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-06",
+   "fact": "absent-spleen-92ba38"
+  },
+  "rad1-26122700481b8-023": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-19",
+   "fact": "leak-from-the-pancreatic-duct-into-the-c-8e4e42"
+  },
+  "rad1-2612261925fa9-007": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-00",
+   "fact": "small-bowel-obstruction-1e721f"
+  },
+  "rad1-26122615209e0-086": {
+   "status": "used",
+   "question": "step1-26122713191c9fa2-01",
+   "fact": "iliac-artery-aneurysm-b50b04"
   },
   "rad1-261227002820a-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713191c9fa2-28",
+   "fact": "mass-of-the-gastric-fundus-e3d27d"
   }
  }
 }

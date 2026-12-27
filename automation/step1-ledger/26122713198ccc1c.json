@@ -1,97 +1,106 @@
 {
  "run": "26122713198ccc1c",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:19+00:00",
  "questions": {
-  "rad1-26122621588e7-001": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-024": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-051": {
-   "status": "claimed"
+  "rad1-261227000374e-059": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption does not name the bleeding artery"
   },
   "rad1-261226232471b-077": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-083": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-094": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-088": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
   },
   "rad1-2612270055a38-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Walls of the large airways; The abnormal branches run from the circumflex artery to the lung and airways, so options 1 and 3 can both be defended"
   },
-  "rad1-2612262139bb0-043": {
-   "status": "claimed"
+  "rad1-2612261625c75-083": {
+   "status": "failed",
+   "note": "also defensible: Behind the pulmonary trunk"
   },
-  "rad1-2612262041548-004": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-060": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-030": {
-   "status": "claimed"
+  "rad1-2612262003b9f-089": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Broken elastic fibers in the media; also defensible: Disordered heart muscle fibers; finding not visible; Finding is hard to separate from other abnormalities on this bone-window image: thick left ventricular wall and an unopacified calcified aorta also draw the eye"
   },
   "rad1-2612262017f26-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: In the front groove between ventricles"
   },
-  "rad1-2612262034a81-035": {
-   "status": "claimed"
+  "rad1-261226161402e-040": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Sixth aortic arch; Two options fit: descending aortic wall muscle comes from somites, but a saccular outpouching near the ductus region also supports sixth arch"
   },
-  "rad1-2612270025f03-028": {
-   "status": "claimed"
+  "rad1-261227000374e-046": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
   },
-  "rad1-2612262041548-088": {
-   "status": "claimed"
+  "rad1-2612270110410-055": {
+   "status": "failed",
+   "note": "also defensible: Disordered heart muscle fibers"
   },
-  "rad1-2612262126cee-048": {
-   "status": "claimed"
+  "rad1-2612262139bb0-043": {
+   "status": "failed",
+   "note": "The explanation states that the right internal carotid artery 'is not abnormal here', but the caption does not say this and reports right hemisphere ischemia symptoms, and it also calls the left vertebral lesion an occlusion where the caption says subtotal occlusion."
+  },
+  "rad1-26122700211e5-079": {
+   "status": "failed",
+   "note": "tester chose Neural crest; finding not visible; The stem calls the azygos vein 'abnormal' and the explanation calls it 'wide', but the caption only describes it looping over the right hilum into the SVC, which is its normal course, and reports no abnormality."
+  },
+  "rad1-2612262027b41-047": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Loss of fluent speech; No side marker: left-sided neglect fits the right internal carotid and loss of fluent speech fits the left, so two options are defensible"
   },
   "rad1-26122616190a6-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713198ccc1c-28",
+   "fact": "blocked-right-coronary-artery-3d7893"
   },
   "rad1-2612261621f7b-094": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713198ccc1c-29",
+   "fact": "right-coronary-artery-stenosis-1a28c4"
+  },
+  "rad1-2612261525fd4-011": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-05",
+   "fact": "pulmonary-embolism-b90c58"
+  },
+  "rad1-26122621582d0-005": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-04",
+   "fact": "dissection-of-the-aortic-arch-8c17bf"
+  },
+  "rad1-2612262041548-004": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-17",
+   "fact": "splenic-artery-aneurysm-1a89dd"
+  },
+  "rad1-2612262017f26-051": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-07",
+   "fact": "left-anterior-descending-artery-stenosis-11f868"
+  },
+  "rad1-2612262021965-024": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-03",
+   "fact": "inferior-vena-cava-thrombosis-ff5b60"
+  },
+  "rad1-26122621274b9-078": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-13",
+   "fact": "blockage-of-the-lower-abdominal-aorta-73cc3b"
+  },
+  "rad1-2612262034a81-035": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-24",
+   "fact": "anterior-tibial-artery-pseudoaneurysm-3db50f"
+  },
+  "rad1-2612270116d5a-094": {
+   "status": "used",
+   "question": "step1-26122713198ccc1c-12",
+   "fact": "narrowed-left-internal-carotid-artery-48351f"
   }
  }
 }

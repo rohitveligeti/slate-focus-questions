@@ -1,97 +1,138 @@
 {
  "run": "26122713191ed42f",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:18+00:00",
  "questions": {
-  "rad1-2612270129bb7-022": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-080": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-072": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-056": {
-   "status": "claimed"
-  },
   "rad1-2612270003e25-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-036": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-052": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-002": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus and air along fascial planes are used up"
   },
   "rad1-2612270110f8b-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus and air along fascial planes are used up"
   },
   "rad1-26122701049c3-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus and air along fascial planes are used up"
+  },
+  "rad1-2612261826e3b-069": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "broken sinus walls and soft tissue air make a second option defensible"
+  },
+  "rad1-2612270110410-009": {
+   "status": "failed",
+   "note": "The explanation and tested fact say the optic cup forms the whole globe except the lens, which is false: the corneal epithelium comes from surface ectoderm, and the corneal stroma and endothelium and most of the sclera come from neural crest mesenchyme (PMID 33182738); say it forms the retina and th"
+  },
+  "rad1-2612262003b9f-037": {
+   "status": "failed",
+   "note": "tester chose Posterior mediastinum"
+  },
+  "rad1-261226182173b-074": {
+   "status": "failed",
+   "note": "The explanation says 'This is laryngeal cancer' (and the tested fact is about glottic cancer), but the caption says only a tumor mass with calcified areas and gives no histology (a cartilage tumor is possible); say 'a tumor of the larynx that involves the glottis'."
+  },
+  "rad1-26122617209fb-040": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 45%"
+  },
+  "rad1-2612270004f09-036": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-261226212503b-047": {
+   "status": "failed",
+   "note": "confidence 70; Dense orbital mass could be a tumor or a hematoma; one CT slice cannot settle it"
+  },
+  "rad1-26122700484c0-046": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Ciliated columnar epithelium; The midline sinus between the orbits is also opacified, so ciliated columnar epithelium can be defended"
+  },
+  "rad1-26122700570b5-039": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Internal carotid artery; finding not visible; The abnormality is not identifiable on this unmarked slice; the mastoid looks aerated"
+  },
+  "rad1-2612262126cee-072": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262156138-097": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-19",
+   "fact": "micrognathia-f58565"
+  },
+  "rad1-2612270148433-002": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-20",
+   "fact": "angiofibroma-of-the-sphenoid-sinus-aa84cf"
+  },
+  "rad1-2612261616ac3-047": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-24",
+   "fact": "temporal-bone-fractures-503c40"
+  },
+  "rad1-261227002808b-005": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-17",
+   "fact": "opacified-right-maxillary-sinus-with-pal-6d71bb"
+  },
+  "rad1-2612261621f7b-032": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-26",
+   "fact": "pansinusitis-c1da43"
+  },
+  "rad1-26122619297a9-056": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-13",
+   "fact": "retropharyngeal-hematoma-a50223"
   },
   "rad1-2612262009a3c-024": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713191ed42f-29",
+   "fact": "lymph-node-metastases-2d6346"
+  },
+  "rad1-2612261915812-080": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-09",
+   "fact": "internal-jugular-vein-occlusion-0e3973"
+  },
+  "rad1-2612270035faf-012": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-07",
+   "fact": "frontal-cerebrospinal-fluid-leak-f4b864"
+  },
+  "rad1-2612270129bb7-022": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-00",
+   "fact": "foreign-body-in-the-retropharyngeal-spac-fb79fd"
+  },
+  "rad1-2612270122205-010": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-02",
+   "fact": "impacted-third-molar-bb1c8c"
+  },
+  "rad1-26122701102e7-076": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-10",
+   "fact": "external-root-resorption-e627d6"
+  },
+  "rad1-2612262125a3b-040": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-23",
+   "fact": "orbital-cellulitis-4bf49a"
+  },
+  "rad1-2612262009a3c-061": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-18",
+   "fact": "sinusitis-of-the-right-maxillary-and-ant-559f50"
+  },
+  "rad1-26122621588e7-047": {
+   "status": "used",
+   "question": "step1-26122713191ed42f-22",
+   "fact": "papillary-thyroid-carcinoma-d78de4"
   }
  }
 }

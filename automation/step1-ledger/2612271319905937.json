@@ -1,97 +1,129 @@
 {
  "run": "2612271319905937",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:22+00:00",
  "questions": {
-  "rad1-261226161402e-021": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-047": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-096": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-020": {
-   "status": "claimed"
-  },
   "rad1-2612262143ed4-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-058": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-079": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the hypospadias that carries the Step 1 fact cannot be seen on the image"
   },
   "rad1-2612270048fb6-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts on free air are at the limit, and the caption gives no cause"
+  },
+  "rad1-2612261920338-049": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-26122621150eb-038": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 35%"
+  },
+  "rad1-261226215676c-047": {
+   "status": "failed",
+   "note": "tester chose Urothelial cells; The stem calls this 'a child's scan', but the caption describes a fetal thorax at 19 weeks of gestation, so the patient detail contradicts the caption (use 'a fetal scan at 19 weeks')."
+  },
+  "rad1-2612261915812-087": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: The fetal bowel lost its blood supply; finding not visible; Contrast stops at the splenic flexure, so colonic atresia (fetal vascular accident) and Hirschsprung disease are both defensible; Second defensible option: 'Nitric oxide signals are too weak' also explains Hirschsprung disease, because nitric oxide synthase is nearly absent in the aganglionic segment and it"
+  },
+  "rad1-2612262132f08-058": {
+   "status": "failed",
+   "note": "also defensible: Short ureter tunnel in the bladder wall"
+  },
+  "rad1-2612262242a77-020": {
+   "status": "failed",
+   "note": "The biliary atresia line says 'The bile ducts fail to form', but biliary atresia is an obliterative inflammatory and fibrosing cholangiopathy in which bile ducts are usually destroyed or blocked, with failed development only one proposed mechanism (PMID 19914515, 35538816)."
+  },
+  "rad1-261226232471b-039": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 62%"
+  },
+  "rad1-2612262125a3b-008": {
+   "status": "failed",
+   "note": "tester chose Iliopsoas pull on the upper fragment; The ultrasound does not show which bone is broken: a femoral fracture (iliopsoas pull) and a humeral fracture (weak wrist extension) both fit; 'Breech position before birth' is a second defensible answer, because the scan shows a newborn's birth fracture and long-bone birth fractures have been associated with assisted breech delivery (PMID 8480208"
+  },
+  "rad1-2612261613755-007": {
+   "status": "used",
+   "question": "step1-2612271319905937-26",
+   "fact": "diaphragmatic-hernia-f515a4"
+  },
+  "rad1-26122701487e4-043": {
+   "status": "used",
+   "question": "step1-2612271319905937-07",
+   "fact": "cyst-of-the-cavum-septum-pellucidum-190d50"
+  },
+  "rad1-2612270002330-006": {
+   "status": "used",
+   "question": "step1-2612271319905937-08",
+   "fact": "hypertrophic-pyloric-stenosis-2034ba"
+  },
+  "rad1-2612262354373-051": {
+   "status": "used",
+   "question": "step1-2612271319905937-03",
+   "fact": "persistent-hyperplastic-primary-vitreous-ff4943"
+  },
+  "rad1-2612262017f26-010": {
+   "status": "used",
+   "question": "step1-2612271319905937-20",
+   "fact": "vein-of-galen-malformation-7db387"
+  },
+  "rad1-2612261616ac3-086": {
+   "status": "used",
+   "question": "step1-2612271319905937-25",
+   "fact": "cleidocranial-dysplasia-156514"
+  },
+  "rad1-2612270048b26-079": {
+   "status": "used",
+   "question": "step1-2612271319905937-22",
+   "fact": "dilated-intrahepatic-bile-ducts-9592a4"
+  },
+  "rad1-261226161402e-021": {
+   "status": "used",
+   "question": "step1-2612271319905937-00",
+   "fact": "coronary-artery-aneurysm-in-kawasaki-dis-f8db5b"
+  },
+  "rad1-261226182224c-009": {
+   "status": "used",
+   "question": "step1-2612271319905937-02",
+   "fact": "fetal-cardiac-rhabdomyoma-6c9173"
+  },
+  "rad1-2612270013f13-044": {
+   "status": "used",
+   "question": "step1-2612271319905937-21",
+   "fact": "colonic-atresia-4be8d2"
+  },
+  "rad1-2612262021965-020": {
+   "status": "used",
+   "question": "step1-2612271319905937-05",
+   "fact": "congenital-lung-cyst-e82305"
   },
   "rad1-2612262157df4-082": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319905937-28",
+   "fact": "multiple-epiphyseal-dysplasia-autosomal-347bee"
   },
   "rad1-2612262220634-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319905937-29",
+   "fact": "femoral-shaft-fracture-b25d54"
+  },
+  "rad1-2612261625c75-095": {
+   "status": "used",
+   "question": "step1-2612271319905937-24",
+   "fact": "duodenal-stricture-524bf3"
+  },
+  "rad1-2612262027b41-021": {
+   "status": "used",
+   "question": "step1-2612271319905937-16",
+   "fact": "prostatic-utricle-cyst-1e212f"
+  },
+  "rad1-26122621239dc-096": {
+   "status": "used",
+   "question": "step1-2612271319905937-06",
+   "fact": "neonatal-respiratory-distress-syndrome-554ed9"
   }
  }
 }

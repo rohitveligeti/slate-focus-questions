@@ -1,97 +1,146 @@
 {
  "run": "261227131948695d",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:09+00:00",
  "questions": {
-  "rad1-26122700570b5-019": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption places the glass only in the lower abdomen and pelvis, not in an organ"
   },
   "rad1-26122616158d9-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says a glass causing obstruction, never the rectum"
   },
   "rad1-261227002808b-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no segment or cause"
   },
   "rad1-2612270003e25-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-058": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "liquid-gas levels only, no segment or cause"
   },
   "rad1-26122701049c3-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "surgical join leak"
   },
   "rad1-26122700216cd-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-077": {
-   "status": "claimed"
-  },
-  "rad1-dx-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-081": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny clip, no arrow, brighter calcified aorta nearby"
   },
   "rad1-2612270035d77-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a retained fecalith, no organ"
+  },
+  "rad1-26122701102e7-077": {
+   "status": "failed",
+   "note": "tester chose Dead tissue in a wall with no epithelium; One small target lesion with no fever or cancer history: abscess and metastasis both fit, so options 1 and 3 are both defensible"
+  },
+  "rad1-2612262220634-036": {
+   "status": "failed",
+   "note": "also defensible: It makes most of the clotting factors; Printed letters GB name the organ, and the collection by the liver (B) also makes the liver look abnormal; text alone: right at 28% and 29%"
+  },
+  "rad1-2612262242a77-018": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
+  },
+  "rad1-2612262215b45-023": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-2612261530834-083": {
+   "status": "failed",
+   "note": "also defensible: It hangs from a fan-shaped mesentery"
+  },
+  "rad1-26122701481a3-024": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612270148fb2-081": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Pancreatic enzymes digest nearby fat; finding not visible; Several collections and no single clear finding; bile peritonitis and pancreatitis both fit and the image does not settle it"
+  },
+  "rad1-26122700481b8-020": {
+   "status": "failed",
+   "note": "confidence 55; finding not visible; Two stars mark two different areas (distended stomach and a collection near the pancreatic tail); which one is the finding is unclear"
+  },
+  "rad1-261226182173b-031": {
+   "status": "failed",
+   "note": "also defensible: Cuboidal cells around clear fluid; text alone: right at 30% and 30%"
   },
   "rad1-2612270122af5-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
-  "rad1-261226215690a-031": {
-   "status": "claimed"
+  "rad1-26122621262b3-099": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tumor cells lodged in the sinusoids"
+  },
+  "rad1-2612262003b9f-018": {
+   "status": "used",
+   "question": "step1-261227131948695d-20",
+   "fact": "hepatomegaly-a3dd8b"
+  },
+  "rad1-dx-046": {
+   "status": "used",
+   "question": "step1-261227131948695d-19",
+   "fact": "acute-appendicitis-70b567"
+  },
+  "rad1-2612262045e18-047": {
+   "status": "used",
+   "question": "step1-261227131948695d-09",
+   "fact": "misty-mesentery-ef803d"
   },
   "rad1-26122621262b3-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131948695d-29",
+   "fact": "portal-venous-gas-bfc939"
+  },
+  "rad1-2612262354cff-025": {
+   "status": "used",
+   "question": "step1-261227131948695d-14",
+   "fact": "ascites-882e1c"
+  },
+  "rad1-2612260900aaa-010": {
+   "status": "used",
+   "question": "step1-261227131948695d-23",
+   "fact": "psoas-abscess-58b206"
+  },
+  "rad1-2612270043fbd-058": {
+   "status": "used",
+   "question": "step1-261227131948695d-12",
+   "fact": "liver-laceration-263e3e"
+  },
+  "rad1-2612262021965-007": {
+   "status": "used",
+   "question": "step1-261227131948695d-25",
+   "fact": "intestinal-lipoma-56528e"
+  },
+  "rad1-261226215690a-031": {
+   "status": "used",
+   "question": "step1-261227131948695d-28",
+   "fact": "liver-cyst-e809d3"
+  },
+  "rad1-26122700570b5-019": {
+   "status": "used",
+   "question": "step1-261227131948695d-00",
+   "fact": "distended-stomach-8adac5"
+  },
+  "rad1-2612270122988-032": {
+   "status": "used",
+   "question": "step1-261227131948695d-15",
+   "fact": "subcutaneous-emphysema-of-the-abdominal-4d0937"
+  },
+  "rad1-26122700429ad-028": {
+   "status": "used",
+   "question": "step1-261227131948695d-05",
+   "fact": "small-bowel-obstruction-1e721f"
   }
  }
 }

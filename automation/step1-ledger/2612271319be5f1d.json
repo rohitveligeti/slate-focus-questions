@@ -1,97 +1,141 @@
 {
  "run": "2612271319be5f1d",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:09+00:00",
  "questions": {
-  "rad1-2612262156138-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-060": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings (portal gas and gas in both kidneys) with no cause in the caption"
   },
   "rad1-26122701488a3-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the appendix is a tiny spot under the liver that a student could not recognise"
   },
   "rad1-2612270122af5-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "leak and pulled-up stomach are hard to tell apart on one slice"
   },
   "rad1-2612270042f42-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a single tiny gas bubble"
   },
   "rad1-261226232471b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-075": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-035": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "loco-regional failure at the splenic bed, tumor type not stated"
   },
   "rad1-261226182224c-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small collection that could be read as a wall mass or hernia"
   },
-  "rad1-26122621588e7-084": {
-   "status": "claimed"
+  "rad1-26122700545a0-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-261226232956d-057": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Release nitric oxide to widen vessels; Second right option: the caption reports gastric distension as well as aerobilia, so the stomach is also an abnormal space and 'Secrete acid and intrinsic factor' fits the stem, which does not say it means the space at the arrow."
+  },
+  "rad1-2612261530834-051": {
+   "status": "failed",
+   "note": "also defensible: Add bicarbonate in response to secretin"
   },
   "rad1-2612270035d77-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: In the space with the paracolic gutters; Circled gas lies mostly in subcutaneous fat rather than in muscle, so no option names its location exactly"
+  },
+  "rad1-2612262030e14-013": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
+  },
+  "rad1-2612262224c4e-093": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270011c2d-060": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Splenic artery"
+  },
+  "rad1-2612262156138-002": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 50%"
+  },
+  "rad1-2612262157df4-100": {
+   "status": "failed",
+   "note": "'Removes old red blood cells' is a second true option, because liver macrophages also clear aged red cells and recycle their iron (see PMID 27428900), so the explanation is wrong to treat this as the work of the spleen alone."
+  },
+  "rad1-2612261530834-031": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-2612261530834-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262020e1a-052": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-07",
+   "fact": "splenic-abscess-ea2248"
+  },
+  "rad1-2612270148932-015": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-11",
+   "fact": "peritoneal-metastases-0d6b05"
+  },
+  "rad1-26122621582d0-089": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-13",
+   "fact": "avulsion-fracture-of-the-lesser-trochant-100766"
+  },
+  "rad1-2612270021c89-064": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-03",
+   "fact": "liver-metastasis-cedc72"
+  },
+  "rad1-26122621588e7-084": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-28",
+   "fact": "retroperitoneal-hemorrhage-b8768f"
+  },
+  "rad1-2612261826e3b-035": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-21",
+   "fact": "splenules-with-no-normal-spleen-21a181"
+  },
+  "rad1-26122621150eb-030": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-20",
+   "fact": "pancreatic-neck-transection-f13e45"
+  },
+  "rad1-261226182996d-026": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-19",
+   "fact": "duodenal-strictures-e8e2c0"
+  },
+  "rad1-2612270021c89-056": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-08",
+   "fact": "fatty-replacement-of-the-pancreas-76add9"
+  },
+  "rad1-26122621274b9-094": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-24",
+   "fact": "groin-hernia-122d40"
+  },
+  "rad1-2612270034f1f-053": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-17",
+   "fact": "colon-cancer-3e809c"
+  },
+  "rad1-2612261920338-075": {
+   "status": "used",
+   "question": "step1-2612271319be5f1d-18",
+   "fact": "splenic-infarct-b97df8"
   }
  }
 }

@@ -1,97 +1,135 @@
 {
  "run": "2612271319637f97",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:21+00:00",
  "questions": {
-  "rad1-2612270035d77-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-061": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-002": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-033": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-051": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tube in the upper pouch cannot be made out on this small image"
   },
   "rad1-26122621264f7-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says pneumoperitoneum for a V sign of mediastinal air"
   },
   "rad1-2612270025f03-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "short, broad hand bones with no cause given"
   },
   "rad1-2612270055a38-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "single stomach bubble and calcification with no cause given"
   },
   "rad1-2612270017c2a-027": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-032": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "double fibula with extra metatarsals"
   },
   "rad1-26122700546c0-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bell-shaped chest with no cause given"
   },
-  "rad1-2612270033928-029": {
-   "status": "claimed"
+  "rad1-2612270035d77-001": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
   },
-  "rad1-261226232471b-083": {
-   "status": "claimed"
+  "rad1-2612261915812-038": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-2612262030e14-056": {
+   "status": "failed",
+   "note": "tester chose Sonic hedgehog acts in the wrong place; also defensible: Too little PTH-related protein acts; finding not visible; The blurred image does not establish a diagnosis, and more than one mechanism could be defended"
   },
   "rad1-2612270022437-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Air leaks from overstretched airways; finding not visible; Hyperlucent right lung with leftward shift also fits an air leak, so two options are defensible; the finding is not clear"
+  },
+  "rad1-2612270042b20-062": {
+   "status": "failed",
+   "note": "also defensible: COL1A1"
+  },
+  "rad1-2612262017f26-019": {
+   "status": "failed",
+   "note": "also defensible: Fluid and gas collect above a blockage; also defensible: Loose gas irritates the phrenic nerve; text alone: right at 42% and 34%"
+  },
+  "rad1-2612262021965-061": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-261226212503b-005": {
+   "status": "used",
+   "question": "step1-2612271319637f97-05",
+   "fact": "radial-neck-fracture-448808"
+  },
+  "rad1-2612270110f7f-014": {
+   "status": "used",
+   "question": "step1-2612271319637f97-20",
+   "fact": "polydactyly-628b75"
+  },
+  "rad1-2612261630c29-012": {
+   "status": "used",
+   "question": "step1-2612271319637f97-09",
+   "fact": "rib-fractures-1582f7"
+  },
+  "rad1-2612270021e10-012": {
+   "status": "used",
+   "question": "step1-2612271319637f97-21",
+   "fact": "osteopetrosis-6b46e4"
   },
   "rad1-2612270035faf-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319637f97-29",
+   "fact": "pulmonary-interstitial-emphysema-70f1c2"
+  },
+  "rad1-261227002243c-056": {
+   "status": "used",
+   "question": "step1-2612271319637f97-23",
+   "fact": "absent-sacrum-57ec12"
+  },
+  "rad1-2612270110410-026": {
+   "status": "used",
+   "question": "step1-2612271319637f97-11",
+   "fact": "congenital-diaphragmatic-hernia-556718"
+  },
+  "rad1-2612270033928-029": {
+   "status": "used",
+   "question": "step1-2612271319637f97-26",
+   "fact": "absent-radius-4e8634"
+  },
+  "rad1-26122701488a3-032": {
+   "status": "used",
+   "question": "step1-2612271319637f97-22",
+   "fact": "pneumoperitoneum-with-ascites-1d9cdf"
+  },
+  "rad1-2612262319dac-055": {
+   "status": "used",
+   "question": "step1-2612271319637f97-06",
+   "fact": "ascites-4560d8"
+  },
+  "rad1-261226212896b-002": {
+   "status": "used",
+   "question": "step1-2612271319637f97-03",
+   "fact": "brachydactyly-type-e-a5c1e3"
+  },
+  "rad1-2612262233d3e-044": {
+   "status": "used",
+   "question": "step1-2612271319637f97-13",
+   "fact": "bilateral-femur-fractures-a7a15a"
+  },
+  "rad1-261226232471b-083": {
+   "status": "used",
+   "question": "step1-2612271319637f97-27",
+   "fact": "wormian-bones-3a3874"
+  },
+  "rad1-261227000371d-033": {
+   "status": "used",
+   "question": "step1-2612271319637f97-04",
+   "fact": "esophageal-atresia-with-tracheoesophagea-8c9cc2"
   }
  }
 }

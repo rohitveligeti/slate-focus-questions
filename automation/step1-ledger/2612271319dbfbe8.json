@@ -1,97 +1,138 @@
 {
  "run": "2612271319dbfbe8",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:19+00:00",
  "questions": {
-  "rad1-2612262356905-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-049": {
-   "status": "claimed"
-  },
   "rad1-261226215676c-071": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-065": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-033": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-057": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-083": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "scimitar drainage fact used up, and the vein is hard to see on this film"
   },
   "rad1-2612270110f8b-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which valve or chamber the vegetation is on"
   },
-  "rad1-261227002820a-056": {
-   "status": "claimed"
+  "rad1-2612262135cc8-065": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cardiomegaly only, no cause or chamber in caption"
+  },
+  "rad1-26122700570b5-083": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "no opened source stated a basic fact about the origin of this collateral"
   },
   "rad1-2612270021d9c-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "usual mitral vegetation facts used up, and caption lists several other findings"
   },
-  "rad1-2612262220634-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-076": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-072": {
-   "status": "claimed"
+  "rad1-26122701223d8-083": {
+   "status": "failed",
+   "note": "tester chose Left ventricle; also defensible: Ascending aorta; The mass sits on the ventricular side of the mitral valve, so both left ventricle and ascending aorta could be defended as the next stop"
   },
   "rad1-2612262125fd6-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Stellate cells in a mucoid matrix; text alone: right at 35% and 42%"
+  },
+  "rad1-2612262009a3c-078": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 37%; The key needs tamponade, which the caption does not report (only an effusion), while 'Murmur that grows with handgrip' (mitral regurgitation) can be defended from the thickened posterior mitral leaflet that the caption marks with an arrow and the explanation never mentions."
+  },
+  "rad1-2612262003b9f-050": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Layered bands of platelets and fibrin; Distal aortic occlusion with collaterals fits thrombosis (layered platelets and fibrin) as well as large-vessel arteritis, and the stem gives only the age to choose"
+  },
+  "rad1-261226182996d-090": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Posterior intercostal artery"
+  },
+  "rad1-2612262125a3b-071": {
+   "status": "failed",
+   "note": "also defensible: Layered bands of platelets and fibrin"
+  },
+  "rad1-26122701481a3-089": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270122d52-049": {
+   "status": "failed",
+   "note": "confidence 72; The chest film looks like that of a small child after sternotomy, which contradicts the stated age of 51"
+  },
+  "rad1-26122619297a9-095": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Left subclavian artery; Lesion lies in the proximal descending aorta below the arch; both posterior intercostal and left subclavian arteries can be defended as closest"
+  },
+  "rad1-2612261826e3b-048": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-04",
+   "fact": "left-ventricular-aneurysm-fd7d55"
+  },
+  "rad1-261227002243c-039": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-14",
+   "fact": "infrarenal-aortic-narrowing-594830"
+  },
+  "rad1-261226182224c-015": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-03",
+   "fact": "dextrocardia-8f1736"
+  },
+  "rad1-2612261620373-076": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-07",
+   "fact": "pseudoaneurysm-of-the-aortic-arch-96c2ad"
+  },
+  "rad1-2612261616ac3-076": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-26",
+   "fact": "left-atrial-thrombus-9688a4"
   },
   "rad1-26122621264f7-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-29",
+   "fact": "aortic-valve-vegetation-c0606a"
+  },
+  "rad1-2612262356905-040": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-00",
+   "fact": "right-sided-aortic-arch-31aa89"
+  },
+  "rad1-2612270122af5-057": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-11",
+   "fact": "takotsubo-cardiomyopathy-1b0fbb"
+  },
+  "rad1-2612262135cc8-055": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-19",
+   "fact": "hypoplastic-left-heart-syndrome-e0f826"
+  },
+  "rad1-2612262220634-011": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-25",
+   "fact": "right-atrial-enlargement-2613ab"
+  },
+  "rad1-2612270003ea2-033": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-08",
+   "fact": "subendocardial-perfusion-defect-84ae8c"
+  },
+  "rad1-26122700274d4-069": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-17",
+   "fact": "ventricular-septal-defect-with-an-overri-803224"
+  },
+  "rad1-261227002820a-056": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-23",
+   "fact": "mitral-valve-vegetation-f936f6"
+  },
+  "rad1-26122700571c6-071": {
+   "status": "used",
+   "question": "step1-2612271319dbfbe8-21",
+   "fact": "vegetation-on-a-prosthetic-aortic-valve-f9f454"
   }
  }
 }

@@ -1,97 +1,139 @@
 {
  "run": "2612271319beed5a",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:16+00:00",
  "questions": {
-  "rad1-261226212503b-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-026": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-097": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-071": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-096": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-014": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-073": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-061": {
-   "status": "claimed"
-  },
   "rad1-26122622286c6-086": {
-   "status": "claimed"
-  },
-  "rad1-dx-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one image shows consolidation, effusions, pericardial fluid and a nodule, and no cause is given"
   },
   "rad1-2612270033928-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-090": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-100": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-099": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-010": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving pattern only, no cause in the caption"
   },
   "rad1-2612270122af5-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a B-line score only, no cause"
   },
   "rad1-2612270003ea2-038": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a B-line profile only, no cause"
   },
   "rad1-2612270021c89-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a B-line score only, no cause"
+  },
+  "rad1-2612262355a03-061": {
+   "status": "failed",
+   "note": "tester chose Oxygen-poor blood to the air sacs; also defensible: Oxygen-rich blood to bronchial walls; also defensible: Oxygen-rich blood to the left atrium; finding not visible"
+  },
+  "rad1-261226182996d-014": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-261226232471b-090": {
+   "status": "failed",
+   "note": "also defensible: Air sacs lined mostly by type I cells"
+  },
+  "rad1-2612262041548-026": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 42%"
+  },
+  "rad1-2612262037211-099": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122701049c3-061": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Cuts collagen made by fibroblasts; The radiograph fits both viral pneumonia and fibrotic lung disease, so options 0 and 4 are both defensible; 'Speeds up the work of antithrombin' is a second defensible answer, because heparin is guideline-recommended for patients hospitalized with COVID-19 (ASH living guideline, PMID 35503027), so the explanation is wrong to dismis"
+  },
+  "rad1-2612261620821-100": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-261226182224c-096": {
+   "status": "failed",
+   "note": "tester chose Endoglin gene; also defensible: Folliculin gene; A plain film with many round masses cannot separate arteriovenous malformations from cannonball metastases, so folliculin (renal cancer) is also defensible"
+  },
+  "rad1-261226232471b-027": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-07",
+   "fact": "subcutaneous-emphysema-b32166"
+  },
+  "rad1-2612262045e18-035": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-15",
+   "fact": "bronchiectasis-4a7f38"
+  },
+  "rad1-2612262020e1a-073": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-08",
+   "fact": "tension-pneumothorax-13828e"
+  },
+  "rad1-26122617295da-033": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-18",
+   "fact": "pulmonary-embolism-eb172d"
+  },
+  "rad1-dx-068": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-11",
+   "fact": "pulmonary-embolism-e55bef"
+  },
+  "rad1-2612262124a08-089": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-19",
+   "fact": "clot-in-the-left-pulmonary-artery-56d9aa"
+  },
+  "rad1-2612262037211-057": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-16",
+   "fact": "squamous-cell-carcinoma-of-the-lung-cef7df"
+  },
+  "rad1-26122619297a9-069": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-14",
+   "fact": "consolidation-in-both-lower-lobes-b2e00c"
+  },
+  "rad1-261226232471b-015": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-22",
+   "fact": "dense-material-in-a-pulmonary-artery-bra-2f2d55"
+  },
+  "rad1-261227004912c-097": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-02",
+   "fact": "raised-right-side-of-the-diaphragm-f5dd0c"
+  },
+  "rad1-2612261613755-054": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-26",
+   "fact": "needle-in-the-breast-6def66"
+  },
+  "rad1-261226212503b-096": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-00",
+   "fact": "pneumothorax-0dab6c"
+  },
+  "rad1-261226201373d-071": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-03",
+   "fact": "bilateral-pleural-effusions-bbe243"
+  },
+  "rad1-2612261920338-010": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-21",
+   "fact": "bronchial-artery-aneurysm-83d22a"
+  },
+  "rad1-261226215676c-073": {
+   "status": "used",
+   "question": "step1-2612271319beed5a-06",
+   "fact": "pulmonary-edema-0e24a3"
   }
  }
 }

@@ -439,3 +439,63 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270502462d17-11
 - Parovarian cysts arise from tissues of the broad ligament: mesothelium and remnants of the paramesonephric and mesonephric ducts. Sonographic features of parovarian cysts (PubMed 3880631) <https://pubmed.ncbi.nlm.nih.gov/3880631/>
 - Image from rad1-2612261625c75-072: Image: Syed S et al. (2021), CC BY, via PubMed Central (PMC8504196). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8504196>. Published caption: "Ultrasound pelvis showing left paraovarian cyst (blue arrow) and left ovary visualized separately (red arrow)."
+
+## step1-2612271319b1ff54-14
+- Uterine leiomyomas are diffusely positive for desmin. Nucci MR et al., h-Caldesmon expression effectively distinguishes endometrial stromal tumors from uterine smooth muscle tumors. Am J Surg Pathol 2001 <https://pubmed.ncbi.nlm.nih.gov/11257619/>
+- Image from rad1-26122700286f3-020: Image: Suzuki S et al. (2021), CC BY, via PubMed Central (PMC7813024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813024>. Published caption: "Magnetic resonance image at 19 wk of gestation (sagittal, T2‐weighted). The image shows an excessively stretched uterine cervix, one of the characteristic symptoms of the incarcerated gravid uterus. The uterus appears severely retroverted, and the uterine fibroid (white arrow) is visible in Douglas' pouch"
+
+## step1-2612271319b1ff54-02
+- Uterine leiomyomas consist of bland smooth muscle cells in intersecting bundles, with rare mitoses. Educational Case: Smooth Muscle Tumors of the Uterus (PMC7307400) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7307400/>
+- Image from rad1-2612262337178-062: Image: Suzuki S et al. (2021), CC BY, via PubMed Central (PMC7813024). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813024>. Published caption: "Magnetic resonance image at 34 wk of gestation (sagittal, T2‐weighted). The uterine fibroid (white arrow) is located on the maternal cranial side"
+
+## step1-2612271319b1ff54-07
+- The linea alba beside the umbilicus is weak because the umbilical vessels and the urachus pass through the abdominal wall there. Review of umbilical hernia, PMC12429212 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12429212/>
+- Image from rad1-2612262020e1a-046: Image: Jabi R et al. (2021), CC BY, via PubMed Central (PMC8654626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654626>. Published caption: "transversal cut:MRI show strangulation of a pregnant uterus through an orifice of 6 cm, resulting in a strangulated hernia of a pregnant uterus at the umbilical level, with."
+
+## step1-2612271319b1ff54-20
+- Mullerian agenesis (Mayer-Rokitansky-Kuster-Hauser syndrome) is a congenital absence of the uterus and the upper two thirds of the vagina. Liszewska-Kaplon et al., MRKH syndrome as an interdisciplinary problem, Adv Clin Exp Med 2020 <https://pubmed.ncbi.nlm.nih.gov/32348039/>
+- Image from rad1-2612270022437-042: Image: Dell'Edera D et al. (2021), CC BY, via PubMed Central (PMC8058992). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8058992>. Published caption: "Nuclear magnetic resonance imaging. Medium sagittal image enhanced in T2. The absence of the uterus (star) is confirmed"
+
+## step1-2612271319b1ff54-05
+- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- Image from rad1-26122701487e4-050: Image: Davie S et al. (2016), CC BY, via PubMed Central (PMC5124684). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5124684>. Published caption: "MRI demonstrating placental invasion into the myometrium (arrow)."
+
+## step1-2612271319b1ff54-03
+- Endometriosis of the abdominal wall in a cesarean scar shows endometrial glands, stroma and hemosiderin-laden macrophages. Aljbawi et al., Abdominal wall endometriosis in a cesarean scar, J Med Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/40390083/>
+- Image from rad1-2612261620821-062: Image: Machairiotis N et al. (2013), CC BY, via PubMed Central (PMC3942279). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3942279>. Published caption: "Endometrioma in the abdominal wall at point of the cesarian section [T-1w.i. and fat saturation technique]."
+
+## step1-2612271319b1ff54-24
+- CA-125 is a serum marker of ovarian tumors, and its level is also raised when malignant fluid fills a serosal cavity such as the peritoneum. Sevinc A et al, Gynecol Oncol 2000 <https://pubmed.ncbi.nlm.nih.gov/10785474/>
+- Image from rad1-26122620151fe-057: Image: Panagiotopoulou PB et al. (2021), CC BY, via PubMed Central (PMC8589944). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589944>. Published caption: "Patient with ovarian cancer and peritoneal carcinomatosis. Coronal reconstructed CT image shows multiple voluminous calcified implants in the peritoneum (black arrows)"
+
+## step1-2612271319b1ff54-27
+- Blood from bleeding into the peritoneal cavity can pool in the rectouterine pouch. StatPearls, pelvic peritoneal anatomy <https://www.statpearls.com/point-of-care/20168>
+- Image from rad1-2612270045296-067: Image: Kim JH et al. (2014), CC BY, via PubMed Central (PMC3946718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3946718>. Published caption: "CT quantification of hemoperitoneum.The depth in the anterior cul-de-sac and the posterior cul-de-sac are defined the distance from the anterior peritoneum to the anterior uterine wall and the distance from the posterior uterine wall to the rectum, respectively."
+
+## step1-2612271319b1ff54-09
+- A fistula is an abnormal connection between two body parts, such as an organ and another structure. MedlinePlus Medical Encyclopedia, Fistula <https://medlineplus.gov/ency/article/002365.htm>
+- Image from rad1-2612262315cd8-043: Image: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 fat saturation weighing: Full path of fistula from L5-S1 (yellow arrow) to the vagina. The fistula (red arrow) presents with a hyperintense wall surrounding a hypointense lumen."
+
+## step1-2612271319d101ea-04
+- Benign ovarian teratomas arise from germ cells, often after an error of meiosis. Parrington et al., The origin of ovarian teratomas, J Med Genet 1984 <https://pubmed.ncbi.nlm.nih.gov/6363699/>
+- Image from rad1-26122621565ef-067: Image: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Transverse sonogram of a 20-year-old female with a mature cystic teratoma. A densely echogenic protuberance on the left side of the wall projecting into the cystic lumen is consistent with a Rokitansky nodule"
+
+## step1-2612271319d101ea-18
+- In intravasation, fluid filling the uterine cavity passes through endometrial vessels into the myometrial veins and then the uterine venous plexuses. Szkodziak P et al., Green urine sign after laparoscopic chromopertubation <https://pmc.ncbi.nlm.nih.gov/articles/PMC7469741/>
+- Image from rad1-2612270012e3a-050: Image: Mohd Nor H et al. (2009), CC BY, via PubMed Central (PMC3097785). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097785>. Published caption: "Venous intravasation seen as a network of thin vessels on top of uterus and in a pattern that could be confused with tubal filling."
+
+## step1-2612271319d101ea-02
+- A placenta is called low-lying when its edge is within 2 cm of the internal cervical os. Smith et al., Transvaginal ultrasonography for all placentas that appear to be low-lying, Ultrasound Obstet Gynecol 1997 <https://pubmed.ncbi.nlm.nih.gov/9060125/>
+- Image from rad1-2612262337178-043: Image: Wiafe YA et al. (2020), CC BY, via PubMed Central (PMC7532851). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532851>. Published caption: "showing placenta about 1.3cm from the internal cervical os"
+
+## step1-2612271319d101ea-26
+- In women with genital tuberculosis, histology showed caseous necrosis, usually together with epithelioid and giant cell granulomas, and the tubes and ovaries were the sites most affected. Djiwa et al., Patterns of female genital tuberculosis among Togolese patients, Pan Afr Med J 2022 <https://pubmed.ncbi.nlm.nih.gov/36523278/>
+- Image from rad1-2612270148474-087: Image: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Tufted tube" . Multiple small diverticular like appearance surrounding the ampulla produce d by caseous ulceration gives the tubal outline a Rosette-like appearance [arrow (32)]."
+
+## step1-2612271319d101ea-25
+- The functional layer of the endometrium separates after progesterone withdrawal, which is menstruation, and the basal layer then regrows it. Maruyama and Yoshimura, Mechanisms for differentiation and regeneration of the uterine endometrium, Endocr J 2008 <https://pubmed.ncbi.nlm.nih.gov/18580040/>
+- Image from rad1-2612270005409-044: Image: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3973174). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3973174>. Published caption: "Complete obliteration of the uterine cavity. Extrauterine intravasation of contrast into the pelvic vein and lymphatic system is seen."
+
+## step1-2612271319d101ea-08
+- In a cesarean scar pregnancy the embryo implants within the myometrium and fibrous tissue of a previous uterine scar. Scar Ectopic Pregnancy, review (PubMed 26663994) <https://pubmed.ncbi.nlm.nih.gov/26663994/>
+- Image from rad1-26122700286f3-079: Image: Tanigaki S et al. (2017), CC BY, via PubMed Central (PMC5371214). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371214>. Published caption: "Transvaginal sonographic imaging. A midline sagittal view presenting the gestational sac at the uterine scar of a previous caesarean section and empty uterine cavity (power Doppler study). Triangle indicates the gestational sac."

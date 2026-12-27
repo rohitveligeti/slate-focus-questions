@@ -1,97 +1,100 @@
 {
  "run": "26122713193d6b81",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
-  "rad1-2612261530834-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-088": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-072": {
-   "status": "claimed"
-  },
   "rad1-2612262020e1a-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-058": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation of unknown cause with an effusion"
   },
   "rad1-2612270021d9c-076": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "possible name fragment printed at the bottom"
   },
   "rad1-2612261614554-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitary nodules with no cause"
   },
   "rad1-2612262125fd6-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-049": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings with no cause"
   },
   "rad1-2612270110f7f-066": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving with no cause"
   },
   "rad1-2612262215b45-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-076": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "knife wound"
   },
   "rad1-2612262037211-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst with no cause"
   },
-  "rad1-2612270148148-022": {
-   "status": "claimed"
+  "rad1-2612261925fa9-058": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
+  },
+  "rad1-261226201373d-025": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Infection with mouth anaerobes; Fluid with an air level in the pleural space fits hemopneumothorax or anaerobic empyema, and the scan and stem do not separate them, so two options are defensible"
+  },
+  "rad1-2612262124fa1-079": {
+   "status": "failed",
+   "note": "also defensible: Phrenic nerve"
+  },
+  "rad1-2612261620373-072": {
+   "status": "failed",
+   "note": "tester chose Matted hyphae, mucus and debris; also defensible: Sheets of fat cells with large nuclei; finding not visible; Lung-window image shows only a large homogeneous left chest opacity; tissue density cannot be judged, so the tissue diagnosis cannot be reached and several options remain possible"
+  },
+  "rad1-2612262037211-043": {
+   "status": "failed",
+   "note": "also defensible: Phrenic nerve; text alone: right at 25% and 28%"
+  },
+  "rad1-2612262009a3c-031": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%; The caption places the air crescent within an area of consolidation in the left upper lobe, but the staphylococcal pneumonia line says that solid white lung 'is not seen here', which contradicts the caption; an air crescent in consolidation also fits angioinvasive aspergillosis, so calling it an asp"
+  },
+  "rad1-26122621264f7-042": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Chief cells that release pepsinogen; Several organs are in the chest and the arrow points at fat or the defect, so which organ is meant is unclear; The caption also lists a collapsed left lung, so 'Type I and type II alveolar cells' is a second defensible answer to 'the abnormal organ', and its rejection ('the lung is not filled in by solid white tissue') is a sente"
+  },
+  "rad1-2612261625c75-026": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-25",
+   "fact": "gastric-cancer-8ad11d"
+  },
+  "rad1-2612262220634-049": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-18",
+   "fact": "pulmonary-fibrosis-2f2c12"
+  },
+  "rad1-26122622286c6-016": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-27",
+   "fact": "lung-abscess-23d6a3"
+  },
+  "rad1-2612261925fa9-076": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-26",
+   "fact": "acute-respiratory-distress-syndrome-8458fb"
+  },
+  "rad1-26122701481a3-042": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-03",
+   "fact": "pericardial-effusion-cbe6a3"
+  },
+  "rad1-26122616126cf-004": {
+   "status": "used",
+   "question": "step1-26122713193d6b81-19",
+   "fact": "metastases-to-the-lungs-a7e6b3"
   }
  }
 }

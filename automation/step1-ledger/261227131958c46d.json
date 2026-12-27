@@ -1,97 +1,138 @@
 {
  "run": "261227131958c46d",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:12+00:00",
  "questions": {
   "rad1-2612261613755-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "dislocated plastic bearing of a partial knee replacement"
   },
   "rad1-2612261613755-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only displacement at the fracture site"
   },
   "rad1-2612270034f1f-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption gives only a geode, with no cause"
   },
   "rad1-2612270148fb2-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-066": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-080": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-027": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-001": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small phalanges with no cause or named bones"
   },
   "rad1-2612270029119-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the cut finger is hidden by the other fingers"
   },
   "rad1-2612270012386-072": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-060": {
-   "status": "claimed"
-  },
-  "rad1-dx-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only implant failure"
   },
   "rad1-2612270128199-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas with only a query of infection"
   },
   "rad1-26122617256b0-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption does not name Charcot foot"
+  },
+  "rad1-26122617256b0-027": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612270148fb2-060": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612262215b45-043": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612262155a7d-034": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 36%"
+  },
+  "rad1-2612262126cee-100": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612261618136-047": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 50%"
+  },
+  "rad1-26122619297a9-035": {
+   "status": "failed",
+   "note": "The caption reports only an intertrochanteric fracture, but the explanation and every distractor reason state that the lesser trochanter is split off, and the reasoning for hip flexion rests on this detail that the caption does not give."
+  },
+  "rad1-2612262139bb0-088": {
+   "status": "failed",
+   "note": "tester chose Enzymes break down joint cartilage; finding not visible; The finding is very subtle on this pelvic film, and sacroiliac sclerosis on the left could be read as sacroiliitis"
+  },
+  "rad1-261226232471b-052": {
+   "status": "failed",
+   "note": "tester chose Sciatic nerve"
+  },
+  "rad1-2612270148b85-015": {
+   "status": "used",
+   "question": "step1-261227131958c46d-18",
+   "fact": "heterotopic-ossification-around-a-knee-i-6771c3"
+  },
+  "rad1-dx-026": {
+   "status": "used",
+   "question": "step1-261227131958c46d-21",
+   "fact": "femoral-neck-fracture-38a80f"
+  },
+  "rad1-26122617209fb-013": {
+   "status": "used",
+   "question": "step1-261227131958c46d-14",
+   "fact": "proximal-humerus-fracture-472d43"
+  },
+  "rad1-2612262135cc8-001": {
+   "status": "used",
+   "question": "step1-261227131958c46d-13",
+   "fact": "humerus-fracture-dfbaf8"
+  },
+  "rad1-2612261614554-067": {
+   "status": "used",
+   "question": "step1-261227131958c46d-19",
+   "fact": "hip-dislocation-6fe13e"
+  },
+  "rad1-2612262333cd6-097": {
+   "status": "used",
+   "question": "step1-261227131958c46d-22",
+   "fact": "short-femoral-neck-4dd276"
+  },
+  "rad1-26122701228ad-066": {
+   "status": "used",
+   "question": "step1-261227131958c46d-09",
+   "fact": "patella-alta-high-riding-kneecap-71bea4"
+  },
+  "rad1-2612261513248-096": {
+   "status": "used",
+   "question": "step1-261227131958c46d-04",
+   "fact": "brown-tumors-from-hyperparathyroidism-f1a17d"
+  },
+  "rad1-2612261525fd4-065": {
+   "status": "used",
+   "question": "step1-261227131958c46d-27",
+   "fact": "obturator-hip-dislocation-6411ba"
+  },
+  "rad1-2612262139bb0-090": {
+   "status": "used",
+   "question": "step1-261227131958c46d-25",
+   "fact": "inferior-shoulder-dislocation-e273df"
+  },
+  "rad1-261226212503b-080": {
+   "status": "used",
+   "question": "step1-261227131958c46d-10",
+   "fact": "full-thickness-cartilage-loss-in-the-kne-b3d581"
   }
  }
 }

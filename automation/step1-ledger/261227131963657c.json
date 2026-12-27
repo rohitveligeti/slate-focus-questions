@@ -1,97 +1,111 @@
 {
  "run": "261227131963657c",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:13+00:00",
  "questions": {
-  "rad1-26122621565ef-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-027": {
-   "status": "claimed"
-  },
   "rad1-2612261613755-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-048": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-050": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-084": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only that a graft is ruptured, not which ligament"
   },
   "rad1-26122621239dc-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the image does not show which tendon it is"
   },
-  "rad1-2612270048fb6-061": {
-   "status": "claimed"
+  "rad1-2612270116d5a-091": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint marrow islands on one small image"
   },
-  "rad1-2612270128a91-040": {
-   "status": "claimed"
+  "rad1-2612270034f1f-048": {
+   "status": "failed",
+   "note": "The reason for 'Cushions the inner side of the knee' is wrong: that is the job of the medial meniscus, not of the medial femoral condyle, which is the load-bearing bone being cushioned."
   },
-  "rad1-2612270148932-041": {
-   "status": "claimed"
+  "rad1-2612262315cd8-013": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Makes lubricating fluid for the knee; The marked abnormality is an osteochondral defect of the medial femoral condyle, and no option clearly describes bone/articular cartilage; the option that fits best reads as the medial meniscus"
   },
   "rad1-2612261618136-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Subclavian artery; also defensible: Posterior circumflex humeral artery; The bone cannot be identified from the image or stem, so arteries near other bones (clavicle, humerus) cannot be excluded"
   },
-  "rad1-2612262017f26-053": {
-   "status": "claimed"
+  "rad1-26122621565ef-015": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 29%"
   },
-  "rad1-2612261613755-095": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-024": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-027": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-065": {
-   "status": "claimed"
+  "rad1-2612262125fd6-084": {
+   "status": "failed",
+   "note": "The reason given for 'Cushions the inner side of the knee' is wrong: that is the job of the medial meniscus (with the articular cartilage), not of the medial femoral condyle, which is the bone being cushioned."
   },
   "rad1-26122617150d7-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; Bilateral iliac-sided sclerosis with little sacral change in a young woman looks like osteitis condensans ilii, not a T-cell sacroiliitis"
+  },
+  "rad1-2612261613755-095": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262157df4-065": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Spindle cells with an SS18-SSX fusion; finding not visible; Fluid signal around the extensor compartment is nonspecific; the image alone does not establish granulomatous infection"
+  },
+  "rad1-2612270027dcf-050": {
+   "status": "failed",
+   "note": "The explanation says the cartilage-covered medial femoral condyle cushions the inner side of the knee, but that is the job of the medial meniscus."
+  },
+  "rad1-261226182224c-024": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-26122616190a6-027": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 35%"
+  },
+  "rad1-261226161402e-065": {
+   "status": "used",
+   "question": "step1-261227131963657c-28",
+   "fact": "displaced-femoral-neck-fracture-b9a692"
+  },
+  "rad1-26122621582d0-001": {
+   "status": "used",
+   "question": "step1-261227131963657c-26",
+   "fact": "periprosthetic-femoral-fracture-c460ab"
+  },
+  "rad1-2612260900aaa-020": {
+   "status": "used",
+   "question": "step1-261227131963657c-10",
+   "fact": "full-thickness-supraspinatus-tear-7754b3"
+  },
+  "rad1-26122616190a6-003": {
+   "status": "used",
+   "question": "step1-261227131963657c-06",
+   "fact": "lipomatous-tumor-under-the-deltoid-509fb2"
+  },
+  "rad1-2612262017f26-053": {
+   "status": "used",
+   "question": "step1-261227131963657c-22",
+   "fact": "proximal-humerus-fracture-96a1df"
+  },
+  "rad1-2612262215b45-027": {
+   "status": "used",
+   "question": "step1-261227131963657c-27",
+   "fact": "os-supratalare-8041c7"
+  },
+  "rad1-2612262124fa1-030": {
+   "status": "used",
+   "question": "step1-261227131963657c-13",
+   "fact": "high-tracer-uptake-in-the-calcaneus-c1b4fc"
+  },
+  "rad1-2612262125a3b-019": {
+   "status": "used",
+   "question": "step1-261227131963657c-14",
+   "fact": "soft-tissue-abscess-37a725"
+  },
+  "rad1-261227014824b-084": {
+   "status": "used",
+   "question": "step1-261227131963657c-08",
+   "fact": "osteonecrosis-of-the-femoral-head-34e641"
   }
  }
 }

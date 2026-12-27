@@ -1,97 +1,123 @@
 {
  "run": "26122713192fe671",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:10+00:00",
  "questions": {
-  "rad1-2612261613755-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-068": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-091": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-082": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-058": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-057": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-068": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-050": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-081": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-080": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-045": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fascial defect with no named site or cause"
   },
   "rad1-2612270028b94-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "enlarged adrenals are subtle next to a large-looking liver and spleen"
   },
-  "rad1-26122616178d9-080": {
-   "status": "claimed"
+  "rad1-26122700592be-011": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 27%"
+  },
+  "rad1-2612262237589-061": {
+   "status": "failed",
+   "note": "also defensible: Mesothelium lines it; The scan also shows massive intraperitoneal gas, whose space is lined by mesothelium; only the arrow separates the two"
+  },
+  "rad1-2612262030e14-068": {
+   "status": "failed",
+   "note": "also defensible: Cells like a tumor of another organ"
+  },
+  "rad1-2612270148148-055": {
+   "status": "failed",
+   "note": "also defensible: Parietal cells lie in its glands"
+  },
+  "rad1-26122700484c0-081": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: It is made mostly of fat cells"
+  },
+  "rad1-26122617295da-081": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cells like a tumor of another organ; Abscess, hematoma and psoas metastasis look alike here; no fever or cancer history in the stem to separate pus from metastasis"
+  },
+  "rad1-2612262041548-045": {
+   "status": "failed",
+   "note": "also defensible: Secretes bile"
+  },
+  "rad1-2612270012860-080": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-26122621239dc-081": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122617295da-067": {
+   "status": "used",
+   "question": "step1-26122713192fe671-26",
+   "fact": "splenomegaly-2049e7"
+  },
+  "rad1-2612262158f09-012": {
+   "status": "used",
+   "question": "step1-26122713192fe671-04",
+   "fact": "acute-appendicitis-with-an-appendicolith-f08aeb"
+  },
+  "rad1-26122616126cf-091": {
+   "status": "used",
+   "question": "step1-26122713192fe671-08",
+   "fact": "ileocolic-intussusception-3354b7"
+  },
+  "rad1-2612262356905-017": {
+   "status": "used",
+   "question": "step1-26122713192fe671-20",
+   "fact": "tumor-thrombus-at-the-splenic-and-superi-639714"
   },
   "rad1-2612262132f08-071": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713192fe671-29",
+   "fact": "gallbladder-adenocarcinoma-60506f"
+  },
+  "rad1-26122617256b0-058": {
+   "status": "used",
+   "question": "step1-26122713192fe671-10",
+   "fact": "bowel-obstruction-at-the-rectus-abdomini-c953e7"
+  },
+  "rad1-26122619297a9-050": {
+   "status": "used",
+   "question": "step1-26122713192fe671-14",
+   "fact": "gallstone-ileus-f9beb2"
+  },
+  "rad1-26122621150eb-053": {
+   "status": "used",
+   "question": "step1-26122713192fe671-02",
+   "fact": "pancreatic-cyst-2806e1"
+  },
+  "rad1-2612261613755-031": {
+   "status": "used",
+   "question": "step1-26122713192fe671-00",
+   "fact": "retroperitoneal-hematoma-f7bdde"
+  },
+  "rad1-26122620291d5-081": {
+   "status": "used",
+   "question": "step1-26122713192fe671-23",
+   "fact": "liver-cyst-e809d3"
+  },
+  "rad1-2612261815c73-068": {
+   "status": "used",
+   "question": "step1-26122713192fe671-13",
+   "fact": "pancreatic-pseudocyst-8d36f6"
+  },
+  "rad1-26122616178d9-080": {
+   "status": "used",
+   "question": "step1-26122713192fe671-28",
+   "fact": "acute-pancreatitis-1c34b4"
+  },
+  "rad1-261227011003d-010": {
+   "status": "used",
+   "question": "step1-26122713192fe671-15",
+   "fact": "mottled-gas-bubbles-outlining-the-stomac-37ef16"
+  },
+  "rad1-2612262242a77-058": {
+   "status": "used",
+   "question": "step1-26122713192fe671-19",
+   "fact": "small-bowel-obstruction-96aa4e"
   }
  }
 }

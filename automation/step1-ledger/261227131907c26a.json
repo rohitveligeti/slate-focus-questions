@@ -1,97 +1,131 @@
 {
  "run": "261227131907c26a",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:19+00:00",
  "questions": {
-  "rad1-26122621269c7-004": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-069": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-057": {
-   "status": "claimed"
-  },
   "rad1-2612261620821-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "no flap can be picked out by a student on this small sagittal view"
   },
   "rad1-2612262355772-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-043": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "two tiny densities on two valves, too subtle"
   },
   "rad1-26122621262b3-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption does not name the artery"
   },
-  "rad1-2612261925fa9-079": {
-   "status": "claimed"
+  "rad1-26122700571c6-059": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "unexplained small septal pouch"
+  },
+  "rad1-2612261620821-057": {
+   "status": "failed",
+   "note": "confidence 74; The caption does not say which part of the aorta is affected and the stem asks only about 'the abnormal vessel', so 'Truncus arteriosus' (source of the proximal ascending aorta) is also defensible; the descending site in the explanation goes beyond the caption and must be put in the stem."
   },
   "rad1-26122701228ad-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Side wall of the left ventricle"
   },
-  "rad1-26122617256b0-070": {
-   "status": "claimed"
+  "rad1-2612261525fd4-030": {
+   "status": "failed",
+   "note": "Second right option: a giant left atrial myxoma that obstructs the mitral valve also causes pulmonary hypertension and so higher right ventricular afterload (e.g. PMIDs 23601991, 26894077, 21714431), and the explanation wrongly ties raised right ventricular afterload only to a blockage in the lung a"
+  },
+  "rad1-2612270042f42-051": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 40%"
+  },
+  "rad1-2612270017c2a-074": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 46%"
+  },
+  "rad1-2612262139bb0-100": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 50%"
+  },
+  "rad1-2612262021965-004": {
+   "status": "used",
+   "question": "step1-261227131907c26a-07",
+   "fact": "active-bleeding-from-the-aortic-root-20988e"
+  },
+  "rad1-261226215676c-010": {
+   "status": "used",
+   "question": "step1-261227131907c26a-21",
+   "fact": "central-vein-stenosis-08a8c2"
   },
   "rad1-26122621582d0-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131907c26a-28",
+   "fact": "hepatic-artery-pseudoaneurysm-681add"
+  },
+  "rad1-26122700481b8-048": {
+   "status": "used",
+   "question": "step1-261227131907c26a-23",
+   "fact": "middle-cerebral-artery-occlusion-25e0c3"
+  },
+  "rad1-26122616126cf-043": {
+   "status": "used",
+   "question": "step1-261227131907c26a-20",
+   "fact": "splenic-artery-aneurysms-efd765"
+  },
+  "rad1-2612270021e10-093": {
+   "status": "used",
+   "question": "step1-261227131907c26a-11",
+   "fact": "mitral-valve-vegetation-98e308"
+  },
+  "rad1-26122700571c6-018": {
+   "status": "used",
+   "question": "step1-261227131907c26a-13",
+   "fact": "atrial-septal-defect-8ce133"
+  },
+  "rad1-2612262125fd6-023": {
+   "status": "used",
+   "question": "step1-261227131907c26a-22",
+   "fact": "blocked-left-renal-artery-aab05d"
+  },
+  "rad1-2612270129fbf-072": {
+   "status": "used",
+   "question": "step1-261227131907c26a-15",
+   "fact": "right-atrial-clot-crossing-the-tricuspid-edc678"
+  },
+  "rad1-26122617256b0-070": {
+   "status": "used",
+   "question": "step1-261227131907c26a-27",
+   "fact": "right-coronary-artery-dissection-a6b6b9"
+  },
+  "rad1-26122619297a9-046": {
+   "status": "used",
+   "question": "step1-261227131907c26a-03",
+   "fact": "pericardial-effusion-39cc02"
   },
   "rad1-26122621150eb-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131907c26a-29",
+   "fact": "left-main-coronary-artery-thrombus-a132de"
+  },
+  "rad1-2612262158f09-051": {
+   "status": "used",
+   "question": "step1-261227131907c26a-09",
+   "fact": "blood-clot-in-the-left-ventricle-30e039"
+  },
+  "rad1-2612261925fa9-079": {
+   "status": "used",
+   "question": "step1-261227131907c26a-25",
+   "fact": "internal-iliac-artery-aneurysm-f98ed7"
+  },
+  "rad1-2612261925fa9-069": {
+   "status": "used",
+   "question": "step1-261227131907c26a-02",
+   "fact": "inferior-vena-cava-thrombosis-bb0322"
+  },
+  "rad1-2612262030e14-054": {
+   "status": "used",
+   "question": "step1-261227131907c26a-19",
+   "fact": "circumflex-artery-aneurysm-601de9"
   }
  }
 }

@@ -1,97 +1,126 @@
 {
  "run": "2612271319b1ff54",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:22+00:00",
  "questions": {
-  "rad1-2612270022437-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-062": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-091": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-060": {
-   "status": "claimed"
-  },
   "rad1-2612270110fdf-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-042": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-067": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-057": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-038": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small amount of free fluid, no cause given"
   },
   "rad1-261227000374e-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "object through the pelvis, no named structure injured"
+  },
+  "rad1-26122615209e0-038": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Desmin"
+  },
+  "rad1-2612270022437-069": {
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 34% and 42%"
+  },
+  "rad1-2612261613755-091": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Endometrial glands within muscle"
+  },
+  "rad1-26122621565ef-037": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612270042f42-060": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Desmin"
+  },
+  "rad1-261227002820a-057": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Uterine artery; Masses abutting the uterus could be ovarian tumours or pedunculated/subserosal fibroids, so ovarian and uterine artery are both defensible"
+  },
+  "rad1-261227001218c-064": {
+   "status": "failed",
+   "note": "text alone: right at 68% and 82%"
+  },
+  "rad1-2612270128199-090": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Paramesonephric ducts fail to develop"
+  },
+  "rad1-2612262034a81-019": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Ovarian artery"
+  },
+  "rad1-2612270048b26-055": {
+   "status": "failed",
+   "note": "tester chose Endometrial glands within muscle; also defensible: Whorled bundles of smooth muscle; finding not visible; Heterogeneous uterine mass cannot be told apart as adenomyoma or degenerating fibroid on this single image, so two options are defensible"
+  },
+  "rad1-2612262132f08-075": {
+   "status": "failed",
+   "note": "also defensible: Whorled bundles of smooth muscle"
+  },
+  "rad1-2612270048fb6-065": {
+   "status": "failed",
+   "note": "also defensible: A tract links two separate body parts"
+  },
+  "rad1-26122621269c7-100": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-261227011003d-088": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Processus vaginalis fails to close; finding not visible"
+  },
+  "rad1-26122700546c0-077": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Uterine artery; finding not visible; The organ is hard to identify on this single cropped slice and the patient's sex is not given"
+  },
+  "rad1-2612270116d5a-070": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Bundles of bland smooth muscle"
+  },
+  "rad1-26122700286f3-020": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-14",
+   "fact": "uterine-fibroids-7a3b2a"
+  },
+  "rad1-2612262337178-062": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-02",
+   "fact": "uterine-fibroid-cervical-leiomyoma-0349d8"
+  },
+  "rad1-2612262020e1a-046": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-07",
+   "fact": "umbilical-hernia-containing-a-pregnant-u-02efad"
+  },
+  "rad1-2612270022437-042": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-20",
+   "fact": "absent-uterus-ed2410"
+  },
+  "rad1-26122701487e4-050": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-05",
+   "fact": "placenta-accreta-spectrum-adb713"
+  },
+  "rad1-2612261620821-062": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-03",
+   "fact": "endometrioma-in-the-abdominal-wall-d5d544"
+  },
+  "rad1-26122620151fe-057": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-24",
+   "fact": "peritoneal-carcinomatosis-from-ovarian-c-1e9765"
+  },
+  "rad1-2612270045296-067": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-27",
+   "fact": "hemoperitoneum-d84c28"
+  },
+  "rad1-2612262315cd8-043": {
+   "status": "used",
+   "question": "step1-2612271319b1ff54-09",
+   "fact": "fistula-from-the-lower-spine-to-the-vagi-e1b793"
   }
  }
 }

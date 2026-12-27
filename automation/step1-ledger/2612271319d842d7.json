@@ -1,97 +1,118 @@
 {
  "run": "2612271319d842d7",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:21+00:00",
  "questions": {
   "rad1-2612270004f09-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse kidney uptake, cause not stated"
   },
   "rad1-261226161402e-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "kidney cysts with no named disease"
   },
   "rad1-261227012805a-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-093": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "double bladder, no checked mechanism"
   },
   "rad1-26122701487e4-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "catheter through a urethroscrotal fistula"
   },
   "rad1-2612261630c29-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives the right kidney only, large cysts also in the left"
   },
   "rad1-26122621150eb-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "midline prostatic cyst, type not stated"
   },
-  "rad1-2612262315cd8-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-096": {
-   "status": "claimed"
+  "rad1-2612262354373-042": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
   },
   "rad1-2612270042188-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612261525fd4-089": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-2612262003b9f-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
-  "rad1-2612262224c4e-085": {
-   "status": "claimed"
+  "rad1-2612262157df4-066": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Poorly controlled diabetes; Rim-enhancing low-density renal lesion with perinephric stranding and fascial thickening fits a renal abscess (diabetes) as well as necrotic renal cell carcinoma (erythropoietin); the stem does not separate them"
+  },
+  "rad1-2612270122d52-095": {
+   "status": "failed",
+   "note": "tester chose A lone kidney filters more; finding not visible; Arrow points at a thin linear structure and not at the seminal vesicle cysts; the finding is too subtle and the absent kidney is not shown"
+  },
+  "rad1-2612261616ac3-096": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Mucosa bulges through a muscle wall; finding not visible; A single T2 image cannot separate a leiomyoma from a urethral diverticulum, so two options are defensible"
+  },
+  "rad1-2612270148474-093": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 35%"
+  },
+  "rad1-2612270148932-099": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
+  },
+  "rad1-2612270110410-086": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-10",
+   "fact": "hydronephrosis-e42eca"
+  },
+  "rad1-2612270045296-006": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-15",
+   "fact": "dark-right-corpus-cavernosum-edb4fe"
+  },
+  "rad1-2612262020e1a-020": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-18",
+   "fact": "polycystic-kidney-disease-ac15e0"
+  },
+  "rad1-2612262315cd8-002": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-17",
+   "fact": "tumor-growing-up-the-inferior-vena-cava-d93238"
   },
   "rad1-261226182996d-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319d842d7-29",
+   "fact": "gas-forming-kidney-infection-fe8c68"
+  },
+  "rad1-26122700545a0-096": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-21",
+   "fact": "dilated-right-pelvicalyceal-system-1a1a62"
+  },
+  "rad1-2612270011c2d-021": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-01",
+   "fact": "osteoblastic-spinal-metastases-of-prosta-983996"
+  },
+  "rad1-2612270012e3a-055": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-19",
+   "fact": "distended-urinary-bladder-d1eb09"
+  },
+  "rad1-26122621150eb-069": {
+   "status": "used",
+   "question": "step1-2612271319d842d7-02",
+   "fact": "metastatic-prostate-adenocarcinoma-in-th-5ad44d"
   }
  }
 }

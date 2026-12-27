@@ -1,97 +1,135 @@
 {
  "run": "2612271319c12ef3",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:14+00:00",
  "questions": {
-  "rad1-26122700355ad-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-038": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-023": {
-   "status": "claimed"
-  },
   "rad1-2612270033928-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several narrowed arteries with no cause and no single site"
   },
   "rad1-261227011003d-091": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny fistula that a student could not see"
   },
   "rad1-26122617295da-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 36%"
   },
-  "rad1-2612270049eeb-061": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-004": {
-   "status": "claimed"
+  "rad1-2612270035faf-075": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%; 'Loss of sight in an upper quadrant' is a second possible answer, because the stem asks what the finding CAN lead to and left transverse sinus thrombosis can extend to the vein of Labbe and cause temporal lobe infarction or hemorrhage with a visual field defect (PMID 32281029, 33678739); ask for the"
   },
   "rad1-2612261616ac3-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 42% and 38%"
+  },
+  "rad1-26122701487e4-089": {
+   "status": "failed",
+   "note": "tester chose Loss of sight in an upper quadrant; Second right option: the middle cerebral artery helps supply the temporal optic radiation (Meyer loop), so its loss can also cause upper-quadrant visual loss, and the explanation does not rule this out (standard neuroanatomy; a PubMed search found no direct source)."
   },
   "rad1-26122615209e0-080": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: A vein draining to a dural sinus"
   },
   "rad1-2612262021965-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-26122700484c0-085": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 43%"
+  },
+  "rad1-26122621565ef-011": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-03",
+   "fact": "arteriovenous-malformation-eb375f"
+  },
+  "rad1-261226201373d-004": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-18",
+   "fact": "pneumocephalus-7e90df"
+  },
+  "rad1-2612261616ac3-045": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-22",
+   "fact": "subarachnoid-hemorrhage-a0d7bc"
+  },
+  "rad1-2612262125a3b-013": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-23",
+   "fact": "vestibular-schwannoma-76c8b8"
   },
   "rad1-2612261925fa9-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319c12ef3-29",
+   "fact": "chiari-i-malformation-b86180"
+  },
+  "rad1-2612261815c73-053": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-24",
+   "fact": "pituitary-macroadenoma-with-optic-chiasm-8464b0"
+  },
+  "rad1-26122615209e0-008": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-21",
+   "fact": "radiation-change-in-both-temporal-lobes-30e381"
+  },
+  "rad1-2612262009a3c-003": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-26",
+   "fact": "acute-ischemic-stroke-f7021d"
+  },
+  "rad1-26122701487e4-041": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-15",
+   "fact": "carotid-cavernous-fistula-aad04b"
+  },
+  "rad1-2612262143ed4-058": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-09",
+   "fact": "moyamoya-vessels-6a204a"
+  },
+  "rad1-26122621264f7-081": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-04",
+   "fact": "dural-venous-sinus-thrombosis-cd9c61"
+  },
+  "rad1-261226212503b-023": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-07",
+   "fact": "cerebral-aneurysm-add46e"
+  },
+  "rad1-2612270049eeb-061": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-17",
+   "fact": "hydrocephalus-5819b0"
+  },
+  "rad1-2612261525fd4-033": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-27",
+   "fact": "brain-metastases-of-breast-cancer-74b9e9"
+  },
+  "rad1-26122701049c3-040": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-13",
+   "fact": "narrowed-internal-carotid-artery-e5f6a1"
+  },
+  "rad1-2612270042f42-080": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-10",
+   "fact": "stroke-in-the-thalamus-8dcad6"
+  },
+  "rad1-2612262045e18-004": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-11",
+   "fact": "arteriovenous-malformation-4ca84a"
+  },
+  "rad1-2612262143ed4-086": {
+   "status": "used",
+   "question": "step1-2612271319c12ef3-25",
+   "fact": "glioblastoma-ccc5c8"
   }
  }
 }

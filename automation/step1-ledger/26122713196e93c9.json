@@ -1,97 +1,132 @@
 {
  "run": "26122713196e93c9",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:20+00:00",
  "questions": {
-  "rad1-261226182996d-081": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-001": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-098": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-052": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-094": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-097": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-057": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-067": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-070": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-062": {
-   "status": "claimed"
+  "rad1-2612261620821-058": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the small image shows a clotted sac, but the superior mesenteric artery cannot be told from the aorta"
   },
   "rad1-2612262009a3c-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-033": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-038": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-021": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-053": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Heart muscle squeezes it in systole; finding not visible; text alone: right at 34% and 42%"
   },
   "rad1-2612262120163-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Endocardial cushions"
+  },
+  "rad1-2612261620373-013": {
+   "status": "failed",
+   "note": "The explanation takes the abnormal vessel to be the aorta, and the stem allows 'the abnormal vessel or its branches', so 'Bile ducts in the liver' is also right (abdominal aorta, celiac trunk, hepatic arteries); the stem must limit it to the infrarenal aorta."
+  },
+  "rad1-2612270110f8b-021": {
+   "status": "failed",
+   "note": "also defensible: Blood has tracked into its wall; Abrupt LAD tapering in a 44-year-old woman could also be read as spontaneous dissection"
+  },
+  "rad1-2612262224c4e-097": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612261621f7b-038": {
+   "status": "failed",
+   "note": "tester chose It drains into a heart chamber"
+  },
+  "rad1-2612262355530-053": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Injecting drugs into a vein; finding not visible; The chamber labels point outside the image sector and the mass could be read as thrombus or as a valve vegetation"
+  },
+  "rad1-261226201373d-001": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
+  },
+  "rad1-26122617209fb-001": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 48%"
+  },
+  "rad1-26122701102e7-095": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: A sudden cold leg with no pulse; finding not visible; Inverted, unlabeled view; the mass could be read as right-sided vegetation or left-sided thrombus/myxoma, which changes the answer; text alone: right at 28% and 35%"
+  },
+  "rad1-261226182224c-098": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-02",
+   "fact": "pulmonary-embolism-9f941b"
+  },
+  "rad1-26122700552ed-039": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-28",
+   "fact": "atrial-septal-defect-4735d3"
+  },
+  "rad1-2612261625c75-057": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-11",
+   "fact": "femoral-artery-pseudoaneurysm-0398c9"
+  },
+  "rad1-26122617209fb-080": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-05",
+   "fact": "pericardial-effusion-c0defb"
+  },
+  "rad1-26122620291d5-063": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-13",
+   "fact": "coronary-artery-occlusion-ebb496"
+  },
+  "rad1-261226201373d-067": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-12",
+   "fact": "carotid-artery-dissection-ef14f3"
+  },
+  "rad1-2612261920338-052": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-04",
+   "fact": "abdominal-aortic-aneurysm-5b896d"
+  },
+  "rad1-26122616178d9-089": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-21",
+   "fact": "internal-carotid-artery-occlusion-6cef96"
+  },
+  "rad1-26122620291d5-062": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-15",
+   "fact": "single-origin-of-both-coronary-arteries-7fe2c2"
+  },
+  "rad1-261227002243c-036": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-27",
+   "fact": "calcified-anterior-mitral-valve-leaflet-09fda3"
+  },
+  "rad1-2612262135cc8-033": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-17",
+   "fact": "right-coronary-artery-aneurysm-449e85"
+  },
+  "rad1-26122616178d9-039": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-09",
+   "fact": "external-iliac-artery-occlusion-666f93"
+  },
+  "rad1-2612262045e18-076": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-10",
+   "fact": "radial-artery-aneurysm-dc79ae"
+  },
+  "rad1-2612262126cee-094": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-06",
+   "fact": "internal-carotid-artery-occlusion-6cef96"
+  },
+  "rad1-2612261614554-070": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-14",
+   "fact": "ureter-stone-add588"
+  },
+  "rad1-26122621254a9-052": {
+   "status": "used",
+   "question": "step1-26122713196e93c9-24",
+   "fact": "hepatico-enterostomy-stricture-efc351"
   }
  }
 }

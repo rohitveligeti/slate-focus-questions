@@ -1,97 +1,111 @@
 {
  "run": "261227131924d208",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:13+00:00",
  "questions": {
+  "rad1-26122616190a6-035": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "mechanism of obturator dislocation already used 3 times"
+  },
   "rad1-2612261815c73-084": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-079": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-077": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "femoral head blood supply facts are used up"
   },
   "rad1-2612262034a81-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-005": {
-   "status": "claimed"
-  },
-  "rad1-dx-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the image also shows a broken wrist that the caption does not mention"
   },
   "rad1-2612270022437-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "big toe deformity caused by surgery"
   },
   "rad1-261226232956d-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only raised uptake in a sacroiliac joint, no cause"
   },
   "rad1-2612270148b85-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-037": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-090": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tracer and primary cancer are not stated"
   },
   "rad1-26122621582d0-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 42%"
   },
   "rad1-2612262224c4e-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 37%"
+  },
+  "rad1-261226163458a-009": {
+   "status": "failed",
+   "note": "also defensible: Gracilis"
+  },
+  "rad1-dx-045": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 27%"
+  },
+  "rad1-26122622286c6-098": {
+   "status": "failed",
+   "note": "also defensible: Forced flexion, abduction and rotation"
+  },
+  "rad1-26122621150eb-076": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612261613755-015": {
+   "status": "used",
+   "question": "step1-261227131924d208-05",
+   "fact": "scaphoid-fracture-that-has-not-healed-008e28"
+  },
+  "rad1-2612270028b94-034": {
+   "status": "used",
+   "question": "step1-261227131924d208-15",
+   "fact": "lisfranc-injury-a79681"
+  },
+  "rad1-2612261826e3b-079": {
+   "status": "used",
+   "question": "step1-261227131924d208-03",
+   "fact": "fracture-of-the-humeral-shaft-dcb259"
   },
   "rad1-26122621577a8-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131924d208-29",
+   "fact": "glomus-tumor-of-the-thumb-054f9b"
+  },
+  "rad1-26122621588e7-005": {
+   "status": "used",
+   "question": "step1-261227131924d208-09",
+   "fact": "dislocated-hip-replacement-29cffa"
+  },
+  "rad1-26122700545a0-054": {
+   "status": "used",
+   "question": "step1-261227131924d208-26",
+   "fact": "fluid-in-the-subacromial-bursa-06e91f"
+  },
+  "rad1-26122700353e0-021": {
+   "status": "used",
+   "question": "step1-261227131924d208-20",
+   "fact": "bone-metastases-7befdf"
+  },
+  "rad1-26122616190a6-094": {
+   "status": "used",
+   "question": "step1-261227131924d208-04",
+   "fact": "acromioclavicular-separation-bc6cbb"
+  },
+  "rad1-26122615209e0-070": {
+   "status": "used",
+   "question": "step1-261227131924d208-27",
+   "fact": "knee-joint-effusion-87240d"
+  },
+  "rad1-2612261620373-077": {
+   "status": "used",
+   "question": "step1-261227131924d208-06",
+   "fact": "acetabular-fracture-4dc0c6"
   }
  }
 }

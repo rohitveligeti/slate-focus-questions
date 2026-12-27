@@ -1,97 +1,138 @@
 {
  "run": "2612271319bf690d",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
-  "rad1-26122616126cf-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-095": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-085": {
-   "status": "claimed"
-  },
-  "rad1-dx-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-036": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-036": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-016": {
-   "status": "claimed"
-  },
   "rad1-2612262125a3b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Postmortem gunshot scan with several injuries"
   },
   "rad1-2612261525fd4-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption lists lines, emphysema and bronchiectasis, never fibrosis"
   },
   "rad1-2612270004f09-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-028": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Tiny nodule on a small image"
   },
   "rad1-2612270027dcf-010": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pattern only, no cause in the caption"
   },
   "rad1-261227004211d-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-046": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Pneumomediastinum facts used up; consolidation also visible"
   },
   "rad1-2612270042188-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Nodules and nodes with no cause"
   },
   "rad1-2612262237589-070": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Cancer cavity cannot be told from an infected cavity"
   },
   "rad1-2612262132f08-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Effusions and infiltrates with no cause, two findings"
+  },
+  "rad1-2612262157df4-087": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-26122621239dc-085": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Ciliated columnar cells"
+  },
+  "rad1-2612262224c4e-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612262017f26-023": {
+   "status": "failed",
+   "note": "also defensible: Left lower lobe bronchus"
+  },
+  "rad1-2612262155a7d-028": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-13",
+   "fact": "pneumonia-db0333"
+  },
+  "rad1-dx-038": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-03",
+   "fact": "pericardial-effusion-96faba"
+  },
+  "rad1-2612262220634-040": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-12",
+   "fact": "ground-glass-patch-in-the-left-lower-lob-6aecfd"
+  },
+  "rad1-261227014814c-048": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-25",
+   "fact": "lung-contusion-in-the-right-lower-lung-e93acf"
+  },
+  "rad1-26122617295da-097": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-17",
+   "fact": "pneumothorax-28f34e"
+  },
+  "rad1-2612262215b45-022": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-22",
+   "fact": "covid-19-pneumonia-9fc131"
+  },
+  "rad1-2612262155a7d-029": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-19",
+   "fact": "thickened-left-bronchus-with-high-tracer-ed9f55"
+  },
+  "rad1-26122616126cf-034": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-00",
+   "fact": "pleural-effusion-1e2242"
+  },
+  "rad1-2612262045e18-050": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-20",
+   "fact": "paratesticular-liposarcoma-1d189d"
+  },
+  "rad1-2612262009a3c-005": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-21",
+   "fact": "pneumothorax-on-both-sides-c97a33"
+  },
+  "rad1-2612270033928-036": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-04",
+   "fact": "bowel-to-skin-fistula-with-air-under-the-1cbfc5"
+  },
+  "rad1-26122616126cf-095": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-01",
+   "fact": "cannonball-metastases-of-the-lungs-72aff7"
+  },
+  "rad1-26122700216cd-074": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-23",
+   "fact": "pneumopericardium-d85c52"
+  },
+  "rad1-26122617209fb-036": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-05",
+   "fact": "liver-abscess-92f5a6"
+  },
+  "rad1-261227001218c-077": {
+   "status": "used",
+   "question": "step1-2612271319bf690d-28",
+   "fact": "traumatic-bronchial-rupture-86d0e0"
   }
  }
 }

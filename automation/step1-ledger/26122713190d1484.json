@@ -1,97 +1,127 @@
 {
  "run": "26122713190d1484",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:20+00:00",
  "questions": {
-  "rad1-26122701105c1-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-035": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-054": {
-   "status": "claimed"
-  },
   "rad1-2612262158f09-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-060": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "4 mm stone too small to see for a student"
   },
   "rad1-2612262220634-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small mass blends with the kidney and liver on this image"
   },
   "rad1-26122616190a6-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-061": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-011": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "native and transplanted kidneys all abnormal, no single finding"
   },
   "rad1-2612262024b44-048": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-037": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "hydronephrosis and constipation marked together, no link stated"
   },
   "rad1-2612270122988-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "catheter position only"
   },
   "rad1-2612262233d3e-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only possible abscess, mixed findings"
   },
-  "rad1-2612262215b45-016": {
-   "status": "claimed"
+  "rad1-2612262124fa1-076": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-2612262319dac-086": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Long infection is a common cause; Gas in and around the bladder could also be read as emphysematous cystitis, which supports the infection option"
+  },
+  "rad1-26122701105c1-077": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Urogenital sinus; finding not visible"
+  },
+  "rad1-2612261513248-084": {
+   "status": "failed",
+   "note": "tester chose High erythropoietin"
+  },
+  "rad1-261226161402e-056": {
+   "status": "failed",
+   "note": "also defensible: Lost VHL protein drives vessel growth"
+  },
+  "rad1-26122617256b0-038": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 50%"
+  },
+  "rad1-26122701488a3-043": {
+   "status": "failed",
+   "note": "confidence 65"
+  },
+  "rad1-2612270148932-084": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262003b9f-085": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Long infection is a common cause"
+  },
+  "rad1-26122621262b3-041": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
+  },
+  "rad1-2612262143ed4-007": {
+   "status": "used",
+   "question": "step1-26122713190d1484-10",
+   "fact": "gas-in-the-kidney-70d1c0"
+  },
+  "rad1-26122700353e0-055": {
+   "status": "used",
+   "question": "step1-26122713190d1484-01",
+   "fact": "nephrocutaneous-fistula-3b63cc"
+  },
+  "rad1-2612262024b44-035": {
+   "status": "used",
+   "question": "step1-26122713190d1484-02",
+   "fact": "renal-cyst-01073b"
   },
   "rad1-26122621150eb-086": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713190d1484-29",
+   "fact": "renal-cell-carcinoma-0456d5"
+  },
+  "rad1-2612262215b45-016": {
+   "status": "used",
+   "question": "step1-26122713190d1484-28",
+   "fact": "kidney-stone-2c3402"
+  },
+  "rad1-2612270049eeb-011": {
+   "status": "used",
+   "question": "step1-26122713190d1484-16",
+   "fact": "pneumoscrotum-731cfc"
+  },
+  "rad1-2612261616ac3-054": {
+   "status": "used",
+   "question": "step1-26122713190d1484-06",
+   "fact": "contrast-leaking-from-the-ureter-db91d6"
+  },
+  "rad1-2612262215b45-079": {
+   "status": "used",
+   "question": "step1-26122713190d1484-25",
+   "fact": "emphysematous-cystitis-1527b9"
+  },
+  "rad1-2612270035d77-061": {
+   "status": "used",
+   "question": "step1-26122713190d1484-14",
+   "fact": "renocolic-fistula-f82a48"
+  },
+  "rad1-26122617209fb-037": {
+   "status": "used",
+   "question": "step1-26122713190d1484-19",
+   "fact": "contrast-leaking-from-the-kidney-collect-bb19a8"
   }
  }
 }

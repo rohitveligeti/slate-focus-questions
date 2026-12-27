@@ -1,97 +1,113 @@
 {
  "run": "261227131910cd68",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:13+00:00",
  "questions": {
   "rad1-2612262020e1a-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "femoral head blood supply facts are used up"
   },
   "rad1-2612270148474-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only gas in the soft tissues, no cause"
   },
   "rad1-2612262356905-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the arrow tip lies over the humeral head and the os acromiale is hard to see"
   },
   "rad1-2612262233d3e-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-012": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-049": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the pelvic fracture cannot be made out on the image"
   },
   "rad1-2612262158f09-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "broken left shoulder without a named bone, plus several other findings"
   },
   "rad1-261226163458a-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the clavicle fracture is hard to see on this chest film"
   },
   "rad1-2612270122205-064": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-023": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-042": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-26122621565ef-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Medial circumflex femoral artery"
   },
   "rad1-26122621264f7-099": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-26122621269c7-060": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 36%"
+  },
+  "rad1-26122615209e0-009": {
+   "status": "used",
+   "question": "step1-261227131910cd68-27",
+   "fact": "humeral-shaft-fracture-980dce"
+  },
+  "rad1-26122622286c6-027": {
+   "status": "used",
+   "question": "step1-261227131910cd68-21",
+   "fact": "periprosthetic-femoral-fracture-c460ab"
+  },
+  "rad1-26122616190a6-006": {
+   "status": "used",
+   "question": "step1-261227131910cd68-17",
+   "fact": "acromioclavicular-separation-df149f"
+  },
+  "rad1-2612270022437-064": {
+   "status": "used",
+   "question": "step1-261227131910cd68-01",
+   "fact": "upward-displacement-of-the-second-metata-2ac5cb"
+  },
+  "rad1-2612261616ac3-042": {
+   "status": "used",
+   "question": "step1-261227131910cd68-26",
+   "fact": "clavicle-fracture-037633"
+  },
+  "rad1-2612262126cee-023": {
+   "status": "used",
+   "question": "step1-261227131910cd68-22",
+   "fact": "fracture-of-the-base-of-the-fifth-metata-afa847"
+  },
+  "rad1-2612270034e74-031": {
+   "status": "used",
+   "question": "step1-261227131910cd68-06",
+   "fact": "inferior-shoulder-dislocation-92a4ef"
+  },
+  "rad1-26122619297a9-052": {
+   "status": "used",
+   "question": "step1-261227131910cd68-23",
+   "fact": "stress-fracture-43527b"
+  },
+  "rad1-2612261530834-087": {
+   "status": "used",
+   "question": "step1-261227131910cd68-02",
+   "fact": "proximal-femur-fracture-reaching-the-sha-e3d796"
+  },
+  "rad1-2612270110fdf-059": {
+   "status": "used",
+   "question": "step1-261227131910cd68-15",
+   "fact": "crescent-sign-in-the-femoral-head-c20256"
+  },
+  "rad1-2612261826e3b-081": {
+   "status": "used",
+   "question": "step1-261227131910cd68-04",
+   "fact": "osteonecrosis-of-the-femoral-head-4c9077"
+  },
+  "rad1-2612261920338-063": {
+   "status": "used",
+   "question": "step1-261227131910cd68-08",
+   "fact": "giant-cell-tumor-of-bone-a70967"
   }
  }
 }

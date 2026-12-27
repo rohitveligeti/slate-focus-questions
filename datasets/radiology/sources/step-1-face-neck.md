@@ -1852,3 +1852,109 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270529dfd4ce-03
 - The epiglottis folds down over the closed larynx during swallowing. Fink BR et al., Biomechanics of the human epiglottis, Acta Otolaryngol 1979 <https://pubmed.ncbi.nlm.nih.gov/463526/>
 - Image from rad1-2612262158f09-049: Image: Ho CY et al. (2021), CC BY, via PubMed Central (PMC8774763). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774763>. Published caption: "Axial CT view of an intubated patient with concurrent acute epiglottitis and multiple deep neck infections. Abscesses were detected in the parapharyngeal space and submandibular space. Arrow: endotracheal tube insertion; arrowhead: swollen and inflammatory epiglottis; P: parapharyngeal space; S: submandibular space. 300 × 300 DPI."
+
+## step1-26122713191ed42f-19
+- The mandibular prominence of the first pharyngeal arch forms the mandible, while the maxillary prominence forms the maxilla. Ontogeny of the jaw, Clin Calcium 2005 <https://pubmed.ncbi.nlm.nih.gov/15632480/>
+- Image from rad1-2612262156138-097: Image: Bhatt G et al. (2014), CC BY, via PubMed Central (PMC3970248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970248>. Published caption: "Repeat CT scan of the mandible. Repeat CT scan of the mandible showed changes along the external and internal surface of the mandible (arrow) with production of new bone along the body extending to the mandibular angle thought to be secondary to osteonecrosis from the radiation therapy."
+
+## step1-26122713191ed42f-20
+- The sphenoid sinus ostium opens into the sphenoethmoidal recess. The supreme turbinate and the drainage of the posterior ethmoids: a computed tomographic study <https://pubmed.ncbi.nlm.nih.gov/28703849/>
+- Image from rad1-2612270148433-002: Image: Tsukahara K et al. (2013), CC BY, via PubMed Central (PMC3686065). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686065>. Published caption: "CT findings. The left sphenoid sinus shows a soft tissue shadow without bone damage."
+
+## step1-26122713191ed42f-24
+- Facial nerve paralysis is a clinical sign of temporal bone fracture, along with hearing loss. Temporal bone fractures (PubMed 18982367) <https://pubmed.ncbi.nlm.nih.gov/18982367/>
+- Image from rad1-2612261616ac3-047: Image: Ouhbi I et al. (2020), CC BY, via PubMed Central (PMC7563085). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563085>. Published caption: "Transverse section of cranial CT (plane of incudomalleolar joint) showing right longitudinal otic-sparing temporal bone fracture (yellow arrows) and left transverse temporal bone fracture (red arrows)."
+
+## step1-26122713191ed42f-17
+- The maxillary sinus opens into the semilunar hiatus in the lateral wall of the middle nasal meatus. StatPearls: Anatomy, Head and Neck, Nose Sinuses <https://www.ncbi.nlm.nih.gov/books/NBK513272/>
+- Image from rad1-261227002808b-005: Image: Guillen DE et al. (2013), CC BY, via PubMed Central (PMC3895836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895836>. Published caption: "The left maxillary sinus is smaller and opacified. The middle meatus space is wide and the medial wall of the sinus is lateralized with contact with the lateral wall of the maxillary sinus."
+
+## step1-26122713191ed42f-26
+- All the paranasal sinuses are lined with pseudostratified columnar epithelium, with cilia that help drain mucus. StatPearls, Anatomy, Head and Neck, Nose Paranasal Sinuses <https://www.statpearls.com/point-of-care/26627>
+- Image from rad1-2612261621f7b-032: Image: Steve AK et al. (2018), CC BY, via PubMed Central (PMC6250482). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6250482>. Published caption: "Axial view of computed tomography images demonstrating initial maxillary sinusitis."
+
+## step1-26122713191ed42f-13
+- A patient with a retropharyngeal hematoma had a bluish bulge of the posterior pharyngeal wall on endoscopy. Retropharyngeal hematoma from parathyroid hemorrhage in a hemodialysis patient <https://pubmed.ncbi.nlm.nih.gov/22062399/>
+- Image from rad1-26122619297a9-056: Image: Oyedokun TO et al. (2020), CC BY, via PubMed Central (PMC7676778). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676778>. Published caption: "Sagittal view of a non-contrast computed tomography of the neck demonstrating an extensive retropharyngeal hematoma causing mass effect on the airway (arrow)."
+
+## step1-26122713191ed42f-29
+- Cancer cells can migrate into and through lymphatic vessels, survive in the draining lymph nodes and then spread to distant organs. Progression of Metastasis through Lymphatic System (PubMed 33808959) <https://pubmed.ncbi.nlm.nih.gov/33808959/>
+- Image from rad1-2612262009a3c-024: Image: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Tumor of the tongue (10 cm) with a large lymphe node metastasis near the right cervical vessel-nerve-sheath (red arrow)."
+
+## step1-26122713191ed42f-09
+- The internal jugular vein joins the subclavian vein to form the brachiocephalic vein. Anomalous jugular veins system in an adult male cadaver <https://pubmed.ncbi.nlm.nih.gov/17385277/>
+- Image from rad1-2612261915812-080: Image: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8559581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8559581>. Published caption: "CT neck with IV contrast. Axial contrast-enhanced CT of the neck shows a hypodense subocclusive thrombus within the right internal jugular vein (black arrow)CT: computed tomography; IV: intravenous"
+
+## step1-26122713191ed42f-07
+- Cerebrospinal fluid rhinorrhea occurs when there is a fistula through the dura and skull base, with discharge of the fluid from the nose. Abuabara, Cerebrospinal fluid rhinorrhoea: diagnosis and management, 2007 <https://pubmed.ncbi.nlm.nih.gov/17767107/>
+- Image from rad1-2612270035faf-012: Image: Bubshait RF et al. (2021), CC BY, via PubMed Central (PMC7984942). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984942>. Published caption: "CT cisternography showing a frontal cerebrospinal fluid leak.CT: computed tomography."
+
+## step1-26122713191ed42f-00
+- The retropharyngeal space descends to the posterior mediastinum, to about the level of the tracheal bifurcation. StatPearls, Retropharyngeal Abscess <https://www.statpearls.com/point-of-care/28484>
+- Image from rad1-2612270129bb7-022: Image: Paul M et al. (2021), CC BY, via PubMed Central (PMC8302393). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302393>. Published caption: "CT scan of the neck with intravenous contrast (sagittal section) showing gas tracking into the retropharyngeal space (red arrows)L - left"
+
+## step1-26122713191ed42f-02
+- Injury of the inferior alveolar nerve during lower third molar surgery can cause abnormal feeling or numbness of the lower lip. Coronectomy to prevent inferior alveolar nerve injury in lower third molar surgery (PubMed 33149497) <https://pubmed.ncbi.nlm.nih.gov/33149497/>
+- Image from rad1-2612270122205-010: Image: Ku JK et al. (2021), CC BY, via PubMed Central (PMC8234107). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8234107>. Published caption: "Measurement and classification of the impacted third molars in cone-beam computed tomography [12]. The spatial relationship was subcategorized based on the angle between the long axis of the third molar and the adjacent second molar as follows (yellow lines and an asterisk mark): (1) mesioangular (11° to 79°), (2) horizontal (80° to 100°), (3) vertical (−10° to 10°), (4) distoangular (−11° to −79°), or (5) reverse, where the crown of the third molar was more root-oriented than horizontal. The depth was classified based on the line connecting the cementoenamel junction of the adjacent second molar (dotted blue line) as follows: (1) more than half of the third molar crown was above the CEJ of the adjacent second molar; (2) less than half of the third molar crown was above the CEJ of the adjacent second molar; (3) more than half of the third molar crown positioned superior to the mid-level of the adjacent second molar root; (4) the third molar crown level inferior to that mentioned above. The ramus relationship/space available was subcategorized based on the ratio between the distance from the ascending ramus to the distal of the second molar (a) and the diameter of the impacted third molar (b) (pink arrows). An eruption space (a/b) larger than two-thirds of the distance was defined as (1), between one-third and two-thirds—as (2), and smaller than one-third—as (3)."
+
+## step1-26122713191ed42f-10
+- External inflammatory root resorption occurs after loss of cementum from damage to the outer surface of the tooth root. Abbott, Prevention and management of external inflammatory resorption following trauma to teeth <https://pubmed.ncbi.nlm.nih.gov/26923450/>
+- Image from rad1-26122701102e7-076: Image: da Silva Salomão GV et al. (2021), CC BY, via PubMed Central (PMC7899756). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899756>. Published caption: "CT scan of tooth 11 area, where it is possible to note external root resorption and extensive resorption of the buccal wall."
+
+## step1-26122713191ed42f-23
+- In the staging of orbital infection, the last stage is cavernous sinus thrombosis, which follows extension of the infection beyond the orbit. Bacterial orbital cellulitis - A review <https://pmc.ncbi.nlm.nih.gov/articles/PMC10491050/>
+- Image from rad1-2612262125a3b-040: Image: Ortega AJ et al. (2022), CC BY, via PubMed Central (PMC8844255). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844255>. Published caption: "CT of the orbit with contrast.Impression: Left orbital cellulitis likely secondary to extension from sinusitis. There is a 1.7 x 0.7 x 1.4 cm (anteroposterior x transverse x craniocaudal dimensions) hypo-enhancing ill-defined extraconal soft tissue lesion in the posterior inferomedial orbit (orange arrow)."
+
+## step1-26122713191ed42f-18
+- Purulent discharge in the middle meatus was the most common finding on nasal endoscopy in adults with chronic rhinosinusitis. Correlation of nasal endoscopy and CT findings in adults with chronic rhinosinusitis <https://pmc.ncbi.nlm.nih.gov/articles/PMC9267044/>
+- Image from rad1-2612262009a3c-061: Image: Lim RS et al. (2013), CC BY, via PubMed Central (PMC3723000). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3723000>. Published caption: "Coronal CT view of sinuses showing right-sided sinusitis with mucosal thickening of the maxillary sinus and anterior ethmoids."
+
+## step1-26122713191ed42f-22
+- The thyroid begins as a midline outgrowth of the primitive pharynx at the foramen cecum and then descends to the lower neck. StatPearls, Anatomy, Head and Neck, Thyroid Thyroglossal Duct <https://www.ncbi.nlm.nih.gov/books/NBK554494/>
+- Image from rad1-26122621588e7-047: Image: Srivanitchapoom C et al. (2018), CC BY, via PubMed Central (PMC6247437). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6247437>. Published caption: "Contrast-enhanced CT scan demonstrated an abscess at left posterior tongue with thyroglossal duct cyst (arrow) was also identified without feature of rim enhancement."
+
+## step1-2612271319532212-26
+- Openings in the cribriform plate let olfactory nerve fibers cross from the nasal cavity to the olfactory bulb. Cribriform plate foramina count in patients with acquired and congenital anosmia <https://pubmed.ncbi.nlm.nih.gov/39428867/>
+- Image from rad1-2612270148bae-027: Image: Bridwell RE et al. (2022), CC BY, via PubMed Central (PMC8917820). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8917820>. Published caption: "MRI with contrast of the head and maxillofacial area demonstrating inflammation of the left maxillary and sphenoid sinus cavities as well as orbital involvement. Additional linear dural enhancement along the anterior cranial fossa floor without brain parenchyma involvement demonstrates early epidural involvement (white arrow)."
+
+## step1-2612271319532212-14
+- The infraorbital nerve runs along the orbital floor. Infraorbital canal variants and its clinical and surgical implications. A systematic review (PubMed) <https://pubmed.ncbi.nlm.nih.gov/38684553/>
+- Image from rad1-2612262120163-060: Image: Abtahi SMB et al. (2020), CC BY, via PubMed Central (PMC7475137). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7475137>. Published caption: "Inferior orbital cellulitis secondary to blow out fracture, Orbital CT scan coronal view revealed inferior wall fracture with total opacity of the left maxillary and ethmoid sinuses"
+
+## step1-2612271319532212-10
+- Bone loss from invasion by oral carcinoma is carried out by activated osteoclasts rather than directly by the tumor cells. Bone invasion by oral squamous cell carcinoma, Acta Chir Plast 2021 <https://pubmed.ncbi.nlm.nih.gov/34814695/>
+- Image from rad1-2612261625c75-052: Image: Feller L et al. (2009), CC BY, via PubMed Central (PMC2649913). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649913>. Published caption: "Sagittal CT cut showing the extensive destruction of the left maxilla, and the left paranasal tissues. The left orbit is filled with tumorous tissue."
+
+## step1-2612271319532212-07
+- The accessory nerve runs deep to the sternocleidomastoid, crosses the posterior triangle of the neck near the surface and ends in the trapezius. Neuroanatomy, Cranial Nerve 11 (Accessory) (StatPearls) <https://www.statpearls.com/point-of-care/17059>
+- The spinal accessory nerve crosses the posterior triangle and ends within the trapezius. <https://pubmed.ncbi.nlm.nih.gov/38696101/>
+- Image from rad1-2612261530834-095: Image: Hammed S et al. (2021), CC BY, via PubMed Central (PMC7972952). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7972952>. Published caption: "Contrast computed tomography of the neck – Axial view: Thin-walled cyst medial to the sternocleidomastoid muscle. It compresses the Carotid Sheath and is displacing the trachea and oesophagus to the left."
+
+## step1-2612271319532212-05
+- The abducens nerve passes through the cavernous sinus on its way to the lateral rectus muscle. Microsurgical anatomy of the abducens nerve <https://pubmed.ncbi.nlm.nih.gov/22334502/>
+- The abducens nerve supplies only the lateral rectus muscle. <https://pubmed.ncbi.nlm.nih.gov/26050813/>
+- Image from rad1-2612262333cd6-003: Image: Mashriqi F et al. (2017), CC BY, via PubMed Central (PMC5707173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707173>. Published caption: "Axial head CT of a female child who fell onto a metal rod that entered the right medial orbit, traversed the ethmoid sinuses, and entered the left middle cranial fossa just lateral to the sella turcica.CT: computed tomography"
+
+## step1-2612271319532212-06
+- The glossopharyngeal nerve has mainly visceral afferent fibers from the tongue and pharynx. Simon and Mertens, Functional anatomy of cranial nerves IX, X, XI and XII <https://pubmed.ncbi.nlm.nih.gov/19304301/>
+- Image from rad1-2612270202110-049: Image: Nishiori H et al. (2022), CC BY, via PubMed Central (PMC9347335). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9347335>. Published caption: "Sagittal view of computed tomography imaging showing the plate‐shaped object adhered to the posterior wall of the pharynx (arrow)."
+
+## step1-2612271319532212-15
+- The inner ear, which serves hearing and balance, derives from a simple ectodermal vesicle in the vertebrate embryo. Cilia in the developing zebrafish ear (review of inner ear development) <https://pmc.ncbi.nlm.nih.gov/articles/PMC7017339/>
+- Image from rad1-2612261625c75-030: Image: Gupta SS et al. (2009), CC BY, via PubMed Central (PMC2765183). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765183>. Published caption: "Common cavity. Axial HRCT image shows a common cavity (arrow), in which there is no differentiation between the cochlea and vestibule with a resultant cystic cavity"
+
+## step1-2612271319532212-02
+- Cystic fibrosis comes from CFTR mutations that impair chloride and bicarbonate transport across airway epithelium, giving thick mucus in the upper and lower airways. Cho, Unified Airway-Cystic Fibrosis <https://pubmed.ncbi.nlm.nih.gov/36266104/>
+- Image from rad1-26122620291d5-044: Image: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Nasal polyposis in a ΔF508 homozygous adolescent with cystic fibrosis."
+
+## step1-2612271319532212-13
+- Human nasal cartilage, including the nasal septal cartilage, is hyaline cartilage. Holden PK et al., Human nasal cartilage ultrastructure, Laryngoscope 2008 <https://pubmed.ncbi.nlm.nih.gov/18438266/>
+- Image from rad1-2612261915812-081: Image: Kang SH et al. (2015), CC BY, via PubMed Central (PMC4350827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4350827>. Published caption: "Medial bulging of the lateral nasal wall with obstructive septal deviation in an adult patient with cystic fibrosis, causing symptoms of bilateral nasal obstruction."
+
+## step1-2612271319532212-16
+- First branchial cleft anomalies show up as a duplication of the external auditory canal and can form a fistula. First branchial cleft fistula with external auditory canal stenosis and middle ear cholesteatoma <https://pmc.ncbi.nlm.nih.gov/articles/PMC4196451/>
+- Image from rad1-2612270021e10-057: Image: Parida PK et al. (2013), CC BY, via PubMed Central (PMC3838813). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3838813>. Published caption: "CT fistulogram with coronal reconstruction (posterior to Figure 2) showing the bifurcation of the fistula tract; one opening into the external auditory canal (shown by right facing arrow) and other going to retroauricular region (shown by upward arrow)."
+
+## step1-2612271319532212-29
+- The oculomotor nerve supplies the medial rectus along with the superior rectus, inferior rectus and inferior oblique. StatPearls, Neuroanatomy, Cranial Nerve 3 (Oculomotor) <https://www.ncbi.nlm.nih.gov/books/NBK537126/>
+- Image from rad1-2612270011c2d-074: Image: Alqaseer B et al. (2021), CC BY, via PubMed Central (PMC8051423). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051423>. Published caption: "Coronal MRI orbits with gadolinium showing enhancing, thickened right superior and medial rectus muscles with tendon involvement.MRI, magnetic resonance imaging"

@@ -1,97 +1,138 @@
 {
  "run": "2612271319ec0bc5",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:17+00:00",
  "questions": {
-  "rad1-2612261530834-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-057": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-004": {
-   "status": "claimed"
-  },
-  "rad1-dx-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-022": {
-   "status": "claimed"
-  },
   "rad1-2612270013f13-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-033": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-027": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodular juxta-pleural thickening, unclear if lung or pleura"
   },
   "rad1-26122700546c0-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-055": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodular opacities, no cause"
   },
   "rad1-2612270027dcf-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacity"
   },
   "rad1-2612270029119-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense opacities, no cause"
   },
   "rad1-2612262319dac-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse alveolar opacities"
   },
   "rad1-261227012805a-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules, no cause"
   },
   "rad1-2612270148433-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "arrow lies away from the mass, which looks like a hilar mass"
   },
   "rad1-2612262333cd6-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid collection, place and cause unclear"
+  },
+  "rad1-2612262024b44-056": {
+   "status": "failed",
+   "note": "tester chose Its cells lodged in lung capillaries; Bilateral solid masses do not separate metastases from plasmacytomas on this image, so options 0 and 2 are both defensible"
+  },
+  "rad1-26122700355ad-049": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 35%"
+  },
+  "rad1-2612261530834-002": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 48%"
+  },
+  "rad1-2612261613755-004": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 46%"
+  },
+  "rad1-2612262155a7d-041": {
+   "status": "failed",
+   "note": "The image sentence says the star marks the lymph node mass, but the caption uses the star for the compressed brachiocephalic trunk."
+  },
+  "rad1-26122616126cf-024": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262220634-055": {
+   "status": "failed",
+   "note": "confidence 40; also defensible: Its protein and LDH help classify it; finding not visible; Main abnormality is ambiguous: air collections look like loculated pneumothoraces with dense bilateral consolidation, and no option clearly fits"
+  },
+  "rad1-2612262132f08-081": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: It shunts blood past flooded alveoli; Opacity contains air pockets and could be read as lower-lobe consolidation, so the shunt option is also defensible"
+  },
+  "rad1-261227004912c-095": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-dx-056": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-08",
+   "fact": "pneumomediastinum-f70c8d"
+  },
+  "rad1-261226202563a-017": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-18",
+   "fact": "pneumonia-db0333"
+  },
+  "rad1-2612270028b94-033": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-15",
+   "fact": "pectus-excavatum-edadf3"
+  },
+  "rad1-2612270048b26-027": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-17",
+   "fact": "uneven-enhancement-of-the-nipple-1531e2"
+  },
+  "rad1-2612262337178-012": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-24",
+   "fact": "large-right-mediastinal-mass-24a6d4"
+  },
+  "rad1-2612270013f13-022": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-11",
+   "fact": "sternal-fracture-20b7b0"
+  },
+  "rad1-261226202563a-091": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-03",
+   "fact": "pulmonary-embolism-ce5720"
+  },
+  "rad1-2612262215b45-093": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-09",
+   "fact": "pulmonary-edema-0e646e"
+  },
+  "rad1-2612262017f26-033": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-06",
+   "fact": "pulmonary-fibrosis-a8dee1"
+  },
+  "rad1-2612262157df4-057": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-02",
+   "fact": "bronchiectasis-4a7f38"
+  },
+  "rad1-2612270042b20-018": {
+   "status": "used",
+   "question": "step1-2612271319ec0bc5-04",
+   "fact": "lung-metastases-de64ed"
   }
  }
 }

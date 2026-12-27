@@ -1,97 +1,146 @@
 {
  "run": "2612271319e1e6ad",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:11+00:00",
  "questions": {
-  "rad1-26122701223de-059": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-077": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-050": {
-   "status": "claimed"
+  "rad1-2612270028b94-081": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no cause in the caption"
   },
   "rad1-2612270110410-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-028": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-078": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "facts on free air have reached the limit"
   },
   "rad1-26122700484c0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "swallowed metal objects, place in the gut not stated"
   },
   "rad1-2612262027b41-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-047": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cystic duct cannot be told from the bile duct"
   },
   "rad1-26122701488a3-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid in two spaces, no cause stated"
+  },
+  "rad1-2612262224c4e-072": {
+   "status": "failed",
+   "note": "tester chose It passes behind the pancreatic head; 'Its wall has no submucosa' is a second right option, because intrahepatic bile ducts also lack a submucosa (epithelium on connective tissue only), so the explanation is wrong to say this is true of the gallbladder and not of the affected structure."
+  },
+  "rad1-2612262337178-100": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Its wall has no submucosa; also defensible: It lies in portal tracts in the liver; finding not visible; The arrow is not on the stricture and its target is unclear, so gallbladder, common duct and hilar ducts can all be argued"
+  },
+  "rad1-261226201373d-048": {
+   "status": "failed",
+   "note": "The explanation says 'This is a rectal cancer', but the caption says only a bulky tumor in the lower rectum and gives no histology (a stromal tumor, for example, is possible); say 'a large tumor of the lower rectum'."
+  },
+  "rad1-261226202563a-087": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Cancer cells from another organ; One low-density liver lesion with no fever or cancer history in the stem: abscess and metastasis are both defensible; text alone: right at 28% and 32%"
+  },
+  "rad1-26122621264f7-050": {
+   "status": "failed",
+   "note": "The caption says fluid lies along the lesser sac, which is part of the peritoneal cavity, but the diaphragm lymphatics line says the peritoneal cavity 'is not where this finding lies', so that reason is false and the option is partly defensible."
+  },
+  "rad1-2612270034e74-036": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612270021c89-062": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-07",
+   "fact": "liver-metastases-a82db2"
+  },
+  "rad1-2612261530834-052": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-02",
+   "fact": "absent-spleen-92ba38"
+  },
+  "rad1-26122700484c0-089": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-26",
+   "fact": "gallbladder-pseudopolyps-24c6c2"
+  },
+  "rad1-2612270055a38-047": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-25",
+   "fact": "gallbladder-polyps-2e38ad"
+  },
+  "rad1-2612262034a81-096": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-28",
+   "fact": "thickened-gallbladder-with-fluid-around-a0a9cb"
+  },
+  "rad1-2612262020e1a-025": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-20",
+   "fact": "bile-duct-stricture-cc222d"
+  },
+  "rad1-26122621150eb-067": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-08",
+   "fact": "clot-in-the-main-portal-vein-c5561f"
+  },
+  "rad1-2612261618136-096": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-12",
+   "fact": "massive-splenomegaly-with-enlarged-lymph-46053d"
+  },
+  "rad1-2612262337178-082": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-04",
+   "fact": "appendix-mass-with-abscess-3fec94"
+  },
+  "rad1-2612262009a3c-028": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-13",
+   "fact": "rectus-sheath-hematoma-c2c9fd"
+  },
+  "rad1-26122701223de-059": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-00",
+   "fact": "liver-abscess-f7b939"
+  },
+  "rad1-2612261620821-042": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-03",
+   "fact": "retroperitoneal-hemorrhage-b8768f"
+  },
+  "rad1-2612262215b45-017": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-16",
+   "fact": "pancreatic-pseudocyst-3e3aab"
+  },
+  "rad1-261226212896b-029": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-06",
+   "fact": "small-bowel-intussusception-eefea2"
+  },
+  "rad1-2612270021e10-074": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-09",
+   "fact": "gas-in-the-portal-veins-of-the-liver-3a79ab"
+  },
+  "rad1-2612262319dac-078": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-18",
+   "fact": "free-air-under-the-diaphragm-2789c7"
+  },
+  "rad1-2612262009a3c-077": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-05",
+   "fact": "small-bowel-stricture-a67235"
+  },
+  "rad1-2612262237589-090": {
+   "status": "used",
+   "question": "step1-2612271319e1e6ad-15",
+   "fact": "epiploic-appendagitis-960555"
   }
  }
 }

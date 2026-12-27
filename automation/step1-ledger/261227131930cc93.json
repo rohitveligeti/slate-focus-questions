@@ -1,97 +1,131 @@
 {
  "run": "261227131930cc93",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:22+00:00",
  "questions": {
   "rad1-26122616126cf-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "percussion, drainage and lining facts are all at the limit"
   },
   "rad1-2612261613755-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fractures only, no cause in the caption"
   },
   "rad1-2612262124a08-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-046": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-068": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare limb defect without a checked Step 1 fact"
   },
   "rad1-2612270027dcf-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say what the metal objects are, and free air is also present"
   },
   "rad1-2612262333cd6-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-004": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-034": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "open sutures with no cause in the caption"
   },
   "rad1-261227001218c-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "the origin of a double urethra is not settled"
   },
-  "rad1-261226232471b-040": {
-   "status": "claimed"
+  "rad1-2612261618136-084": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Osteoclasts fail to resorb bone"
+  },
+  "rad1-2612262233d3e-034": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
+  },
+  "rad1-26122621264f7-100": {
+   "status": "failed",
+   "note": "confidence 66"
   },
   "rad1-26122621264f7-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second defensible option: vastus intermedius, as part of the quadriceps, inserts on the tibial tuberosity through the patella and patellar ligament (PubMed, https://doi.org/10.1007/s00132-011-1773-y), so it also attaches to the tibia, and the explanation gives only its femoral origin; replace this o"
+  },
+  "rad1-2612270042188-035": {
+   "status": "failed",
+   "note": "also defensible: Poorly formed erectile tissue; text alone: right at 28% and 27%"
+  },
+  "rad1-2612262156138-046": {
+   "status": "failed",
+   "note": "also defensible: Overstretched alveoli leak air"
+  },
+  "rad1-2612261920338-015": {
+   "status": "used",
+   "question": "step1-261227131930cc93-05",
+   "fact": "double-bubble-sign-b0ed07"
+  },
+  "rad1-26122701481a3-008": {
+   "status": "used",
+   "question": "step1-261227131930cc93-09",
+   "fact": "congenital-diaphragmatic-hernia-7eccf1"
+  },
+  "rad1-2612262027b41-013": {
+   "status": "used",
+   "question": "step1-261227131930cc93-22",
+   "fact": "dextrocardia-a3ea4a"
+  },
+  "rad1-261226212503b-007": {
+   "status": "used",
+   "question": "step1-261227131930cc93-11",
+   "fact": "rib-fractures-c3413f"
+  },
+  "rad1-261226202563a-041": {
+   "status": "used",
+   "question": "step1-261227131930cc93-25",
+   "fact": "bilateral-femur-fractures-a7a15a"
+  },
+  "rad1-2612262126cee-004": {
+   "status": "used",
+   "question": "step1-261227131930cc93-16",
+   "fact": "buckle-fracture-of-the-distal-radius-32e132"
+  },
+  "rad1-261226232471b-040": {
+   "status": "used",
+   "question": "step1-261227131930cc93-27",
+   "fact": "esophageal-atresia-028f76"
+  },
+  "rad1-2612270022437-030": {
+   "status": "used",
+   "question": "step1-261227131930cc93-20",
+   "fact": "swallowed-batteries-43e0dd"
+  },
+  "rad1-2612270128199-047": {
+   "status": "used",
+   "question": "step1-261227131930cc93-02",
+   "fact": "scurvy-a41ac2"
+  },
+  "rad1-2612262045e18-077": {
+   "status": "used",
+   "question": "step1-261227131930cc93-19",
+   "fact": "ventricular-septal-defect-44e7c4"
+  },
+  "rad1-26122621274b9-068": {
+   "status": "used",
+   "question": "step1-261227131930cc93-10",
+   "fact": "pneumothorax-in-a-newborn-4ca9b4"
   },
   "rad1-2612262156138-056": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131930cc93-29",
+   "fact": "cephalohematoma-24e73a"
+  },
+  "rad1-2612270022437-051": {
+   "status": "used",
+   "question": "step1-261227131930cc93-15",
+   "fact": "acute-lymphoblastic-leukemia-faf298"
+  },
+  "rad1-26122700355ad-030": {
+   "status": "used",
+   "question": "step1-261227131930cc93-18",
+   "fact": "megalourethra-a95d7f"
   }
  }
 }

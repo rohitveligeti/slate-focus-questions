@@ -1,97 +1,130 @@
 {
  "run": "2612271319532212",
- "state": "working",
- "started": "2026-12-27T13:19:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:18+00:00",
  "questions": {
-  "rad1-26122621269c7-011": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-025": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-064": {
-   "status": "claimed"
-  },
   "rad1-2612270012860-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus and air along fascial planes are used up"
   },
   "rad1-2612270110f7f-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-072": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "gas in neck tissue, its good facts are used up"
   },
   "rad1-2612270048fb6-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus and air along fascial planes are used up"
   },
-  "rad1-2612270003ea2-034": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-096": {
-   "status": "claimed"
+  "rad1-2612261530834-064": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multifocal sinusitis with no single place"
   },
   "rad1-26122619297a9-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
   },
-  "rad1-2612270148bae-027": {
-   "status": "claimed"
+  "rad1-2612262233d3e-031": {
+   "status": "failed",
+   "note": "also defensible: Maxillary; Maxillary is a defensible second answer: the mass has a nasal component, and branches of the maxillary nerve (nasopalatine, posterior superior nasal) carry general sensation from much of the nasal cavity, which the explanation omits by saying only that this nerve supplies the maxillary sinus (ask ab"
+  },
+  "rad1-26122701487e4-037": {
+   "status": "failed",
+   "note": "tester chose Bacteria cross the thin ethmoid bone; also defensible: Vein wall injury and slow flow; Bone-window slice shows only proptosis and swelling with largely aerated ethmoids, so the cause (infection, venous thrombosis, tumour) cannot be determined"
+  },
+  "rad1-261226182224c-025": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Mandibular; The abscess lies in the posterior tongue, but on one axial slice it could be placed in the oral tongue or floor of mouth, supplied by the mandibular nerve (lingual), so two answers can be defended"
+  },
+  "rad1-26122701104e8-096": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; No arrow is given, and a second abnormality beside the brainstem competes with the parotid lesion"
+  },
+  "rad1-2612262156138-036": {
+   "status": "failed",
+   "note": "Second defensible option: the caption also reports left cavernous sinus thrombosis, which 'Vein wall injury and slow flow' describes, and the question asks only about 'the finding on this scan' without pointing to the arrow; ask about the finding at the arrow or replace the option."
+  },
+  "rad1-2612270017c2a-072": {
+   "status": "failed",
+   "note": "text alone: right at 31% and 46%"
+  },
+  "rad1-26122617256b0-024": {
+   "status": "failed",
+   "note": "also defensible: Longus colli muscle"
+  },
+  "rad1-26122621269c7-011": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-2612261920338-070": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
   },
   "rad1-2612270048fb6-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Follicles filled with colloid"
   },
-  "rad1-2612262215b45-081": {
-   "status": "claimed"
+  "rad1-261227004211d-078": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Glossopharyngeal; The circled lesion lies where the masseter, buccal space and parotid duct meet, so mandibular (masseter) and glossopharyngeal (parotid) are both defensible"
+  },
+  "rad1-2612270148bae-027": {
+   "status": "used",
+   "question": "step1-2612271319532212-26",
+   "fact": "sinus-inflammation-with-dural-enhancemen-226fa0"
+  },
+  "rad1-2612262120163-060": {
+   "status": "used",
+   "question": "step1-2612271319532212-14",
+   "fact": "defect-in-the-orbital-floor-96d2d7"
+  },
+  "rad1-2612261625c75-052": {
+   "status": "used",
+   "question": "step1-2612271319532212-10",
+   "fact": "cheek-tumor-destroying-the-jawbone-ec5625"
+  },
+  "rad1-2612261530834-095": {
+   "status": "used",
+   "question": "step1-2612271319532212-07",
+   "fact": "neck-abscess-376f13"
+  },
+  "rad1-2612262333cd6-003": {
+   "status": "used",
+   "question": "step1-2612271319532212-05",
+   "fact": "air-in-the-cavernous-sinus-b15082"
+  },
+  "rad1-2612270202110-049": {
+   "status": "used",
+   "question": "step1-2612271319532212-06",
+   "fact": "foreign-body-on-the-posterior-wall-of-th-7ec850"
+  },
+  "rad1-2612261625c75-030": {
+   "status": "used",
+   "question": "step1-2612271319532212-15",
+   "fact": "common-cavity-malformation-of-the-inner-804671"
+  },
+  "rad1-26122620291d5-044": {
+   "status": "used",
+   "question": "step1-2612271319532212-02",
+   "fact": "nasal-polyps-in-cystic-fibrosis-74b709"
+  },
+  "rad1-2612261915812-081": {
+   "status": "used",
+   "question": "step1-2612271319532212-13",
+   "fact": "deviated-nasal-septum-0bb3ad"
+  },
+  "rad1-2612270021e10-057": {
+   "status": "used",
+   "question": "step1-2612271319532212-16",
+   "fact": "fistula-opening-into-the-external-audito-1d3cd1"
   },
   "rad1-2612270011c2d-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319532212-29",
+   "fact": "thickening-of-the-medial-rectus-muscles-5ba26e"
   }
  }
 }

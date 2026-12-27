@@ -1,97 +1,133 @@
 {
  "run": "2612271319184c48",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
+  "rad1-2612262126cee-036": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "the mechanism of air in the mediastinum is used up"
+  },
   "rad1-26122621264f7-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules only, caption does not call them metastases"
   },
   "rad1-2612262125fd6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "many injuries on one image, no single finding to ask about"
   },
   "rad1-26122616178d9-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-058": {
-   "status": "claimed"
-  },
-  "rad1-dx-091": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-066": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "skin air facts used up; free belly air and pneumothorax also present"
   },
   "rad1-2612262124fa1-061": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-088": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-036": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-078": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-054": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "object and place in the airway not stated"
   },
   "rad1-2612270012e3a-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "garden light through the chest, no single structure injured in caption"
+  },
+  "rad1-26122700286f3-088": {
+   "status": "failed",
+   "note": "tester chose A drug injures lung tissue; finding not visible"
+  },
+  "rad1-26122700274d4-029": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Respiratory diverticulum"
+  },
+  "rad1-261226201373d-049": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 29%"
+  },
+  "rad1-2612270148fb2-092": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Bronchial arteries; also defensible: Vasa vasorum of the aorta; finding not visible; Abnormal organ is unclear and at the thoracic inlet the esophagus can be credited to either inferior thyroid or bronchial arteries; three arrows point at different structures"
+  },
+  "rad1-26122621150eb-036": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Respiratory diverticulum; Ambiguous target: opacified left hemithorax could be read as pleura (lateral plate mesoderm) or as lung (respiratory diverticulum), and the bone window does not separate them"
+  },
+  "rad1-2612262224c4e-054": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Flat type I alveolar cells; Two right answers: both the trachea (very wide) and the lungs (bullae, bronchiectasis) are abnormal, so cartilage rings and type I cells both fit"
+  },
+  "rad1-261226161402e-081": {
+   "status": "failed",
+   "note": "confidence 66; text alone: right at 28% and 28%"
+  },
+  "rad1-261226215690a-078": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Lipid-laden macrophages; Crazy paving is nonspecific and the stem gives no clue; neutrophils (ARDS, pneumonia) and lipid-laden macrophages (lipoid pneumonia) both fit; text alone: right at 25% and 34%"
+  },
+  "rad1-dx-091": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 40%"
+  },
+  "rad1-2612262027b41-045": {
+   "status": "used",
+   "question": "step1-2612271319184c48-01",
+   "fact": "cyst-of-the-posterior-mediastinum-b0bba4"
+  },
+  "rad1-2612262125a3b-050": {
+   "status": "used",
+   "question": "step1-2612271319184c48-10",
+   "fact": "aspergilloma-0d3d49"
+  },
+  "rad1-2612262237589-058": {
+   "status": "used",
+   "question": "step1-2612271319184c48-11",
+   "fact": "lung-cavities-e5f0c7"
+  },
+  "rad1-26122616190a6-022": {
+   "status": "used",
+   "question": "step1-2612271319184c48-22",
+   "fact": "rib-metastasis-2739db"
+  },
+  "rad1-2612261826e3b-059": {
+   "status": "used",
+   "question": "step1-2612271319184c48-06",
+   "fact": "lung-mass-with-mediastinal-invasion-ddfe84"
   },
   "rad1-2612262237589-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319184c48-29",
+   "fact": "birt-hogg-dub-syndrome-5fa935"
+  },
+  "rad1-2612262132f08-070": {
+   "status": "used",
+   "question": "step1-2612271319184c48-08",
+   "fact": "sarcoidosis-a7e693"
+  },
+  "rad1-26122700545a0-059": {
+   "status": "used",
+   "question": "step1-2612271319184c48-27",
+   "fact": "pericardial-effusion-cbe6a3"
+  },
+  "rad1-2612270035d77-066": {
+   "status": "used",
+   "question": "step1-2612271319184c48-15",
+   "fact": "intercostal-artery-bleeding-58c603"
+  },
+  "rad1-2612270148474-012": {
+   "status": "used",
+   "question": "step1-2612271319184c48-02",
+   "fact": "abdominal-contents-herniated-into-the-fr-22eafa"
+  },
+  "rad1-2612262158f09-094": {
+   "status": "used",
+   "question": "step1-2612271319184c48-14",
+   "fact": "drug-induced-pneumonia-269d76"
+  },
+  "rad1-2612262340ee7-060": {
+   "status": "used",
+   "question": "step1-2612271319184c48-18",
+   "fact": "subglottic-cyst-87d050"
   }
  }
 }

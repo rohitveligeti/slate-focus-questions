@@ -1,97 +1,123 @@
 {
  "run": "2612271319334106",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:12+00:00",
  "questions": {
-  "rad1-2612270148b85-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-070": {
-   "status": "claimed"
-  },
   "rad1-2612261920338-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-086": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which pelvic bone is broken"
   },
   "rad1-26122621269c7-009": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-040": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no bone"
   },
   "rad1-2612262246b51-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone loss at the fingertips with no cause"
   },
-  "rad1-2612262333cd6-014": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-035": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-047": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-005": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-089": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-028": {
-   "status": "claimed"
+  "rad1-2612270148b85-076": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "patella wedged into the lateral condyle"
   },
   "rad1-26122622286c6-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives two joint diseases in one image"
+  },
+  "rad1-26122616190a6-044": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 40%"
+  },
+  "rad1-2612262124fa1-073": {
+   "status": "failed",
+   "note": "also defensible: Knee struck by a dashboard"
+  },
+  "rad1-261227002243c-047": {
+   "status": "failed",
+   "note": "Second defensible option: the outer femoral cortex is normally loaded in tension and coxa vara, which the caption reports, increases that bending load, so 'The outer femur is under tension' is also true here (general biomechanics; a PubMed search found no direct source)."
+  },
+  "rad1-2612262037211-026": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 46%; The caption describes a frontal view of the hand (one hand) with pancarpal joint space loss, but the explanation and all four distractor reasons say that both wrists have lost their joint space, which goes beyond the caption."
+  },
+  "rad1-2612270122ba6-068": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612270148d27-011": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 38%"
+  },
+  "rad1-261227002243c-051": {
+   "status": "failed",
+   "note": "confidence 55; finding not visible; Clavicles look nearly normal; the hypoplasia is not clearly visible on this film, so the diagnosis cannot be made reliably"
+  },
+  "rad1-261226182224c-083": {
+   "status": "failed",
+   "note": "The caption says only 'synostosis of the left side' and never names the bones, so the tibia-fibula diagnosis, and the soleus key that depends on it, go beyond the caption."
+  },
+  "rad1-2612261620373-070": {
+   "status": "failed",
+   "note": "also defensible: Deltoid"
+  },
+  "rad1-26122617256b0-074": {
+   "status": "used",
+   "question": "step1-2612271319334106-20",
+   "fact": "posterior-wall-acetabular-fracture-d14a95"
+  },
+  "rad1-2612262333cd6-014": {
+   "status": "used",
+   "question": "step1-2612271319334106-19",
+   "fact": "calcium-deposits-beside-a-joint-e770be"
+  },
+  "rad1-26122621565ef-086": {
+   "status": "used",
+   "question": "step1-2612271319334106-04",
+   "fact": "triquetrum-fracture-c14d82"
+  },
+  "rad1-261226232956d-040": {
+   "status": "used",
+   "question": "step1-2612271319334106-14",
+   "fact": "bony-protuberance-on-the-back-of-the-dis-93ccb9"
+  },
+  "rad1-26122617256b0-043": {
+   "status": "used",
+   "question": "step1-2612271319334106-24",
+   "fact": "patellar-tendon-rupture-5f3b6c"
+  },
+  "rad1-2612262355530-035": {
+   "status": "used",
+   "question": "step1-2612271319334106-21",
+   "fact": "erlenmeyer-flask-deformity-59e1df"
+  },
+  "rad1-26122701105c1-015": {
+   "status": "used",
+   "question": "step1-2612271319334106-09",
+   "fact": "patella-alta-high-riding-kneecap-71bea4"
+  },
+  "rad1-26122617209fb-032": {
+   "status": "used",
+   "question": "step1-2612271319334106-08",
+   "fact": "femoral-neck-fracture-38a80f"
+  },
+  "rad1-2612262156138-031": {
+   "status": "used",
+   "question": "step1-2612271319334106-25",
+   "fact": "incomplete-fracture-of-the-lateral-femor-d3699d"
+  },
+  "rad1-2612261620821-089": {
+   "status": "used",
+   "question": "step1-2612271319334106-27",
+   "fact": "acromion-fracture-c983ec"
+  },
+  "rad1-2612262158f09-069": {
+   "status": "used",
+   "question": "step1-2612271319334106-01",
+   "fact": "septic-arthritis-of-the-sternoclavicular-16fbd2"
   }
  }
 }

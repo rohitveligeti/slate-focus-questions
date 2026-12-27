@@ -1,97 +1,149 @@
 {
  "run": "2612271319cf65e6",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:14+00:00",
  "questions": {
-  "rad1-2612262017f26-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-039": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-058": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two kinds of bleeding shown together, so no single answer"
   },
   "rad1-26122617256b0-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-001": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "several trauma findings at once, so no single answer"
   },
   "rad1-2612262158f09-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny bleeds in two lobes plus edema, hard to see and no single place"
   },
   "rad1-2612262157ca5-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "edema, subdural and several clots together, no single place or cause"
   },
   "rad1-2612261625c75-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-045": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "air, subarachnoid and ventricular blood together, no single answer"
   },
   "rad1-26122621565ef-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-017": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "two hematomas in different places, no single answer"
   },
   "rad1-2612262124fa1-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 48% and 40%"
   },
-  "rad1-dx-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-065": {
-   "status": "claimed"
+  "rad1-2612261621f7b-098": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Rising pressure with nitrous oxide"
   },
   "rad1-2612270029119-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption reports only a sagittal sinus filling defect, but the explanation states it is a clot; arachnoid granulations also cause filling defects in this sinus (PubMed 37403905, https://doi.org/10.5152/eurasianjmed.2023.22104), so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612262003b9f-065": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: A larva with hooklets and suckers"
+  },
+  "rad1-26122616178d9-064": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 62%"
+  },
+  "rad1-2612261530834-015": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 46%"
+  },
+  "rad1-26122617295da-058": {
+   "status": "failed",
+   "note": "tester chose Yellow spinal fluid; also defensible: Low protein C activity; finding not visible; No finding can be seen reliably on this noisy CT slice, so the lab options cannot be told apart; The caption gives no cause for the diffuse cerebral edema, so the key (high ammonia, liver failure) is not supported by it, and 'High red cell protoporphyrin' is also defensible because lead encephalopathy c"
+  },
+  "rad1-26122621269c7-001": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
+  },
+  "rad1-2612262157df4-039": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-03",
+   "fact": "intraparenchymal-hematoma-with-a-blood-f-f0b983"
+  },
+  "rad1-2612261920338-017": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-22",
+   "fact": "epidural-hematoma-ed2b97"
+  },
+  "rad1-2612262315cd8-052": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-11",
+   "fact": "metal-streaks-from-a-bullet-148b05"
+  },
+  "rad1-2612262132f08-002": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-18",
+   "fact": "hydrocephalus-4ecc53"
+  },
+  "rad1-26122621565ef-026": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-01",
+   "fact": "left-frontal-lobe-contusion-d79210"
+  },
+  "rad1-26122619297a9-090": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-20",
+   "fact": "subarachnoid-hemorrhage-13086b"
+  },
+  "rad1-dx-096": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-26",
+   "fact": "pituitary-macroadenoma-c353e7"
   },
   "rad1-2612262030e14-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319cf65e6-29",
+   "fact": "neurocysticercosis-c88cc8"
+  },
+  "rad1-2612270048b26-045": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-13",
+   "fact": "pneumocephalus-1e1f8d"
+  },
+  "rad1-26122700484c0-049": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-24",
+   "fact": "empty-sella-a2fbbc"
+  },
+  "rad1-26122616126cf-029": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-14",
+   "fact": "subdural-hematoma-cf22a5"
+  },
+  "rad1-2612262017f26-054": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-00",
+   "fact": "cyst-of-the-cerebellar-vermis-f72d4d"
+  },
+  "rad1-26122621274b9-031": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-02",
+   "fact": "encephalocele-through-a-temporal-bone-de-229bff"
+  },
+  "rad1-26122700429ad-045": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-19",
+   "fact": "retained-bullet-e38502"
+  },
+  "rad1-261227004912c-040": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-08",
+   "fact": "pneumocephalus-7e90df"
+  },
+  "rad1-2612270128a91-017": {
+   "status": "used",
+   "question": "step1-2612271319cf65e6-17",
+   "fact": "retained-bullet-in-the-groin-7a51fd"
   }
  }
 }

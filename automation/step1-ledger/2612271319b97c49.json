@@ -1,97 +1,136 @@
 {
  "run": "2612271319b97c49",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:10+00:00",
  "questions": {
-  "rad1-2612261625c75-078": {
-   "status": "claimed"
+  "rad1-26122621577a8-045": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "two separate findings, stones and a clotted vein, both marked"
   },
   "rad1-261226182173b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-086": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-094": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-047": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%; The caption says only 'cystic and solid lesion', but the explanation calls it a 'tumor', which goes beyond the caption (the key itself stands)."
   },
   "rad1-2612270012386-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Left and right hepatic ducts join there"
   },
-  "rad1-2612262041548-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-016": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-096": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-032": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-080": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-066": {
-   "status": "claimed"
+  "rad1-26122701223d8-094": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-2612262220634-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612262034a81-050": {
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-26122621577a8-007": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Loss of E-cadherin frees tumor cells; MRCP shows only a hilar stricture with no visible varices; hilar cholangiocarcinoma is equally supported by the image"
+  },
+  "rad1-26122620151fe-085": {
+   "status": "failed",
+   "note": "tester chose Left and right hepatic ducts join there; finding not visible; Site of blockage is unclear on this single slice: hepatic duct confluence and cystic duct (Mirizzi) both fit"
+  },
+  "rad1-26122621269c7-047": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262157ca5-016": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 40%"
+  },
+  "rad1-26122617150d7-050": {
+   "status": "failed",
+   "note": "also defensible: The midgut loop"
+  },
+  "rad1-2612261530834-079": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 40%"
   },
   "rad1-2612270003ea2-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319b97c49-29",
+   "fact": "gas-in-the-portal-veins-of-the-liver-3a79ab"
+  },
+  "rad1-2612270012860-066": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-27",
+   "fact": "liver-metastasis-cedc72"
+  },
+  "rad1-2612262021965-026": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-16",
+   "fact": "gallstones-d8a743"
+  },
+  "rad1-2612261620821-061": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-24",
+   "fact": "traumatic-lumbar-hernia-303f49"
+  },
+  "rad1-2612270043fbd-070": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-07",
+   "fact": "masses-in-the-liver-4ce8da"
+  },
+  "rad1-261226212896b-038": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-05",
+   "fact": "hepatocellular-carcinoma-a75aec"
+  },
+  "rad1-261226202563a-088": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-26",
+   "fact": "intussusception-df326c"
+  },
+  "rad1-26122616126cf-039": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-09",
+   "fact": "necrotizing-pancreatitis-daa4c9"
+  },
+  "rad1-2612261618136-045": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-23",
+   "fact": "dilated-small-bowel-loops-852ded"
+  },
+  "rad1-2612262155a7d-026": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-15",
+   "fact": "gallstones-ae48f9"
+  },
+  "rad1-2612262355772-089": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-02",
+   "fact": "stricture-of-the-common-hepatic-duct-47b5af"
+  },
+  "rad1-2612262157ca5-080": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-25",
+   "fact": "gallstone-ileus-ac2168"
+  },
+  "rad1-2612261625c75-078": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-00",
+   "fact": "mucocele-of-the-gallbladder-39e318"
+  },
+  "rad1-26122700546c0-086": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-03",
+   "fact": "wandering-spleen-9c333a"
+  },
+  "rad1-26122616126cf-083": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-22",
+   "fact": "femoral-hernia-6b4d5f"
+  },
+  "rad1-2612262125fd6-032": {
+   "status": "used",
+   "question": "step1-2612271319b97c49-21",
+   "fact": "lymphoma-of-the-bowel-648599"
   }
  }
 }

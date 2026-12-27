@@ -1,97 +1,124 @@
 {
  "run": "261227131927db85",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:17+00:00",
  "questions": {
-  "rad1-2612270122d52-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-063": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-099": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-052": {
-   "status": "claimed"
-  },
   "rad1-261226202563a-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only pneumonia-like consolidation, not pneumonia"
   },
   "rad1-26122701102e7-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bibasal airspace opacities, no cause"
   },
   "rad1-2612270129fbf-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacity in both lungs, no cause"
   },
   "rad1-2612270035faf-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left lung opacities, no cause or lobe"
   },
   "rad1-261227001077c-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitating opacities in both lungs, no cause"
   },
   "rad1-261227000374e-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multiple lung masses, no single place or cause"
   },
   "rad1-26122701105c1-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "shadow spans the right upper lobe and heart border, no single place"
   },
   "rad1-261227011003d-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white right lung, cause and space not stated"
   },
   "rad1-26122701224d4-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates in both lungs, no cause"
+  },
+  "rad1-261227001077c-069": {
+   "status": "failed",
+   "note": "tester chose Fluid filters out of lung capillaries; The arrowed opacities are patchy and peripheral, more like pneumonia or metastases than pulmonary edema, so the image does not clearly support any one option"
+  },
+  "rad1-2612262132f08-078": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612261620373-097": {
+   "status": "failed",
+   "note": "'Fluid filters out of lung capillaries' is a second arguable option: in heart failure, a leading cause of effusion, the pleural fluid comes largely from lung capillaries by way of the interstitium and visceral pleura, and the caption gives no cause that excludes this."
+  },
+  "rad1-2612262156138-026": {
+   "status": "used",
+   "question": "step1-261227131927db85-16",
+   "fact": "breast-hematoma-1dc512"
+  },
+  "rad1-2612270148b85-027": {
+   "status": "used",
+   "question": "step1-261227131927db85-08",
+   "fact": "pulmonary-embolism-47889b"
   },
   "rad1-2612262355530-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131927db85-26",
+   "fact": "esophageal-disease-05d50c"
   },
-  "rad1-26122700592be-038": {
-   "status": "claimed"
+  "rad1-2612261613755-047": {
+   "status": "used",
+   "question": "step1-261227131927db85-14",
+   "fact": "ruptured-breast-implant-d38670"
   },
-  "rad1-26122700592be-016": {
-   "status": "claimed"
+  "rad1-2612270116d5a-062": {
+   "status": "used",
+   "question": "step1-261227131927db85-15",
+   "fact": "sternal-nonunion-b7d018"
   },
   "rad1-2612262034a81-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131927db85-29",
+   "fact": "pleural-metastasis-f3e477"
+  },
+  "rad1-2612270013fb3-029": {
+   "status": "used",
+   "question": "step1-261227131927db85-09",
+   "fact": "subcutaneous-emphysema-0762fc"
+  },
+  "rad1-2612262124a08-052": {
+   "status": "used",
+   "question": "step1-261227131927db85-11",
+   "fact": "consolidation-in-both-lower-lobes-b2e00c"
+  },
+  "rad1-2612270110f8b-063": {
+   "status": "used",
+   "question": "step1-261227131927db85-23",
+   "fact": "left-mediastinal-mass-c6d7b9"
+  },
+  "rad1-26122700592be-016": {
+   "status": "used",
+   "question": "step1-261227131927db85-28",
+   "fact": "abnormal-shadow-on-the-right-side-of-the-139dbd"
+  },
+  "rad1-2612262020e1a-063": {
+   "status": "used",
+   "question": "step1-261227131927db85-01",
+   "fact": "pulmonary-edema-bfde4d"
+  },
+  "rad1-2612261915812-072": {
+   "status": "used",
+   "question": "step1-261227131927db85-10",
+   "fact": "cystic-bronchiectasis-5a705d"
   }
  }
 }

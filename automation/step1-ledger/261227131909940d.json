@@ -1,97 +1,121 @@
 {
  "run": "261227131909940d",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
-  "rad1-2612262237589-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-011": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-023": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-084": {
-   "status": "claimed"
-  },
   "rad1-2612270004f09-095": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-078": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "chest tube inside the lung"
   },
   "rad1-26122622286c6-077": {
-   "status": "claimed"
-  },
-  "rad1-dx-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pneumonia of unknown cause with two findings"
   },
   "rad1-26122621274b9-047": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "retropharyngeal hematoma but the image is at thoracic level"
   },
   "rad1-2612270012860-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal fragments at two sites"
   },
-  "rad1-26122700592be-004": {
-   "status": "claimed"
+  "rad1-2612270034181-084": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Internal thoracic artery"
+  },
+  "rad1-26122622286c6-078": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Pus and liquefied tissue"
+  },
+  "rad1-261227012805a-077": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Foregut endoderm; also defensible: First and second heart fields; finding not visible; The film is a degraded, tiled scout image with no identifiable target, so the abnormal structure cannot be determined"
+  },
+  "rad1-26122621262b3-012": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612270148433-096": {
+   "status": "failed",
+   "note": "confidence 52; finding not visible; The scan looks close to normal for a 19-year-old, and no clear abnormality can be identified"
+  },
+  "rad1-2612261513248-056": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Macrophages eat dying neutrophils"
+  },
+  "rad1-dx-004": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 36%"
+  },
+  "rad1-261226212503b-070": {
+   "status": "failed",
+   "note": "also defensible: Mature cartilage and fat"
+  },
+  "rad1-2612270004f09-031": {
+   "status": "failed",
+   "note": "tester chose Neutrophil enzymes injure capillaries; The opacities are multiple, rounded and mass-like, which fits cannonball metastases (loss of E-cadherin) at least as well as ARDS, so two options are defensible"
+  },
+  "rad1-2612270027dcf-033": {
+   "status": "failed",
+   "note": "tester chose Epithelial cells pump out sodium; Peripheral bilateral opacities could be edema or pneumonia, and both clearance mechanisms are offered"
+  },
+  "rad1-26122621274b9-084": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612261826e3b-011": {
+   "status": "used",
+   "question": "step1-261227131909940d-05",
+   "fact": "right-pneumothorax-704eb0"
+  },
+  "rad1-2612270148148-005": {
+   "status": "used",
+   "question": "step1-261227131909940d-02",
+   "fact": "pneumomediastinum-with-air-under-the-ski-76f1e8"
+  },
+  "rad1-26122700353e0-028": {
+   "status": "used",
+   "question": "step1-261227131909940d-04",
+   "fact": "pneumoperitoneum-eb7a15"
+  },
+  "rad1-2612270122988-023": {
+   "status": "used",
+   "question": "step1-261227131909940d-12",
+   "fact": "subcutaneous-emphysema-e2eb6f"
+  },
+  "rad1-261226215690a-055": {
+   "status": "used",
+   "question": "step1-261227131909940d-20",
+   "fact": "bronchial-artery-aneurysm-83d22a"
+  },
+  "rad1-2612262045e18-015": {
+   "status": "used",
+   "question": "step1-261227131909940d-14",
+   "fact": "cardiomegaly-cf15d9"
+  },
+  "rad1-2612262237589-066": {
+   "status": "used",
+   "question": "step1-261227131909940d-00",
+   "fact": "acute-respiratory-distress-syndrome-44abab"
+  },
+  "rad1-2612270049eeb-084": {
+   "status": "used",
+   "question": "step1-261227131909940d-17",
+   "fact": "covid-19-pneumonia-edf352"
+  },
+  "rad1-2612262030e14-037": {
+   "status": "used",
+   "question": "step1-261227131909940d-03",
+   "fact": "bilateral-pleural-effusions-8a9278"
+  },
+  "rad1-2612262124fa1-087": {
+   "status": "used",
+   "question": "step1-261227131909940d-08",
+   "fact": "pleural-effusion-392f62"
   }
  }
 }

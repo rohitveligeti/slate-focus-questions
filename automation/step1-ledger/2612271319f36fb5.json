@@ -1,97 +1,126 @@
 {
  "run": "2612271319f36fb5",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:14+00:00",
  "questions": {
-  "rad1-2612262024b44-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-079": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-061": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-068": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-074": {
-   "status": "claimed"
+  "rad1-26122700571c6-007": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption only suggests an infected bulla"
   },
   "rad1-2612270022437-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated wire, tip only in 'mediastinal shadow'"
   },
-  "rad1-26122700571c6-007": {
-   "status": "claimed"
+  "rad1-2612270148fb2-028": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%"
   },
-  "rad1-dx-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-067": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-055": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-095": {
-   "status": "claimed"
+  "rad1-2612262024b44-059": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Bronchial artery; also defensible: Posterior intercostal artery; Air-fluid level in the left chest could equally be a lung abscess or hydropneumothorax on this single film, making other arteries defensible"
   },
   "rad1-2612261925fa9-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Speeds the breakdown of fibrin; finding not visible; The film is nonspecific: pulmonary edema and pulmonary embolism with infarction can both be defended, giving two possible treatments"
   },
-  "rad1-2612270027dcf-031": {
-   "status": "claimed"
+  "rad1-26122701223de-067": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Surfactant; finding not visible; The abnormal organ is ambiguous: the thin-walled air-fluid levels could be herniated stomach or colon, or loculated hydropneumothorax/lung cavities, so colon and lung products are both defensible"
   },
-  "rad1-26122621588e7-089": {
-   "status": "claimed"
+  "rad1-2612270034f1f-082": {
+   "status": "failed",
+   "note": "also defensible: Intraembryonic coelom"
+  },
+  "rad1-2612270022437-075": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Air enters the pleura and cannot leave"
+  },
+  "rad1-26122621264f7-079": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612261915812-074": {
+   "status": "failed",
+   "note": "tester chose Short-chain fatty acids; finding not visible"
   },
   "rad1-2612270148474-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Basophilic stippling of red cells; The dense cluster could be lead pellets or elemental mercury, and both have a matching option"
+  },
+  "rad1-2612270042f42-061": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 48%"
+  },
+  "rad1-26122622286c6-047": {
+   "status": "failed",
+   "note": "tester chose Speeds the breakdown of fibrin; finding not visible; Right upper lung opacity on a plain film fits tuberculosis or pneumonia as well as pulmonary infarct; isoniazid option is defensible and the stem does not separate them"
+  },
+  "rad1-2612270028b94-052": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-04",
+   "fact": "fetal-ascites-7f4735"
+  },
+  "rad1-dx-039": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-19",
+   "fact": "tension-pneumothorax-48019a"
+  },
+  "rad1-2612262126cee-044": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-11",
+   "fact": "pleural-effusion-1f62a1"
+  },
+  "rad1-261227004912c-055": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-23",
+   "fact": "surgical-swab-left-inside-the-body-c129e3"
+  },
+  "rad1-2612262356905-060": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-20",
+   "fact": "subcutaneous-emphysema-of-the-neck-d44151"
+  },
+  "rad1-261226232956d-043": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-15",
+   "fact": "diaphragmatic-hernia-285d5d"
+  },
+  "rad1-26122621588e7-089": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-27",
+   "fact": "re-expansion-pulmonary-edema-fb6963"
+  },
+  "rad1-2612261614554-075": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-02",
+   "fact": "narrowed-lower-trachea-and-main-bronchi-6da7d6"
+  },
+  "rad1-261226163458a-010": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-09",
+   "fact": "pleural-effusion-9ec4ac"
   },
   "rad1-26122700592be-087": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319f36fb5-29",
+   "fact": "retained-bullet-fragments-f5bf38"
+  },
+  "rad1-261226212503b-095": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-24",
+   "fact": "aspergilloma-of-the-lung-51a2cf"
+  },
+  "rad1-2612270027dcf-031": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-26",
+   "fact": "rib-metastasis-2739db"
+  },
+  "rad1-26122701487e4-068": {
+   "status": "used",
+   "question": "step1-2612271319f36fb5-14",
+   "fact": "kinked-pulmonary-artery-catheter-2e509c"
   }
  }
 }

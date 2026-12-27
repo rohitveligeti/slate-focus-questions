@@ -1,97 +1,100 @@
 {
  "run": "2612271319e4b2cc",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:20+00:00",
  "questions": {
-  "rad1-2612262355530-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-065": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-006": {
-   "status": "claimed"
-  },
   "rad1-2612270028b94-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-077": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "long skin tract with no cause in the caption"
   },
   "rad1-2612270034f1f-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air in the bladder region with no cause in the caption"
   },
   "rad1-2612262355a03-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-036": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-069": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "surgical join leak, join not named"
   },
   "rad1-2612262003b9f-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only 'the stone', image shows two, site not stated"
+  },
+  "rad1-2612262158f09-025": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: One ureteric bud branched too early; finding not visible; Unexplained letters A and B; the ureteral ending is hard to see, so the finding cannot be confirmed by a student"
   },
   "rad1-2612262037211-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: A short ureter tunnel fails as a valve; Reflux into the lower moiety through a short tunnel is the classic cause in a duplex kidney and cannot be excluded on this urogram"
   },
-  "rad1-2612270148932-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-022": {
-   "status": "claimed"
+  "rad1-2612262355530-049": {
+   "status": "failed",
+   "note": "tester chose A ureter bud stayed on Wolff's duct; Second right option: the caption shows reflux opacifying the vas deferens along its whole course with a dysplastic kidney, which the source paper (PMID 27579401, doi 10.1089/cren.2015.0033) attributes to ectopic insertion of the vas into the ureter from a persisting common Wolffian duct segment, so "
   },
   "rad1-2612262041548-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 38%"
+  },
+  "rad1-2612270054d22-036": {
+   "status": "failed",
+   "note": "tester chose Urethral folds; also defensible: Urogenital sinus; Two or more defensible answers: the stone's exact site (bulbar urethra, penile urethra or scrotum) cannot be fixed on this rotated film, and the male anterior urethra is credited to the urogenital sinus as well as the urethral folds"
   },
   "rad1-2612270045296-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key and explanation place the leak in the perinephric space, but the caption says only 'active extravasation' on retrograde ureteropyelography and gives no site; a ureteral leak could lie lower in the retroperitoneum or near the bladder, so the location goes beyond the caption."
   },
-  "rad1-2612262354cff-081": {
-   "status": "claimed"
+  "rad1-26122701481a3-038": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Urogenital sinus; Exact site is hard to tell on this film, and the male urethra is credited to the urogenital sinus as well as the urethral folds, so two answers can be defended; Second right option: the urogenital sinus also forms the penile urethra, because its lining comes from the endodermal urethral plate, an extension of the urogenital sinus (Kurzrock 1999, PM"
   },
   "rad1-261226215690a-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ureteric bud"
   },
-  "rad1-26122701488a3-055": {
-   "status": "claimed"
+  "rad1-2612261620373-069": {
+   "status": "failed",
+   "note": "tester chose Pudendal nerve"
+  },
+  "rad1-261227002808b-085": {
+   "status": "failed",
+   "note": "tester chose A ureter bud stayed on Wolff's duct; text alone: right at 35% and 36%"
+  },
+  "rad1-2612262020e1a-005": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: A ureter segment lacks peristalsis; The explanation blames a short ureteral tunnel (primary reflux), which the caption does not support; a trabeculated, poor-capacity bladder points instead to reflux secondary to bladder dysfunction or high bladder pressure."
+  },
+  "rad1-261226201373d-013": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
+  },
+  "rad1-26122701105c1-023": {
+   "status": "used",
+   "question": "step1-2612271319e4b2cc-21",
+   "fact": "arteriovenous-fistula-of-the-penis-459cea"
+  },
+  "rad1-26122700481b8-053": {
+   "status": "used",
+   "question": "step1-2612271319e4b2cc-22",
+   "fact": "dilated-ureter-d172f6"
+  },
+  "rad1-2612262027b41-065": {
+   "status": "used",
+   "question": "step1-2612271319e4b2cc-02",
+   "fact": "bulbar-urethral-stricture-a64305"
+  },
+  "rad1-2612270012e3a-040": {
+   "status": "used",
+   "question": "step1-2612271319e4b2cc-09",
+   "fact": "contrast-leak-at-the-bladder-neck-c1a67b"
+  },
+  "rad1-2612270148932-076": {
+   "status": "used",
+   "question": "step1-2612271319e4b2cc-20",
+   "fact": "blocked-ureteropelvic-junction-1ad8cd"
   }
  }
 }

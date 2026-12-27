@@ -1,97 +1,140 @@
 {
  "run": "2612271319eb1588",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:11+00:00",
  "questions": {
-  "rad1-26122617295da-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-056": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-015": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-079": {
-   "status": "claimed"
+  "rad1-2612270110f8b-003": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels after surgery, no cause or site stated"
   },
   "rad1-dx-015": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-093": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-065": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "intussusception mechanism and mesentery facts are at 3 uses"
   },
   "rad1-26122701049c3-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Swallowed air trapped above a blockage"
   },
-  "rad1-2612261513248-023": {
-   "status": "claimed"
+  "rad1-2612262215b45-033": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Neutrophils fill a pocket of dead tissue"
   },
-  "rad1-26122616178d9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-010": {
-   "status": "claimed"
+  "rad1-2612262355a03-017": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
   },
   "rad1-26122701487e4-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Printed label GALLBLADDER names the organ that the question asks the student to identify"
+  },
+  "rad1-2612270148148-015": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-2612261530834-035": {
+   "status": "failed",
+   "note": "'Its submucosa is full of lymph follicles' is also true of part of the small bowel, because the Peyer patches of the ileum extend into the submucosa, so the option is a second arguable answer and the explanation is wrong to treat it as true only of the appendix."
+  },
+  "rad1-26122616178d9-090": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 46%"
+  },
+  "rad1-26122617150d7-072": {
+   "status": "failed",
+   "note": "also defensible: It stores and concentrates bile"
+  },
+  "rad1-2612262034a81-018": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Tumor cells from the blood have settled"
+  },
+  "rad1-2612262037211-056": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: It stores and concentrates bile; finding not visible; Organ of origin is not clear on this single slice: colon and gallbladder mass are both plausible, giving different answers"
+  },
+  "rad1-26122700429ad-065": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Its crypts contain Paneth cells; finding not visible; Image does not clearly separate appendix from terminal ileum, and Paneth cells occur in both, so options 0 and 2 can both be true; 'Its crypts contain Paneth cells' is a second right option, because Paneth cells are normally present in the appendix (PMID 8763261, PMID 5350105), and the explanation wrongly limits "
+  },
+  "rad1-26122617209fb-058": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Cells keep their outline but lose nuclei; A single slice of a large low-density spleen without gas or a clear wall fits infarct as well as abscess; options 3 and 4 are both defensible"
+  },
+  "rad1-2612261530834-028": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-04",
+   "fact": "splenic-abscess-ea2248"
+  },
+  "rad1-261226182224c-020": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-23",
+   "fact": "gastric-outlet-obstruction-dc1088"
+  },
+  "rad1-26122700552ed-093": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-20",
+   "fact": "liver-metastasis-290c8f"
+  },
+  "rad1-2612261618136-042": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-15",
+   "fact": "portal-vein-thrombosis-df990f"
+  },
+  "rad1-26122617295da-083": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-00",
+   "fact": "liver-cyst-e809d3"
+  },
+  "rad1-26122700545a0-027": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-10",
+   "fact": "portal-venous-gas-bfc939"
+  },
+  "rad1-2612262009a3c-022": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-09",
+   "fact": "splenic-infarct-f4f043"
+  },
+  "rad1-26122616178d9-015": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-26",
+   "fact": "bowel-obstruction-aea395"
+  },
+  "rad1-2612270017c2a-023": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-16",
+   "fact": "situs-inversus-27ea01"
+  },
+  "rad1-26122617209fb-039": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-21",
+   "fact": "retroperitoneal-hematoma-ad6b12"
+  },
+  "rad1-2612262009a3c-010": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-28",
+   "fact": "rectum-dilated-by-stool-ce45b2"
+  },
+  "rad1-2612262030e14-038": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-03",
+   "fact": "pyloric-stenosis-19adb8"
+  },
+  "rad1-2612262045e18-011": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-17",
+   "fact": "lumbar-hernia-8309c1"
+  },
+  "rad1-2612262009a3c-065": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-06",
+   "fact": "epiploic-appendagitis-6d3909"
+  },
+  "rad1-2612261513248-023": {
+   "status": "used",
+   "question": "step1-2612271319eb1588-25",
+   "fact": "cyst-behind-the-rectum-6b0571"
   }
  }
 }

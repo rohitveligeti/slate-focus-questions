@@ -1,97 +1,88 @@
 {
  "run": "26122713194e9c02",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
-  "rad1-2612262017f26-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-090": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-031": {
-   "status": "claimed"
+  "rad1-26122701487e4-075": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reversed halo sign with no cause in the caption"
   },
   "rad1-2612270013f13-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving pattern with no cause in the caption"
   },
-  "rad1-26122621588e7-015": {
-   "status": "claimed"
+  "rad1-261227014814c-099": {
+   "status": "failed",
+   "note": "tester chose Skin that turns green as it heals; finding not visible; text alone: right at 28% and 45%"
   },
-  "rad1-261226215690a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-035": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-084": {
-   "status": "claimed"
+  "rad1-2612262135cc8-042": {
+   "status": "failed",
+   "note": "also defensible: Columnar cells that make mucus"
   },
   "rad1-2612262045e18-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-078": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-047": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 33% and 28%"
   },
   "rad1-2612261915812-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: RNA virus that proofreads its genome; The arrows could mark dilated bronchi within consolidation from severe viral pneumonia as well as necrotic cavities, so the cause cannot be settled from the image"
+  },
+  "rad1-26122619297a9-047": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-261226215690a-027": {
+   "status": "failed",
+   "note": "The printed label STOMACH names the abnormal organ and gives the answer away"
+  },
+  "rad1-26122621262b3-021": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122617209fb-072": {
+   "status": "failed",
+   "note": "also defensible: Airflow drops as the airway narrows"
+  },
+  "rad1-2612270022437-078": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Elastase damages the airway walls; finding not visible; text alone: right at 30% and 28%"
+  },
+  "rad1-2612261815c73-006": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-11",
+   "fact": "bronchiectasis-a28c5c"
   },
   "rad1-261226215676c-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713194e9c02-29",
+   "fact": "elastofibroma-1b5486"
+  },
+  "rad1-2612262242a77-042": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-16",
+   "fact": "bronchobiliary-fistula-df0597"
+  },
+  "rad1-2612262037211-090": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-07",
+   "fact": "severely-narrowed-upper-airway-93824a"
+  },
+  "rad1-2612262143ed4-031": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-12",
+   "fact": "covid-19-pneumonia-83809d"
+  },
+  "rad1-2612270148932-054": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-09",
+   "fact": "pulmonary-lacerations-c550b0"
+  },
+  "rad1-26122621582d0-070": {
+   "status": "used",
+   "question": "step1-26122713194e9c02-23",
+   "fact": "tuberculous-bronchopneumonia-0f3799"
   }
  }
 }

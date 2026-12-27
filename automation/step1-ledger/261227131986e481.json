@@ -1,97 +1,132 @@
 {
  "run": "261227131986e481",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:18+00:00",
  "questions": {
   "rad1-2612270148fb2-064": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-058": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-085": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-080": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-058": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-019": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a braid-like lesion with no cause"
   },
   "rad1-2612270049eeb-039": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-077": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare variant origin with a second disease in the same image"
   },
   "rad1-2612270110f8b-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare branching variant; course not stated"
   },
-  "rad1-2612270035d77-007": {
-   "status": "claimed"
+  "rad1-261227014824b-042": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227014824b-077": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Pulsation that wears away bone"
+  },
+  "rad1-2612262037211-013": {
+   "status": "failed",
+   "note": "also defensible: Pulsation that wears away bone"
+  },
+  "rad1-2612270004f09-085": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
   "rad1-26122616158d9-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
   },
   "rad1-261226215676c-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood held in by fibrin and tissue; text alone: right at 27% and 28%"
   },
   "rad1-2612262315cd8-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Small vessels that widened past a block; also defensible: Artery in the front groove of the heart; finding not visible; Arrows mark a vessel that could be the LAD, so the front-groove artery option is also defensible"
+  },
+  "rad1-2612270148b85-069": {
+   "status": "failed",
+   "note": "also defensible: Arteries joining veins directly; finding not visible"
+  },
+  "rad1-26122700545a0-080": {
+   "status": "failed",
+   "note": "also defensible: Artery in the front groove of the heart"
+  },
+  "rad1-2612262120163-012": {
+   "status": "failed",
+   "note": "also defensible: It becomes the brachial artery"
   },
   "rad1-26122621264f7-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227131986e481-29",
+   "fact": "occlusion-of-the-right-coronary-artery-8d76fe"
+  },
+  "rad1-2612262030e14-019": {
+   "status": "used",
+   "question": "step1-261227131986e481-15",
+   "fact": "aneurysm-eroding-a-vertebra-9a0e35"
+  },
+  "rad1-2612262124a08-004": {
+   "status": "used",
+   "question": "step1-261227131986e481-23",
+   "fact": "endoleak-after-aortic-aneurysm-repair-428978"
+  },
+  "rad1-261226161402e-067": {
+   "status": "used",
+   "question": "step1-261227131986e481-16",
+   "fact": "arteriovenous-fistula-of-the-penis-5557a7"
+  },
+  "rad1-261227002793e-067": {
+   "status": "used",
+   "question": "step1-261227131986e481-01",
+   "fact": "arteriovenous-fistula-of-the-thigh-909025"
+  },
+  "rad1-26122621565ef-044": {
+   "status": "used",
+   "question": "step1-261227131986e481-08",
+   "fact": "hepatic-artery-pseudoaneurysm-3dec56"
+  },
+  "rad1-2612262132f08-065": {
+   "status": "used",
+   "question": "step1-261227131986e481-11",
+   "fact": "carotid-artery-dissection-ef14f3"
+  },
+  "rad1-2612270035d77-007": {
+   "status": "used",
+   "question": "step1-261227131986e481-25",
+   "fact": "internal-carotid-artery-stenosis-edc479"
+  },
+  "rad1-261226182173b-049": {
+   "status": "used",
+   "question": "step1-261227131986e481-21",
+   "fact": "narrowing-of-the-left-main-coronary-arte-96c5cf"
+  },
+  "rad1-26122621577a8-004": {
+   "status": "used",
+   "question": "step1-261227131986e481-14",
+   "fact": "cardiac-tamponade-3a128b"
+  },
+  "rad1-26122616190a6-037": {
+   "status": "used",
+   "question": "step1-261227131986e481-13",
+   "fact": "superior-mesenteric-artery-stenosis-695506"
+  },
+  "rad1-26122620151fe-052": {
+   "status": "used",
+   "question": "step1-261227131986e481-03",
+   "fact": "femoral-artery-pseudoaneurysm-d435e2"
+  },
+  "rad1-2612262355772-058": {
+   "status": "used",
+   "question": "step1-261227131986e481-12",
+   "fact": "internal-carotid-artery-stenosis-e2b4cf"
+  },
+  "rad1-26122617209fb-077": {
+   "status": "used",
+   "question": "step1-261227131986e481-10",
+   "fact": "left-anterior-descending-artery-thrombus-7f4928"
   }
  }
 }

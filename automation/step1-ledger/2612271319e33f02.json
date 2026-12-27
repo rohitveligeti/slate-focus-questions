@@ -1,97 +1,133 @@
 {
  "run": "2612271319e33f02",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:18+00:00",
  "questions": {
   "rad1-2612270027dcf-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "main fact (broken pieces travel to the right heart) is used up"
   },
   "rad1-261227001218c-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-023": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "knotted catheter, no vessel named"
   },
   "rad1-2612270148fb2-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare device problem in a child"
   },
   "rad1-2612262333cd6-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "main fact (wire pieces travel to the right heart) is used up"
   },
   "rad1-26122700211e5-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-069": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-026": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "displaced pacemaker box in the pelvis"
   },
   "rad1-2612261613755-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 45; also defensible: It passes behind an iliac artery; also defensible: It continues the axillary vein; also defensible: It is the main drain of the brain; finding not visible"
   },
-  "rad1-2612270049eeb-081": {
-   "status": "claimed"
+  "rad1-2612270202110-023": {
+   "status": "failed",
+   "note": "also defensible: Low QRS voltage in all leads"
+  },
+  "rad1-26122621150eb-062": {
+   "status": "failed",
+   "note": "confidence 64; also defensible: Low QRS voltage in all leads; The enlarged globular heart could also be read as a pericardial effusion with low voltage"
+  },
+  "rad1-2612261525fd4-005": {
+   "status": "failed",
+   "note": "The stem says a man, but the film shows prominent breast shadows that look female"
+  },
+  "rad1-26122621274b9-071": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612261614554-086": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: It continues the axillary vein; finding not visible; Two unlabelled arrows (red and blue) mark different vessels and the body region is not stated, so the abnormal vessel cannot be identified reliably"
+  },
+  "rad1-2612270045296-098": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Flap that stops blood being drawn; finding not visible; The view does not show which chamber or whether a prosthetic valve or catheter is present, so an infected prosthesis and a catheter-related clot cannot be told apart"
+  },
+  "rad1-26122701049c3-031": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 48%"
+  },
+  "rad1-2612270122ba6-074": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Broken elastic fibers in the aorta"
+  },
+  "rad1-2612270003ea2-026": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-16",
+   "fact": "apical-ballooning-of-the-left-ventricle-4f12cc"
+  },
+  "rad1-2612270110f8b-069": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-11",
+   "fact": "fibrin-sheath-around-a-catheter-d9ee3f"
+  },
+  "rad1-2612261621f7b-072": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-13",
+   "fact": "subclavian-vein-thrombosis-cef82f"
+  },
+  "rad1-26122701487e4-021": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-21",
+   "fact": "popliteal-artery-occlusion-50254a"
+  },
+  "rad1-2612262120163-073": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-08",
+   "fact": "scimitar-sign-with-a-small-right-lung-5bdcca"
+  },
+  "rad1-26122700484c0-040": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-15",
+   "fact": "persistent-left-superior-vena-cava-57842e"
+  },
+  "rad1-26122701049c3-037": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-23",
+   "fact": "deep-vein-thrombosis-186402"
+  },
+  "rad1-2612270012860-002": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-22",
+   "fact": "left-ventricular-assist-device-e0d9c9"
+  },
+  "rad1-261226182224c-056": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-04",
+   "fact": "calcified-thoracic-aortic-aneurysm-5d7837"
   },
   "rad1-26122701488a3-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319e33f02-28",
+   "fact": "mitral-valve-vegetation-ed5902"
   },
   "rad1-2612262237589-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319e33f02-29",
+   "fact": "ventricular-septal-defect-eb4bf2"
+  },
+  "rad1-2612262355772-087": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-07",
+   "fact": "takotsubo-cardiomyopathy-1b0fbb"
+  },
+  "rad1-2612270049eeb-081": {
+   "status": "used",
+   "question": "step1-2612271319e33f02-27",
+   "fact": "tricuspid-valve-vegetation-2306fa"
   }
  }
 }

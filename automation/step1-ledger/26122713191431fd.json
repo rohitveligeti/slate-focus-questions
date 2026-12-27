@@ -1,97 +1,123 @@
 {
  "run": "26122713191431fd",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
-  "rad1-26122700286f3-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-091": {
-   "status": "claimed"
-  },
   "rad1-2612270148bae-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-022": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-058": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-065": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Mediastinal and subcutaneous air facts used up"
   },
   "rad1-2612262132f08-007": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Penetrating metal post"
   },
   "rad1-26122621254a9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Subcutaneous air facts used up"
   },
   "rad1-2612262125a3b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-087": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Foreign body with several other findings"
   },
   "rad1-2612270012860-001": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Knife in the chest"
   },
   "rad1-2612261925fa9-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Mediastinal air facts used up; three findings"
   },
   "rad1-2612262020e1a-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Infiltrates and effusion together, no cause"
   },
   "rad1-26122701049c3-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Widened mediastinum with no cause"
   },
   "rad1-2612270027dcf-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Merged B-lines with no cause"
   },
   "rad1-2612270148148-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "B-lines with no cause"
+  },
+  "rad1-26122621150eb-085": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 42%"
+  },
+  "rad1-2612261621f7b-018": {
+   "status": "failed",
+   "note": "also defensible: Heart and trachea pulled to that side"
+  },
+  "rad1-2612262034a81-014": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 48%"
+  },
+  "rad1-26122617256b0-040": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
+  },
+  "rad1-26122615209e0-092": {
+   "status": "used",
+   "question": "step1-26122713191431fd-12",
+   "fact": "apical-blebs-adf0a2"
+  },
+  "rad1-26122700286f3-046": {
+   "status": "used",
+   "question": "step1-26122713191431fd-00",
+   "fact": "raised-right-hemidiaphragm-dbea52"
+  },
+  "rad1-2612270122ba6-006": {
+   "status": "used",
+   "question": "step1-26122713191431fd-10",
+   "fact": "air-under-the-skin-of-the-neck-60b01f"
+  },
+  "rad1-26122622286c6-065": {
+   "status": "used",
+   "question": "step1-26122713191431fd-06",
+   "fact": "acute-respiratory-distress-syndrome-cdd115"
+  },
+  "rad1-2612262143ed4-088": {
+   "status": "used",
+   "question": "step1-26122713191431fd-09",
+   "fact": "collapse-of-the-left-lung-734bc2"
+  },
+  "rad1-2612262045e18-091": {
+   "status": "used",
+   "question": "step1-26122713191431fd-02",
+   "fact": "liver-and-adrenal-metastases-33dee8"
+  },
+  "rad1-2612261530834-011": {
+   "status": "used",
+   "question": "step1-26122713191431fd-08",
+   "fact": "large-pleural-effusion-89a69e"
+  },
+  "rad1-26122702027e8-058": {
+   "status": "used",
+   "question": "step1-26122713191431fd-05",
+   "fact": "fetal-ascites-7f4735"
+  },
+  "rad1-2612261618136-087": {
+   "status": "used",
+   "question": "step1-26122713191431fd-17",
+   "fact": "pulmonary-edema-0e646e"
+  },
+  "rad1-2612261826e3b-038": {
+   "status": "used",
+   "question": "step1-26122713191431fd-26",
+   "fact": "large-lung-bullae-ce2fac"
   }
  }
 }

@@ -1,97 +1,118 @@
 {
  "run": "2612271319f480d8",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:21+00:00",
  "questions": {
   "rad1-26122621239dc-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-035": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-062": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "small bleeding artery; no basic science beyond the caption"
   },
   "rad1-2612261616ac3-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stones in the pelvis over the pubic bones; organ not stated"
   },
   "rad1-26122700545a0-013": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "wire in bladder and urethra together, no single site"
   },
   "rad1-2612270003e25-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-052": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ureter pushed medially, cause not stated"
   },
   "rad1-26122701228ad-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-088": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "urethral leak with no segment stated"
   },
   "rad1-26122620151fe-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-006": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says ureterovesical junction, image is at sacroiliac level"
   },
   "rad1-2612270035faf-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Ureteric bud"
+  },
+  "rad1-2612270021e10-088": {
+   "status": "failed",
+   "note": "tester chose Renal artery"
+  },
+  "rad1-2612270148474-062": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Common iliac artery"
+  },
+  "rad1-26122620151fe-020": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-26122702027e8-027": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Iliac nodes"
+  },
+  "rad1-2612270049eeb-063": {
+   "status": "failed",
+   "note": "also defensible: Blood goes straight from artery to vein"
+  },
+  "rad1-26122621565ef-010": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 46%"
+  },
+  "rad1-261227000374e-041": {
+   "status": "failed",
+   "note": "also defensible: Iliac nodes"
+  },
+  "rad1-2612260900aaa-007": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612262124a08-006": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-25",
+   "fact": "emphysematous-pyelonephritis-0c3ac0"
+  },
+  "rad1-2612262215b45-024": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-03",
+   "fact": "arteriovenous-fistula-of-the-leg-eb83d2"
+  },
+  "rad1-261226201373d-016": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-02",
+   "fact": "left-renal-artery-thrombosis-f5ebd3"
+  },
+  "rad1-2612270033928-052": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-16",
+   "fact": "contrast-leaking-from-the-ureter-f41a92"
   },
   "rad1-2612270148474-073": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271319f480d8-29",
+   "fact": "right-hydronephrosis-32e499"
+  },
+  "rad1-2612262037211-046": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-14",
+   "fact": "bladder-stones-76d10b"
+  },
+  "rad1-2612262132f08-013": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-18",
+   "fact": "bladder-stones-76d10b"
+  },
+  "rad1-26122621150eb-066": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-23",
+   "fact": "stone-in-the-right-kidney-82d5cf"
+  },
+  "rad1-2612270025f03-036": {
+   "status": "used",
+   "question": "step1-2612271319f480d8-20",
+   "fact": "upper-ureteral-defect-dc8c5d"
   }
  }
 }

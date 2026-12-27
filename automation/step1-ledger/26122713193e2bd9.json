@@ -1,97 +1,85 @@
 {
  "run": "26122713193e2bd9",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:16+00:00",
  "questions": {
-  "rad1-26122621565ef-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-096": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-098": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-074": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-080": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-083": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-071": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-073": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-050": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-083": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-057": {
-   "status": "claimed"
+  "rad1-2612270055545-062": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "architectural distortion with no cause in the caption"
   },
   "rad1-2612261925fa9-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Lateral plate mesoderm; finding not visible"
   },
-  "rad1-2612270055545-062": {
-   "status": "claimed"
+  "rad1-2612270148932-097": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Bud of the ventral foregut; Two abnormalities are present, mediastinal air and a lung opacity, and the stem does not say which is meant; options 0 and 2 are both defensible"
+  },
+  "rad1-2612261618136-073": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Glandular tumor cells that make TTF-1; Middle lobe consolidation with air bronchogram and spiculated margins fits both pneumonia and lung adenocarcinoma; a cough alone does not separate them"
+  },
+  "rad1-26122621274b9-058": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 36%"
+  },
+  "rad1-2612260900aaa-012": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Lateral plate mesoderm; The diaphragm's pleuroperitoneal folds derive from lateral plate mesoderm, so that option is also arguable against cervical somites; Lateral plate mesoderm is a defensible second right answer: the question's own source (PMC6089379) shows the pleuroperitoneal folds, which form the diaphragm's connective tissue, are lateral plate derived, and t"
+  },
+  "rad1-26122616190a6-071": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Tumor cells from another organ; A solitary mass on unenhanced CT cannot separate primary adenocarcinoma from a metastasis; text alone: right at 30% and 36%"
+  },
+  "rad1-2612270048b26-050": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Lanosterol 14-alpha-demethylase; Crazy paving is nonspecific and the stem gives no clue to viral infection; Pneumocystis, alveolar proteinosis and drug injury look the same"
+  },
+  "rad1-261226215676c-002": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-20",
+   "fact": "left-atrial-thrombus-4f7f7b"
+  },
+  "rad1-26122616190a6-040": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-07",
+   "fact": "tension-hydropneumothorax-ed88b5"
+  },
+  "rad1-2612261614554-009": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-15",
+   "fact": "bronchiectasis-bffbcf"
+  },
+  "rad1-26122620291d5-083": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-12",
+   "fact": "metastasis-in-the-pericardial-fat-a50fe9"
+  },
+  "rad1-2612270148b85-083": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-22",
+   "fact": "metastasis-in-the-pericardial-fat-a50fe9"
+  },
+  "rad1-2612261925fa9-057": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-25",
+   "fact": "subcutaneous-cysts-of-the-breast-cdd8d7"
   },
   "rad1-26122701224d4-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713193e2bd9-28",
+   "fact": "eventration-of-the-diaphragm-3dac1f"
   },
-  "rad1-2612262233d3e-073": {
-   "status": "claimed"
+  "rad1-2612270034f1f-060": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-24",
+   "fact": "milk-of-calcium-in-the-breast-7f6cff"
+  },
+  "rad1-2612262237589-091": {
+   "status": "used",
+   "question": "step1-26122713193e2bd9-16",
+   "fact": "pulmonary-fibrosis-ae0944"
   }
  }
 }

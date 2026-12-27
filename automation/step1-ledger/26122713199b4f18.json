@@ -1,97 +1,111 @@
 {
  "run": "26122713199b4f18",
- "state": "working",
- "started": "2026-12-27T13:19:07+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:15+00:00",
  "questions": {
   "rad1-2612270048fb6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "nail in the thorax, no organ named"
   },
   "rad1-2612262126cee-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "three air findings together, small pneumothorax"
   },
   "rad1-26122621565ef-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-064": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "pneumothorax and free belly air on one image"
   },
   "rad1-26122621262b3-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-091": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "object position unclear and empyema also present"
   },
   "rad1-2612270017c2a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide mediastinum with no cause or compartment"
   },
   "rad1-26122700429ad-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "air around the heart too faint, skin air also present"
   },
   "rad1-26122701487e4-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pellet is a tiny dot, unclear whether in heart or lung"
   },
   "rad1-2612262355772-077": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "mediastinal air facts used up, several findings"
   },
   "rad1-26122617256b0-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption puts the double arrowhead hernia on the right, image marks the other side"
   },
-  "rad1-26122621577a8-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-046": {
-   "status": "claimed"
+  "rad1-2612270110410-091": {
+   "status": "failed",
+   "note": "also defensible: Bronchial arteries; Asks for the main supply of the whole organ, but esophageal supply is segmental: inferior thyroid artery is right only for the cervical part, and bronchial arteries feed the thoracic part. The stem should ask about the narrowed segment.; The stem asks for the main artery of the organ (the esophagus) rather than of its cervical part, and the caption gives no lev"
   },
   "rad1-dx-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Elastase destroys alveolar walls; also defensible: Fibrin strands divide pleural fluid"
+  },
+  "rad1-26122700592be-084": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; Faint leak and unusual projection; the organ of origin is hard to identify from this image"
+  },
+  "rad1-2612270043fbd-063": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-26122617295da-050": {
+   "status": "failed",
+   "note": "tester chose Contracts to enlarge the chest"
+  },
+  "rad1-2612270148d27-086": {
+   "status": "failed",
+   "note": "also defensible: Bronchial arteries; A single frontal film cannot prove that the metal object lies in the heart rather than in the lung or posterior chest"
+  },
+  "rad1-2612262354373-075": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-01",
+   "fact": "achalasia-54b479"
+  },
+  "rad1-2612262355772-049": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-24",
+   "fact": "bilateral-hilar-lymph-node-enlargement-ef56c0"
+  },
+  "rad1-26122621577a8-070": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-26",
+   "fact": "pulmonary-edema-with-pleural-effusions-f6eaa1"
+  },
+  "rad1-26122621274b9-059": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-21",
+   "fact": "neonatal-respiratory-distress-syndrome-554ed9"
+  },
+  "rad1-2612270129bb7-006": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-04",
+   "fact": "subcutaneous-emphysema-c83a4c"
+  },
+  "rad1-2612262157ca5-090": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-19",
+   "fact": "acute-respiratory-distress-syndrome-9f1f5a"
+  },
+  "rad1-2612270017c2a-081": {
+   "status": "used",
+   "question": "step1-26122713199b4f18-14",
+   "fact": "lung-metastases-58323f"
   }
  }
 }

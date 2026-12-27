@@ -1,97 +1,130 @@
 {
  "run": "26122713193f12a5",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:20+00:00",
  "questions": {
-  "rad1-2612262143ed4-091": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-005": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-032": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-072": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-080": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-100": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-032": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fatty or thin right ventricular wall is not seen, and the arrow points at the left ventricle"
   },
   "rad1-2612262003b9f-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the arrows mark the right heart border, formed by the right atrium, but the caption calls it the right ventricle"
   },
   "rad1-2612270022437-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-022": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in the heart and pericardium with no cause in the caption"
   },
   "rad1-26122700274d4-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in the heart muscle with no cause in the caption"
   },
   "rad1-26122700552ed-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the ventricle is barely filled, so the ballooning cannot be seen"
+  },
+  "rad1-261227011001a-048": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Its thickness limits diastolic filling"
+  },
+  "rad1-2612262143ed4-091": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 43%; 'Injecting drugs raises its risk' is also true of pulmonary embolism, since injecting, above all into the femoral vein, causes deep vein thrombosis, so the explanation is wrong to tie it only to tricuspid vegetations."
+  },
+  "rad1-261227004211d-044": {
+   "status": "failed",
+   "note": "also defensible: Giant cells inflame its wall"
+  },
+  "rad1-2612270129bb7-032": {
+   "status": "failed",
+   "note": "also defensible: Immune cells injure the heart muscle"
+  },
+  "rad1-2612262220634-064": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Lactate builds up in underfed muscle; Bright apical, mainly subendocardial signal on one T2 image fits infarction/ischaemia as well as myocarditis (or slow flow); two defensible answers"
+  },
+  "rad1-2612270048b26-080": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible; Fetal cardiac MRI detail is too small for a medical student to identify, and the stem does not say it is a fetus"
+  },
+  "rad1-2612262132f08-080": {
+   "status": "failed",
+   "note": "also defensible: Its smooth muscle is in spasm; Two distractor reasons are left over from a PET question: 'long lines of high uptake' (giant cell arteritis) and 'bright uptake around the graft' (infected graft) describe tracer uptake, which a CT angiogram does not show, and no graft is involved here."
+  },
+  "rad1-2612270148fb2-100": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Reversed R wave progression; finding not visible"
+  },
+  "rad1-2612270035faf-066": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: It raises the alveolar dead space; A right heart mass at the tricuspid valve could be a vegetation (injection drug use) or a clot in transit with pulmonary embolism (dead space); the image and stem do not separate them"
+  },
+  "rad1-2612270202110-005": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 44%"
+  },
+  "rad1-26122619297a9-100": {
+   "status": "failed",
+   "note": "The explanation says the posterior wall (V7 to V9) is fed by the circumflex artery and not by the abnormal vessel, but in the usual right-dominant heart the right coronary artery also supplies the posterior (inferobasal) wall, so the stated reason is false."
+  },
+  "rad1-2612261530834-066": {
+   "status": "failed",
+   "note": "tester chose V1 to V4; The circled narrowing is at a bifurcation and seems to be in the diagonal; I and aVL is as defensible as V1 to V4"
+  },
+  "rad1-2612261630c29-007": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-24",
+   "fact": "dextrocardia-1afd04"
+  },
+  "rad1-261226212503b-022": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-26",
+   "fact": "giant-cell-arteritis-768fd5"
+  },
+  "rad1-2612262120163-072": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-12",
+   "fact": "left-anterior-descending-artery-thrombus-7f4928"
+  },
+  "rad1-2612261630c29-005": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-03",
+   "fact": "pericardial-effusion-2a9cb8"
+  },
+  "rad1-2612262139bb0-003": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-02",
+   "fact": "abdominal-aortic-aneurysm-b222a4"
+  },
+  "rad1-2612262124a08-001": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-05",
+   "fact": "aortic-dissection-6c819c"
+  },
+  "rad1-26122615209e0-020": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-15",
+   "fact": "coronary-artery-aneurysm-dd43fe"
+  },
+  "rad1-261226182173b-075": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-04",
+   "fact": "abdominal-aortic-aneurysm-5b896d"
+  },
+  "rad1-2612270013fb3-076": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-06",
+   "fact": "double-orifice-mitral-valve-6b9610"
+  },
+  "rad1-2612261915812-049": {
+   "status": "used",
+   "question": "step1-26122713193f12a5-07",
+   "fact": "blood-clot-in-the-heart-7937c6"
   }
  }
 }

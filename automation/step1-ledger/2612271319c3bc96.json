@@ -1,97 +1,113 @@
 {
  "run": "2612271319c3bc96",
- "state": "working",
- "started": "2026-12-27T13:19:08+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:17+00:00",
  "questions": {
-  "rad1-261226212896b-036": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-037": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-084": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-037": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-026": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-039": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-053": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-007": {
-   "status": "claimed"
-  },
   "rad1-2612262220634-023": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-028": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-036": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitating nodules in both lungs, no cause stated"
   },
   "rad1-2612270148fb2-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with septal thickening, no cause stated"
   },
   "rad1-26122621577a8-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-014": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings (masses beside the spine and effusions), no cause stated"
   },
   "rad1-2612270013f13-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with airway widening, no cause stated"
   },
   "rad1-26122700571c6-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates in both lungs, no cause stated"
   },
   "rad1-26122700592be-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large left chest mass, no organ or cause stated"
+  },
+  "rad1-26122621582d0-084": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-26122620151fe-039": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-26122701223de-037": {
+   "status": "failed",
+   "note": "also defensible: Phrenic nerve"
+  },
+  "rad1-261227011001a-028": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262157df4-052": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-12",
+   "fact": "breast-cancer-f2045e"
+  },
+  "rad1-26122700274d4-008": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-24",
+   "fact": "breast-mass-2e313b"
+  },
+  "rad1-26122617150d7-053": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-10",
+   "fact": "pulmonary-edema-567bbd"
+  },
+  "rad1-261227004211d-059": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-22",
+   "fact": "mass-around-the-thoracic-spine-a64cd5"
+  },
+  "rad1-2612262224c4e-037": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-03",
+   "fact": "cystic-bronchiectasis-5a705d"
+  },
+  "rad1-261226212896b-036": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-00",
+   "fact": "right-pleural-effusion-84c007"
+  },
+  "rad1-2612270021d9c-015": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-26",
+   "fact": "left-upper-lobe-mass-380c37"
+  },
+  "rad1-2612261620821-020": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-17",
+   "fact": "lower-lobe-finding-f7432c"
+  },
+  "rad1-261226182996d-100": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-05",
+   "fact": "budd-chiari-syndrome-06be50"
+  },
+  "rad1-261226161402e-037": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-02",
+   "fact": "covid-19-pneumonia-bc260b"
+  },
+  "rad1-261226202563a-056": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-11",
+   "fact": "lobar-pneumonia-847515"
+  },
+  "rad1-2612270148bae-014": {
+   "status": "used",
+   "question": "step1-2612271319c3bc96-21",
+   "fact": "nodule-in-the-right-upper-lobe-e7b820"
   }
  }
 }

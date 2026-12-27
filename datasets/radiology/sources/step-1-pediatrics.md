@@ -520,3 +520,241 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270502f74761-07
 - In marked coxa vara the greater trochanter lies very high, which shortens the lever arm of the hip abductors and leaves them very little contraction. Maquet, Acta Orthop Belg 1990 <https://pubmed.ncbi.nlm.nih.gov/2382566/>
 - Image from rad1-2612270022437-074: Image: Mazzini JP et al. (2009), CC BY, via PubMed Central (PMC2769407). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769407>. Published caption: "Anteroposterior radiograph of the pelvis shows coxa vara and growth arrest with the femoral neck shortening and an elevated greater trochanter."
+
+## step1-2612271319637f97-05
+- The distal biceps tendon inserts on the radial tuberosity. Anatomy of the distal biceps tendon: an in vivo 3-T MRI study (PubMed 34973425) <https://pubmed.ncbi.nlm.nih.gov/34973425/>
+- Image from rad1-261226212503b-005: Image: Murphy GRF et al. (2017), CC BY, via PubMed Central (PMC5805276). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5805276>. Published caption: "Figs. 1-A and 1-B The left upper limb of a child with unilateral radial dysplasia, before surgery."
+
+## step1-2612271319637f97-20
+- Sonic hedgehog from the posterior limb bud patterns the digits, and its appearance at the anterior margin of the limb bud causes extra digits in mouse mutants and, by inference, in human preaxial polydactyly. Hill et al., Sonic hedgehog: restricted expression and limb dysmorphologies <https://pubmed.ncbi.nlm.nih.gov/12587915/>
+- Image from rad1-2612270110f7f-014: Image: Khaladkar SM et al. (2021), CC BY, via PubMed Central (PMC8330504). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330504>. Published caption: "Radiograph of bilateral hands demonstrating polydactyly in the left thumb."
+
+## step1-2612271319637f97-09
+- The serratus anterior is a broad flat muscle that originates from the first nine ribs and inserts on the medial border of the scapula. Scapular winging: anatomical review, diagnosis, and treatments, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC2684151/>
+- Image from rad1-2612261630c29-012: Image: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Three-year-old female with bilateral anterior (black arrows) and posterior healed rib fractures (white arrows) on an AP chest view. These are high-specificity fractures for NAI."
+
+## step1-2612271319637f97-21
+- Most severe osteopetrosis is caused by defects in the proton pump or chloride channel that osteoclasts use to acidify the resorption lacuna. Osteopetrosis (review, PMC2654865) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2654865/>
+- Osteoclasts with defective proton pumps, chloride channels or carbonic anhydrase II cannot resorb bone effectively. <https://www.ncbi.nlm.nih.gov/books/NBK557529/>
+- Image from rad1-2612270021e10-012: Image: Taner S et al. (2014), CC BY, via PubMed Central (PMC4287046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4287046>. Published caption: "Radiograph of limbs shows Erlenmeyer flask deformity of distal femur and generalized increased bone density with the obliteration of the marrow cavity."
+
+## step1-2612271319637f97-29
+- Pulmonary interstitial emphysema occurs when air leaks into the pulmonary interstitium due to overdistension of distal airways. Refractory Pulmonary Interstitial Emphysema in Extreme Premature Newborn <https://pubmed.ncbi.nlm.nih.gov/34055462/>
+- Image from rad1-2612270035faf-010: Image: Watanabe M et al. (2012), CC BY, via PubMed Central (PMC3492090). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492090>. Published caption: "A chest X-ray obtained on postnatal day 6. The chest X-ray shows diffuse pulmonary interstitial emphysema over the entire right lung field."
+
+## step1-2612271319637f97-23
+- The lumbar multifidus originates from the mammillary processes of the lumbar vertebrae and the posterior surface of the sacrum. Pictorial essay on ultrasound and MRI of paraspinal muscles for myofascial pain syndrome, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC11051048/>
+- Image from rad1-261227002243c-056: Image: Dayasiri K et al. (2020), CC BY, via PubMed Central (PMC7641678). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641678>. Published caption: "X-ray spine anteroposterior view: absent L5 vertebra and sacrum and bilateral iliac bones attaching to L4 vertebra."
+
+## step1-2612271319637f97-11
+- Congenital diaphragmatic hernia results from disturbed formation of the pleuroperitoneal membranes. StatPearls, Congenital Diaphragmatic Hernia <https://www.ncbi.nlm.nih.gov/books/NBK556076/>
+- Image from rad1-2612270110410-026: Image: Laamiri R et al. (2016), CC BY, via PubMed Central (PMC4942435). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4942435>. Published caption: "Figure 1: Showing right CDH, and mediastinal shift."
+
+## step1-2612271319637f97-26
+- TBX5 mutations cause Holt-Oram syndrome, an autosomal dominant condition with congenital heart defects and preaxial radial ray defects of the upper limb. TBX5 mutations and congenital heart disease: Holt-Oram syndrome revealed, PubMed <https://pubmed.ncbi.nlm.nih.gov/15096952/>
+- Image from rad1-2612270033928-029: Image: Farlett R et al. (2022), CC BY, via PubMed Central (PMC9001874). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001874>. Published caption: "X-ray of the left arm demonstrating absent radius"
+
+## step1-2612271319637f97-22
+- Gas retained in the abdomen after laparoscopy irritates the phrenic nerve and diaphragm, which causes referred pain in the shoulder. van Dijk JEW, POLAR BEAR trial protocol, BMC Women's Health <https://pubmed.ncbi.nlm.nih.gov/28610572/>
+- Image from rad1-26122701488a3-032: Image: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Pneumoperitoneum (note the air above the liver)."
+
+## step1-2612271319637f97-06
+- Impaired lymphatic drainage and a build-up of interstitial fluid are direct causes of ascites formation. The lymphatic vascular system in liver diseases: its role in ascites formation, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC3701854/>
+- Image from rad1-2612262319dac-055: Image: Karber B et al. (2016), CC BY, via PubMed Central (PMC5002298). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002298>. Published caption: "Abdominal X-ray, day of life 1: distended abdomen with centralization of bowel loops showing massive ascites."
+
+## step1-2612271319637f97-03
+- Loss-of-function mutations in PTHLH, the gene for parathyroid hormone-related protein, cause brachydactyly type E, in which the metacarpals and metatarsals are short. Klopocki et al., Deletion and point mutations of PTHLH cause brachydactyly type E, Am J Hum Genet 2010 <https://pubmed.ncbi.nlm.nih.gov/20170896/>
+- Loss of one working copy of PTHLH is a cause of brachydactyly type E. <https://pubmed.ncbi.nlm.nih.gov/26640227/>
+- Image from rad1-261226212896b-002: Image: Pereda A et al. (2013), CC BY, via PubMed Central (PMC3848564). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3848564>. Published caption: "Right hand in a non adult individual with heterozygous mutation in PTHLH. Severe shortening of IV and V metacarpals is clearly observed (courtesy of Dr. Cécile Teinturier-Thomas, personal collection; Dr. Caroline Silve, molecular diagnosis, unpublished case)."
+
+## step1-2612271319637f97-13
+- The vastus intermedius typically arises from the anterior and lateral surfaces of the femoral shaft. Yoshida S et al., Structural diversity of the vastus intermedius origin <https://pubmed.ncbi.nlm.nih.gov/27598432/>
+- Image from rad1-2612262233d3e-044: Image: Ghali A et al. (2021), CC BY, via PubMed Central (PMC8219463). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8219463>. Published caption: "Anteroposterior X-ray showing shortening of bilateral lower extremities with dysplasia of the right femur and bilateral acetabula. The left femur and bilateral fibula are not seen. Partial visualization of the bilateral tibia and the right talus is seen."
+
+## step1-2612271319637f97-27
+- A larger than usual number of Wormian bones is a well-known X-ray sign of osteogenesis imperfecta, and most cases of that disease come from variants in the type I collagen genes COL1A1 and COL1A2. Wormian bones in osteogenesis imperfecta: correlation to clinical findings and genotype, PubMed <https://pubmed.ncbi.nlm.nih.gov/20583157/>
+- Most osteogenesis imperfecta comes from pathogenic variants in COL1A1 and COL1A2, the genes for type I collagen. <https://pubmed.ncbi.nlm.nih.gov/32621590/>
+- Image from rad1-261226232471b-083: Image: Ayadi ID et al. (2015), CC BY, via PubMed Central (PMC4561136). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4561136>. Published caption: "Skull: poor mineralization, wormian bones"
+
+## step1-2612271319637f97-04
+- The esophagus and trachea both form from one foregut tube that must separate, and defects in foregut development can leave abnormal connections such as a tracheoesophageal fistula. One shall become two: Separation of the esophagus and trachea from the common foregut tube <https://pmc.ncbi.nlm.nih.gov/articles/PMC4778253/>
+- Abnormal connections between the esophagus and airway, such as tracheoesophageal fistula, can result from defects in foregut development. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7714922/>
+- Image from rad1-261227000371d-033: Image: Riazulhaq M et al. (2012), CC BY, via PubMed Central (PMC3418037). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418037>. Published caption: "Figure 1: Tube esophagram showing a contrast within the tracheobronchial tree suggestive of TEF."
+
+## step1-2612271319f57c4a-01
+- The vastus intermedius typically arises from the anterior and lateral surfaces of the femoral shaft. Yoshida S et al., Structural diversity of the vastus intermedius origin <https://pubmed.ncbi.nlm.nih.gov/27598432/>
+- Image from rad1-2612261915812-059: Image: Samelis PV et al. (2022), CC BY, via PubMed Central (PMC8868030). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8868030>. Published caption: "Birth-associated fracture of the right femur; sufficient callus formation at the age of two weeks.Arrow indicates the healed fracture of the right femur."
+
+## step1-2612271319f57c4a-27
+- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. StatPearls, Embryology, Esophagus <https://pubmed.ncbi.nlm.nih.gov/31194444/>
+- The fetus swallows amniotic fluid every day, so impaired swallowing can cause polyhydramnios. <https://www.ncbi.nlm.nih.gov/books/NBK562140/>
+- Image from rad1-2612261815c73-013: Image: Subbarao K (2008), CC BY, via PubMed Central (PMC2747425). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747425>. Published caption: "Esophageal atresia. The blind pouch filled with Lipiodol is quite characteristic of this condition"
+
+## step1-2612271319f57c4a-17
+- Sirenomelia is the fusion of the legs into a single lower limb; one major hypothesis is a primary defect in the generation of caudal mesoderm. Garrido-Allepuz C et al., Sirenomelia phenotype in bmp7;shh compound mutants. 2012 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3444499/>
+- Image from rad1-2612270122d52-011: Image: Ramphul K et al. (2018), CC BY, via PubMed Central (PMC5910014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910014>. Published caption: "X-ray of newborn with sirenomelia. Two different sets of femur and tibia were present (pink arrows); however, a fused fibula (green arrow) and fused talus (blue arrow) were also noted."
+
+## step1-2612271319f57c4a-22
+- Scoliosis is a three-dimensional deformity with lateral curvature of the spine accompanied by vertebral rotation and sagittal imbalance. Effect of growth hormone to spinal growth and recombinant human growth hormone to scoliosis, PubMed <https://pubmed.ncbi.nlm.nih.gov/39524395/>
+- Image from rad1-2612270012860-007: Image: Grivas TB et al. (2006), CC BY, via PubMed Central (PMC1635062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1635062>. Published caption: "The method of thoracic ratios in the scoliotic rib – cage of a boy aged 1 year 7 months."
+
+## step1-2612271319f57c4a-03
+- In esophageal atresia, air in the stomach indicates a distal tracheoesophageal fistula, and respiratory gas can escape through the fistula and overdistend the stomach. Oesophageal atresia, PMC review <https://pmc.ncbi.nlm.nih.gov/articles/PMC1884133/>
+- Image from rad1-2612262045e18-086: Image: Maharjan A et al. (2020), CC BY, via PubMed Central (PMC8028519). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028519>. Published caption: "X-ray showing red rubber tube not passing beyond 10 cm and gastric distension indicating oesophageal atresia with tracheoesophageal fistula."
+
+## step1-2612271319f57c4a-19
+- The flexor pollicis longus originates from the anterior part of the radius and the interosseous membrane and inserts on the distal phalanx of the thumb. The prevalence and anatomical characteristics of the accessory head of the flexor pollicis longus muscle, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC4636409/>
+- Image from rad1-2612262155a7d-082: Image: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Five-year-old-male with a distal radial diaphyseal fracture with callus formation (white arrow) indicating a healing fracture on an AP view of the right forearm. This is a low-specificity fracture for non-accidental injury."
+
+## step1-2612271319f57c4a-26
+- Wormian bones are extra skull bones that form as a result of extra ossification centers during development in utero. Wormian bone in the anterior fontanelle of an otherwise well neonate, PubMed <https://pubmed.ncbi.nlm.nih.gov/31355100/>
+- Image from rad1-2612270148433-074: Image: Pickett AT et al. (2019), CC BY, via PubMed Central (PMC6649879). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6649879>. Published caption: "Left lateral view from the cranial X-ray series. Blue arrow depicts the presence of Wormian bone in the anterior fontanelle."
+
+## step1-2612271319f57c4a-13
+- The main way a swallowed button battery causes injury is an alkaline burn from hydroxide ions made by electrolysis at the battery. Akman et al., A Killer in Disguise: Button Battery Ingestions in Acute Care, Curr Pharm Des 2025 <https://pubmed.ncbi.nlm.nih.gov/40289972/>
+- Image from rad1-2612261530834-065: Image: Thabet MH et al. (2013), CC BY, via PubMed Central (PMC3725977). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725977>. Published caption: "Plain X-ray, anteroposterior view: a button battery foreign body in the stomach."
+
+## step1-2612271319f57c4a-18
+- The coracobrachialis arises from the tip of the coracoid process and inserts into the humeral shaft above the midpoint of the bone. The coracobrachialis muscle: typical morphology, accessory forms, and the issues with terminology, PubMed <https://pubmed.ncbi.nlm.nih.gov/37934299/>
+- Image from rad1-2612261826e3b-070: Image: Sarrafan N et al. (2015), CC BY, via PubMed Central (PMC4590380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4590380>. Published caption: "Displaced humerus supracondylar fracture in a 5 years old patient."
+
+## step1-2612271319f57c4a-25
+- Vitamin C is needed to hydroxylate proline in procollagen, and hydroxyproline stabilizes the collagen triple helix. Peterkofsky, Ascorbate requirement for hydroxylation and secretion of procollagen (Am J Clin Nutr 1991) <https://pubmed.ncbi.nlm.nih.gov/1720597/>
+- Image from rad1-2612262333cd6-085: Image: Algahtani HA et al. (2010), CC BY, via PubMed Central (PMC2931787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2931787>. Published caption: "X-ray of the lower and upper limbs (arrow indicates scurvy line)."
+
+## step1-2612271319f57c4a-24
+- In developmental dysplasia of the hip, the acetabulum remains shallow and the femoral head grows in a wrong position. Developmental Dysplasia of the Hip: A Review <https://pubmed.ncbi.nlm.nih.gov/35993988/>
+- Image from rad1-261226182173b-026: Image: Kaissi AA et al. (2016), CC BY, via PubMed Central (PMC5268028). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268028>. Published caption: "AP radiograph of the pelvis showed bilateral dislocation of the hips associated with massive acetabulo-femoral dysplasia. AP radiograph = Anterior-posterior radiograph."
+
+## step1-2612271319f57c4a-02
+- Anorectal malformations result from abnormal development of the cloacal membrane in the embryo. Miyake, Embryology and anatomy of anorectal malformations, Semin Pediatr Surg 2022 <https://pubmed.ncbi.nlm.nih.gov/36417783/>
+- Image from rad1-2612270048b26-035: Image: Shakya VC et al. (2009), CC BY, via PubMed Central (PMC2827101). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827101>. Published caption: "Invertogram of the child showing high type of ARM."
+
+## step1-2612271319f57c4a-29
+- Nodal signaling at the embryonic node, passed on to the left lateral plate mesoderm, sets the left-right axis that decides on which side the heart and other organs lie. Gabriel et al., Establishment of Cardiac Laterality (Adv Exp Med Biol 2024) <https://pubmed.ncbi.nlm.nih.gov/38884711/>
+- Image from rad1-261226202563a-037: Image: ALGhasab NS et al. (2021), CC BY, via PubMed Central (PMC8322495). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8322495>. Published caption: "Anteroposterior radiograph of the chest from a 3-year-old girl shows dextrocardia with left-sided aortic arch and stomach. There is a gastric bubble with an elevated left hemidiaphragm."
+
+## step1-2612271319f57c4a-23
+- The new form of bronchopulmonary dysplasia is marked by an arrest in lung growth that leads to simplified alveoli and abnormal lung vessels. Bronchopulmonary dysplasia (review), Paediatr Anaesth <https://pubmed.ncbi.nlm.nih.gov/34877749/>
+- Image from rad1-2612262156138-089: Image: Semple T et al. (2017), CC BY, via PubMed Central (PMC5497953). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5497953>. Published caption: "Chest radiograph demonstrating widespread coarse interstitial markings, atelectasis, and regions of hyperexpansion (particularly at the left lung base), typical of bronchopulmonary dysplasia. Note also the right upper lobe consolidation and malposition of the NG tube."
+
+## step1-261227131930cc93-05
+- The fetal double bubble sign is associated with trisomy 21, which is present in about one third of prenatally diagnosed duodenal atresia. Bishop JC et al., The Double Bubble Sign: Duodenal Atresia and Associated Genetic Etiologies <https://pmc.ncbi.nlm.nih.gov/articles/PMC6893095/>
+- Image from rad1-2612261920338-015: Image: Mirza B et al. (2008), CC BY, via PubMed Central (PMC2569030). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2569030>. Published caption: "X-rays radiograph abdomen (erect posture) showing a double bubble sign indicative of duodenal obstruction."
+
+## step1-261227131930cc93-09
+- In congenital diaphragmatic hernia, disturbed development of the pleuroperitoneal folds often leaves the diaphragm incomplete, so organs herniate. Ameis D, Abnormal lung development in congenital diaphragmatic hernia, Semin Pediatr Surg 2017 <https://pubmed.ncbi.nlm.nih.gov/28641748/>
+- Image from rad1-26122701481a3-008: Image: Michel AJ et al. (2022), CC BY, via PubMed Central (PMC9331833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9331833>. Published caption: "Preoperative radiograph of a left-sided CDH. The * indicates the intrathoracic bowel."
+
+## step1-261227131930cc93-22
+- Nodal signaling at the embryonic node, passed on to the left lateral plate mesoderm, sets the left-right axis that decides on which side the heart and other organs lie. Gabriel et al., Establishment of Cardiac Laterality (Adv Exp Med Biol 2024) <https://pubmed.ncbi.nlm.nih.gov/38884711/>
+- Image from rad1-2612262027b41-013: Image: Alasmari BG et al. (2022), CC BY, via PubMed Central (PMC9512311). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9512311>. Published caption: "Chest X-ray (anteroposterior view) depicting dextrocardia (white arrow)"
+
+## step1-261227131930cc93-11
+- Each slip of the serratus anterior arises from the periosteum of a rib. The serratus anterior subslip: anatomy and implications for facial and hand reanimation (Plast Reconstr Surg 2004) <https://pubmed.ncbi.nlm.nih.gov/15457014/>
+- Image from rad1-261226212503b-007: Image: Wessels RM et al. (2022), CC BY, via PubMed Central (PMC8905488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905488>. Published caption: "Left oblique rib view of a 3-year-old girl with multiple rib fractures (white arrows) in various stages of healing. There is a more acute fracture of the left eighth rib with minimal callus formation (black arrow) and a chronic healing second fracture in this rib with more advanced callus formation (open arrow)."
+
+## step1-261227131930cc93-25
+- The vastus intermedius typically arises from the anterior and lateral surfaces of the femoral shaft. Yoshida S et al., Structural diversity of the vastus intermedius origin <https://pubmed.ncbi.nlm.nih.gov/27598432/>
+- Image from rad1-261226202563a-041: Image: Capobianco G et al. (2013), CC BY, via PubMed Central (PMC3606759). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606759>. Published caption: "Rx showing right femur fracture."
+
+## step1-261227131930cc93-16
+- The brachioradialis tendon inserts on the radial side of the distal radius, just proximal to the radial styloid. Anatomy of the distal brachioradialis and its potential relationship to distal radius fracture (J Hand Surg Am 2006) <https://pubmed.ncbi.nlm.nih.gov/16443096/>
+- Image from rad1-2612262126cee-004: Image: Schneidmüller D et al. (2011), CC BY, via PubMed Central (PMC3096600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3096600>. Published caption: "A buckle fracture of the distal radius. The classification is determined as follows: localization in the skeleton - radius = 2; localization in the bone - metaphysis (square rule) = 3; morphology - shaft = s; fracture type - buckle fracture = 2; displacement - non-displaced = 0. Code: 2.3.s.2.0."
+
+## step1-261227131930cc93-27
+- Defects of the esophagus reduce the ability of the fetus to swallow, and this results in polyhydramnios. StatPearls, Embryology, Esophagus <https://pubmed.ncbi.nlm.nih.gov/31194444/>
+- The fetus swallows amniotic fluid every day, so impaired swallowing can cause polyhydramnios. <https://www.ncbi.nlm.nih.gov/books/NBK562140/>
+- Image from rad1-261226232471b-040: Image: Al-Shawwa B et al. (2008), CC BY, via PubMed Central (PMC2442605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2442605>. Published caption: "Proximal esophagus with blind pouch. A catheter is present for contrast."
+
+## step1-261227131930cc93-20
+- The main way a swallowed button battery causes injury is an alkaline burn from hydroxide ions made by electrolysis at the battery. Akman et al., A Killer in Disguise: Button Battery Ingestions in Acute Care, Curr Pharm Des 2025 <https://pubmed.ncbi.nlm.nih.gov/40289972/>
+- Image from rad1-2612270022437-030: Image: Lukish AC et al. (2022), CC BY, via PubMed Central (PMC8913177). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8913177>. Published caption: "KUB X-ray on postoperative day 5. A 21 mm disc battery is located in the left lower quadrant and pneumoperitoneum is evident."
+
+## step1-261227131930cc93-02
+- Vitamin C is needed to hydroxylate proline in procollagen, and hydroxyproline stabilizes the collagen triple helix. Peterkofsky, Ascorbate requirement for hydroxylation and secretion of procollagen (Am J Clin Nutr 1991) <https://pubmed.ncbi.nlm.nih.gov/1720597/>
+- Image from rad1-2612270128199-047: Image: Inoue A et al. (2021), CC BY, via PubMed Central (PMC8611688). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611688>. Published caption: "Paediatric case of scurvy demonstrated on radiography. A 4-year-old boy with autistic spectrum disorder suffered from left thigh pain. Anteroposterior radiographs demonstrated the heterogeneous and irregular appearance of the growth plate (black arrowheads) and metaphyseal beaking (Pelkan spur: black arrows) in the femur and a sclerotic cortical rim around osteopaenic epiphyseal ossification centres of the femur and tibia (Wimberger ring sign: broken white arrows). In the tibia, a dense metaphyseal band (Frankel line; arrow) and a lucent band (scurvy line; white arrowhead) are visible. Laboratory examination revealed lower vitamin C level (0.2 µg ml−1 [range: 4.7—17.8 µg ml−1])."
+
+## step1-261227131930cc93-19
+- A holosystolic murmur at the left lower sternal border is characteristic of a ventricular septal defect. Diagnosis and management of acyanotic heart disease: part II, left-to-right shunt lesions <https://pubmed.ncbi.nlm.nih.gov/15985740/>
+- Image from rad1-2612262045e18-077: Image: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Ventricular septal defect (VSD): Cardiomegaly with plethoric lungs and an inconspicuous aortic knuckle in an infant with ventricular septal defect"
+
+## step1-261227131930cc93-10
+- Air leaks in the newborn occur when overdistended alveoli or terminal airways let air dissect into spaces outside the alveoli. Kastein and Coe, Management of Air Leaks in the Newborn (Adv Neonatal Care 2023) <https://pubmed.ncbi.nlm.nih.gov/36719092/>
+- Image from rad1-26122621274b9-068: Image: Vanden Berghe S et al. (2018), CC BY, via PubMed Central (PMC6108451). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6108451>. Published caption: "Frontal plain radiograph of the chest, showing the Spinnaker-Sail Sign. Both lobes of the thymus are lifted and displaced into the upper mediastinum, creating a wedge-shaped opacity. This resembles a Spinnaker sail. A pneumothorax can be seen at the left lung apex."
+
+## step1-261227131930cc93-29
+- Cephalohematomas are subperiosteal collections of blood that tend to resolve without treatment. Staudt et al., Childs Nerv Syst 2016 <https://pubmed.ncbi.nlm.nih.gov/27066799/>
+- Image from rad1-2612262156138-056: Image: Ahmed A et al. (2021), CC BY, via PubMed Central (PMC8783570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8783570>. Published caption: "Axial T2 FLAIR demonstrating subtle increased intensity involving posterior insular cortices bilaterally (yellow arrows) along with bilateral parietal cephalohematomas (purple arrows).FLAIR: Fluid-attenuated inversion recovery"
+
+## step1-261227131930cc93-15
+- In acute lymphoblastic leukemia, lymphoblasts involve the bone marrow or blood, whereas lymphoblastic lymphoma involves the lymph nodes. StatPearls, Acute Lymphoblastic Leukemia/Lymphoblastic Lymphoma <https://pubmed.ncbi.nlm.nih.gov/30725922/>
+- Image from rad1-2612270022437-051: Image: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with pallor and wrist tenderness Wrist X-ray reveals metaphyseal lucent band (arrow head) in radial and ulnar metaphyses. Note the lucent bony lesions of the first and third metacarpal bone on the right side (arrows)."
+
+## step1-261227131930cc93-18
+- Congenital megalourethra results from absence of the corpus spongiosum alone (scaphoid type) or together with the corpora cavernosa (fusiform type). Mathur et al., Congenital megalourethra (Indian J Pediatr 1997) <https://pubmed.ncbi.nlm.nih.gov/10771909/>
+- Image from rad1-26122700355ad-030: Image: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Fusiform megalourethra in an infant. Lateral VCUG image reveals an extensively dilated anterior and posterior urethra (arrows)"
+
+## step1-2612271319905937-26
+- A Bochdalek hernia is a congenital defect at the back of the diaphragm caused by failure of the pleuroperitoneal membrane to close before birth. Zee K et al., Bochdalek Hernia in an Adult Causing Intraoperative Complication <https://pubmed.ncbi.nlm.nih.gov/34667685/>
+- Image from rad1-2612261613755-007: Image: Todo M et al. (2022), CC BY, via PubMed Central (PMC9008082). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008082>. Published caption: "Chest X-ray shows the stomach and intestine in the thoracic cavity. The diagnosis of CDH was confirmed"
+
+## step1-2612271319905937-07
+- The cavum septum pellucidum normally closes by 36 to 40 weeks, as the two laminae of the septum pellucidum come together and fuse. Needelman H et al. Ontogeny and physiology of the cavum septum pellucidum in premature infants. 2006 <https://pubmed.ncbi.nlm.nih.gov/16900925/>
+- Image from rad1-26122701487e4-043: Image: Van Camp L et al. (2016), CC BY, via PubMed Central (PMC6100666). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100666>. Published caption: "Transcranial ultrasound, day 16, coronal plane. Discrete enlargement of the third ventricle and lateral ventricles. Persistent cavum septum pellucidum, normal variant (arrow)."
+
+## step1-2612271319905937-08
+- Transmission from nitric oxide synthase neurons to the pyloric sphincter is deficient in hypertrophic pyloric stenosis. Rivera LR et al., The involvement of nitric oxide synthase neurons in enteric neuropathies. 2011 <https://pubmed.ncbi.nlm.nih.gov/21895878/>
+- Image from rad1-2612270002330-006: Image: Poudel I (2021), CC BY, via PubMed Central (PMC8747478). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747478>. Published caption: "Transabdominal ultrasound demonstrating pyloric wall thickening of 3 mm and elongation of the pylorus 15 mm as represented by dotted yellow lines."
+
+## step1-2612271319905937-03
+- Persistent hyperplastic primary vitreous results when the hyaloid vessels, the temporary circulation of the fetal eye, fail to regress. Developmental regression of hyaloid vasculature is triggered by neurons, J Exp Med 2016 <https://pubmed.ncbi.nlm.nih.gov/27325890/>
+- Image from rad1-2612262354373-051: Image: Aironi VD et al. (2009), CC BY, via PubMed Central (PMC2765186). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2765186>. Published caption: "PHPV. B-scan in a 5-month-old infant with leukocoria shows presence of a dense membrane containing the hyaloid artery (arrow) extending from the retrolental region to the optic disc. There is a retrolental mass (arrowhead)"
+
+## step1-2612271319905937-20
+- Cells taken from the lining of vein of Galen malformations are CD31-positive, CD45-negative endothelial cells. Endoluminal Biopsy for Vein of Galen Malformation (2024) <https://pubmed.ncbi.nlm.nih.gov/38747605/>
+- Image from rad1-2612262017f26-010: Image: Kassem MW et al. (2018), CC BY, via PubMed Central (PMC5896872). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896872>. Published caption: "MRI scout image noting the large VGAM (red arrow) seen in the patient shown in Figure 2MRI: magnetic resonance imaging; VGAM: vein of Galen aneurysmal malformation."
+
+## step1-2612271319905937-25
+- Dental anomalies in cleidocranial dysplasia include delayed eruption of the permanent teeth, retained primary teeth and supernumerary teeth. GeneReviews, Cleidocranial Dysplasia Spectrum Disorder <https://pubmed.ncbi.nlm.nih.gov/20301686/>
+- Image from rad1-2612261616ac3-086: Image: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "PA view head of 9 years old male with cleidocranial dysplasia showing open metopic fontanelle and suture with numerous Wormian bones"
+
+## step1-2612271319905937-22
+- A primary function of cholangiocytes, the cells that line the bile ducts, is bicarbonate secretion stimulated by secretin. Glaser et al., Cholangiocyte proliferation and liver fibrosis, Expert Rev Mol Med 2009 <https://pubmed.ncbi.nlm.nih.gov/19239726/>
+- Image from rad1-2612270048b26-079: Image: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 2-year-old female patient presenting with jaundice. On the US, a saccular outpouching arising from the supraduodenal extrahepatic bile duct was found (not shown). Coronal plane MRCP MIP image shows a diverticulum (asterisk), arising from the supraduodenal extrahepatic bile duct (arrowhead)"
+
+## step1-2612271319905937-00
+- In Kawasaki disease a neutrophilic necrotizing arteritis destroys the coronary artery wall from the inside out, which causes saccular aneurysms. Orenstein et al., Three linked vasculopathic processes characterize Kawasaki disease, PLoS One 2012 <https://pubmed.ncbi.nlm.nih.gov/22723916/>
+- Image from rad1-261226161402e-021: Image: Hörl M et al. (2021), CC BY, via PubMed Central (PMC7813692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813692>. Published caption: "Transthoracic echocardiography, parasternal short-axis view. Giant aneurysm (A = 10 mm) of the LAD in a 3-year-old girl with Kawasaki disease"
+
+## step1-2612271319905937-02
+- Tuberous sclerosis complex, caused by a pathogenic variant in TSC1 or TSC2, may cause cardiac rhabdomyomas in fetal life; it was confirmed in half of fetuses that presented with a single one. Milon et al., Eur J Hum Genet 2024 <https://pubmed.ncbi.nlm.nih.gov/38806662/>
+- Image from rad1-261226182224c-009: Image: Uzun O et al. (2007), CC BY, via PubMed Central (PMC3225855). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3225855>. Published caption: "Echocardiography on a newborn child shows multiple rhabdomyomas in both ventricles. In this child the diagnosis of tuberous sclerosis was confirmed."
+
+## step1-2612271319905937-21
+- Vascular accidents in the uterus have been implicated as the cause of colonic atresia. Colonic atresia and anorectal malformation in a Haitian patient: a case study of rare diseases (2014) <https://pubmed.ncbi.nlm.nih.gov/24834374/>
+- Image from rad1-2612270013f13-044: Image: Neazy SA et al. (2021), CC BY, via PubMed Central (PMC8529410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529410>. Published caption: "Contrast (gastrografin) enema showing that the caliber of the rectum and sigmoid portions of the colon was narrow and hypoplastic with a blind end appearance on the splenic flexure.Arrow: the blind end at the splenic flexure."
+
+## step1-2612271319905937-05
+- Lung bud anomalies include congenital cystic adenomatoid malformation, bronchogenic cysts, lobar emphysema and bronchial atresia. Developmental lung anomalies in the adult: radiologic-pathologic correlation (Radiographics 2002) <https://pubmed.ncbi.nlm.nih.gov/12376599/>
+- Image from rad1-2612262021965-020: Image: Bayar UO et al. (2010), CC BY, via PubMed Central (PMC2842976). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2842976>. Published caption: "Sonographic examination revealed uniloculated, 40 × 37 mm sized, smooth contour congenital cystic lung lesion which originated from left hemi thorax."
+
+## step1-2612271319905937-28
+- Autosomal dominant multiple epiphyseal dysplasia belongs to a disease spectrum caused by mutations in the cartilage proteins COMP and matrilin-3. Briggs et al., The utility of mouse models in human genetic skeletal diseases (Int J Mol Med 2015) <https://pubmed.ncbi.nlm.nih.gov/25824717/>
+- Image from rad1-2612262157df4-082: Image: Handa A et al. (2022), CC BY, via PubMed Central (PMC8891206). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8891206>. Published caption: "A 5-year-old child with multiple epiphyseal dysplasia, autosomal dominant type. Radiographs show delayed, disorganized epiphyseal ossification including small and round capital femoral epiphyses and irregular epiphyseal ossification of the knee"
+
+## step1-2612271319905937-29
+- In a femoral shaft fracture the proximal segment is generally flexed, abducted and externally rotated by the iliopsoas and hip abductors. StatPearls, Femoral Shaft Fractures <https://pubmed.ncbi.nlm.nih.gov/32310517/>
+- Image from rad1-2612262220634-002: Image: Tarabishi MM et al. (2022), CC BY, via PubMed Central (PMC8837814). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8837814>. Published caption: "X-ray image taken on the day of the admission showing the hip, femur, and knee of a skeletally immature patient. A right femur spiral fracture in the mid-diaphyseal region can be seen along with a deformity that cannot be reduced due to epidermolysis bullosa and the fear of sloughing off the skin due to the nature of the disease. Narcotics and analgesia were administered and the patient was left in the best-preferred position for maximum comfort."
+
+## step1-2612271319905937-24
+- Brunner glands lie mainly in the submucosa of the proximal duodenum and secrete mucus with a limited amount of bicarbonate. Krause WJ. Brunner's glands: a structural, histochemical and pathological profile. Prog Histochem Cytochem 2000 <https://pubmed.ncbi.nlm.nih.gov/11148980/>
+- Image from rad1-2612261625c75-095: Image: Saeki I et al. (2017), CC BY, via PubMed Central (PMC5366199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366199>. Published caption: "The upper gastrointestinal contrast study finding (supine position). The proximal duodenum was markedly dilated, which suggested duodenal obstruction."
+
+## step1-2612271319905937-16
+- Prostatic utricle cysts occur most often in males with perineal or penoscrotal hypospadias. Robotic-assisted excision of a prostatic utricle cyst in a 12-month boy with proximal hypospadias, 2020 <https://pubmed.ncbi.nlm.nih.gov/32893163/>
+- Image from rad1-2612262027b41-021: Image: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 5-year-old male patient with recurrent urinary tract infection. Voiding cystourethrogram demonstrates a contrast filling prostatic utricle cyst (arrows)"
+
+## step1-2612271319905937-06
+- Surfactant from type II alveolar cells lowers alveolar surface tension and prevents atelectasis; immature lungs of preterm infants do not make enough of it. Magnani and Donn, Curr Pediatr Rev 2020 <https://pubmed.ncbi.nlm.nih.gov/31544695/>
+- Image from rad1-26122621239dc-096: Image: Iovine E et al. (2021), CC BY, via PubMed Central (PMC8066390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066390>. Published caption: "Neonatal respiratory distress syndrome (NRDS). Coalescent B-lines, irregularity of the pleural line and subpleural consolidation are visible."

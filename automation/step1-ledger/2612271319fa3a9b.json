@@ -1,97 +1,141 @@
 {
  "run": "2612271319fa3a9b",
- "state": "working",
- "started": "2026-12-27T13:19:09+00:00",
+ "state": "done",
+ "finished": "2026-12-27T13:51:11+00:00",
  "questions": {
-  "rad1-2612262224c4e-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-042": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-071": {
-   "status": "claimed"
-  },
   "rad1-2612261920338-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-066": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the clot at the arrow is faint and small on this photo of a screen"
   },
   "rad1-2612261530834-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor spread to many places at once, primary not given"
   },
   "rad1-2612270122205-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-099": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no cause in the caption"
   },
   "rad1-261227002243c-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild small bowel wall thickening, no cause"
   },
   "rad1-26122700570b5-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-044": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass with nodules, organ not stated"
   },
   "rad1-26122701488a3-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tubular mass, organ not stated"
   },
   "rad1-26122621239dc-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass near the pancreatic tail, organ not stated"
   },
   "rad1-26122621588e7-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass of unknown origin in an abdominal wall gap"
   },
-  "rad1-2612270128199-073": {
-   "status": "claimed"
+  "rad1-2612262143ed4-008": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-2612262157df4-044": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Makes lipase to digest fat; One slice does not settle whether the mass arises from the spleen or the pancreatic tail; The caption describes hemangiomas in both the spleen and the liver, so 'Makes hepcidin' (liver) is a second right option for 'the organ with the abnormal area', and the explanation wrongly rules it out by placing the disease only in the spleen."
+  },
+  "rad1-26122616178d9-071": {
+   "status": "failed",
+   "note": "also defensible: Fat lost in the stool"
+  },
+  "rad1-26122701488a3-019": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612262215b45-026": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Stretched and compressed mesentery; Shows dilated loops with converging hazy mesentery; adhesions and a volvulus or internal hernia with compressed mesentery both fit, and the image does not separate them"
   },
   "rad1-26122701223d8-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Houses marginal zone B cells; finding not visible; Organ of origin of the huge left mass cannot be determined from this single slice; kidney, spleen and adrenal are all plausible"
+  },
+  "rad1-2612262017f26-066": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-10",
+   "fact": "splenomegaly-a3f348"
+  },
+  "rad1-2612270148b85-053": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-14",
+   "fact": "free-air-under-the-diaphragm-51a3c0"
+  },
+  "rad1-26122616190a6-019": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-17",
+   "fact": "common-bile-duct-stones-2deb4c"
+  },
+  "rad1-2612270054d22-042": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-04",
+   "fact": "free-fluid-in-the-abdomen-31d382"
+  },
+  "rad1-2612262125fd6-042": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-07",
+   "fact": "liver-abscess-f7b939"
+  },
+  "rad1-2612261920338-029": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-08",
+   "fact": "acute-pancreatitis-1c34b4"
+  },
+  "rad1-2612270128199-073": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-28",
+   "fact": "mass-in-the-uncinate-process-of-the-panc-740afb"
+  },
+  "rad1-2612270043fbd-065": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-02",
+   "fact": "acute-appendicitis-c2700b"
+  },
+  "rad1-2612262333cd6-053": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-20",
+   "fact": "fluid-collection-at-the-tail-of-the-panc-64e314"
+  },
+  "rad1-2612262355796-015": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-21",
+   "fact": "ascending-colon-mass-e33563"
+  },
+  "rad1-26122621274b9-099": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-16",
+   "fact": "rectal-cancer-046b17"
+  },
+  "rad1-2612262224c4e-061": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-00",
+   "fact": "intussusception-b3ce23"
+  },
+  "rad1-26122616178d9-047": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-22",
+   "fact": "chronic-pancreatitis-d50c5d"
+  },
+  "rad1-261226161402e-075": {
+   "status": "used",
+   "question": "step1-2612271319fa3a9b-24",
+   "fact": "adrenal-gland-tumor-a40196"
   }
  }
 }
