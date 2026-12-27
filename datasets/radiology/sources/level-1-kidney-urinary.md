@@ -3517,3 +3517,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-100
 - Image rocov2-test-002742: Liu C et al. (2022), CC BY, via PubMed Central (PMC8966176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8966176>. Published caption: "Selective angiography showed a 2 cm filling defect at the initiation site of the left renal vein"
+
+## rad1-2612270148fb2-008
+- Image rocov2-train-048471: Shahbaz A et al. (2018), CC BY, via PubMed Central (PMC6156118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6156118>. Published caption: "Magnetic resonance imaging (MRI) of the abdomen.The arrow points towards a right suprarenal heterogeneous mass."
+
+## rad1-2612270148fb2-014
+- Image rocov2-valid-008235: Wassel E et al. (2021), CC BY, via PubMed Central (PMC8684410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684410>. Published caption: "CT of the abdomen (coronal view) showing adrenal nodules and kidney nodular densities"
+
+## rad1-2612270148fb2-097
+- Image rocov2-train-045485: Pierce DP et al. (2021), CC BY, via PubMed Central (PMC8202448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202448>. Published caption: "Renal CT demonstrating an exophytic soft tissue mass along the posterior border of the mid pole of the right kidney."

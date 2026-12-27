@@ -6856,3 +6856,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-098
 - Image rocov2-test-007347: Aguilar-Gallardo JS et al. (2022), CC BY, via PubMed Central (PMC9123346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123346>. Published caption: "Chest X-ray. Enlarged cardiac silhouette corresponding to a “water bottle sign”"
+
+## rad1-2612270148fb2-006
+- Image rocov2-train-046491: Viedma-Guiard E et al. (2020), CC BY, via PubMed Central (PMC7843443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7843443>. Published caption: "Transesophageal echography of the aortic arch showing protruding AAA."
+
+## rad1-2612270148fb2-016
+- Image rocov2-train-008531: Miyagi C et al. (2020), CC BY, via PubMed Central (PMC7680322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7680322>. Published caption: "Lateral view of the X-ray at 8 years of age when we noticed the cardiac strangulation"
+
+## rad1-2612270148fb2-019
+- Image rocov2-train-041365: Khiatah B et al. (2020), CC BY, via PubMed Central (PMC7422076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422076>. Published caption: "External compression of the proximal celiac artery by the median arcuate ligament is confirmed on sagittal maximal intensity imaging."
+
+## rad1-2612270148fb2-042
+- Image rocov2-train-038609: Ayub MT et al. (2020), CC BY, via PubMed Central (PMC7582066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7582066>. Published caption: "Cardiac MR axial localizer image showing PAA."
+
+## rad1-2612270148fb2-064
+- Image rocov2-test-005401: Bamousa B et al. (2022), CC BY, via PubMed Central (PMC9023213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023213>. Published caption: "Left anterior oblique (LAO) view of right coronary artery (RCA), demonstrating braid-like lesion."
+
+## rad1-2612270148fb2-076
+- Image rocov2-train-015822: Bardo DM et al. (2008), CC BY, via PubMed Central (PMC2780825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2780825>. Published caption: "Shown in a short axis view, thinning of the inferolateral LV wall is seen (white arrows). The myocardium is visually normal attenuation, but measured 8-15 HU less than the HU attenuation of the septal, anterior and inferior walls."
+
+## rad1-2612270148fb2-082
+- Image rocov2-train-053096: Anzouan-Kacou JB et al. (2011), CC BY, via PubMed Central (PMC4007781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007781>. Published caption: "Transthoracic echocardiography, four apical four chambers view. Dilatation of the right ventricle (52.5 mm, mild diameter). The tricuspid valve was thickened and not displaced (white arrow)."
+
+## rad1-2612270148fb2-083
+- Image rocov2-test-009969: Mamatov JM et al. (2021), CC BY, via PubMed Central (PMC8752401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752401>. Published caption: "PAPVR of a right upper lobe pulmonary vein (blue arrow) is seen to drain into the right SVC instead of the left atrium. The main and right pulmonary arteries are dilated with respect to the ascending aorta.PAPVR: partial anomalous pulmonary venous return, SVC:"
+
+## rad1-2612270148fb2-088
+- Image rocov2-train-054171: Abdelmahmuod EA et al. (2021), CC BY, via PubMed Central (PMC8133078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8133078>. Published caption: "Axial CT pulmonary angiography: showing incidental right atrial filling defect (Yellow arrow)"
+
+## rad1-2612270148fb2-093
+- Image rocov2-train-038836: Rana Y et al. (2021), CC BY, via PubMed Central (PMC8453665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8453665>. Published caption: "cMRI cine image depicting T2 hyperintensity showing a right-sided mass on the tricuspid valve."
+
+## rad1-2612270148fb2-095
+- Image rocov2-train-017803: Smits MWL et al. (2020), CC BY, via PubMed Central (PMC7494712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7494712>. Published caption: "TTE showing a mobile structure on the pulmonary valve. TT transthoracic echocardiography"
+
+## rad1-2612270148fb2-096
+- Image rocov2-train-041207: Kunkler R et al. (2013), CC BY, via PubMed Central (PMC3879516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3879516>. Published caption: "Free floating clot (blue arrow) in left atrium (red arrow)."
+
+## rad1-2612270148fb2-099
+- Image rocov2-train-006800: Chang CH et al. (2017), CC BY, via PubMed Central (PMC5585904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585904>. Published caption: "Vegetation on the pulmonary valve (arrow) near the pulmonary artery (arrowhead) on August 21, 2015. The size of vegetation was 1.2 cm"
+
+## rad1-2612270148fb2-100
+- Image rocov2-test-003474: Seidl-Mlczoch E et al. (2022), CC BY, via PubMed Central (PMC9329514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329514>. Published caption: "Concordant pattern of broncho-pulmonary branching confirmed by post-mortem MRI in the left atrial isomerism cohort. Arrows: white, bilateral liver; yellow, right-sided stomach. Arrowheads: white, right atrium with insertion of vena cava superior, but without v"

@@ -11680,3 +11680,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-088
 - Image rocov2-test-002230: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8782632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782632>. Published caption: "CT scan of the abdomen, lung window level.Blue arrow: Pockets of free air seen on lung window."
+
+## rad1-2612270148fb2-002
+- Image rocov2-test-006375: Aapkes SE et al. (2022), CC BY, via PubMed Central (PMC8876117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8876117>. Published caption: "MRI scan (coronal T2-weighted image) of a patient with severe PLD and ongoing liver growth despite somatostatin analogue use, that would be eligible for the AGAINST-PLD study"
+
+## rad1-2612270148fb2-007
+- Image rocov2-train-014007: Daya R et al. (2021), CC BY, via PubMed Central (PMC8249138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249138>. Published caption: "CT of the abdomen showing multiple irregular lesions in the liver, with the largest measuring 6.0 × 6.0 cm (white arrow)."
+
+## rad1-2612270148fb2-009
+- Image rocov2-train-007583: Mafficini A et al. (2021), CC BY, via PubMed Central (PMC8065547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065547>. Published caption: "CT scan showing the presence of a roundish mass (4.5 cm, yellow arrow) between the stomach and the spleen."
+
+## rad1-2612270148fb2-013
+- Image rocov2-test-008469: Khan N et al. (2021), CC BY, via PubMed Central (PMC8654092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654092>. Published caption: "CT of abdomen revealing retroperitoneal lymphadenopathy."
+
+## rad1-2612270148fb2-020
+- Image rocov2-train-013139: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8009453) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009453>. Published caption: "Abdominal CT scan image (coronary view) showing the mass arising from the proximal gastric greater curvature of the stomach displacing the tail pancreas without evidences of pancreatic invasion or hepatic metastasis."
+
+## rad1-2612270148fb2-022
+- Image rocov2-valid-000903: Sharma V et al. (2022), CC BY, via PubMed Central (PMC8921033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921033>. Published caption: "Pre-operative CT scan of Case 4 showing a large encapsulated abdominal fluid collection with associated peripheral peritoneal calcification"
+
+## rad1-2612270148fb2-023
+- Image rocov2-train-000229: Shibata M et al. (2016), CC BY, via PubMed Central (PMC4970241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970241>. Published caption: "Magnetic resonance imaging (MRI) at 15 min since contrast injection. MRI enhanced with gadoxetate sodium showing a faint uptake of the contrast medium at the central area of the hepatic mass"
+
+## rad1-2612270148fb2-024
+- Image rocov2-train-043293: Goto M et al. (2021), CC BY, via PubMed Central (PMC8206437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8206437>. Published caption: "PET-CT. Post-operative PET-CT revealed an increased uptake (SUVmax 15.3) in the liver (arrow)"
+
+## rad1-2612270148fb2-030
+- Image rocov2-train-024335: Jackson HT et al. (2014), CC BY, via PubMed Central (PMC4006566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006566>. Published caption: "Left upper quadrant screenshot of bedside ultrasound performed in Case 1. The star indicates clotted blood adherent to the spleen and the circle indicates surrounding anechoic blood."
+
+## rad1-2612270148fb2-035
+- Image rocov2-train-000558: Mohamed AA et al. (2021), CC BY, via PubMed Central (PMC8093106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093106>. Published caption: "CT scan angiogram image showing a 4 x 3.7 x 3 cm heterogeneously enhancing soft tissue lesion arising from the proximal jejunum (the arrow)."
+
+## rad1-2612270148fb2-038
+- Image rocov2-valid-002629: Alshammari M et al. (2021), CC BY, via PubMed Central (PMC8654133) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654133>. Published caption: "Axial computed tomography image. Selected computed tomography axial image of the abdomen with intravenous contrast in the port venous phase demonstrating complete fatty replacement of the pancreatic parenchyma (arrows)."
+
+## rad1-2612270148fb2-040
+- Image rocov2-train-000735: Ambrosi Grappelli VM et al. (2020), CC BY, via PubMed Central (PMC7574276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574276>. Published caption: "CT abdomen with contrast medium in coronal scan which in arterial phase shows active bleeding within the neoformation (red arrow). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article."
+
+## rad1-2612270148fb2-043
+- Image rocov2-train-051053: Sadler GJ et al. (2007), CC BY, via PubMed Central (PMC1800859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1800859>. Published caption: "Abdominal CT scan. CT scan demonstrating the presence of a mass in the area of the pancreatic head and protruding into the duodenum (thick arrow) – note the previous left nephrectomy (thin arrow)."
+
+## rad1-2612270148fb2-044
+- Image rocov2-train-036180: Kobalava B et al. (2021), CC BY, via PubMed Central (PMC7935228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935228>. Published caption: "CT sagittal reconstruction.The stomach (white arrow) and duodenum (green arrow) are distended. The distal duodenum, DJ junction, and initial jejunum (blue arrow) are swollen."
+
+## rad1-2612270148fb2-047
+- Image rocov2-train-030075: Tolman CJ (2017), CC BY, via PubMed Central (PMC6159237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159237>. Published caption: "Axial enhanced CT scan, arterial phase. Heterogeneous enhancing mass (red star) in the wall of terminal ileum. Small jet of active contrast extravasation in the lumen of the cecum (yellow arrow)."
+
+## rad1-2612270148fb2-048
+- Image rocov2-valid-004993: Smith E et al. (2022), CC BY, via PubMed Central (PMC9079233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079233>. Published caption: "CT abdomen pelvis on admission.Axial slice of CT abdomen pelvis on admission demonstrating air fluid level within gallbladder."
+
+## rad1-2612270148fb2-053
+- Image rocov2-train-035096: Sakio R et al. (2021), CC BY, via PubMed Central (PMC8407034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407034>. Published caption: "Computed tomographic scan showing a continuous lesion to the ileum with contrast enhancement (arrowheads)."
+
+## rad1-2612270148fb2-054
+- Image rocov2-train-038907: van den Broek MA et al. (2009), CC BY, via PubMed Central (PMC2787019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2787019>. Published caption: "Contrast-enhanced computed tomography scan performed 8 days postoperatively (Case 1). The stomach (white arrow) is filled with blood after upper gastrointestinal bleeding from gastro-oesophageal varices secondary to portal hypertension. Multiple large collater"
+
+## rad1-2612270148fb2-057
+- Image rocov2-train-014481: Yuan F et al. (2019), CC BY, via PubMed Central (PMC6741360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6741360>. Published caption: "Computed tomography of the abdomen and pelvis.Axial view showing moderate to large amount of low attenuation fluid in the peritoneum, consistent with hemoperitoneum."
+
+## rad1-2612270148fb2-067
+- Image rocov2-valid-000038: Brennan ZJ et al. (2022), CC BY, via PubMed Central (PMC9098261) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098261>. Published caption: "Plain film showing metallic object in appendix"
+
+## rad1-2612270148fb2-070
+- Image rocov2-train-059000: Pathak A et al. (2012), CC BY, via PubMed Central (PMC3441307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3441307>. Published caption: "CT scan abdomen: Mass lesion in right lobe of liver (marked by white solid arrow)."
+
+## rad1-2612270148fb2-075
+- Image rocov2-train-033370: Pitiakoudis M et al. (2011), CC BY, via PubMed Central (PMC3052194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3052194>. Published caption: "Upright posteroanterior chest radiograph. There is free subdiaphragmatic air bilaterally that is more clearly noted on the right side (white arrows)."
+
+## rad1-2612270148fb2-081
+- Image rocov2-train-040835: Song S et al. (2018), CC BY, via PubMed Central (PMC6132167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132167>. Published caption: "Computed Tomography (CT) Scan after Bile Leakage. CT shows pneumoperitoneum in the upper abdomen and diffuses fluid collection in the right perihepatic space"
+
+## rad1-2612270148fb2-090
+- Image rocov2-train-013291: Abid H et al. (2019), CC BY, via PubMed Central (PMC6783217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6783217>. Published caption: "Computed tomography (CT) scan of the abdomen and pelvis with intravenous contrast showing multiple nodules in liver and spleen."
+
+## rad1-2612270148fb2-091
+- Image rocov2-train-053421: Hommel B et al. (2013), CC BY, via PubMed Central (PMC3737032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3737032>. Published caption: "Abdominal CT-scan identify a small calcified spleen (yellow arrow)."

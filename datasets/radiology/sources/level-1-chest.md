@@ -11881,3 +11881,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-099
 - Image rocov2-train-021962: Mirza B et al. (2012), CC BY, via PubMed Central (PMC4420392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420392>. Published caption: "Figure 1: X-ray chest showing eventration of diaphragm."
+
+## rad1-2612270148fb2-003
+- Image rocov2-train-035246: Kodama K et al. (2011), CC BY, via PubMed Central (PMC3085393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3085393>. Published caption: "Computed tomography of the thorax showed a soft tissue density nodule with spiculated margins and vascular convergence in the lower lobe, measuring 3 × 2 cm, in the right lung."
+
+## rad1-2612270148fb2-004
+- Image rocov2-test-008448: Reddy VK et al. (2021), CC BY, via PubMed Central (PMC8575281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575281>. Published caption: "CT chest soft tissue window showing right axillary lymph nodes (marked with a black circle) on 06/12/2017"
+
+## rad1-2612270148fb2-010
+- Image rocov2-valid-004266: Yen A et al. (2022), CC BY, via PubMed Central (PMC9449808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449808>. Published caption: "PET/CT showing FDG-avid R hilar and subcarinal lymph nodes."
+
+## rad1-2612270148fb2-017
+- Image rocov2-valid-008275: Jaber JF et al. (2022), CC BY, via PubMed Central (PMC9048082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9048082>. Published caption: "Coronal cut of a high resolution computed tomographic scan of the chest on inspiration using maximal intensity projection using bone windowing demonstrating the diffuse parenchymal calcifications throughout all lobes of the bilateral lungs."
+
+## rad1-2612270148fb2-018
+- Image rocov2-train-028079: Hayashi F et al. (2020), CC BY, via PubMed Central (PMC7700418) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700418>. Published caption: "(A) High-resolution computed tomography of the chest after 2 years, showing an increase in the nodular shadows. (B) High-resolution computed tomography (HRCT) of the chest after 5 years, showing a decrease in nodular shadows."
+
+## rad1-2612270148fb2-021
+- Image rocov2-test-003100: Acharya S et al. (2022), CC BY, via PubMed Central (PMC9312879) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9312879>. Published caption: "CT of the chest showing 6.8 X 5.1 X 6.7 cm cavitary lesion in the left hilum and left upper lobe"
+
+## rad1-2612270148fb2-025
+- Image rocov2-train-029272: El Ouarradi A et al. (2020), CC BY, via PubMed Central (PMC7450355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7450355>. Published caption: "Frontal chest X-ray: globular appearance of the lower left arch (arrow)."
+
+## rad1-2612270148fb2-028
+- Image rocov2-train-012016: Singh D et al. (2018), CC BY, via PubMed Central (PMC5969793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969793>. Published caption: "The scout's view depicting lucency along the left mediastinal border (arrow) indicating pneumomediastinum. Also, note the subcutaneous emphysema on the right side (arrowhead)."
+
+## rad1-2612270148fb2-034
+- Image rocov2-valid-008018: Al-Bayati M et al. (2022), CC BY, via PubMed Central (PMC9441181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441181>. Published caption: "Contrast enhanced computed tomography scan of the chest showing multiple pulmonary nodules (red arrow) within lower lung fields, in addition to intralobular septal thickening (green arrow) in a nodular fashion."
+
+## rad1-2612270148fb2-036
+- Image rocov2-train-042093: Martinez-Ávila MC et al. (2021), CC BY, via PubMed Central (PMC8431987) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8431987>. Published caption: "Axial nonenhanced chest CT images (lung window) show bilateral multiple ground-glass opacities"
+
+## rad1-2612270148fb2-051
+- Image rocov2-train-049209: Hashimoto K et al. (2021), CC BY, via PubMed Central (PMC8086125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086125>. Published caption: "Frontal chest radiograph showing massive left pleural fluid collection with a mediastinal shift to the right"
+
+## rad1-2612270148fb2-052
+- Image rocov2-train-057205: Dada RS et al. (2021), CC BY, via PubMed Central (PMC8397513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397513>. Published caption: "Preoperative chest computed tomography showing significant pectus deformity causing leftward cardiac displacement and direct cardiac compression with subsequent left lung compression."
+
+## rad1-2612270148fb2-062
+- Image rocov2-train-050939: Paik P et al. (2018), CC BY, via PubMed Central (PMC5844666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844666>. Published caption: "Chest x-ray confirming the placement of the central venous access line. The line (marked by yellow arrows) does not take the expected course toward the right side of the heart."
+
+## rad1-2612270148fb2-065
+- Image rocov2-train-033074: Ho AF et al. (2014), CC BY, via PubMed Central (PMC4293781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4293781>. Published caption: "Chest radiograph showing tracheal deviation but otherwise unremarkable."
+
+## rad1-2612270148fb2-068
+- Image rocov2-valid-007193: Muñoz-Palacio BJ et al. (2021), CC BY, via PubMed Central (PMC8653961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653961>. Published caption: "Chest X-ray of the patient on admission.Chest X-ray: peripheral patchy air space opacification in lower zones with diffuse ground opacities bilaterally."
+
+## rad1-2612270148fb2-071
+- Image rocov2-train-001026: Allen CM et al. (2010), CC BY, via PubMed Central (PMC2954374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954374>. Published caption: "A chest X-ray of a patient with a CD4 count <200/mm3 showing perihilar ground-glass appearance in the shape of bats-wings"
+
+## rad1-2612270148fb2-074
+- Image rocov2-train-054830: Cogen JD et al. (2016), CC BY, via PubMed Central (PMC5118526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5118526>. Published caption: "Coronal image illustrating a soft-tissue density obstructing a fluid-filled left upper lobe bronchus."
+
+## rad1-2612270148fb2-080
+- Image rocov2-valid-009549: Akanuma H et al. (2022), CC BY, via PubMed Central (PMC9440277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440277>. Published caption: "Full-body CT revealed a mass in the right hilar region."
+
+## rad1-2612270148fb2-084
+- Image rocov2-train-047974: Kansal AP et al. (2009), CC BY, via PubMed Central (PMC2860415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2860415>. Published caption: "Chest X-ray right lateral view showing eventration of right dome of diaphragm"
+
+## rad1-2612270148fb2-092
+- Image rocov2-valid-006798: Yi Z et al. (2022), CC BY, via PubMed Central (PMC8845279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8845279>. Published caption: "Image from CT scan. CT showed that the local soft tissue was thickened in the esophagus at the cervicothoracic junction, and a gaseous cavity was present on the left posterior wall of the esophagus (red arrow), approaching the left subclavian artery (white arr"

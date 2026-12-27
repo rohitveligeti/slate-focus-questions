@@ -1267,3 +1267,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-084
 - Image rocov2-train-003909: Yu X et al. (2020), CC BY, via PubMed Central (PMC7562827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562827>. Published caption: "Patient E underwent uneventful Epicutaneo cava catheter (ECC) insertion, but several hours after ECC infusion, the routine postoperative chest X-ray showed that the tip was too deep."
+
+## rad1-2612270148fb2-037
+- Image rocov2-valid-007050: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "CXR from day 2 of life show diffuse, bilateral, reticulogranular opacification (arrows)CXR - chest x-ray"
+
+## rad1-2612270148fb2-046
+- Image rocov2-train-014593: Kehila M et al. (2015), CC BY, via PubMed Central (PMC4532954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4532954>. Published caption: "Prenatal MRI showing a well-defined osseous defect in the underlying calvarium (arrow)."
+
+## rad1-2612270148fb2-079
+- Image rocov2-train-049757: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 6-year-old girl with AML presenting with weakness, pallor and tenderness of lower extremities.Radiography reveals metaphyseal hypodensity on both femurs with sclerotic lesions (arrows). There are also lytic lesions in the left femoral neck (arrowhead)."

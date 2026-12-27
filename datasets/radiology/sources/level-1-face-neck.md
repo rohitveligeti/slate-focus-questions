@@ -5203,3 +5203,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-087
 - Image rocov2-train-031747: Paranthaman A et al. (2017), CC BY, via PubMed Central (PMC5685647) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5685647>. Published caption: "Plain paranasal sinus view showing mixed radiopaque/radiolucent lesion on the whole right maxilla and the maxillary sinus (marked by the yellow arrow)."
+
+## rad1-2612270148fb2-005
+- Image rocov2-train-051604: Goldstein A et al. (2018), CC BY, via PubMed Central (PMC6188173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188173>. Published caption: "Axial MRI postcontrast.Postcontrast MRI showing enhancement of the mass in the axial plane."
+
+## rad1-2612270148fb2-011
+- Image rocov2-train-015227: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8259893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259893>. Published caption: "CT image of patient 1 (axial view)Axial view demonstrates CB of the left inferior turbinate (white arrow)CB: Concha Bullosa"
+
+## rad1-2612270148fb2-033
+- Image rocov2-train-006465: Sahman H et al. (2012), CC BY, via PubMed Central (PMC3505712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505712>. Published caption: "Coronal CT scan of the patient (Patient 3) revealed a bilateral bifid mandibular condyle."
+
+## rad1-2612270148fb2-049
+- Image rocov2-train-054328: Das JK et al. (2009), CC BY, via PubMed Central (PMC2903920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2903920>. Published caption: "Patient 1 – CT scan of the orbit showing an infiltrative mass with irregular margins arising from the lateral orbital wall"
+
+## rad1-2612270148fb2-055
+- Image rocov2-train-022941: Dong Q et al. (2013), CC BY, via PubMed Central (PMC3524277) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3524277>. Published caption: "Panoramic radiograph revealing severe bone resorption of the left mandibular body and ramus."
+
+## rad1-2612270148fb2-059
+- Image rocov2-train-040952: Wahba A et al. (2020), CC BY, via PubMed Central (PMC7549855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7549855>. Published caption: "CT angiogram of the head and neck showing enlargement of the nasopharyngeal and oropharyngeal lymphoid tissue."
+
+## rad1-2612270148fb2-063
+- Image rocov2-train-037811: Anzai T et al. (2021), CC BY, via PubMed Central (PMC8052149) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8052149>. Published caption: "The head and neck computed tomography (CT) radiological findings. The head and neck coronal CT in the bone window setting revealed a defect in the cribriform plate (arrow), consistent with a cerebrospinal fluid leak."
+
+## rad1-2612270148fb2-066
+- Image rocov2-train-020228: Keranmu A et al. (2017), CC BY, via PubMed Central (PMC5397814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397814>. Published caption: "Thyroid metastases of case 1. Coronal computed tomography scan revealed bilateral solid nodules in the thyroid gland"
+
+## rad1-2612270148fb2-072
+- Image rocov2-valid-002563: Santos TA et al. (2022), CC BY, via PubMed Central (PMC8890621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890621>. Published caption: "Periapical radiograph, showing bone destruction in the area of the absent third molar and around the second molar, reaching the maxillary sinus, and widening of the space occupied by the periodontal ligament around the first molar."
+
+## rad1-2612270148fb2-077
+- Image rocov2-train-015917: Joshi S et al. (2013), CC BY, via PubMed Central (PMC3758839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758839>. Published caption: "Orthopantomography revealed generalized bone loss."
+
+## rad1-2612270148fb2-085
+- Image rocov2-train-052724: Cyril G et al. (2020), CC BY, via PubMed Central (PMC7704157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704157>. Published caption: "Coronal cut of CT showing multiple enlarged cervical nodes on the left side of the neck (Red arrow)."
+
+## rad1-2612270148fb2-086
+- Image rocov2-train-016411: Höck M et al. (2015), CC BY, via PubMed Central (PMC4504351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504351>. Published caption: "Ocular sonography of Patient 5 at the age of 10 days - Persistent hyperplastic primary vitreous artery. A thin y-shaped membrane extends from the optic disc to the posterior aspect of the opacified lens representing a remnant of the hyaloid vasculary system"

@@ -4852,3 +4852,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-092
 - Image rocov2-train-006200: Douleh DG et al. (2018), CC BY, via PubMed Central (PMC5871324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5871324>. Published caption: "Preoperative head computed tomography (CT) without contrast demonstrating sellar mass extending into the left cavernous sinus."
+
+## rad1-2612270148fb2-001
+- Image rocov2-train-043261: Sumnu A et al. (2016), CC BY, via PubMed Central (PMC4806275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4806275>. Published caption: "Bilateral symmetrical calcifications on cranial CT."
+
+## rad1-2612270148fb2-015
+- Image rocov2-train-025373: Suárez-Vega VM et al. (2016), CC BY, via PubMed Central (PMC4876204) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4876204>. Published caption: "Findings: unenhanced axial brain CT depicts hyperdense striatum (caudate nucleus and putamen). This finding is better seen using narrow window width and higher center settings."
+
+## rad1-2612270148fb2-027
+- Image rocov2-train-026150: Xia P et al. (2015), CC BY, via PubMed Central (PMC4390346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4390346>. Published caption: "Typical MRI manifestation of brain sagging.Midsagittal T1-weighted MRI shows downward displacement of the cerebellar tonsil by 5 mm (arrow)."
+
+## rad1-2612270148fb2-029
+- Image rocov2-train-043528: Kuykendall LV et al. (2013), CC BY, via PubMed Central (PMC3922231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3922231>. Published caption: "Right image: MRI of the head axial view showing 2.3 × 2.8 cm2 intracranial mass. Images taken following subcutaneous incisional biopsy."
+
+## rad1-2612270148fb2-031
+- Image rocov2-train-021893: Starrs ME et al. (2021), CC BY, via PubMed Central (PMC8143839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143839>. Published caption: "T2 and fluid-attenuation inversion recovery sequence magnetic resonance imaging of brain showing symmetric hyperintense dentate nuclei lesions that are characteristic of metronidazole-induced encephalopathy."
+
+## rad1-2612270148fb2-041
+- Image rocov2-train-044171: Labarca G et al. (2016), CC BY, via PubMed Central (PMC5256957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5256957>. Published caption: "Magnetic resonance imaging revealing diffuse leucoencephalopathy and meningeal enhancement (occipital predominance)."
+
+## rad1-2612270148fb2-050
+- Image rocov2-train-023353: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 16-year-old female patient, with unilateral deafness from birth. HRCT axial image shows high-grade stenotic bony cochlear nerve canal (dashed arrow) and the stenotic internal auditory canal (arrow). Cochlea (C) and vestibulum (V) appear normal"
+
+## rad1-2612270148fb2-056
+- Image rocov2-test-002013: Gloria Pang SW et al. (2022), CC BY, via PubMed Central (PMC9056216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056216>. Published caption: "MRI brain showing T1 hyperintensities at caudate head, putamen, and thalamus caused by calcium."
+
+## rad1-2612270148fb2-098
+- Image rocov2-train-002859: Vedes E et al. (2012), CC BY, via PubMed Central (PMC3336236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336236>. Published caption: "T2-weighted image on the coronal plane showing cortico-subcortical bilateral hyperintensity involving the mesiotemporal region, including amygdala and hippocampi with sulci and temporal horns enlargement."

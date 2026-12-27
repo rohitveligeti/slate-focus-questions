@@ -1783,3 +1783,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-077
 - Image rocov2-test-008825: Slaoui A et al. (2022), CC BY, via PubMed Central (PMC9126789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126789>. Published caption: "Ultrasound imaging of an interstitial pregnancy.Blue arrow: endometrium; red arrow: embryo; yellow arrow: surrounding myometrium. (For interpretation of the references to colour in this figure legend, the reader is referred to the web version of this article.)"
+
+## rad1-2612270148fb2-039
+- Image rocov2-train-023062: Umranikar S et al. (2009), CC BY, via PubMed Central (PMC2806394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806394>. Published caption: "Transvaginal ultrasound showing left adnexal mass containing gestational sac with fetal pole."
+
+## rad1-2612270148fb2-045
+- Image rocov2-train-003481: Jones DD et al. (2020), CC BY, via PubMed Central (PMC7676810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676810>. Published caption: "Transabdominal point-of-care ultrasound of the pelvis demonstrating an intrauterine device within the uterus (arrow), no evidence of intrauterine pregnancy, and free fluid posterior to the uterus (asterisks)."
+
+## rad1-2612270148fb2-069
+- Image rocov2-train-018999: Kurt S et al. (2016), CC BY, via PubMed Central (PMC5075600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075600>. Published caption: "Fistula tract between the uterus anterior wall and bladder posterior wall in MRI."
+
+## rad1-2612270148fb2-073
+- Image rocov2-test-001406: Tian Y et al. (2021), CC BY, via PubMed Central (PMC8702359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8702359>. Published caption: "CT A/P. The asterisks mark the enlarging right ovarian lesion and a new left ovarian lesion."
+
+## rad1-2612270148fb2-087
+- Image rocov2-train-052290: Xu Z et al. (2015), CC BY, via PubMed Central (PMC4592555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592555>. Published caption: "Computed tomography. A mass sized approximately 11.2×9.0cm was detected by computed tomography in the posterior vaginal wall."

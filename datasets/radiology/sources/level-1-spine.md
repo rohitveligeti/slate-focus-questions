@@ -1999,3 +1999,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-095
 - Image rocov2-test-008943: Alsalamah NM et al. (2022), CC BY, via PubMed Central (PMC9307888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9307888>. Published caption: "MRI of the lumbar spine before treatment showing bulging of the discs between L5 and L2 region"
+
+## rad1-2612270148fb2-012
+- Image rocov2-train-010079: Hindy J et al. (2014), CC BY, via PubMed Central (PMC3971857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971857>. Published caption: "Postcontrast sagittal CT demonstrating air in the prevertebral space (short arrow) and spinal canal (long arrow)."
+
+## rad1-2612270148fb2-026
+- Image rocov2-train-018480: Shamji MF et al. (2011), CC BY, via PubMed Central (PMC3196872) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3196872>. Published caption: "Coronal reformatted CT after contrast myelogram shows the subarachnoid pleural fistula (arrows) connecting the radio-opaque subarachnoid space with the large area of dilute contrast in the right pleural space."
+
+## rad1-2612270148fb2-089
+- Image rocov2-train-002667: Loriaut P et al. (2014), CC BY, via PubMed Central (PMC4140119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4140119>. Published caption: "Preoperative plain radiograph (lateral view) showing marked narrowing of L2-L3 disc space with some endplate destruction; new bone formation is noted (Case 1)."

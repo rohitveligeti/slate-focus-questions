@@ -5119,3 +5119,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148433-056
 - Image rocov2-train-001870: Wale J et al. (2010), CC BY, via PubMed Central (PMC2890926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890926>. Published caption: "Oblique radiograph of the left forearm shows fine nodular opacities at the site of injection (arrow)"
+
+## rad1-2612270148fb2-032
+- Image rocov2-train-028821: Edwards SR et al. (2020), CC BY, via PubMed Central (PMC7455381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455381>. Published caption: "Lateral x-ray showing the dorsal osteophyte formation overlying the head of the first metatarsal."
+
+## rad1-2612270148fb2-058
+- Image rocov2-train-028430: Elias I et al. (2008), CC BY, via PubMed Central (PMC2542399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542399>. Published caption: "Short axis (coronal) proton density spin echo MR image. (TR/TE = 1800/12 ms) at the level of the midfoot shows a smooth, horizontally oriented, well corticated cleavage of the medial cuneiforms noted in case #2. The posterior tibial tendon inserts on the media"
+
+## rad1-2612270148fb2-060
+- Image rocov2-train-003496: Li Y et al. (2019), CC BY, via PubMed Central (PMC6587639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6587639>. Published caption: "Knee lateral view showed an avulsed fragment of the superior pole of the patella."
+
+## rad1-2612270148fb2-061
+- Image rocov2-train-038520: Lu CC et al. (2021), CC BY, via PubMed Central (PMC8268359) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8268359>. Published caption: "Severe bone erosions at the right sacroiliac joint led to focal joint space widening (red arrow), while the left sacroiliac joint did not reveal significant joint erosions (red arrowhead)"
+
+## rad1-2612270148fb2-078
+- Image rocov2-train-047040: Samarakoon L et al. (2014), CC BY, via PubMed Central (PMC4105883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105883>. Published caption: "Magnetic resonance imaging scan of the thigh showing thick septate mass arising from subcutaneous tissue of anterolateral and medial aspects of the thigh without any contrast enhancement-transverse section."
+
+## rad1-2612270148fb2-094
+- Image rocov2-train-057027: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "Hand wrist radiograph showing hypoplastic phalanges"
