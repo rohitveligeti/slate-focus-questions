@@ -2035,3 +2035,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-064
 - Image rocov2-train-010433: Skórka A et al. (2015), CC BY, via PubMed Central (PMC4557221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4557221>. Published caption: "MRI of the spine. Axial T1-weighted post-contrast injection image: the mass occupies the entire cross-section of the spinal canal"
+
+## rad1-2612270148bae-010
+- Image rocov2-train-009094: Nasim S et al. (2020), CC BY, via PubMed Central (PMC7710341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710341>. Published caption: "T1W-MRI showing a large, hypointense lesion in the presacral space T1W, T1-weighted; MRI, magnetic resonance imaging"
+
+## rad1-2612270148bae-013
+- Image rocov2-train-010545: Endo K et al. (2014), CC BY, via PubMed Central (PMC3997712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997712>. Published caption: "Magnetic resonance image of the vertebrae nine months following surgery revealed multiple vertebral metastases; the metastatic lesion at the 4th thoracic vertebra had compressed the spinal cord."
+
+## rad1-2612270148bae-051
+- Image rocov2-train-013747: Aiyer R et al. (2017), CC BY, via PubMed Central (PMC5682054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682054>. Published caption: "Sagittal postcontrast sequence demonstrating enhancement within the C2 odontoid process and surrounding prevertebral and epidural enhancing inflammatory soft tissue with liquefaction."
+
+## rad1-2612270148bae-075
+- Image rocov2-train-039767: Muscal E et al. (2011), CC BY, via PubMed Central (PMC3141717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141717>. Published caption: "Coronal computed tomography of the cervical spine shows evidence of bony erosion at the tip of the odontoid (arrow)."
+
+## rad1-2612270148bae-085
+- Image rocov2-train-056407: Lin CL (2010), CC BY, via PubMed Central (PMC2912321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2912321>. Published caption: "Sagittal magnetic resonance image of the cervical spine showing the syrinx. Although tubular hypointensity is observed on T2-weighted images, there is no connection with the fourth ventricle."

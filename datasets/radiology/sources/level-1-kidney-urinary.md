@@ -3568,3 +3568,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-100
 - Image rocov2-train-028908: Chernev I et al. (2009), CC BY, via PubMed Central (PMC2803917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803917>. Published caption: "Axial pelvic CT scan without contrast. Note the multiple calcifications located in the dependent portion of the bladder demonstrating interval change in appearance (arrows)."
+
+## rad1-2612270148bae-011
+- Image rocov2-valid-002003: Kang S et al. (2022), CC BY, via PubMed Central (PMC9276366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276366>. Published caption: "Fistulography reveals a tubular connection between the urinary bladder (B) and the umbilicus (∗)."
+
+## rad1-2612270148bae-031
+- Image rocov2-valid-003356: Bertolotto M et al. (2021), CC BY, via PubMed Central (PMC8596817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8596817>. Published caption: "Identification of varicocoele at gray‐scale US. Serpiginous varicosities are seen (arrowheads) larger than 3 mm above the testis (T) with low‐level internal echoes"
+
+## rad1-2612270148bae-066
+- Image rocov2-train-005251: Ketabchi A et al. (2012), CC BY, via PubMed Central (PMC3469178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3469178>. Published caption: "Polypoid mass in bottom of bladder (M)"
+
+## rad1-2612270148bae-077
+- Image rocov2-test-008158: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Coronal contrast CT showing mild dilatation of the left ureter in comparison with the other side one week post traumatic injury (red arrow)"
+
+## rad1-2612270148bae-086
+- Image rocov2-valid-006856: Khan A et al. (2022), CC BY, via PubMed Central (PMC9355918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9355918>. Published caption: "A computed tomography scan of the pelvis revealed prostatic enlargement with a distended bladder"

@@ -5206,3 +5206,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-083
 - Image rocov2-train-035101: Noh JH et al. (2021), CC BY, via PubMed Central (PMC7981897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981897>. Published caption: "A skyline axial-projection radiograph shows lateral patellar displacement of 6.5 mm corresponding to patellar maltracking"
+
+## rad1-2612270148bae-007
+- Image rocov2-valid-007702: Ji JY et al. (2022), CC BY, via PubMed Central (PMC9030408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9030408>. Published caption: "Patient’s accessory navicular bone (Arrow)."
+
+## rad1-2612270148bae-033
+- Image rocov2-train-047791: Sachdeva A et al. (2008), CC BY, via PubMed Central (PMC2518544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518544>. Published caption: "Fat suppressed T2 weighted axial image of the right knee showing an inflammatory pannus within the syovial capsule."
+
+## rad1-2612270148bae-043
+- Image rocov2-test-007303: Ozdag Y et al. (2022), CC BY, via PubMed Central (PMC9394747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9394747>. Published caption: "Lateral elbow radiograph demonstrating posterior subluxation of the radial head prosthesis 4 weeks after the index TT procedure. TT, terrible triad"
+
+## rad1-2612270148bae-048
+- Image rocov2-train-015743: Popat R et al. (2020), CC BY, via PubMed Central (PMC7686009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686009>. Published caption: "Right hip (blue dotted line) demonstrates preserved Shenton’s line. The left hip (red dotted line) represents ‘breaking’ of Shenton’s line resulting from superior and lateral subluxation of the dysplastic hip joint"
+
+## rad1-2612270148bae-057
+- Image rocov2-train-056345: Bassir RA et al. (2014), CC BY, via PubMed Central (PMC4317074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317074>. Published caption: "Frontal plain radiograph showing multiple soft tissue calcifications within and outside the joint capsule of the right knee"
+
+## rad1-2612270148bae-062
+- Image rocov2-train-016518: Vaz A et al. (2018), CC BY, via PubMed Central (PMC6124588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124588>. Published caption: "X-ray of the right wrist in ulnar deviation showing a divided scaphoid (arrows) in the distal third. Note that the medial fragment is larger than the lateral fragment, both having well-formed, regular margins suggestive of bipartite scaphoid."
+
+## rad1-2612270148bae-068
+- Image rocov2-train-010492: Federico A et al. (2013), CC BY, via PubMed Central (PMC5051120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051120>. Published caption: "Total body bone scintigraphy showed increased activity in right humerus."

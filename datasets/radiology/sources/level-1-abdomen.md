@@ -11932,3 +11932,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-098
 - Image rocov2-train-020646: Guzman Rojas P et al. (2018), CC BY, via PubMed Central (PMC6044488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044488>. Published caption: "Computed tomography (CT) abdomen showing a solitary circumscribed mass (red circle) in segment 2 of the liver, measuring 2.5 x 2.0 cm and arising exophytically and anteriorly."
+
+## rad1-2612270148bae-001
+- Image rocov2-train-042886: AlMuhsin AM et al. (2021), CC BY, via PubMed Central (PMC7797438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797438>. Published caption: "Chest X-ray showing multiple metallic nails within the stomach, with no evidence of air under the diaphragm"
+
+## rad1-2612270148bae-005
+- Image rocov2-train-047896: Alaigh V et al. (2017), CC BY, via PubMed Central (PMC5654283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654283>. Published caption: "CT scan of the abdomen showing a large heterogeneous, partially necrotic abdominal-pelvic mass, 16.3 cm by 20.2 cm in size."
+
+## rad1-2612270148bae-015
+- Image rocov2-train-056972: Benson BC et al. (2013), CC BY, via PubMed Central (PMC3728495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728495>. Published caption: "Long segment of circumferential wall thickening of transverse colon."
+
+## rad1-2612270148bae-021
+- Image rocov2-valid-009414: El Aissaoui F et al. (2022), CC BY, via PubMed Central (PMC9275784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275784>. Published caption: "Upper gastrointestinal radiogram showing stomach dilatation"
+
+## rad1-2612270148bae-022
+- Image rocov2-train-026420: Hamid S et al. (2021), CC BY, via PubMed Central (PMC8491630) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8491630>. Published caption: "Longitudinal ultrasound image of the right lower quadrant. An inflamed appendix (white arrows) in the right lower quadrant giving the shape of a dilated blind-ended tubular structure with mural thickening and mild periappendiceal fluid"
+
+## rad1-2612270148bae-029
+- Image rocov2-train-029769: Rosat A et al. (2015), CC BY, via PubMed Central (PMC4434187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4434187>. Published caption: "Abdominal CT scan (both arrows point at gastric content, the highest one into the thorax)."
+
+## rad1-2612270148bae-030
+- Image rocov2-train-050182: Huang CJ et al. (2013), CC BY, via PubMed Central (PMC3852253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852253>. Published caption: "Abdomen contrast computed tomography (CT) showed a 7.8 × 4.8 cm heterogenous lobulated enhancing mass lesion (arrow) at right adrenal gland with suspicious local invasion to the posterior segment of liver."
+
+## rad1-2612270148bae-035
+- Image rocov2-test-009010: Alebaji MB et al. (2022), CC BY, via PubMed Central (PMC9098107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098107>. Published caption: "X-ray of the erect abdomen shows pneumoperitoneum"
+
+## rad1-2612270148bae-036
+- Image rocov2-train-043238: Iacob SA et al. (2020), CC BY, via PubMed Central (PMC7396602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7396602>. Published caption: "Computed tomography of the abdomen and pelvis. Dilated ileal loops (arrowheads)."
+
+## rad1-2612270148bae-038
+- Image rocov2-train-043912: Zhang Y et al. (2020), CC BY, via PubMed Central (PMC7471034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7471034>. Published caption: "Bilateral adrenal metastases before sintilimab plus bevacizumab treatment (27 June 2018)."
+
+## rad1-2612270148bae-041
+- Image rocov2-test-001286: Kota V et al. (2022), CC BY, via PubMed Central (PMC9483811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483811>. Published caption: "Contrast-enhanced CT abdomen coronal section showing a collection and air focus along the right psoas muscle. CT: computed tomography"
+
+## rad1-2612270148bae-046
+- Image rocov2-valid-002651: Kant K et al. (2021), CC BY, via PubMed Central (PMC8653860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8653860>. Published caption: "Contrast-enhanced computed tomography of the abdomen showing a 15 × 13 × 10-cm mass (red arrow) in the pancreatic head accompanied with a dilated pancreatic duct."
+
+## rad1-2612270148bae-047
+- Image rocov2-train-000747: Weeda VB et al. (2016), CC BY, via PubMed Central (PMC4910226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4910226>. Published caption: "Image of magnetic resonance imaging scan showing a large mass in segments 4 to 8 of the liver"
+
+## rad1-2612270148bae-049
+- Image rocov2-test-005775: Ezeh KJ et al. (2021), CC BY, via PubMed Central (PMC8598344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598344>. Published caption: "CT scan of the abdomen showing large nearly circumferential mass at the cecal and terminal ileal.CT: computed tomography"
+
+## rad1-2612270148bae-056
+- Image rocov2-valid-006509: Schmidt E et al. (2021), CC BY, via PubMed Central (PMC8572085) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572085>. Published caption: "Fistulogram of colocutaneous peri-anal fistula."
+
+## rad1-2612270148bae-069
+- Image rocov2-train-003812: Ngom G et al. (2010), CC BY, via PubMed Central (PMC2952784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2952784>. Published caption: "Tip of a pen in the right iliac fossa"
+
+## rad1-2612270148bae-076
+- Image rocov2-train-037799: Essenmacher AC et al. (2018), CC BY, via PubMed Central (PMC6075480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075480>. Published caption: "Axial contrast-enhanced computed tomography of the abdomen and pelvis in delayed phase demonstrating inflammation and extraluminal air in the right lower quadrant at the appendectomy site with high-density appendicoliths (arrowhead)."
+
+## rad1-2612270148bae-079
+- Image rocov2-train-031732: Kairys N et al. (2018), CC BY, via PubMed Central (PMC5965113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965113>. Published caption: "Computed tomography axial image demonstrating gaseous distension of the cecum (solid white arrow) with visualized air-fluid levels within the bowel (dashed white arrow)."
+
+## rad1-2612270148bae-081
+- Image rocov2-train-000560: Rais M et al. (2017), CC BY, via PubMed Central (PMC5516762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516762>. Published caption: "Coronal CT scan of the abdomen and pelvis showing a pseudokidney mass (arrow)."
+
+## rad1-2612270148bae-082
+- Image rocov2-train-047782: Krusiński A et al. (2021), CC BY, via PubMed Central (PMC7803420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803420>. Published caption: "Coronal t1-weighted MRI image with the gadolinium contrast agent, presenting wall thickening and enhancement of the caecum and proximal ascending colon."
+
+## rad1-2612270148bae-087
+- Image rocov2-train-059324: Khazindar AR et al. (2021), CC BY, via PubMed Central (PMC8386321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8386321>. Published caption: "Axial CT Image of the Lower Abdomen With Intravenous and Oral ContrastShows an inflamed thickened appendix with mucosal enhancement and peri-appendiceal fat stranding. Deep into the appendix is a metallic dot that is incompletely seen on the image"
+
+## rad1-2612270148bae-088
+- Image rocov2-train-056989: Sharma M et al. (2008), CC BY, via PubMed Central (PMC2766912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766912>. Published caption: "Arrowhead sign. Plain CT scan shows an arrowhead-shaped contrast collection in the cecum (arrow) due to extension of inflammation from the appendix to the cecum. The inflamed appendix is also seen"

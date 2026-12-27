@@ -1819,3 +1819,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-087
 - Image rocov2-train-048357: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Tufted tube" . Multiple small diverticular like appearance surrounding the ampulla produce d by caseous ulceration gives the tubal outline a Rosette-like appearance [arrow (32)]."
+
+## rad1-2612270148bae-002
+- Image rocov2-train-020338: Shields HM et al. (2018), CC BY, via PubMed Central (PMC6280224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280224>. Published caption: "Case # 2, Mirena hormonal intrauterine device in uterus (arrow), CT of Abdomen."
+
+## rad1-2612270148bae-058
+- Image rocov2-test-009363: Andrews TJ et al. (2022), CC BY, via PubMed Central (PMC9391661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9391661>. Published caption: "CT abdomen with right fallopian tube with surrounding inflammatory change"
+
+## rad1-2612270148bae-078
+- Image rocov2-train-016566: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3914485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914485>. Published caption: "A 25-years-old woman with history of three curettages. HSG result shows that configuration of uterine cavity is totally disturbed. Multiple defects in uterine wall and cavity, considered as secondary to extensive adhesion, involve more than ¾ of the uterine ca"
+
+## rad1-2612270148bae-080
+- Image rocov2-train-058380: Saad-Naguib M et al. (2017), CC BY, via PubMed Central (PMC5643034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5643034>. Published caption: "US image of intrauterine pregnancy."

@@ -1291,3 +1291,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-077
 - Image rocov2-train-012970: Olicker AL et al. (2021), CC BY, via PubMed Central (PMC8005197) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005197>. Published caption: "Chest radiograph demonstrating diffuse patchy opacification of the lungs, an example from an infant with meconium aspiration."
+
+## rad1-2612270148bae-004
+- Image rocov2-train-019081: Kesieme EB et al. (2011), CC BY, via PubMed Central (PMC3251163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3251163>. Published caption: "Chest radiograph showing intestinal loops in the left thoracic cavity."
+
+## rad1-2612270148bae-019
+- Image rocov2-test-004536: Poudel I (2021), CC BY, via PubMed Central (PMC8747478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747478>. Published caption: "Transabdominal ultrasound revealing pyloric channel thickness measuring 4 mm as represented by yellow dotted line."

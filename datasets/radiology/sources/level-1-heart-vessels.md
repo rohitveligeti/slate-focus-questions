@@ -7018,3 +7018,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-099
 - Image rocov2-test-007359: Brito Monteiro M et al. (2021), CC BY, via PubMed Central (PMC8721965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721965>. Published caption: "Transthoracic echocardiography (parasternal short-axis view) showing the presence of mass involving the three cups (arrow)"
+
+## rad1-2612270148bae-016
+- Image rocov2-train-001940: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "J, CECT of the abdomen shows right subhepatic space metastasis (blue arrow), a subcutaneous nodule (green arrow) and double IVCs (red arrows)."
+
+## rad1-2612270148bae-017
+- Image rocov2-train-031780: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image demonstrating a dilated and tortuous splenorenal shunt (arrowheads) communicating between the splenic vein (interrupted arrow) and the left renal vein (asterisk)"
+
+## rad1-2612270148bae-026
+- Image rocov2-train-040400: Choukair MO et al. (2020), CC BY, via PubMed Central (PMC7723428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7723428>. Published caption: "Four chamber view echocardiography showing septal hypertrophyx: Septal hypertrophy"
+
+## rad1-2612270148bae-032
+- Image rocov2-test-000858: Khan JA et al. (2022), CC BY, via PubMed Central (PMC8960555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8960555>. Published caption: "CT scan of the chest, coronal slice, showing the RV lead beyond the ventricular wall. RV: right ventricular"
+
+## rad1-2612270148bae-050
+- Image rocov2-train-044930: Sadiq MF et al. (2014), CC BY, via PubMed Central (PMC3932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932826>. Published caption: "Anteroposterior radiograph of the knee demonstrating multiple venous calcifications (phleboliths) (arrows)."
+
+## rad1-2612270148bae-054
+- Image rocov2-test-000606: Karikalan S et al. (2022), CC BY, via PubMed Central (PMC8980257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980257>. Published caption: "Echocardiogram showing clot in the right ventricle (yellow arrowhead)"
+
+## rad1-2612270148bae-063
+- Image rocov2-train-057517: Xiao M et al. (2021), CC BY, via PubMed Central (PMC7870212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870212>. Published caption: "An echocardiogram showed an irregular mass shadow in the right atrium (↑)."
+
+## rad1-2612270148bae-064
+- Image rocov2-train-000689: Rey C et al. (2007), CC BY, via PubMed Central (PMC2018713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2018713>. Published caption: "Cardiac magnetic resonance. Cardiac magnetic resonance showing right ventricle dilatation with increased wall thinning."
+
+## rad1-2612270148bae-073
+- Image rocov2-train-024917: Algin A et al. (2012), CC BY, via PubMed Central (PMC3506451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3506451>. Published caption: "Transesophageal echocardiography shows a vegetation on the noncoronary cups of the aortic valve. LA: left atrium, LV: left ventricle, RV: right ventricle, AO: aorta, *:vegetation."
+
+## rad1-2612270148bae-074
+- Image rocov2-test-004746: Antala D et al. (2022), CC BY, via PubMed Central (PMC9113610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113610>. Published caption: "Diffuse nodular and thickened enhancing soft tissue replacement of the pericardium"

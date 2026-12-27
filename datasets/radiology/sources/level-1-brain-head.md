@@ -4984,3 +4984,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-097
 - Image rocov2-train-048942: Hoyle JC et al. (2008), CC BY, via PubMed Central (PMC2249602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2249602>. Published caption: "MRI findings one month before initiation of thalidomide, showing marked enhancement of infundibulum (6 mm) and bilateral optic nerves (6 mm)."
+
+## rad1-2612270148bae-009
+- Image rocov2-train-038542: Shah MV et al. (2021), CC BY, via PubMed Central (PMC8155794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8155794>. Published caption: "CT of the head without contrast showing a 7-mm ring-enhancing lesion with a dot-like intrinsic calcification along the right parietal lobe."
+
+## rad1-2612270148bae-039
+- Image rocov2-train-046731: Zeng W et al. (2021), CC BY, via PubMed Central (PMC8094459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8094459>. Published caption: "CT scan images revealed a thickened dermis and excessive growth of the scalp, forming the characteristic scalp folds, without abnormalities of bone or intracranial tissue"
+
+## rad1-2612270148bae-053
+- Image rocov2-train-012011: Liu A et al. (2019), CC BY, via PubMed Central (PMC6552942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6552942>. Published caption: "Small ischemic strokes seen on DWI MRI affecting inferior posterior basal ganglia as well as a smaller right lateral inferior posterior thalamus at the vicinity of LGN"
+
+## rad1-2612270148bae-065
+- Image rocov2-test-002566: Alexandri M et al. (2022), CC BY, via PubMed Central (PMC8796183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796183>. Published caption: "FLAIR axial images demonstrating high signal alterations in the mamillary bodies"

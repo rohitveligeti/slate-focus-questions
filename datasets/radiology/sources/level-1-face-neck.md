@@ -5317,3 +5317,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148474-089
 - Image rocov2-train-025824: Cho TJ et al. (2010), CC BY, via PubMed Central (PMC2988177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988177>. Published caption: "Lateral neck X-ray of case 2 reveals emphysema in the prevertebral space"
+
+## rad1-2612270148bae-012
+- Image rocov2-train-054524: Artul S et al. (2013), CC BY, via PubMed Central (PMC3760209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3760209>. Published caption: "Axial noncontrast head scan at the level of maxillary sinus showing expansive sclerotic mass lesion within the left maxillary sinus without periosteal reaction."
+
+## rad1-2612270148bae-018
+- Image rocov2-train-023756: Cetik F et al. (2006), CC BY, via PubMed Central (PMC1420325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1420325>. Published caption: "CT scan demonstrated a large, contrast enhancing soft tissue lesion pushing the larynx medially."
+
+## rad1-2612270148bae-023
+- Image rocov2-train-029229: Lim R et al. (2021), CC BY, via PubMed Central (PMC7904499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904499>. Published caption: "CT of the temporal bone (axial view) showing soft tissue and fluid in the middle ear with fluid-filled right mastoid air cells. The mastoid portion of the facial canal is dehiscent (arrow). The normal configuration of the ossicles could not be visualized.CT, c"
+
+## rad1-2612270148bae-025
+- Image rocov2-train-034915: Riffle JE et al. (2011), CC BY, via PubMed Central (PMC3350301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350301>. Published caption: "CT scan of right orbital rim mass."
+
+## rad1-2612270148bae-027
+- Image rocov2-test-002418: Bridwell RE et al. (2022), CC BY, via PubMed Central (PMC8917820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8917820>. Published caption: "MRI with contrast of the head and maxillofacial area demonstrating inflammation of the left maxillary and sphenoid sinus cavities as well as orbital involvement. Additional linear dural enhancement along the anterior cranial fossa floor without brain parenchym"
+
+## rad1-2612270148bae-028
+- Image rocov2-test-007720: Al-Mulla AH et al. (2021), CC BY, via PubMed Central (PMC8683699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683699>. Published caption: "Ultrasound biomicroscopy (UBM) of the left eye showing a distended capsular bag with a hyperechoic collection of turbid fluid pushing the intraocular lens (IOL) forward."
+
+## rad1-2612270148bae-044
+- Image rocov2-train-018675: Tolman CJ et al. (2016), CC BY, via PubMed Central (PMC6243326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243326>. Published caption: "Axial T2 weighted turbo inversion recovery magnitude MRI showing a lobulated soft tissue mass (red circle) expanding the nasal septum bilaterally with slight hyperintense signal. Some hypointensities, possible flow voids, are seen."
+
+## rad1-2612270148bae-083
+- Image rocov2-test-005459: Sibal A et al. (2022), CC BY, via PubMed Central (PMC9419466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419466>. Published caption: "Pre-operative View Depicting Distant Proximal Caries With #35."
