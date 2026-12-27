@@ -883,3 +883,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-056
 - Image rocov2-train-012873: Dayasiri K et al. (2020), CC BY, via PubMed Central (PMC7641678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641678>. Published caption: "X-ray spine anteroposterior view: absent L5 vertebra and sacrum and bilateral iliac bones attaching to L4 vertebra."
+
+## rad1-2612270033928-029
+- Image rocov2-test-002752: Farlett R et al. (2022), CC BY, via PubMed Central (PMC9001874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001874>. Published caption: "X-ray of the left arm demonstrating absent radius"
+
+## rad1-2612270033928-039
+- Image rocov2-train-046420: Stark Z et al. (2009), CC BY, via PubMed Central (PMC2654865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654865>. Published caption: "ADO: Radiograph of left femur, age 4 years. Note Erlenmeyer flask deformity of distal femur (arrows) and generalised increased bone density."
+
+## rad1-2612270033928-063
+- Image rocov2-train-030841: Daga BV et al. (2009), CC BY, via PubMed Central (PMC2766876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766876>. Published caption: "Axial contrast-enhanced CT scan shows the spine (arrow) and sacrococcyx (arrowhead) of the bigger fetus surrounded by fat and enclosed in a capsule (curved arrow). A soft-tissue plug is seen (double arrow). Ascites (*) is also seen"
+
+## rad1-2612270033928-076
+- Image rocov2-train-025097: Lee SJ et al. (2010), CC BY, via PubMed Central (PMC2873572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873572>. Published caption: "Sibling C - X-ray of right ankle showing abnormal osteolytic process of epiphyses of distal tibia and fibula, aged 8 yo."

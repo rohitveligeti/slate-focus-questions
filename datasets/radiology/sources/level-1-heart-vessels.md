@@ -4690,3 +4690,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-069
 - Image rocov2-train-053618: Agarwal MM et al. (2007), CC BY, via PubMed Central (PMC2721539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721539>. Published caption: "Magnetic resonance angiography showing critical narrowing of bilateral internal iliac arteries"
+
+## rad1-2612270033928-018
+- Image rocov2-train-054084: Elmassry M et al. (2020), CC BY, via PubMed Central (PMC7491686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7491686>. Published caption: "CT of the chest (axial section) showing one of the inferior vena cava filter struts embedded in the anterior wall of the right ventricle (yellow arrow)."
+
+## rad1-2612270033928-037
+- Image rocov2-train-007661: Bondanza S et al. (2016), CC BY, via PubMed Central (PMC4748096) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4748096>. Published caption: "Anteroposterior view: severe aortic coarctation."
+
+## rad1-2612270033928-041
+- Image rocov2-valid-000537: Shah L et al. (2021), CC BY, via PubMed Central (PMC8519187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519187>. Published caption: "A transthoracic echocardiogram in apical four-chamber view showing severe, torrential central tricuspid regurgitation (blue jet)."
+
+## rad1-2612270033928-046
+- Image rocov2-test-002149: Filippone G et al. (2021), CC BY, via PubMed Central (PMC8641762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641762>. Published caption: "Computed tomography angiography axial scan showing the descending thoracic intraluminal aortic filling defect (red arrow)."
+
+## rad1-2612270033928-047
+- Image rocov2-train-017607: Smith BM et al. (2021), CC BY, via PubMed Central (PMC8128402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128402>. Published caption: "Axial CT scan of the chest identifying bullet fragment in the interventricular septum."
+
+## rad1-2612270033928-054
+- Image rocov2-train-039314: Thomas B et al. (2017), CC BY, via PubMed Central (PMC5965168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965168>. Published caption: "A subxiphoid four chamber view of the heart with color Doppler demonstrates a severe mitral regurgitation jet (arrows).RA, right atrium; RV, right ventricle; LA, left atrium; LV, left ventricle."
+
+## rad1-2612270033928-066
+- Image rocov2-train-009394: Samuelsson S et al. (2018), CC BY, via PubMed Central (PMC5859873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5859873>. Published caption: "TEE demonstrating the lead (long arrow) and the vegetation (short arrow) attached to the lead."
+
+## rad1-2612270033928-067
+- Image rocov2-train-026959: Kubota H et al. (2013), CC BY, via PubMed Central (PMC3891989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3891989>. Published caption: "Reconstructed contrast-enhanced computed tomography scan. Dense atheromatous change was seen in the thoaracic aorta. A penetrating atherosclerotic ulcer was seen in the distal aortic arch (arrow)."
+
+## rad1-2612270033928-077
+- Image rocov2-train-047746: Anastasius EJ et al. (2019), CC BY, via PubMed Central (PMC6368982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6368982>. Published caption: "Contrast-enhanced computed tomography (CECT) of the thorax showed both aortic arches form a complete vascular ring, which encasing the trachea and esophagus. Asterisk (*), complete vascular ring"
+
+## rad1-2612270033928-087
+- Image rocov2-train-009106: Myerson SG (2012), CC BY, via PubMed Central (PMC3305609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305609>. Published caption: "Tricuspid regurgitation; modified short axis cine view in systole, positioned through the tricuspid valve tips. The large regurgitant orifice is easily visualized in this case (arrowed). In some cases, through-plane velocity mapping may give clearer delineatio"
+
+## rad1-2612270033928-089
+- Image rocov2-train-037727: França LA et al. (2013), CC BY, via PubMed Central (PMC4878599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4878599>. Published caption: "Transgastric view by transesophageal echocardiogram in mitral valve level showing the same mass located in the posterior mitral valve annulus close to P2 segment"

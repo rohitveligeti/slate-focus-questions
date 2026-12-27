@@ -973,3 +973,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-063
 - Image rocov2-train-035340: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The sagittal cross section from the computed tomography (CT) of the abdomen and pelvis, performed in 2009, illustrating one of the ovarian masses."
+
+## rad1-2612270033928-026
+- Image rocov2-train-014559: Page R et al. (2014), CC BY, via PubMed Central (PMC4283398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283398>. Published caption: "Ultrasound image showing loops of bowel floating free in amniotic fluid in a fetus at 31 weeks of gestation."
+
+## rad1-2612270033928-034
+- Image rocov2-train-019619: Silva P et al. (2015), CC BY, via PubMed Central (PMC4706883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706883>. Published caption: "Dilated bowel loops seen in 30th-week gestation."
+
+## rad1-2612270033928-048
+- Image rocov2-train-005238: Kutlesic R et al. (2020), CC BY, via PubMed Central (PMC7598584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7598584>. Published caption: "Cesarean scar pregnancy: A gestational sac (GS) containing an embryo with heart action and a crown–rump length (CRL) of 9.6 mm, which corresponded to 7 weeks and 1 day of gestation."
+
+## rad1-2612270033928-079
+- Image rocov2-valid-001412: Restaino S et al. (2022), CC BY, via PubMed Central (PMC9408466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408466>. Published caption: "Ultrasound examination demonstrating a 10 + 4 weeks’ tubal pregnancy with a fetal heartbeat."

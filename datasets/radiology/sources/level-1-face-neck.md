@@ -2842,3 +2842,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-052
 - Image rocov2-train-052297: Chianetta E et al. (2021), CC BY, via PubMed Central (PMC7897435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897435>. Published caption: "Neck CT scan shows a polylobed collection in right para-laryngeal situs and its anatomical relationships"
+
+## rad1-2612270033928-004
+- Image rocov2-valid-004998: Rao AR et al. (2022), CC BY, via PubMed Central (PMC9158926) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9158926>. Published caption: "CT scan shows a lytic lesion with a tooth."
+
+## rad1-2612270033928-008
+- Image rocov2-train-052244: Bredell M et al. (2015), CC BY, via PubMed Central (PMC4330020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330020>. Published caption: "Coronal CT (bone window) depicts expansion of the right mandibular condyle by a soft tissue cancellous lesion with partial interruption of cortical bone and marked shortening of ascending ramus. Note lack of intraosseous trabeculae or calcification."
+
+## rad1-2612270033928-010
+- Image rocov2-train-016677: Sen M et al. (2021), CC BY, via PubMed Central (PMC8116379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116379>. Published caption: "Enhanced CT of the neck. The mass lesion shows poor contrast on the posterior side of the left lobe of the thyroid. No extraglandular infiltration or cervical lymphadenopathy is observed"
+
+## rad1-2612270033928-011
+- Image rocov2-train-035856: Narayanan G et al. (2017), CC BY, via PubMed Central (PMC5322434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5322434>. Published caption: "Coronal postcontrast image showing the mass lesion with nonenhancing areas."
+
+## rad1-2612270033928-017
+- Image rocov2-train-029373: Maughan E et al. (2012), CC BY, via PubMed Central (PMC3954313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954313>. Published caption: "T2 weighted sagittal magnetic resonance imaging showing a smooth, well defined mass arising from the tip of the epiglottis"
+
+## rad1-2612270033928-019
+- Image rocov2-valid-000763: Lachkar A et al. (2022), CC BY, via PubMed Central (PMC9127568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9127568>. Published caption: "Axial CT-scan showing the knife shattering the right eyeball and severing the left optic nerve."
+
+## rad1-2612270033928-027
+- Image rocov2-train-045777: Nagano M et al. (2016), CC BY, via PubMed Central (PMC4912502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4912502>. Published caption: "FDG-PET/CT imaging demonstrated higher FDG uptake in cervical and supraclavicular lymph nodes"
+
+## rad1-2612270033928-038
+- Image rocov2-train-044547: Tan KS et al. (2016), CC BY, via PubMed Central (PMC6243358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243358>. Published caption: "The same lesion on coronal reformatted image showing narrowing of the oropharynx. The hypopharynx is still spacious."
+
+## rad1-2612270033928-053
+- Image rocov2-train-045258: Kamiloglu B et al. (2014), CC BY, via PubMed Central (PMC4057553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4057553>. Published caption: "Panoramic image showing bilateral impacted canine in a female patient."
+
+## rad1-2612270033928-065
+- Image rocov2-test-004360: Alobaidi HA et al. (2022), CC BY, via PubMed Central (PMC8829662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8829662>. Published caption: "The CT image shows a prominent styloid process (arrows) in close proximity to vascular structures. CT: computed tomography"
+
+## rad1-2612270033928-071
+- Image rocov2-train-042604: Tariq H et al. (2014), CC BY, via PubMed Central (PMC3932818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3932818>. Published caption: "CT scan showing anterior and posterior cervical lymphadenopathy."
+
+## rad1-2612270033928-078
+- Image rocov2-train-051503: Huang D et al. (2014), CC BY, via PubMed Central (PMC4186629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4186629>. Published caption: "Plain and enhanced computed tomography scan revealed a soft tissue mass in the left posterior side of the thyroid."
+
+## rad1-2612270033928-080
+- Image rocov2-train-050942: Değirmenci MFK et al. (2018), CC BY, via PubMed Central (PMC5938483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5938483>. Published caption: "Computed tomography image taken one day after the trauma showing discontinuity of the right optic nerve in the sclera at the point of entry to the globe"
+
+## rad1-2612270033928-090
+- Image rocov2-train-042316: Johnson PB et al. (2014), CC BY, via PubMed Central (PMC3972884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3972884>. Published caption: "Axial CT: mucosal thickening of the left maxillary antrum is noted with mural bony thickening (yellow arrow). There are erosive changes involving the lateral pterygoid plates (red arrows)."

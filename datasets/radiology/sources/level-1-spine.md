@@ -1288,3 +1288,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-012
 - Image rocov2-train-000352: Pollak N et al. (2013), CC BY, via PubMed Central (PMC3728529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728529>. Published caption: "Sagittal T2-weighted MRI of the neck shows bright signal representing a prevertebral fluid collection."
+
+## rad1-2612270033928-028
+- Image rocov2-test-003112: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Axial C1-C2 level myelo-CT showing bilateral contrast outside the subarachnoid space (red arrows), as evidence of C1-C2 CSF fistulas."
+
+## rad1-2612270033928-082
+- Image rocov2-train-051878: Vijay S et al. (2017), CC BY, via PubMed Central (PMC5393119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5393119>. Published caption: "Anteroposterior view of lumbosacral spine showing L4-L5 spina bifida."

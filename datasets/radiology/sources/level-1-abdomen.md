@@ -7486,3 +7486,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-070
 - Image rocov2-train-008927: Landa E et al. (2020), CC BY, via PubMed Central (PMC7805503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805503>. Published caption: "CT scan showing pancreatic fluid collection."
+
+## rad1-2612270033928-001
+- Image rocov2-train-000207: Lusvarghi JL et al. (2016), CC BY, via PubMed Central (PMC5074678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074678>. Published caption: "Abdominal radiograph showing strange body image in the left iliac fossa"
+
+## rad1-2612270033928-006
+- Image rocov2-test-005867: Lee JS et al. (2022), CC BY, via PubMed Central (PMC9592479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9592479>. Published caption: "Air bobbles observed in the psoas muscle."
+
+## rad1-2612270033928-013
+- Image rocov2-train-042404: Al-Jabri T et al. (2010), CC BY, via PubMed Central (PMC2933681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933681>. Published caption: "CT scan demonstrating several ill-defined low attenuation lesions with some peripheral enhancement."
+
+## rad1-2612270033928-016
+- Image rocov2-train-003121: Sangster G et al. (2010), CC BY, via PubMed Central (PMC3004405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3004405>. Published caption: "Axial contrast enhanced CT abdomen shows a hypervascular retroperitoneal mass (arrowheads) with enlarged surrounding vessels (large arrow). No cleavage plane is noted between the duodenum and the mass (short arrow). Also the mass contacts the inferior vena cav"
+
+## rad1-2612270033928-022
+- Image rocov2-train-057130: Khorgami Z et al. (2009), CC BY, via PubMed Central (PMC3299187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299187>. Published caption: "Magnetic Resonance Imaging shows huge heterogeneously enhancing mass with some necrotic foci which has filled the abdominal and pelvic cavities."
+
+## rad1-2612270033928-035
+- Image rocov2-train-058707: Harbin AC et al. (2015), CC BY, via PubMed Central (PMC4664788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4664788>. Published caption: "Coronal section of magnetic resonance imaging (MRI) showing 7.3 cm right adrenal mass."
+
+## rad1-2612270033928-040
+- Image rocov2-train-031904: Botwe BO et al. (2017), CC BY, via PubMed Central (PMC6159242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159242>. Published caption: "Demonstrating stomach on the right."
+
+## rad1-2612270033928-043
+- Image rocov2-train-000451: Di Carlo P et al. (2011), CC BY, via PubMed Central (PMC3204291) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3204291>. Published caption: "Computed Tomography scan after four months in case 1. Lesion found in the head of the pancreas (arrowhead)."
+
+## rad1-2612270033928-050
+- Image rocov2-test-006873: Belmoufid N et al. (2022), CC BY, via PubMed Central (PMC9135047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135047>. Published caption: "Contrast-enhanced CT image for Case 4 (axial plane) demonstrating thickening of the large bowel wall and increased mucosal enhancement (arrows)"
+
+## rad1-2612270033928-055
+- Image rocov2-test-001879: Yoshida T et al. (2022), CC BY, via PubMed Central (PMC9051002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9051002>. Published caption: "Abdominal CT. There is irregular wall thickening with a contrast effect on the posterior wall of the lower stomach (yellow arrow). Multiple enlarged lymph nodes are observed on the greater curvature of the stomach (white arrow). No obvious distant metastasis i"
+
+## rad1-2612270033928-056
+- Image rocov2-train-051998: Sandhu A et al. (2011), CC BY, via PubMed Central (PMC3914125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914125>. Published caption: "Abdominal computed tomography featuring the aorta with surrounding soft tissue mass."
+
+## rad1-2612270033928-070
+- Image rocov2-test-006602: McCafferty JA et al. (2022), CC BY, via PubMed Central (PMC9154056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9154056>. Published caption: "Axial CT of the abdomen demonstrating a necrotic mass centred in the tail of the pancreas measuring 57 × 43 mm (green arrows)."
+
+## rad1-2612270033928-074
+- Image rocov2-test-009201: Doya LJ et al. (2022), CC BY, via PubMed Central (PMC9279103) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9279103>. Published caption: "Barium esophagogram showed esophageal dilation with severe narrowing in the lower esophagus (red arrow)."
+
+## rad1-2612270033928-083
+- Image rocov2-valid-002845: Meftah E et al. (2021), CC BY, via PubMed Central (PMC8684629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684629>. Published caption: "Contrast-enhanced CT scan in favor of ischemic duodenum (white arrow)"
+
+## rad1-2612270033928-084
+- Image rocov2-train-042018: Peck J et al. (2020), CC BY, via PubMed Central (PMC7444993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444993>. Published caption: "Percutaneous transhepatic cholangiography showing dilation of the intrahepatic bile ducts (dashed arrow) and common bile duct (straight arrow). Transhepatic needle shown (curved arrow, left)."

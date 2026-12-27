@@ -7585,3 +7585,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-071
 - Image rocov2-train-058673: Nakrani R et al. (2020), CC BY, via PubMed Central (PMC7556087) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7556087>. Published caption: "Initial chest X-ray showing multiple new pulmonary nodules."
+
+## rad1-2612270033928-009
+- Image rocov2-valid-003632: Coba AJ et al. (2021), CC BY, via PubMed Central (PMC8705876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8705876>. Published caption: "Computerized tomograph of the chest showing a 1.7 cm × 2 cm × 1.9 cm cavitary lesion with layering internal fluid within the posterior left lower lobe. There was an additional smaller cavitary lesion within the right upper lobe measuring 5 mm and a 1 cm ground"
+
+## rad1-2612270033928-012
+- Image rocov2-valid-009224: Musaddaq B et al. (2022), CC BY, via PubMed Central (PMC8906153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906153>. Published caption: "MRI post-contrast subtracted axial image of the breast. There is a 12 × 7 mm lesion within the lower central aspect of the breast. This demonstrated Type 3 enhancement. This was given an MRI grading of MRI 4 (BI-RADS 4B). No abnormal axillary lymph nodes were "
+
+## rad1-2612270033928-021
+- Image rocov2-train-022118: Alfahad A et al. (2016), CC BY, via PubMed Central (PMC6195928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195928>. Published caption: "Axial CT image showing partially calcified pleural-based pulmonary nodules."
+
+## rad1-2612270033928-023
+- Image rocov2-train-038071: Riddle ND et al. (2010), CC BY, via PubMed Central (PMC2825505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2825505>. Published caption: "Contrast-enhanced chest CT demonstrates a rounded anterior chest wall mass with osteolysis of the right fifth rib and a large soft tissue component."
+
+## rad1-2612270033928-024
+- Image rocov2-train-012017: Singh D et al. (2018), CC BY, via PubMed Central (PMC5969793) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969793>. Published caption: "The computed tomography (CT) confirming the subcutaneous emphysema (arrowhead) and the extensive pneumomediastinum (arrow)."
+
+## rad1-2612270033928-025
+- Image rocov2-train-037631: Patel VV et al. (2010), CC BY, via PubMed Central (PMC2970938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2970938>. Published caption: "Bilateral randomly distributed variable sized lung parenchymal lesions represent metastasis"
+
+## rad1-2612270033928-031
+- Image rocov2-train-036455: Parekh V et al. (2016), CC BY, via PubMed Central (PMC4875993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4875993>. Published caption: "CT scan with contrast demonstrates a 2.0 cm posterior mediastinal mass abutting the right T9 rib and vertebral body (arrow)."
+
+## rad1-2612270033928-032
+- Image rocov2-valid-002905: Baral N et al. (2021), CC BY, via PubMed Central (PMC9107826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107826>. Published caption: "Chest X-ray at day of admission showing diffuse bilateral infiltrates greater on the right than left."
+
+## rad1-2612270033928-033
+- Image rocov2-test-009009: Alebaji MB et al. (2022), CC BY, via PubMed Central (PMC9098107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098107>. Published caption: "Bilateral inhomogeneous faint lung opacities, the early consolidative process likely of inflammatory origin"
+
+## rad1-2612270033928-036
+- Image rocov2-train-016579: Patti L et al. (2017), CC BY, via PubMed Central (PMC5660768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5660768>. Published caption: "Massive subcutaneous free air."
+
+## rad1-2612270033928-042
+- Image rocov2-train-027663: Saenz Rios F et al. (2020), CC BY, via PubMed Central (PMC7802401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7802401>. Published caption: "CT chest axial view demonstrates scattered patch opacities (circles)."
+
+## rad1-2612270033928-051
+- Image rocov2-train-003048: Mandal S et al. (2020), CC BY, via PubMed Central (PMC7526969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526969>. Published caption: "Positron emission tomography (PET) scan shows increased uptake in the left lower lobe of the lung and hilar and subcarinal lymph nodes"
+
+## rad1-2612270033928-057
+- Image rocov2-train-000108: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Chest radiograph demonstrating a right-sided apical cavitary lesion (yellow arrow) and a chemotherapy port (blue arrow)."
+
+## rad1-2612270033928-060
+- Image rocov2-train-041477: Willekes L et al. (2008), CC BY, via PubMed Central (PMC2278144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2278144>. Published caption: "Chest CT scan. Nodule involving the right lower lobe, laterally, measures 1.1 × .6 cm."
+
+## rad1-2612270033928-061
+- Image rocov2-test-008279: Palmucci S et al. (2021), CC BY, via PubMed Central (PMC8700038) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700038>. Published caption: "A 57-year-old female with p-ANCA associated vasculitidis. Axial high-resolution CT shows patchy ground-glass opacities (arrowheads), predominantly located in the right lower lobe, sparing subpleural regions."
+
+## rad1-2612270033928-062
+- Image rocov2-train-038276: Falidas E et al. (2012), CC BY, via PubMed Central (PMC3457598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3457598>. Published caption: "Transverse CT image of the chest revealing bilateral diffuse subcutaneous emphysema and pneumomediastinum. Free air is noted at the anatomic region of the aortic arch and the descending thoracic aorta."
+
+## rad1-2612270033928-068
+- Image rocov2-train-024421: Gharekhanloo F et al. (2020), CC BY, via PubMed Central (PMC7479738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7479738>. Published caption: "Typical bilateral peripheral ground-glass opacity (GGO) and crazy paving appearance"
+
+## rad1-2612270033928-072
+- Image rocov2-train-054289: Onaiwu CO et al. (2017), CC BY, via PubMed Central (PMC5764217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5764217>. Published caption: "CT chest showing diffuse ground glass opacities"
+
+## rad1-2612270033928-073
+- Image rocov2-train-002109: Pelayo J et al. (2020), CC BY, via PubMed Central (PMC7563040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7563040>. Published caption: "Chest radiograph on prior ED visit showing haziness overlying the right mid and lower lung fields."
+
+## rad1-2612270033928-075
+- Image rocov2-train-003295: Nukaga S et al. (2021), CC BY, via PubMed Central (PMC8272905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272905>. Published caption: "Computed tomography scan of the chest. A computed tomography scan of the chest showing an irregularly shaped solitary nodule in the periphery of the left lower lobe. The nodule was in contact with the pleura, and bronchial dilatation was seen inside the nodule"
+
+## rad1-2612270033928-081
+- Image rocov2-train-022082: Shinohara T et al. (2013), CC BY, via PubMed Central (PMC3670557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3670557>. Published caption: "Computed tomography at the time when our patient complained of severe dyspnea. CT of the chest revealing widespread patchy ground glass changes in bilateral lobes."

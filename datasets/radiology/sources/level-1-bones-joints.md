@@ -3526,3 +3526,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-068
 - Image rocov2-test-008324: Albouk AM et al. (2022), CC BY, via PubMed Central (PMC9298604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298604>. Published caption: "Pelvic x-ray showed severe right hip arthritic changes."
+
+## rad1-2612270033928-005
+- Image rocov2-train-038936: Gabriel A et al. (2019), CC BY, via PubMed Central (PMC6726340) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726340>. Published caption: "PET study demonstrating widespread involvement of bone, liver, spleen, right hilum, mediastinum and retroperitoneum PET - positron emission tomography"
+
+## rad1-2612270033928-014
+- Image rocov2-train-038062: Stadler CB et al. (2021), CC BY, via PubMed Central (PMC7887127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7887127>. Published caption: "Example image from the DROID skeletal radiology dataset. Axial CT slice with two segmented lesions. On the right side of the patient, one sclerotic lesion is segmented. On the left side of the patient, one lytic lesion is segmented. Observe that the whole pelv"
+
+## rad1-2612270033928-015
+- Image rocov2-train-046082: Platter M et al. (2021), CC BY, via PubMed Central (PMC7908667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908667>. Published caption: "Coronal CT image from the same examination as Fig. 1 shows additional areas of soft tissue calcification in the right and left adductor musculature (white arrows)"
+
+## rad1-2612270033928-020
+- Image rocov2-train-000045: Takakura Y et al. (2009), CC BY, via PubMed Central (PMC2762971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2762971>. Published caption: "Abnormal air accumulation in the subcutaneous space of the left thigh."
+
+## rad1-2612270033928-045
+- Image rocov2-train-048807: Hammedi F et al. (2010), CC BY, via PubMed Central (PMC5649735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649735>. Published caption: "Angioscan: subcutaneous hypervascular and well circumscribed mass of the shoulder, without osseous involvement (arrow)."
+
+## rad1-2612270033928-058
+- Image rocov2-train-032520: Nath R et al. (2010), CC BY, via PubMed Central (PMC2911928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2911928>. Published caption: "Pre operative X-ray pelvis with both hips showing bilateral femoral head destruction in an inflammatory arthropathy"
+
+## rad1-2612270033928-064
+- Image rocov2-test-007806: Das S et al. (2022), CC BY, via PubMed Central (PMC8890598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890598>. Published caption: "CT (axial view) abdomen showing evidence of intramuscular and submuscular pus (arrow) with fat stranding around the muscle in the left flank region."
+
+## rad1-2612270033928-086
+- Image rocov2-train-009507: Sivasubramanian G (2021), CC BY, via PubMed Central (PMC8111254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8111254>. Published caption: "Right shoulder X Ray showing air in the soft tissues around shoulder."

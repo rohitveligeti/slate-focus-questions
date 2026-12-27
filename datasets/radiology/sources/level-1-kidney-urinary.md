@@ -2449,3 +2449,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-065
 - Image rocov2-train-035984: Sinclair N et al. (2014), CC BY, via PubMed Central (PMC4052936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4052936>. Published caption: "Axial contrast enhanced CT shows multiple, small, bilateral hypodense kidney lesions in keeping with lymphomatous involvement."
+
+## rad1-2612270033928-007
+- Image rocov2-train-050663: Orcurto A et al. (2013), CC BY, via PubMed Central (PMC3745923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745923>. Published caption: "Left kidney lesion with left para-aortic lymphadenopathies."
+
+## rad1-2612270033928-052
+- Image rocov2-train-009557: Jaeger CD et al. (2014), CC BY, via PubMed Central (PMC4100391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4100391>. Published caption: "Nephrostogram demonstrating midureteral stricture."
+
+## rad1-2612270033928-088
+- Image rocov2-train-001588: Wang G et al. (2021), CC BY, via PubMed Central (PMC8383176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8383176>. Published caption: "Enhanced computed tomography of the scrotum showed a nodular hyperdense shadow in the right epididymis (arrow)."

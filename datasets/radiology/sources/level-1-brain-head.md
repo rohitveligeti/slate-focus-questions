@@ -3109,3 +3109,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002243c-060
 - Image rocov2-train-023633: El Khashab M et al. (2009), CC BY, via PubMed Central (PMC2649056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649056>. Published caption: "Brain CT scan of the patient demonstrates thick clot in the left medial temporal and clot in left middle cerebral artery accompanied by left temporal hypodensity."
+
+## rad1-2612270033928-002
+- Image rocov2-train-028698: Carrena O et al. (2018), CC BY, via PubMed Central (PMC6038650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6038650>. Published caption: "Parietal lobe lesion."
+
+## rad1-2612270033928-003
+- Image rocov2-train-033445: Salam A et al. (2008), CC BY, via PubMed Central (PMC2278152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2278152>. Published caption: "MRI Head showing bilateral symmetrical lesions in both thalami giving high signal changes on T2 weighted images."
+
+## rad1-2612270033928-030
+- Image rocov2-train-045951: Ribigan AC et al. (2020), CC BY, via PubMed Central (PMC7501715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7501715>. Published caption: "MRA axial view showing the presence of multiple stenoses of the arteries of the circle of Willis"
+
+## rad1-2612270033928-044
+- Image rocov2-train-012480: van Burgel ND et al. (2010), CC BY, via PubMed Central (PMC3009961) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009961>. Published caption: "FLAIR at presentation with a diffuse lesion located centrally in the pons."
+
+## rad1-2612270033928-049
+- Image rocov2-train-056902: Diao Z et al. (2010), CC BY, via PubMed Central (PMC2844546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844546>. Published caption: "Magnetic resonance imaging of the brain of the patient, showing multiple lesions in sagittal T1-weighted images after administration of gadolinilum."
+
+## rad1-2612270033928-059
+- Image rocov2-train-056359: Bielen J et al. (2016), CC BY, via PubMed Central (PMC6100612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100612>. Published caption: "Patient A, axial T2-weighted image shows prominent Virchow-Robin spaces bilateral in the centrum semiovale."
+
+## rad1-2612270033928-069
+- Image rocov2-train-024311: Wijeratne T et al. (2020), CC BY, via PubMed Central (PMC7875083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875083>. Published caption: "MRI axial FLAIR image demonstrating hyperintensities in periventricular regions in both parietal, occipital and frontal regions secondary to PRES."
+
+## rad1-2612270033928-085
+- Image rocov2-train-049900: Souirti Z et al. (2014), CC BY, via PubMed Central (PMC4194199) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4194199>. Published caption: "(case 14) CT scan after contrast product injection, axial sequence of the posterior fossa showing empty right lateral sinus (arrow)"
