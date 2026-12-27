@@ -826,3 +826,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-072
 - Image rocov2-train-057929: Cansaran S et al. (2015), CC BY, via PubMed Central (PMC4447471) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4447471>. Published caption: "Figure 1: Fetal MRI showing a cervico-mandibular mass."
+
+## rad1-2612270012386-007
+- Image rocov2-valid-006709: Gordillo C et al. (2022), CC BY, via PubMed Central (PMC9055977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055977>. Published caption: "Sagittal contrast images show the same mass (red arrow) exerting a mass effect and displacing the urinary bladder superiorly (yellow arrow)"

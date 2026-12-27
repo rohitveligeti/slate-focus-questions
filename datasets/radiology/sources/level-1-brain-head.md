@@ -2863,3 +2863,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-075
 - Image rocov2-test-000324: Ahmad M et al. (2022), CC BY, via PubMed Central (PMC8873417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8873417>. Published caption: "Axial T1 post-contrast of sinus pericranii.The image is showing dilated scalp vein that enhances with contrast (yellow arrow) in stark comparison to APCs. APCs do not enhance due to their fibrous nature.APC: atretic parietal encephaloceles"
+
+## rad1-2612270012386-008
+- Image rocov2-train-027384: Shams A et al. (2021), CC BY, via PubMed Central (PMC8016531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8016531>. Published caption: "Brain MR fluid-attenuated inversion recovery (FLAIR) axial image. Bilateral anterior thalamic high signal intensity corresponding to the areas of diffusion restriction."
+
+## rad1-2612270012386-049
+- Image rocov2-train-007838: Berg A et al. (2021), CC BY, via PubMed Central (PMC8102158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8102158>. Published caption: "Enhancing trigeminal nerves (pink arrows) Axial Gd-enhanced T1 weighted image."
+
+## rad1-2612270012386-054
+- Image rocov2-train-052433: Rocha AJ et al. (2020), CC BY, via PubMed Central (PMC7752477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752477>. Published caption: "MRI show a hyperintense left cerebellar focal lesion on T2‐weighted imaging"
+
+## rad1-2612270012386-076
+- Image rocov2-train-036222: Liberatore A et al. (2016), CC BY, via PubMed Central (PMC5019923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5019923>. Published caption: "Axial head MRA image demonstrating flow-related contrast from the internal carotid arteries entering the cavernous sinuses (arrows), suggesting bilateral carotid-cavernous fistulas."
+
+## rad1-2612270012386-090
+- Image rocov2-test-006389: Ambia AR et al. (2022), CC BY, via PubMed Central (PMC8853718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853718>. Published caption: "Axial MRI FLAIR sequence showing a hyperintense signal mainly involving the pons (arrowhead).MRI: magnetic resonance imaging; FLAIR: fluid-attenuated inversion recovery"

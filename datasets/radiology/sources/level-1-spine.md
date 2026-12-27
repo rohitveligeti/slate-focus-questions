@@ -1159,3 +1159,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-085
 - Image rocov2-train-023682: Zimmer V (2020), CC BY, via PubMed Central (PMC7562894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562894>. Published caption: "Sagittal images likewise indicate curvilinear periodontoid calcifications in the transverse ligament and the atlantoaxial space"
+
+## rad1-2612270012386-030
+- Image rocov2-valid-000805: Yadav AK et al. (2021), CC BY, via PubMed Central (PMC8636984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636984>. Published caption: "X-ray showing residual right cervical rib (postoperative) and left cervical rib.(shown by arrowhead)."
+
+## rad1-2612270012386-047
+- Image rocov2-train-012611: Vaidyanathan S et al. (2008), CC BY, via PubMed Central (PMC2546370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2546370>. Published caption: "Intravenous urography, performed on 10 April 2006: Twenty minutes film showed smooth bladder outline. The electrodes and wires of sacral anterior root stimulator were seen."
+
+## rad1-2612270012386-053
+- Image rocov2-train-040611: Nituleasa A et al. (2021), CC BY, via PubMed Central (PMC8206866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8206866>. Published caption: "Cervical spine CT scan reveals C1-C2 degeneration with loss of bone integrity (arrow).CT: computed tomography. C. 1: cervical vertebra one. C. 2: cervical vertebra two"
+
+## rad1-2612270012386-087
+- Image rocov2-train-008169: Delaney FT et al. (2021), CC BY, via PubMed Central (PMC8171131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171131>. Published caption: "Axial CT image in case 2. Ill-defined sclerotic lesion with the T10 vertebral body (red arrow) incidentally detected on abdominal CT for an unrelated indication. Further investigation with bone scintigraphy was arranged."
+
+## rad1-2612270012386-089
+- Image rocov2-train-014524: Naidoo NG et al. (2014), CC BY, via PubMed Central (PMC4198782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4198782>. Published caption: "Magnified image showing swab between T12 and L1 vertebral levels (arrow)."

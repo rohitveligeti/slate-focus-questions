@@ -3226,3 +3226,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-084
 - Image rocov2-train-024338: Electricwala AJ et al. (2017), CC BY, via PubMed Central (PMC5356992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5356992>. Published caption: "A plain X-ray showing dispersed calcification close to the periosteum of the greater trochanter of the femur"
+
+## rad1-2612270012386-001
+- Image rocov2-train-014873: Arafah MA et al. (2021), CC BY, via PubMed Central (PMC8073198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8073198>. Published caption: "Immediate postoperative X-ray of the left hip arthroplasty performed using the Wagner SL (Zimmer Biomet, Warsaw, IN, USA) implant."
+
+## rad1-2612270012386-006
+- Image rocov2-train-015650: Yilmaz S et al. (2014), CC BY, via PubMed Central (PMC4290649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4290649>. Published caption: "The sagittal section of the popliteal mass on MRI showed the enormous mass."
+
+## rad1-2612270012386-013
+- Image rocov2-train-016608: Kapoor C et al. (2017), CC BY, via PubMed Central (PMC5323026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5323026>. Published caption: "MRI T2-weighted section. Shows a lytic lesion in the proximal portion of the right femur."
+
+## rad1-2612270012386-014
+- Image rocov2-train-052756: Punyaratabandhu T et al. (2017), CC BY, via PubMed Central (PMC5494097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5494097>. Published caption: "Plain radiograph showing expansile osteolytic lesion involving the entire length of the first metacarpal."
+
+## rad1-2612270012386-022
+- Image rocov2-train-010332: Carmichael K et al. (2018), CC BY, via PubMed Central (PMC6003790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6003790>. Published caption: "Radiograph showing spanning external fixator in place."
+
+## rad1-2612270012386-042
+- Image rocov2-train-039740: Williams JL et al. (2020), CC BY, via PubMed Central (PMC7434258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434258>. Published caption: "Right shoulder radiograph demonstrates a radiolucency (arrow) in the right proximal humerus on the initial visit."
+
+## rad1-2612270012386-051
+- Image rocov2-train-026758: Grissa MH et al. (2017), CC BY, via PubMed Central (PMC5965424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965424>. Published caption: "Radiograph of the pelvis of a 14-year-old patient showing an avulsion of the right lesser trochanter (arrow) compared to the left normal hip."
+
+## rad1-2612270012386-072
+- Image rocov2-train-057430: Rethnam U et al. (2007), CC BY, via PubMed Central (PMC2241768) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2241768>. Published caption: "Implant failure at 13 months post-op."
+
+## rad1-2612270012386-084
+- Image rocov2-train-038863: Tran AT et al. (2021), CC BY, via PubMed Central (PMC8063688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8063688>. Published caption: "Topogram showing left (L) humerus (white arrows), ulna (pink arrows) and radius (yellow arrows) smaller than the opposite side (R). (Color version of figure is available online.)"
+
+## rad1-2612270012386-088
+- Image rocov2-train-021010: Gündeş H et al. (2010), CC BY, via PubMed Central (PMC2984580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984580>. Published caption: "PA radiograph of the right wrist. There was a radiolucent lesion measuring 11 mm in diameter at the center of the lunate with round margins. There was no scalloping, septae formation or cortical thinning."

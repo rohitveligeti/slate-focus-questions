@@ -6736,3 +6736,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-086
 - Image rocov2-train-057661: Lin HT et al. (2021), CC BY, via PubMed Central (PMC7899259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7899259>. Published caption: "Football sign. Football sign in a patient with acute abdominal pain. A vertically oriented oval radiolucency in the central part of the abdomen (white arrows) indicating pneumoperitoneum can be seen on this supine abdominal x-ray."
+
+## rad1-2612270012386-005
+- Image rocov2-train-050677: Ball CG et al. (2013), CC BY, via PubMed Central (PMC3599755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599755>. Published caption: "Soft tissue gas of the right abdominal wall."
+
+## rad1-2612270012386-017
+- Image rocov2-train-050688: Christoforides C et al. (2013), CC BY, via PubMed Central (PMC3639683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3639683>. Published caption: "Coronal plane of patients preoperative MRI scan, demonstrating the right quadrant huge mass."
+
+## rad1-2612270012386-019
+- Image rocov2-train-003878: Lingamfelter D et al. (2007), CC BY, via PubMed Central (PMC1950516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950516>. Published caption: "An axial CT image obtained during hepatic arterial phase demonstrates a heterogeneous enhancement of an approximately 22 × 14 cm hepatic mass involving the right hepatic lobe with a central region of hypoattenuation."
+
+## rad1-2612270012386-020
+- Image rocov2-train-047948: Eaton C et al. (2010), CC BY, via PubMed Central (PMC3021860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3021860>. Published caption: "Coronal computerized tomograms of chest, abdomen, and pelvis with arrows highlighting foci of axillary and retroperitoneal adenopathy."
+
+## rad1-2612270012386-028
+- Image rocov2-train-041551: Landa E et al. (2021), CC BY, via PubMed Central (PMC7914033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914033>. Published caption: "CT abdomen without contrast demonstrating diffuse peripancreatic stranding"
+
+## rad1-2612270012386-029
+- Image rocov2-train-033909: Kurishima K et al. (2013), CC BY, via PubMed Central (PMC3915655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3915655>. Published caption: "Abdominal computed tomography (CT) scan at the time of recurrence revealed massive ascites."
+
+## rad1-2612270012386-033
+- Image rocov2-train-045452: DeCino A et al. (2021), CC BY, via PubMed Central (PMC7971729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971729>. Published caption: "Contrast-enhanced abdominal CT demonstrating diffuse gastric wall thickening (up to 1.6 cm) with mucosal enhancement. CT: computed tomography"
+
+## rad1-2612270012386-035
+- Image rocov2-train-019483: Klimko A et al. (2021), CC BY, via PubMed Central (PMC8144076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8144076>. Published caption: "Abdominal radiography conducted at admission showing air-fluid levels (red arrows)."
+
+## rad1-2612270012386-037
+- Image rocov2-train-029442: Diaconu C et al. (2010), CC BY, via PubMed Central (PMC3019029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019029>. Published caption: "Abdominal computed tomography scan with contrast during the arterial phase. Multiple low– density masses in the liver; ill defined, low–density mass, in the pancreas."
+
+## rad1-2612270012386-038
+- Image rocov2-train-016591: Kasi PM (2013), CC BY, via PubMed Central (PMC3586442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3586442>. Published caption: "Coronal section on a computerized tomography (CT) scan showing severe fecal impaction. In this particular section, the rectum is noted to be distended up to approximately 16 centimeters."
+
+## rad1-2612270012386-044
+- Image rocov2-train-056362: Naitoh I et al. (2009), CC BY, via PubMed Central (PMC2740269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740269>. Published caption: "Magnetic resonance cholangiopancreatography reveals stricture of the intrahepatic bile ducts with prestenotic dilatation in the left lateral segment (arrows)."
+
+## rad1-2612270012386-052
+- Image rocov2-train-051852: Kamiya M et al. (2020), CC BY, via PubMed Central (PMC7399003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399003>. Published caption: "Multiple liver metastases and ascites on the liver surface were observed by CT (axial section image) 1 month after surgery"
+
+## rad1-2612270012386-055
+- Image rocov2-train-054042: Qureshi SA et al. (2009), CC BY, via PubMed Central (PMC2803939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803939>. Published caption: "X ray of the abdomen showing calcification in right iliac fossa."
+
+## rad1-2612270012386-059
+- Image rocov2-valid-001972: Abernethy P et al. (2021), CC BY, via PubMed Central (PMC8803241) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803241>. Published caption: "Abdominal radiograph showing the aggregation of button magnets in the right upper quadrant."
+
+## rad1-2612270012386-060
+- Image rocov2-test-001839: Morishita S et al. (2022), CC BY, via PubMed Central (PMC9339448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339448>. Published caption: "Contrast-enhanced computed tomography of the abdomen reveals a mesenteric lobulated mass with an artery running through the center (arrow)"
+
+## rad1-2612270012386-062
+- Image rocov2-train-037643: Ismail E et al. (2015), CC BY, via PubMed Central (PMC4641425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641425>. Published caption: "Splenic collection 9 cm big axis"
+
+## rad1-2612270012386-063
+- Image rocov2-train-026119: Kinaan M et al. (2021), CC BY, via PubMed Central (PMC7692538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7692538>. Published caption: "Cross-sectional abdominal computed tomography shows bilateral adrenal nodular hyperplasia (arrows) in Patient 1 with simple virilizing congenital adrenal hyperplasia."
+
+## rad1-2612270012386-067
+- Image rocov2-train-009020: Aljefri A et al. (2009), CC BY, via PubMed Central (PMC2981843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981843>. Published caption: "An 18 year-old female with right lower quadrant pain. CT scan with oral and IV contrast shows an appendicolith in an inflamed appendix"
+
+## rad1-2612270012386-071
+- Image rocov2-valid-009735: Ganta N et al. (2022), CC BY, via PubMed Central (PMC8930434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930434>. Published caption: "MRI of the abdomen showing the gallbladder hydrops (arrow)MRI: magnetic resonance imaging"
+
+## rad1-2612270012386-075
+- Image rocov2-train-007824: Campbell DJ et al. (2021), CC BY, via PubMed Central (PMC7869882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7869882>. Published caption: "Coronal CT image revealing a 4.6 cm by 3.6 cm hypoattenuating mass (arrow) in the HOP."
+
+## rad1-2612270012386-078
+- Image rocov2-train-059936: Vlachos K et al. (2011), CC BY, via PubMed Central (PMC3128041) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3128041>. Published caption: "Axial contrast enhanced CT image of the mid abdomen shows a heterogeneous fibrofatty mass within the root of the mesentery containing a focus of calcification."
+
+## rad1-2612270012386-080
+- Image rocov2-train-006984: Mathews R et al. (2011), CC BY, via PubMed Central (PMC3113714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3113714>. Published caption: "Duodenum and the small bowel lying on the right side of the midline (arrow)."
+
+## rad1-2612270012386-082
+- Image rocov2-train-018164: Cissé M et al. (2010), CC BY, via PubMed Central (PMC2876173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876173>. Published caption: "Left-sided liver and right-sided spleen."
+
+## rad1-2612270012386-086
+- Image rocov2-train-001796: Muhanna A et al. (2021), CC BY, via PubMed Central (PMC8409462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409462>. Published caption: "Transversal T1-weighted magnetic resonance image of the abdomen after contrast. Transversal T1-weighted magnetic resonance image of the abdomen after contrast showing right adrenal mass measuring 5 cm x 2.6 cm"
+
+## rad1-2612270012386-091
+- Image rocov2-train-020247: Nordt SP et al. (2015), CC BY, via PubMed Central (PMC4703166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703166>. Published caption: "Coronal view of abdomen. Arrow denoting multiple drug packets in distal stomach."

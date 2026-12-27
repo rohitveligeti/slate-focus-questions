@@ -4336,3 +4336,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-087
 - Image rocov2-train-028660: Chioukh FZ et al. (2016), CC BY, via PubMed Central (PMC5268805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5268805>. Published caption: "Chest x-ray showing increase of the cardiac area"
+
+## rad1-2612270012386-003
+- Image rocov2-train-043909: Singh M et al. (2009), CC BY, via PubMed Central (PMC2740201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740201>. Published caption: "Chest X-ray showing pacemaker and pacing leads."
+
+## rad1-2612270012386-011
+- Image rocov2-train-057850: Chung BH et al. (2021), CC BY, via PubMed Central (PMC8104289) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8104289>. Published caption: "Axial view of two-year follow-up computed tomography angiography (CTA) taken 2 years after EVAR shows massive type II endoleak from lumbar arteries (arrow) with over 10 mm increase in sac diameter."
+
+## rad1-2612270012386-021
+- Image rocov2-valid-005899: Jilani D et al. (2022), CC BY, via PubMed Central (PMC9309010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309010>. Published caption: "A well-circumscribed and homogenous mass can be seen on transthoracic echocardiogram."
+
+## rad1-2612270012386-040
+- Image rocov2-train-058119: Cardoso C et al. (2013), CC BY, via PubMed Central (PMC3651723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651723>. Published caption: "Moderate to severe mitral regurgitation (red) seen in echocardiography (parasternal view)."
+
+## rad1-2612270012386-056
+- Image rocov2-valid-003721: Robalo MM et al. (2022), CC BY, via PubMed Central (PMC9375829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375829>. Published caption: "Transthoracic echocardiogram with a clear intracardiac mass (A) obstructing the mitral valve (B) in diastole."
+
+## rad1-2612270012386-058
+- Image rocov2-valid-000223: Munshi R et al. (2021), CC BY, via PubMed Central (PMC8554379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8554379>. Published caption: "Transesophageal echocardiogram with a mid-position view showing severe mitral regurgitation (red arrow) going through the necrotic core of the vegetation"
+
+## rad1-2612270012386-064
+- Image rocov2-train-020244: Mannoubi S et al. (2020), CC BY, via PubMed Central (PMC8329599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8329599>. Published caption: "Transthoracic echocardiography aspect of the left free wall showing non compacted trabeculation (circle)."
+
+## rad1-2612270012386-070
+- Image rocov2-train-027304: Ayoub C et al. (2015), CC BY, via PubMed Central (PMC4502547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4502547>. Published caption: "Apical four chamber view post pericardiocentesis demonstrating apical ballooning (red arrows) as a result of apical and peri-apical akinesis"
+
+## rad1-2612270012386-079
+- Image rocov2-train-008103: Chun KJ et al. (2014), CC BY, via PubMed Central (PMC4230030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4230030>. Published caption: "A computed tomogram demonstrated a pericardial fluid collection around the heart."
+
+## rad1-2612270012386-095
+- Image rocov2-train-050941: Paik P et al. (2018), CC BY, via PubMed Central (PMC5844666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844666>. Published caption: "Chest computerized tomography (CT) scan (sagittal view) with contrast performed on a prior admission confirming the presence of a duplicated superior vena cava (SVC) (marked by yellow arrow) draining into the coronary sinus."

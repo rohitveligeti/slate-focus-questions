@@ -2434,3 +2434,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-083
 - Image rocov2-train-004594: Mishra SK et al. (2010), CC BY, via PubMed Central (PMC4993830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993830>. Published caption: "Panoramic radiograph showing a submerged deciduous mandibular left second molar"
+
+## rad1-2612270012386-010
+- Image rocov2-train-053002: Bruschi GB et al. (2021), CC BY, via PubMed Central (PMC8427251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8427251>. Published caption: "Periapical X-ray taken with the paralleling technique of the clinical situation shown in figure 6, immediately after implant insertion. When compared with Figure 5, it is clear that the implant tip is above the original sinus floor and that is surrounded by so"
+
+## rad1-2612270012386-012
+- Image rocov2-train-054186: Hong SB et al. (2010), CC BY, via PubMed Central (PMC2895521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2895521>. Published caption: "Postoperative panoramic radiograph following sinus re-augmentation along with the placement of dental implants."
+
+## rad1-2612270012386-015
+- Image rocov2-train-057208: Ongom PA et al. (2014), CC BY, via PubMed Central (PMC3917526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3917526>. Published caption: "Lateral radiograph of the head and neck. This shows a bullet lodged in the neck, anterior to the bodies of cervical vertebrae 6 and 7."
+
+## rad1-2612270012386-023
+- Image rocov2-train-057395: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4475538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475538>. Published caption: "Preoperative X-ray of the skull, lateral view, showing the bullet (B) in the left parapharyngeal space at the level of the atlas (A)."
+
+## rad1-2612270012386-024
+- Image rocov2-test-003020: Algossy HK et al. (2022), CC BY, via PubMed Central (PMC9030664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9030664>. Published caption: "Axial bone window computed tomography. The image shows the diffuse osseous expansion of the facial bones and mandible (blue arrow) with internal serpiginous lucent areas and dense trabeculae (white arrow). There is also loss of corticomedullary differentiation"
+
+## rad1-2612270012386-025
+- Image rocov2-train-044555: Ali IK et al. (2018), CC BY, via PubMed Central (PMC5933576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933576>. Published caption: "Lateral cephalogram demonstrating multiple punched-out radiolucent lesions in the mandible involving the ramus and condylar regions."
+
+## rad1-2612270012386-031
+- Image rocov2-test-009855: Al Arfaj D et al. (2022), CC BY, via PubMed Central (PMC9436620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9436620>. Published caption: "The paranasal axial CT scan demonstrates the right ethmoid sinus besides nasal hollow bulk by orbital then intracranial engrossment."
+
+## rad1-2612270012386-034
+- Image rocov2-test-002977: Berrada O et al. (2022), CC BY, via PubMed Central (PMC9206928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206928>. Published caption: "CT scan (C+)– axial section-hypodense mass compressing the aerodigestive tract."
+
+## rad1-2612270012386-039
+- Image rocov2-train-011413: Roy S et al. (2021), CC BY, via PubMed Central (PMC8054931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054931>. Published caption: "Contrast enhanced CT imaging showed an enhancing well-defined ovoid mass (5-point star) on the right side of the face with no bony erosion. CT: Computed tomography"
+
+## rad1-2612270012386-045
+- Image rocov2-test-006840: Ching ME et al. (2021), CC BY, via PubMed Central (PMC8589502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589502>. Published caption: "Numerous, short, tortuous, hyperdense threads revealed bilaterally in the maxillofacial region."

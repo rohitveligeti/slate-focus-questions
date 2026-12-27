@@ -2221,3 +2221,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012e3a-065
 - Image rocov2-valid-008624: Sangey TI et al. (2022), CC BY, via PubMed Central (PMC9448560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9448560>. Published caption: "Contrast axial view section shows an ill-defined margin between the exophytic mass and the kidney (curved yellow arrow)."
+
+## rad1-2612270012386-061
+- Image rocov2-train-010750: Kavaguti SK et al. (2011), CC BY, via PubMed Central (PMC3147139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3147139>. Published caption: "Computed tomographic scan of the abdomen showing a rounded appearance of the abdomen, markedly dilated and tortuous left ureter (arrows), and severe pelvicalyceal dilatation."
+
+## rad1-2612270012386-065
+- Image rocov2-train-013516: Efe E et al. (2014), CC BY, via PubMed Central (PMC4251884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4251884>. Published caption: "The anterograde pyelography was taken through the nephrostomy catheter and the contrast material was not transmitted to the bladder in the ureterovesical junction."
+
+## rad1-2612270012386-074
+- Image rocov2-train-019842: Dell'Atti L (2017), CC BY, via PubMed Central (PMC5734078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734078>. Published caption: "Transrectal ultrasound in longitudinal section of prostate shows mild calcifications with 1 or multiple small foci without coarse shadow."
+
+## rad1-2612270012386-083
+- Image rocov2-train-001534: Ibilibor C et al. (2018), CC BY, via PubMed Central (PMC6008951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6008951>. Published caption: "Axial view of pelvic CT image demonstrating emphysematous changes in the bulb of the corpus spongiosum."
+
+## rad1-2612270012386-085
+- Image rocov2-train-006695: Mitreski G et al. (2017), CC BY, via PubMed Central (PMC5265200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265200>. Published caption: "Hypo-enhancing soft tissue fills the right renal pelvis, obliterating sinus fat and propagating along the proximal ureter (arrows). The overall reniform shape of the kidney is preserved, and the parenchyma is stretched but not invaded (arrowheads)"
+
+## rad1-2612270012386-093
+- Image rocov2-train-003970: Reddy PP (2007), CC BY, via PubMed Central (PMC2721572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721572>. Published caption: "Renal ultrasound demonstrating left renal duplication"
+
+## rad1-2612270012386-094
+- Image rocov2-train-039418: Bianchi D et al. (2017), CC BY, via PubMed Central (PMC5585603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585603>. Published caption: "Preoperative computed tomography (CT) scan showing a right renal mass."

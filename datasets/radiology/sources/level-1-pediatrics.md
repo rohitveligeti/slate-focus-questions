@@ -802,3 +802,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012860-007
 - Image rocov2-train-008858: Grivas TB et al. (2006), CC BY, via PubMed Central (PMC1635062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1635062>. Published caption: "The method of thoracic ratios in the scoliotic rib – cage of a boy aged 1 year 7 months."
+
+## rad1-2612270012386-046
+- Image rocov2-train-006140: Dalle Carbonare L et al. (2021), CC BY, via PubMed Central (PMC8508986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8508986>. Published caption: "Radiologic image of right hand of patient 1. Note the absence of ossification of the carpal bones, in particular dysmorphism of the base of the second metacarpus and of the intermediate phalanx of the 5th finger."
+
+## rad1-2612270012386-092
+- Image rocov2-train-038331: Al Yaqoubi HN et al. (2018), CC BY, via PubMed Central (PMC6035819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6035819>. Published caption: "Lower limb X-ray showing complete fusion of both femurs."
