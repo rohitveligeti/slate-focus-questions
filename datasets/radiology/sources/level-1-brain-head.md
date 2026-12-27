@@ -3238,3 +3238,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-080
 - Image rocov2-train-008538: Eran A et al. (2016), CC BY, via PubMed Central (PMC4805615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805615>. Published caption: "A 19-year-old male, following a high energy motor vehicle accident with hemorrhagic contusions in the temporal lobes bilaterally. Note pneumocephalus anterior to the right temporal lobe, small amount of subarachnoid blood along the right tentorial leaf and sub"
+
+## rad1-2612270028b94-002
+- Image rocov2-train-051032: Sittambalam CD et al. (2012), CC BY, via PubMed Central (PMC3714070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714070>. Published caption: "MRI of patient showing multiple ring-enhanced lesions in the cerebellum."
+
+## rad1-2612270028b94-010
+- Image rocov2-train-017383: Paliwal VK et al. (2008), CC BY, via PubMed Central (PMC2771986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771986>. Published caption: "T2 weighted MRI brain coronal section showing parasagittal hyper intense mass with mass effect"
+
+## rad1-2612270028b94-012
+- Image rocov2-train-016116: Wittgrove C et al. (2018), CC BY, via PubMed Central (PMC6333264) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333264>. Published caption: "MRI on admission shows periventricular white matter changes on FLAIR sequence (red arrowhead).MRI: Magnetic resonance imaging; FLAIR: Fluid-attenuated inversion recovery."
+
+## rad1-2612270028b94-037
+- Image rocov2-train-016140: Mikami T et al. (2012), CC BY, via PubMed Central (PMC3583151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3583151>. Published caption: "Reconstructed coronal view of a CT image taken at the first visit. A contrast enhanced lesion can be seen within the right frontal lobe area. A low density area is located in the right orbit, just below the upper margin."
+
+## rad1-2612270028b94-043
+- Image rocov2-train-046090: Hashmi MA et al. (2010), CC BY, via PubMed Central (PMC2840973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840973>. Published caption: "T1-weighted image showing thickened trigeminal nerves bilaterally as shown by arrows"
+
+## rad1-2612270028b94-047
+- Image rocov2-train-012192: Birenbaum D (2010), CC BY, via PubMed Central (PMC2823144) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823144>. Published caption: "Large intraparenchymal ICH"
+
+## rad1-2612270028b94-085
+- Image rocov2-train-045331: Imam SF et al. (2017), CC BY, via PubMed Central (PMC5690469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690469>. Published caption: "Axial view on contrast CT scan showing superior sagittal sinus blockage CT: computed tomography"

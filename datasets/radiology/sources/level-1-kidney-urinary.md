@@ -2527,3 +2527,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-085
 - Image rocov2-test-003365: Muhamad MS et al. (2022), CC BY, via PubMed Central (PMC9021966) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9021966>. Published caption: "Simultaneous IVP and right side antegrade pyelography, partial duplex collecting system in the right side is detected."
+
+## rad1-2612270028b94-053
+- Image rocov2-train-049178: Ghazali N et al. (2012), CC BY, via PubMed Central (PMC3447327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3447327>. Published caption: "Nonenhancing hypodense mass in the anterolateral cortex of right kidney and absence of left kidney from previous nephrectomy."
+
+## rad1-2612270028b94-066
+- Image rocov2-train-042781: Khan MA et al. (2012), CC BY, via PubMed Central (PMC3477554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477554>. Published caption: "Perinephric stranding."
+
+## rad1-2612270028b94-070
+- Image rocov2-train-050642: Bayhan GI et al. (2015), CC BY, via PubMed Central (PMC4402180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402180>. Published caption: "Fistulography of the patient. The opaque material was given from the mouth of the fistula at the level of the penoscrotal region. The opaque material extended superiorly to the inferior level of the coccyx and terminated under the skin."
+
+## rad1-2612270028b94-077
+- Image rocov2-train-022109: Patel NH et al. (2017), CC BY, via PubMed Central (PMC5451772) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5451772>. Published caption: "Coronal image of delayed phase demonstrating exophytic renal lesion within the right lower pole of the kidney."

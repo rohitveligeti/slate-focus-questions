@@ -1057,3 +1057,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-055
 - Image rocov2-train-029795: Ahmed AK et al. (2021), CC BY, via PubMed Central (PMC8054941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8054941>. Published caption: "Sagittal portal venous phase CT of the abdomen and pelvis. Note the IUD in situ (orange arrow) and the presacral fat stranding (blue arrow). IUD: intrauterine device."
+
+## rad1-2612270028b94-039
+- Image rocov2-train-039990: Spanoudaki A et al. (2008), CC BY, via PubMed Central (PMC2588583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2588583>. Published caption: "Thin section contrast-enhanced computed tomography of the lower abdomen. Thin section contrast-enhanced CT scan targeted at the level of the mass reveals a thin stalk (black arrow) connecting the mass (white arrow) with the upper left body of the uterus (arrow"
+
+## rad1-2612270028b94-063
+- Image rocov2-train-059162: Mathur P et al. (2018), CC BY, via PubMed Central (PMC5799626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5799626>. Published caption: "Axial postcontrast CT shows enlarged right iliac lymph node."
+
+## rad1-2612270028b94-073
+- Image rocov2-train-047215: Li Z et al. (2020), CC BY, via PubMed Central (PMC7478760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478760>. Published caption: "Pelvic CT revealed a collection of gas and purulent exudates in the prostate gland (arrow) on day 8 of admission (before aspiration)."
+
+## rad1-2612270028b94-075
+- Image rocov2-train-016565: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3914485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3914485>. Published caption: "A 24 years old woman with history of three curettages. HSG detected a small filling defect with totally sharp contour and typical synechiae. The adhesion involves less than ¼ of uterine cavity."

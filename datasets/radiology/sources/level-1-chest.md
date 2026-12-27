@@ -7909,3 +7909,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-086
 - Image rocov2-test-006852: Asemota IR et al. (2021), CC BY, via PubMed Central (PMC8572323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8572323>. Published caption: "CT chest with contrast showing anterior mediastinal mass (yellow mass) measuring 3.16 cm transverse diameter"
+
+## rad1-2612270028b94-001
+- Image rocov2-test-008454: Wojtyś ME et al. (2022), CC BY, via PubMed Central (PMC9599094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9599094>. Published caption: "CT of the lungs. A single nodule is observed in the right lung (arrow)."
+
+## rad1-2612270028b94-003
+- Image rocov2-train-032653: Kafle S et al. (2021), CC BY, via PubMed Central (PMC8352746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352746>. Published caption: "Coronal view of CT showing subcutaneous emphysema (shown by yellow arrows)"
+
+## rad1-2612270028b94-007
+- Image rocov2-valid-007303: Dirie AMH et al. (2022), CC BY, via PubMed Central (PMC8844783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844783>. Published caption: "CT scan showing pneumomediastinum (red arrows), pneumorrhachis (blue arrows) and subcutaneous emphysema (green arrows). (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## rad1-2612270028b94-013
+- Image rocov2-test-005158: Joshi RR et al. (2022), CC BY, via PubMed Central (PMC8813585) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8813585>. Published caption: "The yellow highlighted regions on this patient's PET/CT represent areas of lymphadenopathy concerning for malignancy. PET/CT: positron emissions tomography/computed tomography"
+
+## rad1-2612270028b94-014
+- Image rocov2-train-047693: Tadiotto E et al. (2019), CC BY, via PubMed Central (PMC6333069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6333069>. Published caption: "Chest CT scan showing the large mediastinal mass"
+
+## rad1-2612270028b94-015
+- Image rocov2-train-021135: Silva LLCD et al. (2017), CC BY, via PubMed Central (PMC5875168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5875168>. Published caption: "Profile of the thorax radiography showing homogenous densification located in anterior mediastium suggesting round contouring large mass"
+
+## rad1-2612270028b94-017
+- Image rocov2-train-015296: Kleiman JD et al. (2020), CC BY, via PubMed Central (PMC7603897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603897>. Published caption: "Chest radiography (CXR) on hospital day five showed diffuse heterogeneous airspace opacifications."
+
+## rad1-2612270028b94-019
+- Image rocov2-train-001113: Kimura Y et al. (2021), CC BY, via PubMed Central (PMC8446140) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446140>. Published caption: "Chest radiography. Chest radiography reveals a massive abnormal intestinal gas above the right lobe of the liver"
+
+## rad1-2612270028b94-023
+- Image rocov2-train-050427: Miskoff JA et al. (2018), CC BY, via PubMed Central (PMC6080730) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6080730>. Published caption: "Computed tomographic angiography (CTA of the patient's chest illustrating cavitation extending up to the pleural surface, along with patchy reticulonodular infiltrates (yellow arrows)."
+
+## rad1-2612270028b94-033
+- Image rocov2-train-057014: Udongwo N et al. (2021), CC BY, via PubMed Central (PMC8325918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8325918>. Published caption: "CT scan showing incompletely visualized expansile mass of the manubrium/upper sternum with irregularity and erosion of the cortex (red arrows)"
+
+## rad1-2612270028b94-041
+- Image rocov2-train-054861: Bukhari S et al. (2017), CC BY, via PubMed Central (PMC5521354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5521354>. Published caption: "Computed tomography scan of the chest showing a right upper lobe lung mass."
+
+## rad1-2612270028b94-050
+- Image rocov2-train-051917: Buda N et al. (2020), CC BY, via PubMed Central (PMC7460159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7460159>. Published caption: "B-line artefacts (white arrows)."
+
+## rad1-2612270028b94-052
+- Image rocov2-test-003573: Ibrahimi A et al. (2022), CC BY, via PubMed Central (PMC8971066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971066>. Published caption: "Anterior-posterior X-ray made in the ICUThe arrow shows the presence of air between the liver and diaphragm."
+
+## rad1-2612270028b94-054
+- Image rocov2-train-031301: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 44 years old. Axial MDCT image with maximum intensity projection reconstruction shows extensive peripheral opacity with groundglass attenuation and some ectatic vessels inside (arrowhead). Positive RTPCR for SARS-CoV-2."
+
+## rad1-2612270028b94-056
+- Image rocov2-valid-001648: Osman A et al. (2022), CC BY, via PubMed Central (PMC9203250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203250>. Published caption: "Initial Chest X-ray showing bilateral basilar lung infiltrates"
+
+## rad1-2612270028b94-060
+- Image rocov2-valid-008377: Charaf H et al. (2022), CC BY, via PubMed Central (PMC8790920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8790920>. Published caption: "The frontal chest X-ray shows several excavated opacities"
+
+## rad1-2612270028b94-065
+- Image rocov2-train-028417: Haoudar A et al. (2021), CC BY, via PubMed Central (PMC7854320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7854320>. Published caption: "Chest CT scan showing bilateral parenchymal condensation (arrows)"
+
+## rad1-2612270028b94-080
+- Image rocov2-train-051035: Clark TW et al. (2011), CC BY, via PubMed Central (PMC3148995) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3148995>. Published caption: "The patient's repeat chest radiograph showing widespread bilateral interstitial infiltrates."
+
+## rad1-2612270028b94-083
+- Image rocov2-train-030605: Jehangir W et al. (2015), CC BY, via PubMed Central (PMC5624679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5624679>. Published caption: "Chest X-ray demonstrating bilateral pneumothoraces."
+
+## rad1-2612270028b94-086
+- Image rocov2-train-013683: Amine NO et al. (2018), CC BY, via PubMed Central (PMC6298626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6298626>. Published caption: "Chest X-ray showing the presence of pneumomediastinum. Red arrows point to free air around the heart silhouette."

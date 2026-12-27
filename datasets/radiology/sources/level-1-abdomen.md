@@ -7786,3 +7786,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-084
 - Image rocov2-train-022620: Naves AA et al. (2017), CC BY, via PubMed Central (PMC5397004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397004>. Published caption: "Wall thickening. Intravenous and rectal contrast-enhanced coronal CT scan of the abdomen, showing colonic diverticula associated with thickening of the intestinal wall to > 1.0 cm, with an extent of 8.0 cm (arrow)."
+
+## rad1-2612270028b94-005
+- Image rocov2-train-033510: Parlak E et al. (2021), CC BY, via PubMed Central (PMC8008909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008909>. Published caption: "Multiple hepatic lesions."
+
+## rad1-2612270028b94-006
+- Image rocov2-valid-004083: Baco S et al. (2022), CC BY, via PubMed Central (PMC9396380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9396380>. Published caption: "Preoperative sagittal abdomen CT scan with a 20-cm long midline defect. CT: computed tomography"
+
+## rad1-2612270028b94-009
+- Image rocov2-test-004539: Hoshina Y et al. (2021), CC BY, via PubMed Central (PMC8710312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710312>. Published caption: "Enlarged spleen measuring 19.2 cm."
+
+## rad1-2612270028b94-020
+- Image rocov2-train-058030: Du Y et al. (2021), CC BY, via PubMed Central (PMC8255028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255028>. Published caption: "Plain abdominal CT scan showing an abdominally irregular low-density mass of 5.9 cm × 4.1 cm on October 25, 2020 (Case 2)"
+
+## rad1-2612270028b94-021
+- Image rocov2-valid-000386: Alharbi AK et al. (2021), CC BY, via PubMed Central (PMC8788889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788889>. Published caption: "Abdominal computed tomography with contrast (coronal view) showing decreased mural enhancement with mural thickening and luminal narrowing of the descending colon (yellow arrows)."
+
+## rad1-2612270028b94-027
+- Image rocov2-train-045530: Livingston LV et al. (2014), CC BY, via PubMed Central (PMC4147201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4147201>. Published caption: "Right upper quadrant ultrasound showing a complex hepatic lesion with multiple internal septations (arrow)."
+
+## rad1-2612270028b94-035
+- Image rocov2-valid-007907: Nakayama Y et al. (2021), CC BY, via PubMed Central (PMC8571435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8571435>. Published caption: "Recurrence at the superior mesenteric plexus. At 30 months after the first operation, contrast-enhanced computed tomography findings showed an abdominal mass at the superior mesenteric plexus (arrow)"
+
+## rad1-2612270028b94-036
+- Image rocov2-train-007373: Alfonso Puentes N et al. (2014), CC BY, via PubMed Central (PMC4020130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020130>. Published caption: "Abdominal CT scan showing a mass arising from the small bowel."
+
+## rad1-2612270028b94-044
+- Image rocov2-valid-004912: Trenschel R et al. (2022), CC BY, via PubMed Central (PMC8916787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8916787>. Published caption: "Admission CT abdomen and pelvis demonstrating misplaced PEG tube and pneumoperitoneum.PEG, percutaneous endoscopic gastrostomy"
+
+## rad1-2612270028b94-051
+- Image rocov2-valid-008373: Sahoo BS et al. (2022), CC BY, via PubMed Central (PMC9207086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9207086>. Published caption: "CT scan showing mass lesion in caecum (Sagittal section)."
+
+## rad1-2612270028b94-055
+- Image rocov2-train-045440: Salinas CL et al. (2011), CC BY, via PubMed Central (PMC3107160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3107160>. Published caption: "Abdominal CT scan: a solid mass measuring 5.5 × 5 × 4 cm is visible, touching the left adrenal gland and the cauda pancreatis; the mass contains varying focal densities consistent with bleeding."
+
+## rad1-2612270028b94-062
+- Image rocov2-train-018172: Rizzo C et al. (2015), CC BY, via PubMed Central (PMC4670633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670633>. Published caption: "CT of the abdomen showing bilateral, homogenous adrenal gland enlargement."
+
+## rad1-2612270028b94-071
+- Image rocov2-train-010343: Sumiya R et al. (2021), CC BY, via PubMed Central (PMC7778816) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7778816>. Published caption: "Representative image from the T2 axial MRI. A pedunculated polypoid lesion was observed in the neck of the gallbladder"
+
+## rad1-2612270028b94-074
+- Image rocov2-train-011331: Shen Y et al. (2017), CC BY, via PubMed Central (PMC5671692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671692>. Published caption: "CT scan of abdomen illustrating extraluminal air outlining the right kidney, psoas muscle, and diaphragmatic crus."
+
+## rad1-2612270028b94-076
+- Image rocov2-train-054494: Hu HJ et al. (2014), CC BY, via PubMed Central (PMC4063635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063635>. Published caption: "CT images of the lesion. (A) On the plain CT scan, an oval homogeneous hypodense mass with a distinct border is located in the quadrate lobe of the liver. (B) Arterial, (C) portal venous and (D) delayed phase CT scan showing slight and continued enhancement in"
+
+## rad1-2612270028b94-079
+- Image rocov2-train-030187: Tappe D et al. (2009), CC BY, via PubMed Central (PMC2643528) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2643528>. Published caption: "Radiograph of the pelvis from female patient with chronic lower abdominal pain.Calcified Armillifer nymphs (arrows) are shown in front of the iliac bones of a Nigerian patient. (Radiograph by courtesy of Klaus-J. Volkmer, Germany)"
+
+## rad1-2612270028b94-081
+- Image rocov2-test-001764: Torabi H et al. (2021), CC BY, via PubMed Central (PMC8735841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735841>. Published caption: "Upright abdominal X-ray. Green arrows show air-fluid levels"
+
+## rad1-2612270028b94-082
+- Image rocov2-valid-005372: Jeong CY et al. (2022), CC BY, via PubMed Central (PMC9439780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9439780>. Published caption: "Radiographic view of the surgical drain shows bile leakage at the common bile duct."
+
+## rad1-2612270028b94-084
+- Image rocov2-train-008978: Watanabe R et al. (2017), CC BY, via PubMed Central (PMC5734084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734084>. Published caption: "C) Magnetic resonance imaging demonstrated rpf masses as low and high intensity (according to inflammation) on the T2-weighted images."
+
+## rad1-2612270028b94-089
+- Image rocov2-train-035895: Machado NO (2011), CC BY, via PubMed Central (PMC3123967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3123967>. Published caption: "MRCP revealing a complete transection of CBD just below the hilum. Subhepatic and intraperitoneal collection can also be noted. Patient underwent a successful hepaticojejunostomy and continues to do well 4 years after surgery."
+
+## rad1-2612270028b94-090
+- Image rocov2-train-036206: Curcio G et al. (2010), CC BY, via PubMed Central (PMC2964605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964605>. Published caption: "Dilation of the common bile duct, with an angle in the medial tract (arrow)."

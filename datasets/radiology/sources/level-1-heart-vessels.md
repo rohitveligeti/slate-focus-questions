@@ -4876,3 +4876,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-069
 - Image rocov2-train-049023: Moraes B et al. (2021), CC BY, via PubMed Central (PMC8451714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451714>. Published caption: "Left Common Femoral and Great Saphenous Veins Non-Compressible with Clot Demonstrated in the Lumen"
+
+## rad1-2612270028b94-011
+- Image rocov2-valid-005841: Desai GS et al. (2021), CC BY, via PubMed Central (PMC8674093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8674093>. Published caption: "Coronal contrast-enhanced computed tomography scan arterial phase image showing replaced right hepatic artery (yellow arrow) arising from superior mesenteric artery."
+
+## rad1-2612270028b94-016
+- Image rocov2-test-004213: Waggass R et al. (2021), CC BY, via PubMed Central (PMC8712222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712222>. Published caption: "Echocardiography shows multiple echogenic masses (five at least seen in the ventricle and the largest is 9x8)"
+
+## rad1-2612270028b94-024
+- Image rocov2-train-045352: Norisada K et al. (2011), CC BY, via PubMed Central (PMC3053217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3053217>. Published caption: "Masses of the mitral valve. Ao, aorta; LA, left atrium; LV, left ventricle. Transesophageal echocardiography showed mobile, echo-dense masses measuring 3 × 7 mm and 6 × 4 mm attached, respectively, to the anterior (white arrow) and posterior (dotted white arro"
+
+## rad1-2612270028b94-026
+- Image rocov2-train-031118: Sundhu M et al. (2017), CC BY, via PubMed Central (PMC5348219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5348219>. Published caption: "Transthoracic EchocardiogramA large mobile echodensity (2.65 x 1.52 cm) attached to the tricuspid valve leaflet that attaches to the RV free wall. It is homogeneous, globular, and moves freely between the RA and RV."
+
+## rad1-2612270028b94-028
+- Image rocov2-train-020419: Antoniak R et al. (2018), CC BY, via PubMed Central (PMC6077597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077597>. Published caption: "Angiographic view of peripancreatic arteries with PAAA before treatment, another patient."
+
+## rad1-2612270028b94-029
+- Image rocov2-train-027994: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8312776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312776>. Published caption: "CT of the chest with contrast showing a 4.5 cm mass in the right atrium (red arrow).CT: computed tomography"
+
+## rad1-2612270028b94-031
+- Image rocov2-test-005240: Oishi A et al. (2022), CC BY, via PubMed Central (PMC8831465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831465>. Published caption: "Chest computed tomography (sagittal view) showing ulcer-like projection."
+
+## rad1-2612270028b94-040
+- Image rocov2-train-002914: Rao S et al. (2020), CC BY, via PubMed Central (PMC7418494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7418494>. Published caption: "Dilated inferior vena cava at 29 mm as seen on transthoracic echocardiogram"
+
+## rad1-2612270028b94-042
+- Image rocov2-train-034377: Guler A et al. (2013), CC BY, via PubMed Central (PMC3941094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941094>. Published caption: "Transthoracic apical four-chamber view showing vegetation (arrow) on mitral anterior leaflet (LA: left atrium, LV: left ventricle)."
+
+## rad1-2612270028b94-046
+- Image rocov2-train-000859: Li SJ et al. (2021), CC BY, via PubMed Central (PMC8405820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405820>. Published caption: "Slit-like IVC from hypovolaemia. Axial-enhanced CT image demonstrates a slit-like IVC or ‘flat cava’ sign (arrow), consistent with the patient’s clinically evident hypovolaemia following surgery"
+
+## rad1-2612270028b94-059
+- Image rocov2-train-055428: Sarkar K et al. (2017), CC BY, via PubMed Central (PMC6159280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159280>. Published caption: "Axial non-contrast CT scan showing the abdominal aorta (A) and the normal position of the inferior vena cava (black arrow), which is empty owing to the absence of the inferior vena cava from its normal anatomical position. The crura of the diaphragm (white arr"
+
+## rad1-2612270028b94-061
+- Image rocov2-train-059126: Lestuzzi C et al. (2021), CC BY, via PubMed Central (PMC8352247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352247>. Published caption: "Computed Tomography and Radiotherapy PlanThe masses (arrows) infiltrate the free wall and the apex of the right ventricle. The colored lines contour the intensity-modulated radiation dose (see scale on the left). The planned volume takes into account the cardi"
+
+## rad1-2612270028b94-067
+- Image rocov2-train-013246: Faggiano A et al. (2021), CC BY, via PubMed Central (PMC8069968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8069968>. Published caption: "Transthoracic parasternal short axis view showing a calcified mitral posterior annulus (arrow). RV = right ventricle."
+
+## rad1-2612270028b94-078
+- Image rocov2-train-034233: Bakoyiannis C et al. (2012), CC BY, via PubMed Central (PMC3530795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3530795>. Published caption: "Computed tomography angiogram (axial view) revealing the double-barrel sign of the dissected superior mesenteric artery."

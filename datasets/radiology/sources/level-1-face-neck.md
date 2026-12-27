@@ -3028,3 +3028,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-078
 - Image rocov2-train-050700: Zahir ST et al. (2015), CC BY, via PubMed Central (PMC4448097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4448097>. Published caption: "Figure 1: CT scan demonstrated opacity in the left maxillary, ethmoidal air cells, frontal sinuses and on the medial aspect of the extra-conal of the left orbit with moderate mass effect of the lesion on the left glob."
+
+## rad1-2612270028b94-008
+- Image rocov2-valid-006959: Moeen Z et al. (2021), CC BY, via PubMed Central (PMC8608036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608036>. Published caption: "Orbital MRI (axial view) showing significant enlargement of extra-ocular muscles (bilateral medial recti indicated by red arrows), giving a sign known as "Coca-cola bottle" appearance.MRI, magnetic resonance imaging"
+
+## rad1-2612270028b94-022
+- Image rocov2-train-031590: Feng X et al. (2013), CC BY, via PubMed Central (PMC3678881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678881>. Published caption: "Cervical computed tomography revealed a 3×3×6-cm solid mass in the right thyroid."
+
+## rad1-2612270028b94-025
+- Image rocov2-valid-001024: Tanaka I et al. (2022), CC BY, via PubMed Central (PMC9206850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206850>. Published caption: "Cervical contrast CT at initial examination (axial)Swelling of the retropharynx is noted."
+
+## rad1-2612270028b94-038
+- Image rocov2-train-006064: Mullins BT et al. (2014), CC BY, via PubMed Central (PMC4273476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4273476>. Published caption: "Coronal T1-weighted MRI showing the left pharyngeal mass with airway depression."
+
+## rad1-2612270028b94-045
+- Image rocov2-train-022794: Sargar K (2013), CC BY, via PubMed Central (PMC3770022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "Computed tomography of the neck shows a heterogeneously enhancing hypodense mass on the left carotid space causing splaying of carotid bifurcation."
+
+## rad1-2612270028b94-049
+- Image rocov2-train-021493: Fernandes BF et al. (2007), CC BY, via PubMed Central (PMC1913531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1913531>. Published caption: "Computerized Tomography. A homogeneous lesion in the left superior orbit, molding to the globe and other orbital structures."
+
+## rad1-2612270028b94-057
+- Image rocov2-train-018660: Ayad S et al. (2021), CC BY, via PubMed Central (PMC8249040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249040>. Published caption: "CT imaging showing markedly enlarged heterogeneous thyroid gland with prominent cervical lymphadenopathy (arrows)"
+
+## rad1-2612270028b94-064
+- Image rocov2-train-049925: Chen MY et al. (2017), CC BY, via PubMed Central (PMC5632446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5632446>. Published caption: "MRI of lesion in base of tongue."
+
+## rad1-2612270028b94-069
+- Image rocov2-train-040241: Shetty S et al. (2021), CC BY, via PubMed Central (PMC7856681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856681>. Published caption: "Coronal computed tomography (CT) scan showing enlargement of right condyle with beak like projection on the medial aspect."
+
+## rad1-2612270028b94-087
+- Image rocov2-train-057448: Pellegrino G et al. (2020), CC BY, via PubMed Central (PMC7711829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7711829>. Published caption: "The panoramic radiograph showing the two regions affected by MRONJ."

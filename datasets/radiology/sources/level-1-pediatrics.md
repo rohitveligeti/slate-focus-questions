@@ -925,3 +925,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700286f3-091
 - Image rocov2-train-007956: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 24-week fetus with BPS. Fetal CMR SSTSE four-chamber view image shows that bronchopulmonary sequestration in left lung (arrow) pushes the heart to the right side (open arrow)"
+
+## rad1-2612270028b94-004
+- Image rocov2-train-053786: Piette N et al. (2017), CC BY, via PubMed Central (PMC5662410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662410>. Published caption: "Foot radiographs revealed the presence of 7 complete rays (frontal plane)."
+
+## rad1-2612270028b94-018
+- Image rocov2-train-027836: Nakada M et al. (2018), CC BY, via PubMed Central (PMC6304831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304831>. Published caption: "Radiographs demonstrating the type IIIB hypoplastic thumb."
+
+## rad1-2612270028b94-030
+- Image rocov2-train-012941: Al-Haggar M et al. (2013), CC BY, via PubMed Central (PMC3566490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3566490>. Published caption: "X-ray for the baby's feet showing rudimentary proximal phalanges, hallux valgus deformities with hallux valgus angle (HVA); angle (1) 65° and intermetatarsal angle (IMA); angle (2) 20°."

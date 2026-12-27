@@ -3637,3 +3637,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-072
 - Image rocov2-train-032957: Herrera A et al. (2015), CC BY, via PubMed Central (PMC4352755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352755>. Published caption: "X-ray image of patient with follow-up at 12 y. Excessive polyethylene wear. Osteolysis in metaphyseal of femur."
+
+## rad1-2612270028b94-034
+- Image rocov2-train-013857: Adamson P et al. (2018), CC BY, via PubMed Central (PMC6197538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197538>. Published caption: "Red circle of the right foot X-ray highlights widening between the first and second ray, which is consistent with Lisfranc injury"
+
+## rad1-2612270028b94-048
+- Image rocov2-train-027776: Sharma A et al. (2015), CC BY, via PubMed Central (PMC4510112) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4510112>. Published caption: "Axial MRI imaging of the right thigh demonstrating the mass originating from the sciatic nerve."
+
+## rad1-2612270028b94-058
+- Image rocov2-train-043843: Suwannaphisit S et al. (2020), CC BY, via PubMed Central (PMC7426482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7426482>. Published caption: "Transverse ultrasound view at wrist level showing thicke ning of the synovium and flexor tendon."
+
+## rad1-2612270028b94-072
+- Image rocov2-train-052633: Kalisvaart MM et al. (2015), CC BY, via PubMed Central (PMC4718498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4718498>. Published caption: "MR arthrogram, coronal view, of a patient with symptomatic hip instability following a hip arthroscopy. Note the defect in the capsule (arrow)."
+
+## rad1-2612270028b94-088
+- Image rocov2-train-011893: Zandieh S et al. (2008), CC BY, via PubMed Central (PMC2518131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2518131>. Published caption: "3D coronal CT of the ankle and hid foot showed significant talocalcaneal coalition."

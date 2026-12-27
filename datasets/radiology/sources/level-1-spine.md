@@ -1360,3 +1360,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227002808b-008
 - Image rocov2-valid-009002: Ansari O et al. (2022), CC BY, via PubMed Central (PMC9251572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9251572>. Published caption: "Mid sagittal CT image demonstrates a sclerotic lesion in the L2 vertebral body with irregular margins and destruction of the posterior cortex. No mineralization is seen in the epidural soft tissue component. No other suspicious lesion was identified on this CT"
+
+## rad1-2612270028b94-032
+- Image rocov2-train-019516: Kawamura R et al. (2021), CC BY, via PubMed Central (PMC8139034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139034>. Published caption: "Magnetic resonance imaging of the lumbar spine showing an epidural mass at the level of thoracic vertebra 11 (Th11; red arrow) and multiple high-intensity vertebral lesions on short-time inversion recovery imaging"
+
+## rad1-2612270028b94-068
+- Image rocov2-valid-005526: Fernandes J et al. (2022), CC BY, via PubMed Central (PMC8816955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8816955>. Published caption: "Sagittal, T2-weighted MRI of the cervical spine. Red arrow indicating a hyperintense lesion along the central grey matter extending from lower medulla-T1"
