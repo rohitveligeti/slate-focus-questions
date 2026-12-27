@@ -1,97 +1,113 @@
 {
  "run": "26122714495e9fd4",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:49+00:00",
  "questions": {
-  "rad1-26122621588e7-072": {
-   "status": "claimed"
-  },
   "rad1-26122621577a8-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-075": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-075": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "wall thickening is subtle, and a dark area beside it could pass for a fibroid"
   },
   "rad1-26122701049c3-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection in the right lower abdomen, no organ or cause"
   },
   "rad1-2612270055545-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancing pelvic lesion, no organ given"
   },
   "rad1-26122701104e8-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-097": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the pelvic region, no organ given"
   },
   "rad1-261227000371d-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass across several regions, no origin given"
   },
   "rad1-2612262333cd6-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass fills the pelvis, no origin given"
   },
   "rad1-2612270122988-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass, no origin given"
   },
   "rad1-26122700570b5-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass spans uterus and vagina, no origin given"
   },
-  "rad1-2612270122af5-076": {
-   "status": "claimed"
+  "rad1-26122621588e7-072": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Embryo in the tube's uterine segment; also defensible: Endometrial glands inside the muscle"
   },
-  "rad1-2612270110410-075": {
-   "status": "claimed"
+  "rad1-2612270122205-098": {
+   "status": "failed",
+   "note": "confidence 72; The stem (pregnant woman) and explanation (fetal mass, fetal tongue) go beyond the caption, which gives nodules from the base of the tongue to the left buccal region and never mentions a fetus or pregnancy."
   },
-  "rad1-261227002793e-065": {
-   "status": "claimed"
+  "rad1-26122701223d8-097": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: External iliac and obturator nodes; Mass cannot be assigned to ovary or uterus on this single slice, so para-aortic and external iliac/obturator nodes are both defensible"
+  },
+  "rad1-2612270002330-017": {
+   "status": "failed",
+   "note": "'Numb groin crease and pubic skin' is a second defensible answer: the caption says only 'next to the iliac vessels', and the genitofemoral nerve runs beside the external iliac vessels, where injury causes groin and genital sensory symptoms (https://doi.org/10.1016/j.jclinane.2016.02.022); the explan"
+  },
+  "rad1-2612262158f09-082": {
+   "status": "failed",
+   "note": "also defensible: Embryo in the tube beyond the uterus"
+  },
+  "rad1-26122700286f3-070": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 36%"
+  },
+  "rad1-2612270029119-050": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Urogenital sinus; finding not visible; The organ of origin of the perineal mass cannot be told from this single unmarked slice"
+  },
+  "rad1-26122701104e8-075": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Numb groin crease and pubic skin; also defensible: Weak pull of the thigh inward; The perineal mass borders the medial thigh and groin, and the nerve beside it is not clear from this one image"
+  },
+  "rad1-2612262120163-075": {
+   "status": "failed",
+   "note": "also defensible: Embryo in the tube's uterine segment"
+  },
+  "rad1-2612270042188-030": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-22",
+   "fact": "mass-in-the-inguinal-canal-58d263"
+  },
+  "rad1-2612270045296-051": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-19",
+   "fact": "uterine-muscle-89a98e"
+  },
+  "rad1-261227004211d-073": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-13",
+   "fact": "fluid-filled-uterine-cavity-bdea34"
+  },
+  "rad1-26122700481b8-043": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-05",
+   "fact": "complex-ovarian-mass-fe2b32"
+  },
+  "rad1-26122616126cf-053": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-04",
+   "fact": "prostate-cancer-5a1de2"
+  },
+  "rad1-261227014804b-090": {
+   "status": "used",
+   "question": "step1-26122714495e9fd4-07",
+   "fact": "abnormal-lymph-node-in-the-fat-around-th-0f1e71"
   }
  }
 }

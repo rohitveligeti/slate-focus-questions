@@ -3306,3 +3306,206 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122714226ec32b-22
 - The posterior antebrachial cutaneous nerve arises from the radial nerve and usually gives a branch to the lateral epicondyle. Starr et al., Anatomy of the Posterior Antebrachial Cutaneous Nerve, Revisited <https://pubmed.ncbi.nlm.nih.gov/31653469/>
 - Image from rad1-2612270045296-015: Image: Abate M et al. (2016), CC BY, via PubMed Central (PMC5333662). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333662>. Published caption: "Anterior-posterior radiograph of right elbow, showing the presence of a large calcification in the soft tissues near the lateral epicondyle."
+
+## step1-26122714491379be-00
+- The clavicle is the first bone to ossify in the developing embryo. CT evaluation of timing for ossification of the medial clavicular epiphysis (Western Australian population) <https://pubmed.ncbi.nlm.nih.gov/25398635/>
+- Image from rad1-2612262030e14-015: Image: Belmir H et al. (2020), CC BY, via PubMed Central (PMC7545982). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545982>. Published caption: "radiograph showing a right displaced clavicle fracture"
+
+## step1-26122714491379be-21
+- The plantar fascia attaches to the medial process of the calcaneus. Why heel spurs are traction spurs after all <https://pmc.ncbi.nlm.nih.gov/articles/PMC8225903/>
+- Image from rad1-2612270034e74-014: Image: Alnooh AM et al. (2022), CC BY, via PubMed Central (PMC8831753). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831753>. Published caption: "Plain radiograph of left ankle showing a radiolucent lesion (arrow) in the calcaneum with well-defined margins."
+
+## step1-26122714491379be-03
+- The flexor digitorum profundus tendons insert on the bases of the distal phalanges of the four fingers. StatPearls, Anatomy, Shoulder and Upper Limb, Hand Flexor Digitorum Profundus Muscle <https://www.statpearls.com/point-of-care/21818>
+- Image from rad1-2612270004f09-012: Image: Nagasawa H et al. (2010), CC BY, via PubMed Central (PMC2853795). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853795>. Published caption: "Anteroposterior radiogram of the distal phalanx of the little finger shows distension and thinning of the cortex around a radiolucent lesion."
+
+## step1-26122714491379be-27
+- The flexor hallucis longus tendon runs from behind the ankle to insert on the base of the distal phalanx of the great toe. Partial tear of the flexor hallucis longus at the knot of Henry <https://pubmed.ncbi.nlm.nih.gov/9127116/>
+- Image from rad1-26122700592be-001: Image: Cooke SJ et al. (2009), CC BY, via PubMed Central (PMC2649049). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649049>. Published caption: "Plain oblique radiograph of the great toe (case 1). The size of the soft tissue swelling can be appreciated compared to the lesser toes and the distal part of the terminal phalanx has been eroded. There is also some calcification within the soft tissues volar to the distal phalanx."
+
+## step1-26122714491379be-25
+- The peroneal (fibular) tendons run in the retromalleolar groove on the back of the distal fibula. Retromalleolar Groove Deepening in Recurrent Peroneal Tendon Dislocation: Technique Tip <https://pubmed.ncbi.nlm.nih.gov/28540318/>
+- Image from rad1-2612270021d9c-013: Image: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4969150). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969150>. Published caption: "Plain radiograph anteroposterior view showing large expansile lytic lesion involving the distal end of fibula"
+
+## step1-26122714491379be-29
+- In shoulder specimens, the trapezius aponeurosis inserted on the medial edge of the acromion and the posterior edge of the lateral clavicle. Sugiura et al., The Trapezius Aponeurosis Insertion on the Acromion: An Anatomical Study <https://pubmed.ncbi.nlm.nih.gov/41460933/>
+- Image from rad1-26122700211e5-047: Image: Sherwani RK et al. (2008), CC BY, via PubMed Central (PMC2840824). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840824>. Published caption: "X-ray shows a lytic lesion with a soap bubble appearance in the acromion of the right scapula, with destruction of the periosteum and a prominent overlying soft tissue shadow"
+
+## step1-26122714491379be-12
+- The peroneus (fibularis) longus tendon crosses the sole and inserts on the base of the first metatarsal. Measuring Visualized Tendon Length in Peroneal Tendoscopy <https://pubmed.ncbi.nlm.nih.gov/29661081/>
+- Image from rad1-2612270003ea2-062: Image: Golz A et al. (2018), CC BY, via PubMed Central (PMC6304854). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304854>. Published caption: "Plain radiographs of the left foot showing an expansile, radiolucent lesion of the first metatarsal base surrounding the known cement implantation of the first metatarsal."
+
+## step1-26122714491379be-28
+- Articular cartilage covers about 57% of the surface of the talus, which also has a tenuous blood supply. Talus Fractures: Evaluation and Treatment <https://pubmed.ncbi.nlm.nih.gov/33030854/>
+- Image from rad1-2612270122988-046: Image: Sharma S et al. (2009), CC BY, via PubMed Central (PMC2651116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2651116>. Published caption: "Lateral radiograph of ankle showing a radiolucent lesion occupying the talus with expansion and thinning of the cortex."
+
+## step1-26122714491379be-24
+- The pectineus muscle originates from the superior pubic ramus. StatPearls: Pectineus Muscle <https://statpearls.com/sp/al/13/36113/>
+- Image from rad1-2612262337178-067: Image: Zaizi A et al. (2022), CC BY, via PubMed Central (PMC8802051). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802051>. Published caption: "Anterior-posterior X-ray of the pelvis showing an osteolytic lesion of right superior pubic rami."
+
+## step1-26122714491379be-26
+- The external oblique, internal oblique and transversus abdominis attach to the lower four ribs, where side strains usually occur. Side Strain and Impact Injuries at the Iliac Crest Attachment of Lateral Abdominal Wall Musculature in Cricketers <https://pubmed.ncbi.nlm.nih.gov/34556921/>
+- Image from rad1-2612270129bb7-053: Image: Moschouris H et al. (2012), CC BY, via PubMed Central (PMC3479942). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3479942>. Published caption: "Conventional radiograph of the left lower ribs shows a well-circumscribed, ovoid lytic lesion (arrow) near the anterior aspect of the left tenth rib, causing thinning of the cortex and expansion of the bone."
+
+## step1-26122714491379be-11
+- In a cadaver study the piriformis tendon inserted on the greater trochanter of the femur. Pine et al., Piriformis and obturator internus morphology: a cadaveric study <https://pubmed.ncbi.nlm.nih.gov/21154643/>
+- Image from rad1-2612270025f03-050: Image: Shenoy KS et al. (2013), CC BY, via PubMed Central (PMC3753745). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3753745>. Published caption: "X-ray of the pelvis with both hips showing a well-defined eccentric osteolytic lesion involving the left greater trochanter with an enlarged soft tissue shadow adjacent to it."
+
+## step1-2612271449dc42ea-11
+- The cranial vault forms through intramembranous ossification. Cho et al., Embryology of the Orbit, J Neurol Surg B Skull Base 2021 <https://pubmed.ncbi.nlm.nih.gov/33777615/>
+- Image from rad1-2612270116d5a-016: Image: Héritier S et al. (2010), CC BY, via PubMed Central (PMC2830950). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2830950>. Published caption: "Skull radiography with rounded well-defined radiolucent bone lesions (case #15)."
+
+## step1-2612271449dc42ea-10
+- The radial nerve crosses the lateral intermuscular septum close to the midpoint of the humerus. Bono et al., Radial and axillary nerves. Anatomic considerations for humeral fixation <https://pubmed.ncbi.nlm.nih.gov/10810486/>
+- Image from rad1-26122700286f3-006: Image: Das A et al. (2014), CC BY, via PubMed Central (PMC4145377). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145377>. Published caption: "CXR-PA view showing osteolytic lesion in left midhumerus and a spiculated nodule in left midzone."
+
+## step1-2612271449dc42ea-04
+- The iliacus arises from the upper two-thirds of the iliac fossa of the hip bone. StatPearls: Iliopsoas Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK531508/>
+- Image from rad1-26122702027e8-010: Image: Ali HM (2018), CC BY, via PubMed Central (PMC6159151). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Plain X-ray pelvis anteroposterior projection revealed a large osteolytic lesion (black arrows) with sclerotic margins involving the right iliac crest and wing. No obvious matrix gross calcifications were seen."
+
+## step1-2612271449dc42ea-24
+- The suprascapular nerve lies close to the scapular neck near the spinoglenoid notch, so drilling there can injure it. Ly et al., Risk of suprascapular nerve injury in open Trillat procedure: an anatomical study <https://pubmed.ncbi.nlm.nih.gov/38506977/>
+- Image from rad1-2612270110fdf-045: Image: Muneer T et al. (2018), CC BY, via PubMed Central (PMC6255712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6255712>. Published caption: "Axial section of a CT scan showing a lytic lesion in the left scapula (red arrow)CT: computed tomography"
+
+## step1-2612271449dc42ea-12
+- The plantar fascia attaches to the medial process of the calcaneus. Why heel spurs are traction spurs after all <https://pmc.ncbi.nlm.nih.gov/articles/PMC8225903/>
+- Image from rad1-26122701488a3-006: Image: Futani H et al. (2021), CC BY, via PubMed Central (PMC8389876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389876>. Published caption: "A lateral radiograph demonstrates radiolucency with an extraosseous mineralized mass in the calcaneal body."
+
+## step1-2612271449dc42ea-05
+- The posterior superior iliac spine is the preferred site for bone marrow aspiration and biopsy in adults. Madenberg et al., Bone Marrow Biopsies <https://pubmed.ncbi.nlm.nih.gov/43045177/>
+- Image from rad1-2612270122205-011: Image: Kar BK et al. (2021), CC BY, via PubMed Central (PMC8351254). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351254>. Published caption: "Preoperative radiograph showing popcorn calcifications on the background of lysis over the left ilium."
+
+## step1-2612271449dc42ea-14
+- The gluteus minimus tendon gives fibers to the hip joint capsule. New findings in hip capsular anatomy: dimensions of capsular thickness and pericapsular contributions <https://pubmed.ncbi.nlm.nih.gov/25064755/>
+- Image from rad1-2612270110fdf-001: Image: Zhang C et al. (2011), CC BY, via PubMed Central (PMC3174129). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3174129>. Published caption: "A 14-year-old boy with a multilobular, calcific mass around his left hip joint."
+
+## step1-2612271449dc42ea-21
+- The anterior band of the inferior glenohumeral ligament is the main restraint against anterior shoulder instability. McMahon et al., J Shoulder Elbow Surg 1998 <https://pubmed.ncbi.nlm.nih.gov/9814924/>
+- Image from rad1-26122621264f7-006: Image: Datt R et al. (2021), CC BY, via PubMed Central (PMC8038924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038924>. Published caption: "CT scan (axial section) of the left shoulder showing the anteriorly dislocated humeral head (arrow head) locked over the anterior glenoid (asterisk mark) with a large Hill-Sachs lesion (thick arrow) and an associated greater tuberosity fracture (thin arrow)."
+
+## step1-2612271449dc42ea-19
+- The infrapatellar (Hoffa) fat pad fills the front of the knee and lies inside the joint capsule but outside the synovium. Evaluation and treatment of disorders of the infrapatellar fat pad <https://pubmed.ncbi.nlm.nih.gov/22149697/>
+- Image from rad1-2612262333cd6-070: Image: Gigis I et al. (2012), CC BY, via PubMed Central (PMC3504234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504234>. Published caption: "Computed tomography showing the mass with its osseous content in the infrapatellar region."
+
+## step1-2612271449dc42ea-06
+- The first annular (A1) pulley, affected in trigger finger, lies at the level of the metacarpophalangeal joint. Correlation between Hypervascularization of the First Annular Pulley on Color Doppler Imaging of Trigger Finger <https://pubmed.ncbi.nlm.nih.gov/30919473/>
+- Image from rad1-2612270055545-030: Image: AlYami AH (2021), CC BY, via PubMed Central (PMC8664369). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664369>. Published caption: "Plain radiograph (oblique view) showing a heterogeneous soft-tissue swelling with calcification in the anterior aspect of the second MCPJ. MCPJ: metacarpophalangeal joint."
+
+## step1-2612271449dc42ea-28
+- In a child, triradiate cartilage in the acetabulum lies between the ilium, ischium and pubis. Ponseti, Growth and development of the acetabulum in the normal child <https://pubmed.ncbi.nlm.nih.gov/681376/>
+- Image from rad1-2612270128a91-082: Image: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8093895). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093895>. Published caption: "Abdomino-pelvic CT scan showing Bone lesion of the left acetabulum, with reaction of the periosteum burning grass."
+
+## step1-2612271449dc42ea-22
+- The ilioinguinal nerve runs in front of and parallel to the spermatic cord, deep to the aponeurosis of the external oblique muscle. Wijsmuller et al, Nerve-identifying inguinal hernia repair, World J Surg 2007 <https://pubmed.ncbi.nlm.nih.gov/17180560/>
+- Image from rad1-2612270029119-027: Image: Zhu YP et al. (2011), CC BY, via PubMed Central (PMC3168410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168410>. Published caption: "Left inguinal mass on the CT scan."
+
+## step1-2612271449dc42ea-20
+- In cadaver dissections the adductor longus, gracilis and adductor magnus were supplied by the obturator nerve in every thigh. Iwanaga et al., Revisiting the Muscular Innervation of the Obturator Nerve <https://pubmed.ncbi.nlm.nih.gov/37062725/>
+- Image from rad1-2612270033928-015: Image: Platter M et al. (2021), CC BY, via PubMed Central (PMC7908667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908667>. Published caption: "Coronal CT image from the same examination as Fig. 1 shows additional areas of soft tissue calcification in the right and left adductor musculature (white arrows)"
+
+## step1-2612271449dc42ea-07
+- The popliteus attaches to the upper part of the tibia, about 17% to 35% of the way along a line from the medial epicondyle to the medial malleolus. Jeon et al., Nerve and Arterial Supply Pattern of the Popliteus Muscle and Clinical Implications <https://pubmed.ncbi.nlm.nih.gov/35047639/>
+- Image from rad1-2612270013fb3-039: Image: Pattanashetty OB et al. (2014), CC BY, via PubMed Central (PMC3970356). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970356>. Published caption: "X-ray of the right knee showing osteolytic lesion in proximal tibia."
+
+## step1-2612271449dc42ea-16
+- The central slip of the extensor tendon crosses the back of the proximal interphalangeal joint to insert on the base of the middle phalanx. Y-Shaped Tendon Graft: Reconstruction of Posttraumatic Chronic Boutonniere Deformity <https://pubmed.ncbi.nlm.nih.gov/33766436/>
+- Image from rad1-2612270054d22-085: Image: Valk J et al. (2020), CC BY, via PubMed Central (PMC7746131). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746131>. Published caption: "Figure 2: Lateral radiograph of the left hand revealing the radiopaque lesion on the dorsal aspect of the third digit, centered at the PIP joint."
+
+## step1-2612271449039071-07
+- A Hill-Sachs lesion is an impression fracture of the posterolateral humeral head that commonly results from impaction on the anterior glenoid rim during shoulder subluxation or dislocation. Decreased range of motion following arthroscopic remplissage <https://pubmed.ncbi.nlm.nih.gov/19292311/>
+- Image from rad1-2612262333cd6-039: Image: Newcomb NL et al. (2022), CC BY, via PubMed Central (PMC8929224). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929224>. Published caption: "Computed tomography scan of the left shoulder, sagittal cross-sectional image, shows the Hill-Sachs lesion on the posterior humeral head (arrow)."
+
+## step1-2612271449039071-00
+- Avascular necrosis of the femoral head developed in about a quarter of hips after internal fixation of an intracapsular femoral neck fracture, and displacement affected the risk. Min BW, Kim SJ. Orthopedics 2011 <https://pubmed.ncbi.nlm.nih.gov/21598895/>
+- Image from rad1-2612261621f7b-062: Image: Bhure VR et al. (2022), CC BY, via PubMed Central (PMC9278802). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9278802>. Published caption: "X-ray of the hip (AP view) shows a fracture of the femoral neck. AP view: anteroposterior."
+
+## step1-2612271449039071-15
+- Isolated axillary nerve injury is usually associated with anterior shoulder dislocation, and it denervates the deltoid and weakens shoulder abduction. Meiling JB et al. Am J Phys Med Rehabil 2023 <https://pubmed.ncbi.nlm.nih.gov/36882314/>
+- Axillary nerve injury was the most common nerve injury in a series of anterior shoulder dislocations. <https://pubmed.ncbi.nlm.nih.gov/15779576/>
+- Image from rad1-261226182173b-013: Image: Datt R et al. (2021), CC BY, via PubMed Central (PMC8038924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8038924>. Published caption: "CT scan (axial section) of the left shoulder showing the anteriorly dislocated humeral head (arrow head) locked over the anterior glenoid (asterisk mark) with a large Hill-Sachs lesion (white arrow)."
+
+## step1-2612271449039071-11
+- The piriformis most often attaches proximally to the anterior surface of the sacrum between S2 and S4. Olewnik L et al., Morphological variability of the piriformis muscle <https://pubmed.ncbi.nlm.nih.gov/38567936/>
+- Image from rad1-26122701223d8-006: Image: Ugwuegbulem E et al. (2022), CC BY, via PubMed Central (PMC9270191). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270191>. Published caption: "Pelvic CT (transverse view) revealing right sacral deep-seated mass"
+
+## step1-2612271449039071-10
+- The subscapularis originates from the subscapular fossa on the front of the scapula and inserts on the lesser tubercle of the humerus. The subscapularis tendon: a proposed classification system <https://pubmed.ncbi.nlm.nih.gov/33068734/>
+- Image from rad1-26122700592be-054: Image: Zhang K et al. (2009), CC BY, via PubMed Central (PMC2670817). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2670817>. Published caption: "Computed tomography scan shows the scapular lesion expanding into the surrounding muscles."
+
+## step1-2612271449039071-19
+- In a cadaver study of the muscles on the clavicle, the sternocleidomastoid attached to the upper surface of the bone near its inner end. Imazato et al., Insertion sites of the muscles attached to the clavicle: a cadaveric study, BMC Musculoskelet Disord 2023 <https://pubmed.ncbi.nlm.nih.gov/36864447/>
+- Image from rad1-2612270054d22-034: Image: van den Akker M et al. (2011), CC BY, via PubMed Central (PMC3206865). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206865>. Published caption: "Computed tomography scan showing an osteolytic process with periosteal reaction of the right proximal clavicle."
+
+## step1-2612271449039071-03
+- The levator scapulae typically runs from the transverse process of the atlas to the superior angle of the scapula. Variant Prevertebral Muscle: Unique Cadaveric Findings <https://pubmed.ncbi.nlm.nih.gov/28959510/>
+- Image from rad1-261227002820a-014: Image: Beauchamp-Chalifour P et al. (2018), CC BY, via PubMed Central (PMC5892980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5892980>. Published caption: "Thoracic CT scan axial view illustrating the solid mass measuring 2.6 cm T × 2.6 cm AP × 2.2 cm CC (orange arrow) at the superomedial aspect of the right scapula."
+
+## step1-2612271449039071-28
+- In dissections, the subscapular artery was the main branch supplying the subscapularis muscle. Youn KH et al. Clin Anat 2019 <https://pubmed.ncbi.nlm.nih.gov/30829418/>
+- Image from rad1-2612270054d22-065: Image: Mazziotta F et al. (2022), CC BY, via PubMed Central (PMC8955677). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8955677>. Published caption: "CT scan: density alteration of the right scapula and infiltrative involvement of subscapularis muscle."
+
+## step1-2612271449039071-06
+- Lytic bone metastasis is linked with overactive osteoclasts due to increased RANKL expression in osteoblastic and stromal cells. Shin et al., Type I saikosaponins a and d inhibit osteoclastogenesis (background on lytic bone disease) <https://pubmed.ncbi.nlm.nih.gov/25892999/>
+- Image from rad1-2612270033928-014: Image: Stadler CB et al. (2021), CC BY, via PubMed Central (PMC7887127). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7887127>. Published caption: "Example image from the DROID skeletal radiology dataset. Axial CT slice with two segmented lesions. On the right side of the patient, one sclerotic lesion is segmented. On the left side of the patient, one lytic lesion is segmented. Observe that the whole pelvic bone is disseminated by both sclerotic and lytic bone metastases"
+
+## step1-2612271449039071-04
+- Motor branches of the femoral nerve supply the rectus femoris, vastus medialis and vastus intermedius at the front of the thigh. Liu Q et al. Ann Plast Surg 2023 <https://pubmed.ncbi.nlm.nih.gov/36534103/>
+- Image from rad1-26122701223d8-044: Image: Csotye J et al. (2011), CC BY, via PubMed Central (PMC3095994). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3095994>. Published caption: "A coronal slice of the CT scan performed showing a large soft tissue mass on the anterolateral part of the right thigh."
+
+## step1-2612271449039071-22
+- In dissection of the quadratus lumborum, about half of its fascicles act on the twelfth rib and the rest act on the lumbar spine. Phillips S, Mercer S, Bogduk N. Proc Inst Mech Eng H 2008 <https://pubmed.ncbi.nlm.nih.gov/18441751/>
+- Image from rad1-2612270148148-021: Image: Basak B et al. (2021), CC BY, via PubMed Central (PMC8636186). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636186>. Published caption: "CT scan axial view.CT showing osteolytic lesion in the left 12th rib with the remodeling of the adjacent bone and a lobulated periosteal pattern with mild compression of the adjacent muscles."
+
+## step1-2612271449039071-12
+- The flexor hallucis brevis originates from the cuboid and the lateral cuneiform. StatPearls, Foot Muscles <https://www.statpearls.com/point-of-care/32230>
+- Image from rad1-261227014814c-045: Image: Kumar NL et al. (2010), CC BY, via PubMed Central (PMC2924301). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924301>. Published caption: "Computed tomography (CT) of the left foot. The CT scan demonstrates a 2-3 cm lytic lesion within the left cuboid, with extreme thinning of the overlying cortex and possible cortical interruption."
+
+## step1-2612271449039071-23
+- The hamstrings, including the semimembranosus tendon, originate at the ischial tuberosity. Sonographic landmarks in hamstring muscles <https://pubmed.ncbi.nlm.nih.gov/30997529/>
+- Image from rad1-261227014804b-054: Image: Daniel C et al. (2017), CC BY, via PubMed Central (PMC5654322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654322>. Published caption: "CT-scan: osteolytic lesion on the ischium."
+
+## step1-2612271449039071-21
+- The anterior scalene arises from the cervical vertebrae and inserts on the first rib. Anatomical variations of the scalene triangle: dissection of 10 cadavers (PubMed 11232741) <https://pubmed.ncbi.nlm.nih.gov/11232741/>
+- Image from rad1-2612270034f1f-042: Image: Taghipour Zahir S et al. (2013), CC BY, via PubMed Central (PMC3857978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857978>. Published caption: "Non-contrast enhancement CT demonstrates an oval sclerotic, expansile lesion with spongy-form speckled calcification and a well-demarcated lesion involving the posterolateral side of the left first rib."
+
+## step1-2612271449039071-29
+- The lateral sacral arteries run among the presacral structures close to the front of the sacrum. Guvencer M et al. Surg Radiol Anat 2009 <https://pubmed.ncbi.nlm.nih.gov/18998043/>
+- Thirteen sacral dural arteriovenous fistulas were all supplied by lateral sacral arteries, which are seen on internal iliac angiography. <https://pubmed.ncbi.nlm.nih.gov/29025963/>
+- Image from rad1-2612270116d5a-060: Image: Saple DG et al. (2010), CC BY, via PubMed Central (PMC2941604). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2941604>. Published caption: "Patient 3: Computerized tomography (CT) of the abdomen and pelvis. Contrast-enhanced axial CT image through the lower pelvis. Heterogeneously enhancing soft tissue mass destroying the sacrum. It displaces the urinary bladder anteriorly and also extends into the right side. Another large lymphnode mass is also noted adjacent to the iliac vessels"
+
+## step1-261227144989c6df-18
+- Median nerve palsy usually takes away opposition, the movement that places the thumb opposite the fingers. Low Median Nerve Transfers (Opponensplasty), PMID 27387078 <https://pubmed.ncbi.nlm.nih.gov/27387078/>
+- Image from rad1-2612270034181-016: Image: Chand G et al. (2008), CC BY, via PubMed Central (PMC2771984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771984>. Published caption: "T2 weighted image at the same level shows of multiple nerve bundles (arrow) in the background of hyperintense signal which shows signal similar to subcutaneous fat suggesting fatty tissue. Flexor retinaculum is stretched above the lesion"
+
+## step1-261227144989c6df-28
+- The infrapatellar fat pad is mainly supplied by the terminal branches of the inferior genicular arteries. Scapinelli R. Clin Anat 1997 <https://pubmed.ncbi.nlm.nih.gov/9135883/>
+- Image from rad1-26122700286f3-014: Image: Beytemür O et al. (2014), CC BY, via PubMed Central (PMC3971503). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971503>. Published caption: "Hypointense lesion in infrapatellar region on T1-weighted MRI sequences."
+
+## step1-261227144989c6df-25
+- The skin over the deltoid is supplied by cutaneous branches of the posterior circumflex humeral artery. Fasciocutaneous deltoid flap pedicle on CT angiography (PMID 38914111) <https://pubmed.ncbi.nlm.nih.gov/38914111/>
+- In 40 dissections, the posterior circumflex humeral artery was the most important artery of the deltoid. <https://pubmed.ncbi.nlm.nih.gov/9706673/>
+- Image from rad1-26122701049c3-004: Image: Tan L et al. (2013), CC BY, via PubMed Central (PMC4341040). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4341040>. Published caption: ": MRI of left shoulder, coronal view shows well defined soft tissue mass involving the cutaneous and subcutaneous, with fascia involvement."
+
+## step1-261227144989c6df-05
+- The glenoid labrum increases the depth and the surface area of the glenoid cavity. Raventós-Izard, The glenoid labrum of the glenohumeral joint <https://pubmed.ncbi.nlm.nih.gov/36939238/>
+- Image from rad1-2612270148433-051: Image: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "Perthes lesion. Axial fat-saturated T1 weighted MR arthrographic image demonstrates a pathological variant of Bankart lesion including a torn undisplaced labrum paired with a medially stripped but intact periosteal sleeve (small arrows outline the torn labrum and the periosteal sleeve)."
+
+## step1-261227144989c6df-27
+- The rectus femoris is supplied by a motor branch of the femoral nerve, as are the vastus medialis and vastus intermedius. Liu et al., Selective Repair of Motor Branches in the Femoral Nerve, Ann Plast Surg 2023 <https://pubmed.ncbi.nlm.nih.gov/36534103/>
+- Image from rad1-26122621274b9-048: Image: Vogel C et al. (2022), CC BY, via PubMed Central (PMC8922735). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8922735>. Published caption: "MRI Pelvis T1 fluid sensitive STIR sequence with arrows pointing to abnormal muscle signal of the muscles of quadriceps femoris indicating myoedematous changes"
+
+## step1-261227144989c6df-01
+- The sartorius originates from the anterior superior iliac spine, where it can pull off a piece of bone in adolescents. White KK, Williams SK, Mubarak SJ. J Pediatr Orthop 2002 <https://pubmed.ncbi.nlm.nih.gov/12198457/>
+- Image from rad1-2612270116d5a-013: Image: Krishna Varanasi VR et al. (2016), CC BY, via PubMed Central (PMC6195935). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195935>. Published caption: "Plain radiograph of the pelvis demonstrates an osteolytic lesion in the left iliac wing (arrow)."
+
+## step1-261227144989c6df-07
+- The iliopsoas inserts on the lesser trochanter of the femur, usually with separate footprints for the psoas and iliacus. Gomez-Hoyos J et al. J Hip Preserv Surg 2015 <https://pubmed.ncbi.nlm.nih.gov/27011863/>
+- Image from rad1-2612270049603-049: Image: Goldfarb A et al. (2022), CC BY, via PubMed Central (PMC9043343). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9043343>. Published caption: "Magnetic resonance image of the patient’s bilateral lower extremities. Image demonstrates decreased T1 and increased T2 signal abnormality in the intertrochanteric femora bilaterally, right slightly greater than left."
+
+## step1-261227144989c6df-09
+- The spinal accessory nerve gives motor supply to the sternocleidomastoid and trapezius muscles. StatPearls, accessory nerve anatomy <https://www.statpearls.com/point-of-care/17059>
+- Image from rad1-2612262354cff-008: Image: De Michele F et al. (2022), CC BY, via PubMed Central (PMC9389924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389924>. Published caption: "Pre-operative MRI shows the mass in the upper third of the trapezius."
+
+## step1-261227144989c6df-17
+- The superficial palmar arch, a major blood supply of the hand, is formed by the ulnar artery joining the superficial branch of the radial artery. Incomplete superficial palmar arch and bilateral persistent median artery (PMID 31078992) <https://pubmed.ncbi.nlm.nih.gov/31078992/>
+- Image from rad1-2612270054d22-050: Image: Kütahya H et al. (2013), CC BY, via PubMed Central (PMC3766574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3766574>. Published caption: "6 mm diameter mass in the palm which has intermediate signal on T1-weighted images and hyperintense signal on T2-fat weighted images was detected."

@@ -1,97 +1,117 @@
 {
  "run": "2612271449a91b77",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:18+00:00",
  "questions": {
-  "rad1-261226182173b-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-093": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-014": {
-   "status": "claimed"
-  },
   "rad1-2612262125fd6-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several labeled findings, no single place or cause"
   },
   "rad1-261227011001a-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated loops, segment and cause not given"
   },
   "rad1-2612270025f03-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "unnamed abdominal wall lesion plus a dilated duodenum"
   },
   "rad1-26122700546c0-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-068": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "spreading collection plus a dilated bile duct, no cause"
   },
   "rad1-2612262337178-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no stated organ"
   },
   "rad1-2612270122205-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collection only around the region of the pancreas"
   },
   "rad1-2612270129bb7-046": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two pelvic masses with no stated organ"
   },
   "rad1-26122700570b5-041": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-044": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass, no organ or cause named"
   },
   "rad1-2612270035d77-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "free air and colon wall thickening, no cause"
   },
   "rad1-26122702027e8-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the collection is too dark to see on this small image"
+  },
+  "rad1-2612262355a03-068": {
+   "status": "failed",
+   "note": "also defensible: Just above the pubic bone"
+  },
+  "rad1-26122701102e7-080": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
+  },
+  "rad1-26122621254a9-093": {
+   "status": "failed",
+   "note": "also defensible: Littoral cells along venous sinuses; also defensible: Hormone islets among enzyme acini"
+  },
+  "rad1-261226212896b-014": {
+   "status": "failed",
+   "note": "also defensible: Around the umbilicus; text alone: right at 25% and 30%"
   },
   "rad1-2612270148433-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Goes beyond the caption: the caption marks the stomach (blue arrow) and a non-enhancing mass (red arrow) separately and does not say the mass is in or fills the stomach, but the key and explanation depend on this."
+  },
+  "rad1-2612262340ee7-010": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-17",
+   "fact": "lesion-in-the-right-lobe-of-the-liver-73f785"
+  },
+  "rad1-2612261826e3b-024": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-21",
+   "fact": "liver-mass-in-segment-vii-1bbd96"
+  },
+  "rad1-261227011003d-036": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-14",
+   "fact": "foreign-body-in-the-rectum-963a9e"
+  },
+  "rad1-2612262319dac-036": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-05",
+   "fact": "mass-in-the-left-rectus-abdominis-muscle-0b6cdd"
+  },
+  "rad1-26122701049c3-059": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-26",
+   "fact": "neuroendocrine-tumor-of-the-pancreas-9c0dc2"
+  },
+  "rad1-2612270022437-033": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-09",
+   "fact": "large-dark-lesion-in-the-spleen-79ac79"
+  },
+  "rad1-26122701102e7-057": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-04",
+   "fact": "thickened-sigmoid-colon-with-enlarged-ly-0f6356"
+  },
+  "rad1-26122700353e0-070": {
+   "status": "used",
+   "question": "step1-2612271449a91b77-23",
+   "fact": "sigmoid-colon-cancer-77104f"
   }
  }
 }

@@ -628,3 +628,84 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271422889cc3-24
 - The placenta is an endocrine organ that secretes peptide hormones, including human chorionic gonadotropin. Secretion of placental peptide hormones: functions and trafficking, 2025 <https://pubmed.ncbi.nlm.nih.gov/40575259/>
 - Image from rad1-26122701228ad-081: Image: Umazume T et al. (2011), CC BY, via PubMed Central (PMC3094260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094260>. Published caption: "Transabdominal ultrasound study. Placental parenchyma (asterisk) and dilated subchorionic vessels (arrows) at 35 weeks' gestation. These vessels are up to 2.5 centimeters in diameter."
+
+## step1-2612271449b34d75-22
+- The testis and the ovary both arise from the genital ridge, a bipotential structure. Yang Y et al., The molecular pathways underlying early gonadal development, J Mol Endocrinol 2018 <https://pubmed.ncbi.nlm.nih.gov/30042122/>
+- Image from rad1-26122617295da-021: Image: Tokue H et al. (2014), CC BY, via PubMed Central (PMC3895845). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895845>. Published caption: "Pelvic magnetic resonance imaging. An axial T2-weighted image—of a 60-year-old woman presenting with an ovarian tumor—revealed a cystic mass with solid portions."
+
+## step1-2612271449b34d75-08
+- Membranous sutures between the fetal skull bones let the bones overlap and the head reshape as it passes through the birth canal. Iversen JK et al., Fetal molding examined with transperineal ultrasound, Am J Obstet Gynecol 2020 <https://pubmed.ncbi.nlm.nih.gov/32585224/>
+- Image from rad1-2612270049603-013: Image: Perez-Carbajo E et al. (2015), CC BY, via PubMed Central (PMC4348580). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4348580>. Published caption: "Abnormal skull shape observed by conventional sonographic scan."
+
+## step1-2612271449b34d75-17
+- In the ovary, androgens made by the theca interna are the precursors that are aromatized to estradiol. Franchimont P, Regulation of gonadal androgen secretion, Horm Res 1983 <https://pubmed.ncbi.nlm.nih.gov/6309641/>
+- Image from rad1-261227004211d-061: Image: Conway F et al. (2012), CC BY, via PubMed Central (PMC3477538). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477538>. Published caption: "MRI abdomen, arrow indicating complex ovarian mass."
+
+## step1-2612271449b34d75-02
+- In cesarean scar pregnancy, placental villi invade the myometrium or scar tissue with little or no decidua between them, just as in early placenta accreta. Timor-Tritsch et al., Cesarean scar pregnancy and early placenta accreta share common histology, Ultrasound Obstet Gynecol 2014 <https://pubmed.ncbi.nlm.nih.gov/24357257/>
+- Image from rad1-2612262340ee7-047: Image: Jameel K et al. (2021), CC BY, via PubMed Central (PMC8118189). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118189>. Published caption: "Transabdominal ultrasound showing 6 mm single small gestational sac with yolk sac of five weeks located in anterior part of lower uterine segment at cesarean scar, myometrium between bladder wall and gestational sac absent, and empty uterine cavity shown by red arrow."
+
+## step1-2612271449b34d75-00
+- In a cornual pregnancy the embryo implants in the interstitial part of the fallopian tube, which runs through the uterine muscle wall. Gaetani M et al., Cornual Pregnancy <https://pmc.ncbi.nlm.nih.gov/articles/PMC10553601/>
+- Image from rad1-26122621264f7-093: Image: Stabile G et al. (2020), CC BY, via PubMed Central (PMC7555978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555978>. Published caption: "2D Transvaginal image of an interstitial ectopic pregnancy. The empty uterine cavity, the myometrial layer of less than 5 mm surrounding the GS, a chorionic sac separated and laterally located >1 cm from the sideward portion of the uterine cavity, the visualization of the interstitial line between the GS and the lateral edge of the endometrial cavity and the myometrial mantle around the ectopic GS."
+
+## step1-26122714495e9fd4-22
+- When the ilioinguinal nerve has sensory branches to the groin, they supply the mons pubis and inguinal crease and the root of the penis or labia majora. Rab M et al., Anatomic variability of the ilioinguinal and genitofemoral nerve, Plast Reconstr Surg 2001 <https://pubmed.ncbi.nlm.nih.gov/11711938/>
+- Image from rad1-2612270042188-030: Image: Owaidah MT et al. (2022), CC BY, via PubMed Central (PMC9123334). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123334>. Published caption: "Sagittal T1-weighted MRI. Well-defined left inguinal canal lesion abutting the anterior aspect of the spermatic cord. The mass measured 3 x 3 x 5.5 cm in maximum anteroposterior, transverse, and craniocaudal diameter, respectively. The lesion demonstrates low intensity"
+
+## step1-26122714495e9fd4-19
+- Oxytocin activates its receptor in the myometrium and triggers contraction, mainly by raising intracellular calcium. Arrowsmith S and Wray S, Oxytocin: its mechanism of action and receptor signalling in the myometrium, J Neuroendocrinol 2014 <https://pubmed.ncbi.nlm.nih.gov/24888645/>
+- Image from rad1-2612270045296-051: Image: Storey JV et al. (2018), CC BY, via PubMed Central (PMC5964500). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5964500>. Published caption: "Coronal T2-weighted image of the pelvis at 18 weeks of gestation demonstrates a hypointense round structure (arrow) at the lower uterine segment infringing upon (and invaginating into) the gestational cavity. Fetal knee abuts and deforms the lesion."
+
+## step1-26122714495e9fd4-13
+- The paramesonephric ducts form the uterus, fallopian tubes, cervix and upper vagina. StatPearls, Septate Uterus <https://www.ncbi.nlm.nih.gov/sites/books/NBK594248/>
+- Image from rad1-261227004211d-073: Image: Pisani D et al. (2021), CC BY, via PubMed Central (PMC8700667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8700667>. Published caption: "Sagittal T2-weighted MRI showing mass centred on the lower uterine segment with associated uterine distortion."
+
+## step1-26122714495e9fd4-05
+- In the ovary, androgens made by the theca interna are the precursors that are aromatized to estradiol. Franchimont P, Regulation of gonadal androgen secretion, Horm Res 1983 <https://pubmed.ncbi.nlm.nih.gov/6309641/>
+- Image from rad1-26122700481b8-043: Image: Patel KH et al. (2020), CC BY, via PubMed Central (PMC7575203). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575203>. Published caption: "Pelvic MRI demonstrating intrauterine gestation and a left ovarian complex mass with layering debris approximately 33mm × 32mm in size"
+
+## step1-26122714495e9fd4-04
+- The prostate arises from the urogenital sinus under the influence of testicular androgens. The role of Sox9 in prostate development, 2008 <https://pubmed.ncbi.nlm.nih.gov/18557758/>
+- Prostatic buds arise from the urogenital sinus epithelium at about 10 weeks of gestation. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7768987>
+- Image from rad1-26122616126cf-053: Image: Monzen Y et al. (2013), CC BY, via PubMed Central (PMC3789496). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789496>. Published caption: "T2-weighted MR imaging demonstrated a tumor originating from the left peripheral zone of the prostate (arrow)."
+
+## step1-26122714495e9fd4-07
+- Lymph from the rectum drains to nodes in the mesorectum and then to nodes along the superior rectal and inferior mesenteric arteries. Cecil TD et al., Total mesorectal excision results in low local recurrence rates in lymph node-positive rectal cancer, Dis Colon Rectum 2004 <https://pubmed.ncbi.nlm.nih.gov/15164243/>
+- Image from rad1-261227014804b-090: Image: Grimm P et al. (2021), CC BY, via PubMed Central (PMC8534180). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534180>. Published caption: "Arrow: A 6 mm heterogeneous lymph node with irregular border located at 2 o’clock within the mesorectal fat."
+
+## step1-2612271449ddf626-01
+- The functional layer of the endometrium separates after progesterone withdrawal, which is menstruation, and the basal layer then regrows it. Maruyama and Yoshimura, Mechanisms for differentiation and regeneration of the uterine endometrium, Endocr J 2008 <https://pubmed.ncbi.nlm.nih.gov/18580040/>
+- Image from rad1-2612270043fbd-048: Image: Martin JT et al. (2018), CC BY, via PubMed Central (PMC6248806). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248806>. Published caption: "Selective angiography performed by steering the microcatheter (red arrows) into the right uterine artery demonstrated supply of a large fibroid (red circle)."
+
+## step1-2612271449ddf626-15
+- Lymph vessels leaving the main inguinal nodes that drain the leg run just medial to the common femoral artery. Scaglioni and Suami, Lymphatic anatomy of the inguinal region, J Plast Reconstr Aesthet Surg 2015 <https://pubmed.ncbi.nlm.nih.gov/25465766/>
+- Image from rad1-2612270011c2d-097: Image: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9162032). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162032>. Published caption: "Non-contrast computed tomography scan showing right inguinal lymphadenopathy of largest size measuring 2.7 x 1.6 cm."
+
+## step1-2612271449ddf626-14
+- The ovarian surface epithelium is a single layer of squamous or cuboidal cells on the surface of the ovary. Choi and Auersperg, The ovarian surface epithelium: simple source of a complex disease, Minerva Ginecol 2003 <https://pubmed.ncbi.nlm.nih.gov/14581855/>
+- Image from rad1-261226232956d-051: Image: St Louis M et al. (2022), CC BY, via PubMed Central (PMC9400835). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400835>. Published caption: "Abdominal and pelvic CTArrow denotes ovarian mass."
+
+## step1-261227144920005c-04
+- Lymph nodes act as a filter of the lymph system and are important in defense against infection. Lymph node dissection: understanding the immunological function of lymph nodes <https://pubmed.ncbi.nlm.nih.gov/22861359/>
+- Image from rad1-2612270049603-052: Image: Kobayashi M et al. (2020), CC BY, via PubMed Central (PMC7770600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770600>. Published caption: "CT image at presentation showing multiple swollen pelvic lymph nodes (arrowheads)."
+
+## step1-261227144920005c-05
+- The Mullerian ducts fuse in the midline to form the uterovaginal canal, the precursor of the uterine corpus and cervix. Cunha et al., Development of the human female reproductive tract, Differentiation 2018 <https://pubmed.ncbi.nlm.nih.gov/30236463/>
+- Image from rad1-26122701105c1-095: Image: Mandal S et al. (2022), CC BY, via PubMed Central (PMC8890600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890600>. Published caption: "CT abdomen pelvis (sagittal view) showing soft tissue mass involving the cervix with nonhomogeneous density suggesting an underlying cervical mass (black arrow)"
+
+## step1-261227144920005c-18
+- Skeletal muscle of the limbs forms from progenitor cells that leave the dermomyotome of the somites and migrate into the limb bud. Buckingham et al., The formation of skeletal muscle: from somite to limb, J Anat 2003 <https://pubmed.ncbi.nlm.nih.gov/12587921/>
+- Image from rad1-2612270122af5-017: Image: Sauer J et al. (2017), CC BY, via PubMed Central (PMC5965236). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965236>. Published caption: "Axial computed tomography of the abdomen and pelvis demonstrating air and fluid in the pelvis (short arrow), exiting the sciatic notch (arrowhead) into the left buttock, with a large air and fluid collection centered in the left middle gluteal muscle (long arrow)."
+
+## step1-261227144920005c-27
+- All mammalian uteri contain endometrial glands that secrete substances essential for survival and development of the embryo. Gray et al., Developmental biology of uterine glands, Biol Reprod 2001 <https://pubmed.ncbi.nlm.nih.gov/11673245/>
+- Image from rad1-26122700429ad-066: Image: Mandato VD et al. (2017), CC BY, via PubMed Central (PMC5728806). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5728806>. Published caption: "Computed tomography scan showing an intrauterine mass (yellow arrow)."
+
+## step1-261227144920005c-07
+- Hydrometrocolpos is distension of the vagina and uterus by fluid secretions that build up because of an obstructive congenital anomaly. Bicha and Workneh, Antenatal ultrasound diagnosis of huge fetal hydrometrocolpos, Case Rep Perinat Med 2023 <https://pubmed.ncbi.nlm.nih.gov/40041272/>
+- Image from rad1-26122700216cd-075: Image: Al-Salem AH et al. (2014), CC BY, via PubMed Central (PMC4420436). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420436>. Published caption: "Figure 1: CT-Scan showing hydrometrocolpos. Note the dilated vagina and uterus."
+
+## step1-261227144920005c-10
+- The pelvic veins of women are richly connected, and when the usual collecting veins are obstructed the blood drains by other routes such as the ovarian veins and vertebral plexuses. Kamina and Chansigaud, Functional anatomy of the pelvic veins in women, Phlebologie 1989 <https://pubmed.ncbi.nlm.nih.gov/2626460/>
+- Image from rad1-2612262319dac-041: Image: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Sagittal MIP image showing multiple uterine and vaginal collaterals (arrows and arrowheads, respectively)"

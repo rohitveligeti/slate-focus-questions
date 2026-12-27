@@ -1,97 +1,121 @@
 {
  "run": "26122714497c8c25",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:44+00:00",
  "questions": {
-  "rad1-2612270035faf-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-010": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-025": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-011": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-021": {
-   "status": "claimed"
-  },
   "rad1-2612270148d27-074": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several lucent jaw areas in many places, no cause given"
   },
   "rad1-261227002808b-050": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lucent area, the caption names neither jaw nor tooth"
   },
   "rad1-26122702027e8-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications in unnamed soft tissue, no structure or cause given"
   },
   "rad1-2612270012386-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "punched-out lesions with no cause given"
   },
   "rad1-26122700355ad-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a multilocular image, no place"
   },
   "rad1-2612270021d9c-039": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "central opacity, the caption does not say which jaw"
   },
   "rad1-2612270004f09-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass, the caption gives no place or cause"
+  },
+  "rad1-2612270110f7f-013": {
+   "status": "failed",
+   "note": "tester chose Feeling in the upper molars; also defensible: Feeling over the forehead; Large central skull base mass touches several nerves (optic, V1, V2); no single closest nerve; Second defensible option: the maxillary nerve (V2) also runs against the lateral wall of the sphenoid sinus and protrudes into it about as often as the optic nerve (PMID 31558343, 34494597), so 'Feeling in the upper mol"
+  },
+  "rad1-26122702027e8-068": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
   "rad1-2612270148d27-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Mandibular foramen; No marker: the missing lower first molars also draw the eye to the mandible, so the intended area is uncertain"
+  },
+  "rad1-261226232471b-035": {
+   "status": "failed",
+   "note": "also defensible: Facial artery"
+  },
+  "rad1-261227002820a-015": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%; Second right option: the caption says the lesion extends from the body of the mandible to the angle and ramus, and the mylohyoid attaches to the body, so it is also at the abnormal site; the reason given leaves out the body."
+  },
+  "rad1-2612270055545-007": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Transverse facial artery; The lesion fills the ramus as well as the body, so the transverse facial artery is also defensible"
+  },
+  "rad1-2612270035faf-011": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-00",
+   "fact": "uptake-in-left-axillary-and-supraclavicu-620ebb"
+  },
+  "rad1-26122701224d4-006": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-03",
+   "fact": "hazy-lucency-around-the-roots-of-the-rig-187177"
+  },
+  "rad1-2612270055a38-011": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-10",
+   "fact": "lymphoma-of-the-maxillary-sinus-312a60"
+  },
+  "rad1-2612270110fdf-021": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-12",
+   "fact": "hypopharyngeal-mass-89c203"
+  },
+  "rad1-2612270129bb7-004": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-08",
+   "fact": "mass-in-the-left-floor-of-the-mouth-941b44"
+  },
+  "rad1-2612270021e10-016": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-21",
+   "fact": "dense-mass-in-the-left-lower-jaw-589203"
+  },
+  "rad1-2612270148d27-071": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-25",
+   "fact": "lesion-in-the-left-maxilla-2393a9"
+  },
+  "rad1-26122700286f3-004": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-06",
+   "fact": "fistula-opening-into-the-external-audito-1d3cd1"
+  },
+  "rad1-261227002820a-009": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-05",
+   "fact": "enlarged-right-jugulodigastric-lymph-nod-c2bbbd"
+  },
+  "rad1-2612270042b20-010": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-01",
+   "fact": "enlarged-right-cervical-lymph-node-84b613"
+  },
+  "rad1-2612270122ba6-076": {
+   "status": "used",
+   "question": "step1-26122714497c8c25-09",
+   "fact": "parapharyngeal-abscess-1d4f85"
   }
  }
 }

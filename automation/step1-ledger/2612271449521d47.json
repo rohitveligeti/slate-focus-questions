@@ -1,97 +1,100 @@
 {
  "run": "2612271449521d47",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:49+00:00",
  "questions": {
-  "rad1-261227014814c-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-020": {
-   "status": "claimed"
-  },
   "rad1-2612261625c75-080": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass fills the view, so the organ cannot be recognized"
   },
   "rad1-26122700216cd-014": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-037": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-083": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-081": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption labels a mass but never says where it is or what it arises from"
   },
   "rad1-26122701105c1-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption says only that the lesion is next to the prostate, not which structure it is in"
   },
   "rad1-2612270110f7f-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the 8 mm testicular lesion is too small to see on this image"
   },
   "rad1-2612262355796-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Detrusor muscle cells"
+  },
+  "rad1-26122700570b5-061": {
+   "status": "failed",
+   "note": "tester chose Para-aortic nodes; finding not visible; Arrows lie at the border of testis, epididymis and penis, so the abnormal organ is unclear and para-aortic and inguinal nodes are both defensible"
+  },
+  "rad1-2612270116d5a-032": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: 1-alpha-hydroxylase"
+  },
+  "rad1-2612270021c89-063": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Testicular artery; finding not visible; The nodule beside the bladder could be a pelvic node (internal iliac artery) or an undescended testis (testicular artery); the image does not settle it, so two answers stand"
+  },
+  "rad1-261226215676c-032": {
+   "status": "failed",
+   "note": "text alone: right at 29% and 46%"
+  },
+  "rad1-2612270011c2d-053": {
+   "status": "failed",
+   "note": "also defensible: Citrate-rich fluid"
+  },
+  "rad1-26122701481a3-041": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Basal cells under luminal cells"
+  },
+  "rad1-2612261530834-090": {
+   "status": "used",
+   "question": "step1-2612271449521d47-12",
+   "fact": "multicystic-right-kidney-mass-6b6b32"
+  },
+  "rad1-261227000374e-005": {
+   "status": "used",
+   "question": "step1-2612271449521d47-03",
+   "fact": "testicular-rupture-c25a48"
+  },
+  "rad1-26122700355ad-081": {
+   "status": "used",
+   "question": "step1-2612271449521d47-21",
+   "fact": "renal-mass-aa42e4"
   },
   "rad1-26122701224d4-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449521d47-26",
+   "fact": "large-right-adrenal-mass-b706ce"
   },
-  "rad1-2612261613755-052": {
-   "status": "claimed"
+  "rad1-261226161402e-029": {
+   "status": "used",
+   "question": "step1-2612271449521d47-22",
+   "fact": "kidney-mass-dcd822"
   },
-  "rad1-26122621239dc-019": {
-   "status": "claimed"
+  "rad1-2612270021c89-044": {
+   "status": "used",
+   "question": "step1-2612271449521d47-17",
+   "fact": "solid-left-renal-lesion-024899"
   },
   "rad1-261227000374e-043": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449521d47-29",
+   "fact": "enlarged-prostate-445639"
+  },
+  "rad1-2612262237589-085": {
+   "status": "used",
+   "question": "step1-2612271449521d47-07",
+   "fact": "enlarged-prostate-7f3e12"
+  },
+  "rad1-26122621239dc-019": {
+   "status": "used",
+   "question": "step1-2612271449521d47-28",
+   "fact": "prostate-abscess-cef643"
   }
  }
 }

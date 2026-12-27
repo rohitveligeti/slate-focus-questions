@@ -1,97 +1,105 @@
 {
  "run": "261227144920005c",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:50+00:00",
  "questions": {
-  "rad1-2612261614554-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-041": {
-   "status": "claimed"
-  },
   "rad1-2612261618136-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Abdominal tumor close to the uterus, organ of origin not stated"
   },
   "rad1-26122700571c6-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-095": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-26122701104e8-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-063": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Calcified pelvic masses with no organ named"
   },
   "rad1-2612270148148-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-066": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Enhancing pelvic mass with no organ named"
   },
   "rad1-26122700216cd-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic masses with no organ named"
   },
   "rad1-26122700211e5-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-261227002793e-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Seems to arise from the adnexa on CT but came from the sigmoid colon at surgery"
   },
-  "rad1-26122700429ad-066": {
-   "status": "claimed"
+  "rad1-2612270035faf-016": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Two fluid collections in different places, no cause"
+  },
+  "rad1-2612262009a3c-051": {
+   "status": "failed",
+   "note": "tester chose Paired ducts fuse in the midline; Uterine versus ovarian origin cannot be told from this slice, so fused ducts and germ cell migration are both defensible"
+  },
+  "rad1-2612261614554-090": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: A single sheet of cuboidal cells; also defensible: Glands that nourish an embryo; Ring of flow also fits a corpus luteum in the ovary, so tube versus ovary is not settled by the image"
+  },
+  "rad1-2612261530834-041": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 33%"
+  },
+  "rad1-2612270110410-041": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Urogenital sinus"
+  },
+  "rad1-261227002243c-063": {
+   "status": "failed",
+   "note": "tester chose Forms the decidua; Organ of origin is not shown: a calcified fibroid (uterus) and a calcified ovarian tumour both fit, so two answers are defensible; The explanation places the mass 'on the right side of the pelvis', but the caption gives no side and describes a single sagittal section, which cannot show left or right."
+  },
+  "rad1-261227001218c-069": {
+   "status": "failed",
+   "note": "Second right option: the marked structure is the whole uterus, and the cervix is part of the uterus, so 'Makes mucus that sperm cross' is also a normal job of it; the explanation wrongly treats the cervix as a separate organ."
   },
   "rad1-261227002793e-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Glands that nourish an embryo; also defensible: A single sheet of cuboidal cells; Organ of origin is unclear on this single slice: uterus, cervix and ovary all fit, and each has its own option"
   },
-  "rad1-2612270122205-088": {
-   "status": "claimed"
+  "rad1-2612270049603-052": {
+   "status": "used",
+   "question": "step1-261227144920005c-04",
+   "fact": "enlarged-left-cervical-lymph-nodes-b292eb"
+  },
+  "rad1-26122701105c1-095": {
+   "status": "used",
+   "question": "step1-261227144920005c-05",
+   "fact": "cervical-mass-c9b6d7"
+  },
+  "rad1-2612270122af5-017": {
+   "status": "used",
+   "question": "step1-261227144920005c-18",
+   "fact": "gluteal-muscle-collection-2b1d31"
+  },
+  "rad1-26122700429ad-066": {
+   "status": "used",
+   "question": "step1-261227144920005c-27",
+   "fact": "mass-inside-the-uterus-698dcf"
+  },
+  "rad1-26122700216cd-075": {
+   "status": "used",
+   "question": "step1-261227144920005c-07",
+   "fact": "hydrometrocolpos-3846b0"
+  },
+  "rad1-2612262319dac-041": {
+   "status": "used",
+   "question": "step1-261227144920005c-10",
+   "fact": "uterine-and-vaginal-collaterals-17f047"
   }
  }
 }

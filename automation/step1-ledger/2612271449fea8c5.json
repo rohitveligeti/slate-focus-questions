@@ -1,97 +1,115 @@
 {
  "run": "2612271449fea8c5",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:39+00:00",
  "questions": {
-  "rad1-26122621150eb-091": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-061": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-010": {
-   "status": "claimed"
-  },
   "rad1-26122700571c6-064": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-061": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities at the edges of both lungs with no cause stated"
   },
   "rad1-2612270021d9c-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs with no cause stated"
   },
   "rad1-2612270148b85-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs with no cause stated"
   },
   "rad1-2612270045296-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "repeat film with opacities in both lungs and no cause"
   },
   "rad1-2612270012860-082": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widespread infiltrates in both lungs with no cause"
   },
   "rad1-26122701224d4-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities in both lungs with no cause"
   },
   "rad1-2612270055a38-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodular opacities in all zones with no cause"
   },
   "rad1-2612270122af5-063": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-054": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs with no cause"
   },
   "rad1-2612270013f13-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause"
   },
   "rad1-26122701488a3-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates and cavities with no cause or place in the caption"
   },
   "rad1-2612270035faf-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates around both hila with no cause"
+  },
+  "rad1-261227002808b-015": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 33%"
+  },
+  "rad1-26122620291d5-059": {
+   "status": "failed",
+   "note": "tester chose Medial and lateral branches only"
+  },
+  "rad1-26122621150eb-091": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 60%"
+  },
+  "rad1-2612270021e10-051": {
+   "status": "failed",
+   "note": "also defensible: Narrows its arteries when oxygen is low"
+  },
+  "rad1-2612270003e25-093": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Narrows its arteries when oxygen is low"
+  },
+  "rad1-26122700216cd-080": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-26122616158d9-050": {
+   "status": "failed",
+   "note": "tester chose Drainage by parietal pleural lymphatics; Basal haze could be effusion or airspace consolidation; no clear meniscus, so alveolar macrophages is also defensible"
+  },
+  "rad1-2612270035faf-061": {
+   "status": "used",
+   "question": "step1-2612271449fea8c5-10",
+   "fact": "opacity-in-the-right-middle-lobe-76b432"
+  },
+  "rad1-26122619297a9-061": {
+   "status": "used",
+   "question": "step1-2612271449fea8c5-01",
+   "fact": "pneumothorax-b47c75"
+  },
+  "rad1-2612262158f09-010": {
+   "status": "used",
+   "question": "step1-2612271449fea8c5-03",
+   "fact": "opacities-in-the-left-lower-lung-zone-1e0519"
+  },
+  "rad1-2612270012860-048": {
+   "status": "used",
+   "question": "step1-2612271449fea8c5-17",
+   "fact": "large-mass-in-the-right-lung-6e90d2"
+  },
+  "rad1-26122617150d7-054": {
+   "status": "used",
+   "question": "step1-2612271449fea8c5-24",
+   "fact": "left-lung-consolidation-e86a0f"
   }
  }
 }

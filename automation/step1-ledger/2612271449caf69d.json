@@ -1,97 +1,134 @@
 {
  "run": "2612271449caf69d",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:33+00:00",
  "questions": {
-  "rad1-2612262158f09-045": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-014": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-020": {
-   "status": "claimed"
-  },
   "rad1-26122700571c6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass on the left with no compartment stated"
   },
   "rad1-26122701105c1-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "merging nodules, no lobe or cause"
   },
   "rad1-2612270148148-051": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs"
   },
   "rad1-261227002243c-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the left lung, lobe not stated"
   },
   "rad1-2612270045296-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings, no cause, side of pleura and lung changes overlap"
   },
   "rad1-26122701105c1-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both bases, no cause"
   },
   "rad1-2612270011c2d-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the left chest, compartment not stated"
   },
   "rad1-2612270055545-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass touches several structures, origin not stated"
   },
   "rad1-2612270022437-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
-  "rad1-2612270148bae-055": {
-   "status": "claimed"
+  "rad1-261227011003d-040": {
+   "status": "failed",
+   "note": "The caption says only that the mass abuts the right hemidiaphragm, not that it lies in or on it; the mass could be in the lung base or pleura, so 'the place where the finding lies' being the diaphragm (and the key) goes beyond the caption."
   },
   "rad1-2612270122988-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 73; also defensible: It has three basal segments, not four"
+  },
+  "rad1-2612261620821-014": {
+   "status": "failed",
+   "note": "tester chose Its virus infects ciliated airway cells; also defensible: Lost chloride channels thicken mucus; The scan mainly shows a massive one-sided pleural effusion with collapse, and no option clearly describes it; The explanation calls this 'a large right pleural effusion', but the caption describes a decreased effusion with lung recruitment and gives no side."
+  },
+  "rad1-26122701487e4-027": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Trouble swallowing solid food; Mass abuts both the chest wall and the mediastinum/esophagus, so somatic pain and trouble swallowing are both defensible"
+  },
+  "rad1-2612270148474-088": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262237589-029": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 30%"
+  },
+  "rad1-2612270034e74-003": {
+   "status": "failed",
+   "note": "Second right option: 'Inhaled objects often lodge in it' is also true of the left lower lobe, the second most frequent site at 20.7% in one adult series (PubMed 41904541, https://doi.org/10.1186/s12890-026-04258-3); the option needs 'most often'."
+  },
+  "rad1-2612270148bae-055": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 25%"
+  },
+  "rad1-26122621264f7-016": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-04",
+   "fact": "pulmonary-embolism-1441c9"
+  },
+  "rad1-2612262246b51-011": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-21",
+   "fact": "right-upper-lobe-mass-with-enlarged-medi-272d30"
   },
   "rad1-2612270049603-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449caf69d-29",
+   "fact": "right-upper-lobe-mass-7ce862"
+  },
+  "rad1-2612270122af5-049": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-17",
+   "fact": "opacity-in-the-left-upper-lobe-cb0d2a"
+  },
+  "rad1-2612262158f09-045": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-00",
+   "fact": "covid-19-pneumonia-ac769d"
+  },
+  "rad1-2612270005409-007": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-15",
+   "fact": "right-upper-lobe-finding-e1ad4e"
+  },
+  "rad1-26122701481a3-018": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-23",
+   "fact": "left-lower-lobe-nodule-9e00e0"
+  },
+  "rad1-2612270025f03-020": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-05",
+   "fact": "right-upper-lobe-finding-aa2ede"
+  },
+  "rad1-2612262355772-031": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-07",
+   "fact": "large-round-mass-in-the-right-lower-lobe-10d1d0"
+  },
+  "rad1-2612270122988-049": {
+   "status": "used",
+   "question": "step1-2612271449caf69d-14",
+   "fact": "masses-in-the-right-lower-lobe-697701"
   }
  }
 }

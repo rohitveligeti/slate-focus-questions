@@ -1,97 +1,135 @@
 {
  "run": "261227144900d55e",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:23+00:00",
  "questions": {
-  "rad1-2612262120163-079": {
-   "status": "claimed"
-  },
   "rad1-26122700274d4-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass between two organs, no organ or cause given"
   },
   "rad1-261227012805a-083": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right lower abdomen, organ not stated"
   },
   "rad1-26122700353e0-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass touches liver, wall and stomach, origin not stated"
   },
   "rad1-26122700216cd-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cannot be told from a pancreatic head mass on this slice"
   },
   "rad1-26122701488a3-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-024": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large fluid-filled mass, no organ or cause"
   },
   "rad1-26122621239dc-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says intestinal, image shows the mass in the stomach"
   },
   "rad1-261226232956d-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "giant mass, no organ or cause; caption is about a measurement"
   },
   "rad1-2612270011c2d-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or cause"
   },
-  "rad1-2612270110410-047": {
-   "status": "claimed"
+  "rad1-2612270207a5d-003": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Ureteric bud and metanephric tissue; Organ of origin cannot be told on this slice: adrenal myelolipoma and renal angiomyolipoma look alike here, so both the adrenal and the kidney options are defensible"
+  },
+  "rad1-2612262143ed4-075": {
+   "status": "failed",
+   "note": "The explanation calls this a 'mesenteric' desmoid tumor, but the caption gives no location (desmoids in familial adenomatous polyposis also arise in the abdominal wall), so it goes beyond the caption."
+  },
+  "rad1-2612262333cd6-024": {
+   "status": "used",
+   "question": "step1-261227144900d55e-10",
+   "fact": "large-mass-inside-the-stomach-25ee33"
+  },
+  "rad1-261227014804b-021": {
+   "status": "used",
+   "question": "step1-261227144900d55e-11",
+   "fact": "liver-laceration-504ead"
+  },
+  "rad1-2612270148fb2-070": {
+   "status": "used",
+   "question": "step1-261227144900d55e-19",
+   "fact": "liver-abscess-9200f2"
   },
   "rad1-26122700546c0-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227144900d55e-28",
+   "fact": "cerebrospinal-fluid-pseudocyst-9028f5"
   },
-  "rad1-2612262233d3e-017": {
-   "status": "claimed"
+  "rad1-26122701223d8-037": {
+   "status": "used",
+   "question": "step1-261227144900d55e-03",
+   "fact": "large-left-adrenal-mass-250cb8"
+  },
+  "rad1-2612270110410-047": {
+   "status": "used",
+   "question": "step1-261227144900d55e-27",
+   "fact": "paracaval-lymph-node-metastasis-a25f8c"
+  },
+  "rad1-2612270003e25-079": {
+   "status": "used",
+   "question": "step1-261227144900d55e-24",
+   "fact": "cecal-mass-f847eb"
+  },
+  "rad1-2612270012386-060": {
+   "status": "used",
+   "question": "step1-261227144900d55e-14",
+   "fact": "mass-in-the-mesentery-d3b63e"
+  },
+  "rad1-2612270054d22-068": {
+   "status": "used",
+   "question": "step1-261227144900d55e-04",
+   "fact": "neuroendocrine-tumor-of-the-pancreas-9c0dc2"
+  },
+  "rad1-2612270042b20-013": {
+   "status": "used",
+   "question": "step1-261227144900d55e-12",
+   "fact": "gastrointestinal-stromal-tumor-of-the-sm-66243b"
+  },
+  "rad1-2612262120163-079": {
+   "status": "used",
+   "question": "step1-261227144900d55e-00",
+   "fact": "intussusception-c19e40"
+  },
+  "rad1-26122621582d0-088": {
+   "status": "used",
+   "question": "step1-261227144900d55e-08",
+   "fact": "mass-of-the-greater-curvature-of-the-sto-c5dec1"
+  },
+  "rad1-26122701223d8-066": {
+   "status": "used",
+   "question": "step1-261227144900d55e-22",
+   "fact": "rectus-sheath-hematoma-730d0b"
+  },
+  "rad1-2612270035d77-053": {
+   "status": "used",
+   "question": "step1-261227144900d55e-15",
+   "fact": "gallstones-d8a743"
+  },
+  "rad1-2612270005409-048": {
+   "status": "used",
+   "question": "step1-261227144900d55e-20",
+   "fact": "psoas-abscess-80dd38"
+  },
+  "rad1-2612270110f8b-084": {
+   "status": "used",
+   "question": "step1-261227144900d55e-17",
+   "fact": "common-bile-duct-stones-ae7445"
   }
  }
 }

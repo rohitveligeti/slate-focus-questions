@@ -1,97 +1,144 @@
 {
  "run": "2612271449f925ee",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:30+00:00",
  "questions": {
-  "rad1-26122621264f7-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-004": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-002": {
-   "status": "claimed"
-  },
   "rad1-261227011003d-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "widened CSF space in MPS IIA; image cannot point to the enzyme defect"
   },
   "rad1-26122702027e8-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "numerous ring-enhancing lesions, no cause or single place"
   },
   "rad1-2612270042188-015": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-001": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "linear signal, place given only as left lateral lobe"
   },
   "rad1-26122700571c6-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged ventricles with delayed myelination, no cause"
   },
   "rad1-2612270017c2a-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "medial thalamic signal is too faint"
   },
   "rad1-2612270048b26-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "side cannot be told on a sagittal slice, and the ring is tiny"
   },
   "rad1-2612262126cee-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "metastases only thought likely, several sites"
   },
   "rad1-2612270035d77-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 30%"
+  },
+  "rad1-2612262037211-021": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 34%"
+  },
+  "rad1-26122701481a3-052": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612270148d27-002": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-04",
+   "fact": "sellar-and-suprasellar-mass-986a8d"
+  },
+  "rad1-2612270035faf-018": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-11",
+   "fact": "pituitary-mass-8e860d"
+  },
+  "rad1-2612270048b26-004": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-02",
+   "fact": "mass-with-a-dural-tail-504467"
+  },
+  "rad1-2612270128a91-006": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-09",
+   "fact": "calcified-cystic-mass-in-the-pineal-glan-20b8c5"
+  },
+  "rad1-2612261530834-047": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-10",
+   "fact": "pineal-region-tumor-859dfd"
+  },
+  "rad1-2612270110fdf-015": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-25",
+   "fact": "symmetric-basal-ganglia-lesions-b666cc"
+  },
+  "rad1-2612262242a77-025": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-16",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-a7ce77"
+  },
+  "rad1-26122701223de-010": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-13",
+   "fact": "low-density-in-both-temporal-lobes-b4c29c"
+  },
+  "rad1-2612270021e10-019": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-27",
+   "fact": "abnormal-signal-in-both-pulvinars-5fb06f"
+  },
+  "rad1-2612262355772-019": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-08",
+   "fact": "abnormal-signal-in-the-right-pons-and-ce-5fe402"
+  },
+  "rad1-26122701228ad-001": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-18",
+   "fact": "abnormal-mammillary-bodies-b1ff7d"
+  },
+  "rad1-261226232471b-046": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-15",
+   "fact": "mass-at-meckel-s-cave-50789b"
+  },
+  "rad1-2612270003e25-035": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-07",
+   "fact": "hydrocephalus-e1068d"
+  },
+  "rad1-2612262319dac-022": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-17",
+   "fact": "mass-in-the-right-cerebellopontine-angle-5929bf"
+  },
+  "rad1-261227002243c-022": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-03",
+   "fact": "colloid-cyst-with-hydrocephalus-1093d7"
+  },
+  "rad1-2612270034f1f-071": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-21",
+   "fact": "left-cerebellar-stroke-533daa"
+  },
+  "rad1-2612270034e74-006": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-20",
+   "fact": "destructive-lesion-of-the-clivus-feaa3a"
+  },
+  "rad1-261226232471b-085": {
+   "status": "used",
+   "question": "step1-2612271449f925ee-19",
+   "fact": "left-parieto-occipital-brain-lesion-e215f4"
   }
  }
 }

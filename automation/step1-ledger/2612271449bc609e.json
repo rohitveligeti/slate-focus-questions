@@ -1,97 +1,128 @@
 {
  "run": "2612271449bc609e",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:46+00:00",
  "questions": {
-  "rad1-26122616126cf-094": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-006": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-007": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-090": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-086": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-032": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-081": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-097": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "three enlarged chambers at once, no cause and no single place"
   },
   "rad1-2612270055a38-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Anterolateral papillary muscle; Left ventricle is also dilated, so the affected chamber is not clear beyond the arrow"
+  },
+  "rad1-261227014814c-031": {
+   "status": "failed",
+   "note": "also defensible: Right atrium"
+  },
+  "rad1-2612270012860-096": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612270055545-032": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 44%"
+  },
+  "rad1-2612261614554-007": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-04",
+   "fact": "pulmonary-embolism-ff231e"
+  },
+  "rad1-2612270048fb6-030": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-17",
+   "fact": "large-filling-defect-in-the-left-atrium-b5db2f"
+  },
+  "rad1-2612270054d22-062": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-08",
+   "fact": "mass-in-the-right-atrium-ee868b"
+  },
+  "rad1-2612270002330-040": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-21",
+   "fact": "right-ventricular-mass-b35af9"
+  },
+  "rad1-2612270034e74-039": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-27",
+   "fact": "mass-attached-to-the-aortic-valve-556861"
+  },
+  "rad1-26122701481a3-016": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-25",
+   "fact": "tumor-in-the-left-atrium-331055"
+  },
+  "rad1-2612270043fbd-040": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-06",
+   "fact": "left-atrial-mass-f40aa6"
+  },
+  "rad1-261227002808b-006": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-20",
+   "fact": "dilated-right-ventricle-c09308"
+  },
+  "rad1-2612270005409-055": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-23",
+   "fact": "left-atrial-myxoma-433684"
+  },
+  "rad1-26122620151fe-033": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-01",
+   "fact": "left-ventricular-thrombus-a656db"
+  },
+  "rad1-2612270002330-010": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-22",
+   "fact": "flattened-septum-with-a-d-shaped-left-ve-f8a7a5"
+  },
+  "rad1-261227001218c-072": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-15",
+   "fact": "mass-in-the-interventricular-septum-661368"
+  },
+  "rad1-2612270012860-035": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-18",
+   "fact": "masses-on-the-mitral-valve-d581f3"
+  },
+  "rad1-26122616126cf-094": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-00",
+   "fact": "pericardial-effusion-e6b17d"
   },
   "rad1-2612270122ba6-094": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449bc609e-29",
+   "fact": "enlarged-left-sinus-of-valsalva-836b64"
+  },
+  "rad1-2612270027dcf-086": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-11",
+   "fact": "left-ventricular-mass-a3c938"
+  },
+  "rad1-2612270122d52-090": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-09",
+   "fact": "aortic-valve-mass-with-regurgitation-8dc2db"
+  },
+  "rad1-2612262355a03-058": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-26",
+   "fact": "large-mass-in-the-right-atrium-c4790f"
+  },
+  "rad1-2612262333cd6-067": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-13",
+   "fact": "aortic-valve-mass-3a6981"
+  },
+  "rad1-26122700571c6-050": {
+   "status": "used",
+   "question": "step1-2612271449bc609e-16",
+   "fact": "mass-on-a-stalk-in-the-ascending-aorta-970c50"
   }
  }
 }

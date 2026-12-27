@@ -1,97 +1,86 @@
 {
  "run": "2612271449ebce96",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:39+00:00",
  "questions": {
-  "rad1-26122615209e0-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-095": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-032": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-060": {
-   "status": "claimed"
-  },
   "rad1-2612270128199-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-029": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-059": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-034": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-023": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-010": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny consolidation and pleural line change with no cause or named place"
   },
   "rad1-2612270011c2d-035": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Myoepithelial cells; Node versus breast mass is not certain from the image alone, so myoepithelial cells is defensible"
+  },
+  "rad1-261227002793e-010": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: MYOD1"
+  },
+  "rad1-2612262215b45-059": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Makes milk in response to prolactin; finding not visible; The ultrasound has no landmark that identifies the organ. A careful student cannot tell lung from a breast or mediastinal mass, so the answer is a guess."
   },
   "rad1-2612262155a7d-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key does not explain the scan: the caption shows a mediastinal mass encasing and compressing the superior vena cava and mentions no collateral or azygos flow, so 'Blood detours through the azygos system' is a possible consequence that goes beyond the caption, not what 'best explains this scan'."
   },
-  "rad1-2612270012860-030": {
-   "status": "claimed"
+  "rad1-26122700136a0-043": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
-  "rad1-2612270049eeb-042": {
-   "status": "claimed"
+  "rad1-26122615209e0-018": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 38%"
+  },
+  "rad1-2612261618136-014": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-02",
+   "fact": "pneumothorax-bdd46c"
+  },
+  "rad1-2612262237589-095": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-01",
+   "fact": "covid-19-pneumonia-b813d9"
   },
   "rad1-261226232956d-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449ebce96-28",
+   "fact": "mass-in-the-left-lower-lobe-of-the-lung-ac929c"
+  },
+  "rad1-2612270012860-030": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-26",
+   "fact": "pneumomediastinum-68cf88"
+  },
+  "rad1-261227012805a-054": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-23",
+   "fact": "enlarged-paratracheal-lymph-node-e084d3"
   },
   "rad1-2612270045296-085": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449ebce96-29",
+   "fact": "enlarged-mediastinal-and-hilar-lymph-nod-9fbc6e"
+  },
+  "rad1-2612270049eeb-042": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-27",
+   "fact": "enlarged-right-axillary-lymph-node-bf38be"
+  },
+  "rad1-2612270013fb3-040": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-12",
+   "fact": "uneven-enhancement-of-the-nipple-1531e2"
+  },
+  "rad1-26122700136a0-017": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-11",
+   "fact": "spiculated-breast-lesion-e22dc0"
+  },
+  "rad1-2612270148d27-034": {
+   "status": "used",
+   "question": "step1-2612271449ebce96-17",
+   "fact": "solid-breast-mass-d6b73b"
   }
  }
 }

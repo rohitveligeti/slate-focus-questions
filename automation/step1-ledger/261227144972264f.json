@@ -1,97 +1,137 @@
 {
  "run": "261227144972264f",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:43+00:00",
  "questions": {
-  "rad1-2612270042f42-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-042": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-032": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "image too small"
   },
   "rad1-26122701104e8-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck mass, no space or side in caption"
   },
   "rad1-2612270003ea2-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "loose lesion of globe plus thick optic nerve, no cause"
   },
   "rad1-2612270021c89-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-051": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-091": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-078": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "lesion hard to place on this slice"
   },
   "rad1-2612270028b94-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 32% and 28%"
+  },
+  "rad1-2612262354cff-078": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612270043fbd-076": {
+   "status": "failed",
+   "note": "also defensible: Starts to break down starch"
+  },
+  "rad1-261227011001a-005": {
+   "status": "failed",
+   "note": "Second right option: the caption says the mass extends into the right orbit and anterior cranial fossa, both of which normally contain cerebrospinal fluid (optic nerve sheath, subarachnoid space), so 'Cerebrospinal fluid' is also true, and the explanation rejects it by ignoring the orbital extension"
   },
   "rad1-2612262355530-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason given for the nasopalatine nerve is wrong: it runs down and forward along the nasal septum to the incisive canal, not along the nasal floor (septal course: PubMed 8047596, https://doi.org/10.1097/00006534-199409000-00005; PubMed 36843319, https://doi.org/10.5115/acb.22.231)."
   },
-  "rad1-26122701049c3-002": {
-   "status": "claimed"
+  "rad1-2612270110f8b-035": {
+   "status": "used",
+   "question": "step1-261227144972264f-24",
+   "fact": "swollen-inferior-rectus-muscles-7ae043"
+  },
+  "rad1-261227011001a-030": {
+   "status": "used",
+   "question": "step1-261227144972264f-23",
+   "fact": "infraorbital-rim-fracture-0eb2fc"
+  },
+  "rad1-2612270013f13-050": {
+   "status": "used",
+   "question": "step1-261227144972264f-17",
+   "fact": "infiltration-of-orbital-fat-and-extraocu-665fbd"
+  },
+  "rad1-26122622286c6-042": {
+   "status": "used",
+   "question": "step1-261227144972264f-02",
+   "fact": "bilateral-carotid-body-tumors-d58e48"
+  },
+  "rad1-261227002793e-005": {
+   "status": "used",
+   "question": "step1-261227144972264f-19",
+   "fact": "right-parotid-mass-ddd730"
+  },
+  "rad1-2612262157ca5-005": {
+   "status": "used",
+   "question": "step1-261227144972264f-21",
+   "fact": "cystic-mass-in-the-posterior-soft-tissue-f73049"
+  },
+  "rad1-2612270028b94-008": {
+   "status": "used",
+   "question": "step1-261227144972264f-12",
+   "fact": "thickened-medial-rectus-muscle-72e39d"
   },
   "rad1-2612270033928-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227144972264f-29",
+   "fact": "epiglottitis-5a4884"
+  },
+  "rad1-26122700355ad-002": {
+   "status": "used",
+   "question": "step1-261227144972264f-06",
+   "fact": "mass-in-the-right-parotid-gland-a46dda"
+  },
+  "rad1-2612270042f42-012": {
+   "status": "used",
+   "question": "step1-261227144972264f-00",
+   "fact": "mass-between-the-internal-and-external-c-7d3a34"
+  },
+  "rad1-2612270021d9c-018": {
+   "status": "used",
+   "question": "step1-261227144972264f-16",
+   "fact": "third-molar-displaced-into-the-sublingua-3dfb4b"
+  },
+  "rad1-2612262034a81-032": {
+   "status": "used",
+   "question": "step1-261227144972264f-04",
+   "fact": "igg4-related-dacryoadenitis-a3817a"
+  },
+  "rad1-26122701049c3-074": {
+   "status": "used",
+   "question": "step1-261227144972264f-20",
+   "fact": "mass-at-the-floor-of-the-nasal-cavity-d1be73"
+  },
+  "rad1-2612270034f1f-044": {
+   "status": "used",
+   "question": "step1-261227144972264f-25",
+   "fact": "choroidal-mass-with-retinal-detachment-ad1818"
+  },
+  "rad1-2612270110f7f-042": {
+   "status": "used",
+   "question": "step1-261227144972264f-01",
+   "fact": "arteriovenous-communication-in-the-right-4337ec"
+  },
+  "rad1-26122701104e8-091": {
+   "status": "used",
+   "question": "step1-261227144972264f-18",
+   "fact": "retropharyngeal-fluid-collection-003c35"
+  },
+  "rad1-2612262337178-053": {
+   "status": "used",
+   "question": "step1-261227144972264f-15",
+   "fact": "widened-fluid-space-around-the-optic-ner-203269"
+  },
+  "rad1-2612270122ba6-051": {
+   "status": "used",
+   "question": "step1-261227144972264f-10",
+   "fact": "left-neck-mass-compressing-the-internal-8ddbb5"
   }
  }
 }

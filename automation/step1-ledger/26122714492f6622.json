@@ -1,97 +1,117 @@
 {
  "run": "26122714492f6622",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:16+00:00",
  "questions": {
-  "rad1-2612261620821-097": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-023": {
-   "status": "claimed"
-  },
   "rad1-2612270122d52-036": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-059": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nothing in the picture shows that this is the pancreas"
   },
   "rad1-2612270035d77-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nothing in the picture shows that this is the pancreas"
   },
   "rad1-2612270110410-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass with no organ named, and the picture is tiny"
   },
   "rad1-2612270034e74-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid between bowel loops, no cause and no single place"
   },
   "rad1-2612270122205-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fatty mass beside the stomach, tissue of origin not named"
   },
   "rad1-26122700355ad-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell this is the pylorus on one slice"
   },
   "rad1-2612270128199-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the gallbladder region cannot be recognized at the arrow"
   },
   "rad1-261227000371d-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-028": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the uncinate process is hard to name, and a very large gallbladder draws the eye"
   },
   "rad1-2612262319dac-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no organ named, near several organs"
   },
   "rad1-261227002793e-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with fat and calcium, no place or cause in the caption"
   },
   "rad1-26122701228ad-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right upper quadrant mass between several organs, none named"
+  },
+  "rad1-261227002808b-059": {
+   "status": "failed",
+   "note": "The printed label \"Trans Right Liver\" names the organ, and naming the organ is the whole question. The answer can be read off the caption."
+  },
+  "rad1-2612270021e10-077": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 30%"
+  },
+  "rad1-2612270045296-028": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 45%"
+  },
+  "rad1-26122620291d5-048": {
+   "status": "failed",
+   "note": "also defensible: Arteries to the jejunum and ileum"
+  },
+  "rad1-26122700355ad-025": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibrinogen"
+  },
+  "rad1-2612262156138-051": {
+   "status": "used",
+   "question": "step1-26122714492f6622-14",
+   "fact": "pancreatic-head-mass-88b92a"
+  },
+  "rad1-2612270034e74-007": {
+   "status": "used",
+   "question": "step1-26122714492f6622-18",
+   "fact": "abnormal-enlarged-lymph-node-2d16c4"
+  },
+  "rad1-26122622286c6-011": {
+   "status": "used",
+   "question": "step1-26122714492f6622-23",
+   "fact": "cystic-mass-in-the-bowel-mesentery-209046"
+  },
+  "rad1-2612270012e3a-053": {
+   "status": "used",
+   "question": "step1-26122714492f6622-11",
+   "fact": "large-left-suprarenal-mass-7bf8e6"
+  },
+  "rad1-2612270034f1f-032": {
+   "status": "used",
+   "question": "step1-26122714492f6622-12",
+   "fact": "mass-centered-on-l4-that-reaches-the-pso-29b4ce"
+  },
+  "rad1-2612270202110-020": {
+   "status": "used",
+   "question": "step1-26122714492f6622-06",
+   "fact": "bile-leak-7cdaf5"
+  },
+  "rad1-2612262246b51-060": {
+   "status": "used",
+   "question": "step1-26122714492f6622-19",
+   "fact": "small-bowel-obstruction-7c8209"
   }
  }
 }

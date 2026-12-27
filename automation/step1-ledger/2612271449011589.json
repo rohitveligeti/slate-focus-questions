@@ -1,97 +1,119 @@
 {
  "run": "2612271449011589",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:33+00:00",
  "questions": {
-  "rad1-2612261925fa9-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-053": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-094": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-080": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-079": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-013": {
-   "status": "claimed"
-  },
   "rad1-2612270049603-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs"
   },
   "rad1-26122701488a3-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodule, lobe not stated"
   },
   "rad1-26122700546c0-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities and infiltrate, side and cause not stated"
   },
   "rad1-261227011001a-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse nodular infiltrates"
   },
   "rad1-26122701488a3-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs"
   },
   "rad1-261227001077c-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both upper lobes"
   },
   "rad1-2612270122af5-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs"
   },
   "rad1-2612270110410-073": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "lobe cannot be told from the lower lobe on this slice"
   },
   "rad1-26122701481a3-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs"
   },
-  "rad1-26122700570b5-038": {
-   "status": "claimed"
+  "rad1-26122701228ad-053": {
+   "status": "failed",
+   "note": "also defensible: Its virus proofreads its own RNA"
+  },
+  "rad1-2612261925fa9-043": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: It can give an S1Q3T3 pattern"
+  },
+  "rad1-26122617150d7-080": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%; Second right option: antithrombin is an antiprotease (serpin), and its deficiency causes venous clots and pulmonary embolism (PubMed 38457560, https://doi.org/10.1097/MD.0000000000037429), so 'Lack of an antiprotease can cause it' is also true; the explanation considers only alpha-1 antitrypsin."
+  },
+  "rad1-261227011001a-037": {
+   "status": "used",
+   "question": "step1-2612271449011589-09",
+   "fact": "right-breast-mass-a6f299"
+  },
+  "rad1-2612270110f8b-006": {
+   "status": "used",
+   "question": "step1-2612271449011589-21",
+   "fact": "mass-arising-from-a-rib-23d27e"
   },
   "rad1-26122701224d4-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449011589-27",
+   "fact": "enlarged-left-axillary-lymph-node-4ad355"
+  },
+  "rad1-26122621582d0-052": {
+   "status": "used",
+   "question": "step1-2612271449011589-23",
+   "fact": "subpleural-mass-in-the-upper-left-chest-17897f"
+  },
+  "rad1-2612270013f13-019": {
+   "status": "used",
+   "question": "step1-2612271449011589-15",
+   "fact": "mediastinal-mass-next-to-the-esophagus-d56eb3"
+  },
+  "rad1-2612270002330-013": {
+   "status": "used",
+   "question": "step1-2612271449011589-10",
+   "fact": "left-upper-lobe-finding-e258f2"
+  },
+  "rad1-2612270055a38-049": {
+   "status": "used",
+   "question": "step1-2612271449011589-07",
+   "fact": "dissection-of-the-aortic-arch-8c17bf"
+  },
+  "rad1-26122700570b5-038": {
+   "status": "used",
+   "question": "step1-2612271449011589-26",
+   "fact": "large-round-mass-in-the-right-lower-lobe-10d1d0"
   },
   "rad1-2612270017c2a-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449011589-28",
+   "fact": "left-lower-lobe-finding-863a22"
   },
-  "rad1-26122700571c6-015": {
-   "status": "claimed"
+  "rad1-2612270042f42-079": {
+   "status": "used",
+   "question": "step1-2612271449011589-08",
+   "fact": "right-middle-lobe-mass-50c7c4"
+  },
+  "rad1-26122700552ed-006": {
+   "status": "used",
+   "question": "step1-2612271449011589-20",
+   "fact": "left-hilar-mass-57f877"
   }
  }
 }

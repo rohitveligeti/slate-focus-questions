@@ -1,97 +1,136 @@
 {
  "run": "261227144938575d",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:40+00:00",
  "questions": {
-  "rad1-2612270029119-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-052": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-053": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-022": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-010": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-036": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-025": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a solid mass in the left neck, no clear site"
   },
   "rad1-2612270122d52-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collections from a descending infection, no named space"
   },
-  "rad1-2612270148bae-025": {
-   "status": "claimed"
+  "rad1-2612262237589-012": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 50%"
   },
   "rad1-2612262337178-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Transverse facial artery"
   },
   "rad1-2612262356905-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Third pharyngeal pouches"
+  },
+  "rad1-2612270148b85-013": {
+   "status": "failed",
+   "note": "The caption never names the bone (only thinned, discontinuous peripheral bone), so the mandible, on which the key (chin sensation, inferior alveolar nerve) and the whole explanation depend, goes beyond the published caption."
+  },
+  "rad1-2612270003e25-010": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612270017c2a-053": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262355a03-052": {
+   "status": "used",
+   "question": "step1-261227144938575d-04",
+   "fact": "small-mass-in-the-nasopharynx-5d8838"
+  },
+  "rad1-2612270029119-041": {
+   "status": "used",
+   "question": "step1-261227144938575d-00",
+   "fact": "nodular-masses-in-both-parotid-glands-adcefc"
+  },
+  "rad1-2612270045296-013": {
+   "status": "used",
+   "question": "step1-261227144938575d-17",
+   "fact": "abnormal-infraclavicular-lymph-nodes-f96647"
+  },
+  "rad1-2612270148bae-025": {
+   "status": "used",
+   "question": "step1-261227144938575d-25",
+   "fact": "mass-on-the-outer-rim-of-the-right-orbit-fe0d30"
+  },
+  "rad1-2612270122988-026": {
+   "status": "used",
+   "question": "step1-261227144938575d-02",
+   "fact": "expansile-lesion-of-the-right-mandible-22681f"
+  },
+  "rad1-2612270148d27-022": {
+   "status": "used",
+   "question": "step1-261227144938575d-11",
+   "fact": "right-parotid-mass-ddd730"
+  },
+  "rad1-261226212503b-063": {
+   "status": "used",
+   "question": "step1-261227144938575d-07",
+   "fact": "right-thyroid-mass-b45077"
+  },
+  "rad1-26122701224d4-049": {
+   "status": "used",
+   "question": "step1-261227144938575d-05",
+   "fact": "nasal-cavity-mass-741199"
+  },
+  "rad1-2612262355796-080": {
+   "status": "used",
+   "question": "step1-261227144938575d-23",
+   "fact": "left-upper-jugular-lymph-node-with-high-45eceb"
+  },
+  "rad1-2612270034e74-027": {
+   "status": "used",
+   "question": "step1-261227144938575d-22",
+   "fact": "clavicle-fracture-0baf47"
   },
   "rad1-2612270048b26-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227144938575d-28",
+   "fact": "soft-tissue-mass-over-the-front-of-the-l-d5545a"
   },
-  "rad1-2612270013fb3-060": {
-   "status": "claimed"
+  "rad1-2612270034f1f-052": {
+   "status": "used",
+   "question": "step1-261227144938575d-18",
+   "fact": "left-sided-subglottic-mass-1ec325"
+  },
+  "rad1-261227002820a-003": {
+   "status": "used",
+   "question": "step1-261227144938575d-12",
+   "fact": "opacity-in-the-upper-right-nasal-cavity-ee6075"
+  },
+  "rad1-261226232956d-017": {
+   "status": "used",
+   "question": "step1-261227144938575d-15",
+   "fact": "right-thyroid-tumor-be042e"
+  },
+  "rad1-2612270042b20-055": {
+   "status": "used",
+   "question": "step1-261227144938575d-09",
+   "fact": "soft-tissue-lesion-at-the-inner-side-of-f6067d"
+  },
+  "rad1-2612262246b51-028": {
+   "status": "used",
+   "question": "step1-261227144938575d-10",
+   "fact": "mass-of-the-right-sphenoid-sinus-6e847e"
+  },
+  "rad1-26122616126cf-037": {
+   "status": "used",
+   "question": "step1-261227144938575d-21",
+   "fact": "right-parotid-gland-tumor-5c504d"
+  },
+  "rad1-2612262319dac-067": {
+   "status": "used",
+   "question": "step1-261227144938575d-16",
+   "fact": "multiple-left-tonsil-stones-44a0f0"
+  },
+  "rad1-2612270148d27-033": {
+   "status": "used",
+   "question": "step1-261227144938575d-01",
+   "fact": "deviated-nasal-septum-8bb6cf"
   }
  }
 }

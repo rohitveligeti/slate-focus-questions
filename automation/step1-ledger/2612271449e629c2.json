@@ -1,97 +1,133 @@
 {
  "run": "2612271449e629c2",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:23+00:00",
  "questions": {
   "rad1-261227011001a-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the arrow lies between lobulated masses; the colon cannot be identified on this slice"
   },
   "rad1-26122616178d9-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings with no cause"
   },
   "rad1-2612270148fb2-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass between two organs, origin not stated"
   },
   "rad1-2612270025f03-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the nodes blend with nearby bowel and vessels"
   },
   "rad1-2612270148148-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, no organ or cause"
   },
   "rad1-26122701102e7-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small node next to a huge spleen that draws the eye"
   },
   "rad1-261227011003d-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings with no cause"
   },
   "rad1-26122700355ad-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or cause"
   },
   "rad1-261227014804b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "possible fibrosis or infiltration, cause left open"
   },
   "rad1-2612270034f1f-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-055": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings in different organs, no cause"
   },
   "rad1-2612270148433-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "giant mass, no organ or cause"
   },
   "rad1-2612270129bb7-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right iliac fossa, organ not stated"
   },
   "rad1-261227004211d-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tight crop, a student cannot name the organ"
   },
-  "rad1-2612262355772-073": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-056": {
-   "status": "claimed"
+  "rad1-261227001218c-066": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
   },
   "rad1-26122700481b8-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 40; also defensible: Turns vitamin D into its active form; also defensible: Makes cortisol in its outer layer; finding not visible; Organ of origin is not clear: the mass blends with liver, upper right kidney and adrenal region, so three options are defensible"
   },
   "rad1-26122621274b9-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption never names the organ (only a T3 tumor in the 'same patient as Figure 3'), so 'stomach tumor' and the keyed foregut origin go beyond the published caption; the source paper (PMID 23424614) does confirm gastric adenocarcinoma, so adding the Figure 3 caption would fix this, but it gives th"
   },
-  "rad1-26122700546c0-031": {
-   "status": "claimed"
+  "rad1-2612262319dac-015": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-261227004912c-044": {
-   "status": "claimed"
+  "rad1-2612262126cee-037": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-10",
+   "fact": "large-subcapsular-fluid-collection-of-th-3d5e4d"
   },
   "rad1-26122701102e7-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449e629c2-27",
+   "fact": "liver-lesion-09b04a"
   },
-  "rad1-26122619297a9-040": {
-   "status": "claimed"
+  "rad1-2612261530834-039": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-11",
+   "fact": "pancreatic-head-mass-88b92a"
+  },
+  "rad1-2612262355772-073": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-19",
+   "fact": "rectal-cancer-de75f1"
   },
   "rad1-2612270013f13-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449e629c2-29",
+   "fact": "extensive-lymph-node-enlargement-a9a461"
+  },
+  "rad1-261227004912c-044": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-26",
+   "fact": "duodenal-hematoma-d8cac0"
+  },
+  "rad1-2612270207a5d-025": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-17",
+   "fact": "masses-in-both-adrenal-glands-b020c6"
+  },
+  "rad1-2612262355a03-056": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-21",
+   "fact": "contrast-leaking-from-the-right-colon-5fac67"
+  },
+  "rad1-26122700546c0-031": {
+   "status": "used",
+   "question": "step1-2612271449e629c2-25",
+   "fact": "omental-torsion-df5796"
   }
  }
 }

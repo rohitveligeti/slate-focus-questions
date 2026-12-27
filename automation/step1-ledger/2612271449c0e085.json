@@ -1,97 +1,139 @@
 {
  "run": "2612271449c0e085",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:28+00:00",
  "questions": {
-  "rad1-2612262155a7d-017": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-030": {
-   "status": "claimed"
-  },
   "rad1-2612270148433-024": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many ring lesions in both hemispheres, no cause and no single place"
   },
   "rad1-2612270004f09-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered bright lesions, no cause in the caption"
   },
   "rad1-26122700481b8-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered white matter lesions, no cause in the caption"
   },
   "rad1-261226161402e-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a tumor with no place or type"
   },
   "rad1-26122700545a0-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "subtle symmetrical white matter signal, no cause in the caption"
   },
-  "rad1-261227014804b-053": {
-   "status": "claimed"
+  "rad1-2612262355796-030": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 33%"
+  },
+  "rad1-26122701102e7-023": {
+   "status": "failed",
+   "note": "also defensible: Outer fields of both eyes are lost"
   },
   "rad1-2612270122af5-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 34% and 29%"
+  },
+  "rad1-2612270128199-052": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-05",
+   "fact": "lesion-at-the-oculomotor-nucleus-a993b4"
+  },
+  "rad1-2612270011c2d-041": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-14",
+   "fact": "craniopharyngioma-9b6fdb"
+  },
+  "rad1-26122700571c6-022": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-17",
+   "fact": "enlarged-left-occipital-lobe-49943c"
+  },
+  "rad1-261227000371d-042": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-01",
+   "fact": "brain-metastasis-c210ca"
+  },
+  "rad1-26122700546c0-029": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-16",
+   "fact": "frontal-lobe-infarct-25e744"
+  },
+  "rad1-2612270034e74-012": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-23",
+   "fact": "dilated-lateral-ventricle-1cdd84"
+  },
+  "rad1-26122621254a9-032": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-18",
+   "fact": "left-frontoparietal-mass-3553d9"
+  },
+  "rad1-2612270148b85-049": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-02",
+   "fact": "abnormal-lesion-in-the-pons-f962ab"
+  },
+  "rad1-2612270012386-054": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-11",
+   "fact": "hemorrhagic-mass-in-the-cerebellum-e08993"
+  },
+  "rad1-2612262337178-026": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-04",
+   "fact": "brain-metastasis-c210ca"
+  },
+  "rad1-2612270129fbf-041": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-12",
+   "fact": "small-lesion-in-the-left-hippocampus-d66d2d"
+  },
+  "rad1-261227014804b-053": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-27",
+   "fact": "spinal-canal-stenosis-at-the-craniocervi-5abc1c"
+  },
+  "rad1-2612270033928-044": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-03",
+   "fact": "brainstem-lesion-0c8096"
+  },
+  "rad1-2612262037211-020": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-19",
+   "fact": "right-occipital-lobe-infarct-cf1365"
+  },
+  "rad1-26122700355ad-006": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-24",
+   "fact": "large-mass-at-the-left-sphenoid-wing-72f8e1"
   },
   "rad1-26122700570b5-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449c0e085-29",
+   "fact": "arachnoid-cyst-a61183"
+  },
+  "rad1-2612262355a03-064": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-20",
+   "fact": "enhancing-lesion-of-the-optic-chiasm-1e2f01"
+  },
+  "rad1-2612270148b85-012": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-09",
+   "fact": "mass-with-a-fluid-level-pressing-on-the-e28a70"
+  },
+  "rad1-2612262333cd6-050": {
+   "status": "used",
+   "question": "step1-2612271449c0e085-10",
+   "fact": "midbrain-lesion-9bf6c3"
   }
  }
 }

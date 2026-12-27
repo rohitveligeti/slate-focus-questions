@@ -1,97 +1,115 @@
 {
  "run": "26122714495f6078",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:29+00:00",
  "questions": {
-  "rad1-261226215676c-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-006": {
-   "status": "claimed"
+  "rad1-2612270033928-049": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny scattered lesions, no cause and no single place in the caption"
   },
   "rad1-2612262354cff-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Abducens nerve (VI)"
   },
-  "rad1-26122701228ad-055": {
-   "status": "claimed"
+  "rad1-2612270202110-019": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fourth ventricle"
   },
-  "rad1-2612262124a08-058": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-098": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-025": {
-   "status": "claimed"
+  "rad1-26122700216cd-051": {
+   "status": "failed",
+   "note": "also defensible: A vessel bursts inside the brain"
   },
   "rad1-26122621262b3-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-011": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
   },
   "rad1-2612270049eeb-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Optic nerve (II); also defensible: Maxillary nerve (V2); The mass lies beside the cavernous sinuses and under the optic pathway, so the abducens, maxillary and optic nerves all run beside it; more than one right answer.; Second right option: the caption says the mass extends to encase the cavernous carotid, and the maxillary nerve (V2) runs in the lateral wall of th"
   },
-  "rad1-2612270033928-049": {
-   "status": "claimed"
+  "rad1-26122700274d4-020": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%; The stem says a 57-year-old woman, but the caption describes a male patient ('his first time in the hospital')."
+  },
+  "rad1-26122701228ad-055": {
+   "status": "failed",
+   "note": "also defensible: Abducens nerve (VI); The mass sits at the orbital apex and extends back toward the cavernous sinus, so the abducens nerve also runs through or beside it; two options are defensible; Second right option: the lesion is retrobulbar and extends to the middle cranial fossa, and the abducens nerve runs through the orbital apex to the lateral rectus (V2 also runs in the middle cranial fo"
+  },
+  "rad1-26122701488a3-013": {
+   "status": "used",
+   "question": "step1-26122714495f6078-19",
+   "fact": "bilateral-posterior-cerebral-artery-infa-ef0311"
+  },
+  "rad1-26122700481b8-049": {
+   "status": "used",
+   "question": "step1-26122714495f6078-14",
+   "fact": "frontal-lobe-infarct-25e744"
+  },
+  "rad1-2612262124a08-058": {
+   "status": "used",
+   "question": "step1-26122714495f6078-09",
+   "fact": "mass-in-the-right-cerebellopontine-angle-5929bf"
+  },
+  "rad1-261226215676c-012": {
+   "status": "used",
+   "question": "step1-26122714495f6078-00",
+   "fact": "intracerebral-hemorrhage-fa307d"
+  },
+  "rad1-26122700571c6-011": {
+   "status": "used",
+   "question": "step1-26122714495f6078-20",
+   "fact": "carotid-artery-calcification-73cf8d"
+  },
+  "rad1-2612270055545-043": {
+   "status": "used",
+   "question": "step1-26122714495f6078-18",
+   "fact": "aneurysm-of-the-posterior-inferior-cereb-d5737a"
+  },
+  "rad1-2612270148932-012": {
+   "status": "used",
+   "question": "step1-26122714495f6078-03",
+   "fact": "bleeding-in-the-cerebellum-45d5f8"
+  },
+  "rad1-2612270122ba6-013": {
+   "status": "used",
+   "question": "step1-26122714495f6078-23",
+   "fact": "misplaced-cochlear-implant-electrode-9f5d02"
+  },
+  "rad1-26122700546c0-025": {
+   "status": "used",
+   "question": "step1-26122714495f6078-12",
+   "fact": "petrous-apex-lesion-697651"
+  },
+  "rad1-261227011003d-074": {
+   "status": "used",
+   "question": "step1-26122714495f6078-10",
+   "fact": "occipital-lobe-infarct-9884da"
+  },
+  "rad1-2612262340ee7-028": {
+   "status": "used",
+   "question": "step1-26122714495f6078-17",
+   "fact": "thick-enhancing-pituitary-stalk-125bba"
+  },
+  "rad1-261227011001a-020": {
+   "status": "used",
+   "question": "step1-26122714495f6078-21",
+   "fact": "mastoid-osteoma-f9f94b"
+  },
+  "rad1-2612261915812-002": {
+   "status": "used",
+   "question": "step1-26122714495f6078-26",
+   "fact": "fourth-ventricle-tumor-cbe7b4"
+  },
+  "rad1-2612270021e10-033": {
+   "status": "used",
+   "question": "step1-26122714495f6078-22",
+   "fact": "lesion-in-the-right-occipital-condyle-d881fc"
+  },
+  "rad1-2612270011c2d-037": {
+   "status": "used",
+   "question": "step1-26122714495f6078-15",
+   "fact": "tumefactive-demyelinating-lesion-78e75b"
   }
  }
 }

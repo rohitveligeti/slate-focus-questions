@@ -1,97 +1,132 @@
 {
  "run": "2612271449620d21",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:31+00:00",
  "questions": {
-  "rad1-2612261625c75-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-008": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-051": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "tiny dilated perivascular space, no testable function for a student"
   },
   "rad1-261227012805a-020": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a small bright focus without a place"
   },
   "rad1-2612270055545-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-008": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "side and cerebellopontine angle cannot be told on one sagittal slice"
   },
   "rad1-2612270054d22-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "dark image, faint temporal signal"
   },
   "rad1-261226232956d-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "enlarged lobe and cortex change are too subtle"
+  },
+  "rad1-26122701481a3-033": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 31%"
+  },
+  "rad1-2612261618136-010": {
+   "status": "failed",
+   "note": "also defensible: Posterior cerebral artery"
   },
   "rad1-261226201373d-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
   "rad1-2612270017c2a-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
   },
-  "rad1-2612270042f42-014": {
-   "status": "claimed"
+  "rad1-2612270110f8b-042": {
+   "status": "failed",
+   "note": "tester chose Neglect of the left side of space; Side is decisive but orientation is unclear: L label is on the image left and a second L label shows on the right edge; read conventionally the lesion is left-sided and right visual field loss becomes defensible"
   },
-  "rad1-26122621254a9-063": {
-   "status": "claimed"
+  "rad1-2612270122af5-043": {
+   "status": "used",
+   "question": "step1-2612271449620d21-21",
+   "fact": "lesion-of-the-thalamus-310589"
+  },
+  "rad1-26122615209e0-021": {
+   "status": "used",
+   "question": "step1-2612271449620d21-11",
+   "fact": "hydrocephalus-from-fourth-ventricle-outl-c1527d"
+  },
+  "rad1-26122700545a0-025": {
+   "status": "used",
+   "question": "step1-2612271449620d21-14",
+   "fact": "cyst-above-the-sella-e11d4c"
+  },
+  "rad1-2612270005409-024": {
+   "status": "used",
+   "question": "step1-2612271449620d21-20",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-63e294"
+  },
+  "rad1-261227002243c-015": {
+   "status": "used",
+   "question": "step1-2612271449620d21-03",
+   "fact": "symmetric-lesions-of-both-thalami-544cc5"
+  },
+  "rad1-2612270021c89-004": {
+   "status": "used",
+   "question": "step1-2612271449620d21-15",
+   "fact": "brainstem-lesion-0c8096"
+  },
+  "rad1-2612270148433-026": {
+   "status": "used",
+   "question": "step1-2612271449620d21-23",
+   "fact": "abnormal-enhancement-in-the-left-putamen-87c027"
   },
   "rad1-2612270148b85-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449620d21-29",
+   "fact": "white-matter-disease-2ac814"
+  },
+  "rad1-2612270003ea2-023": {
+   "status": "used",
+   "question": "step1-2612271449620d21-13",
+   "fact": "thick-enhancing-pituitary-stalk-125bba"
+  },
+  "rad1-2612261625c75-001": {
+   "status": "used",
+   "question": "step1-2612271449620d21-00",
+   "fact": "corona-radiata-infarct-e3c637"
+  },
+  "rad1-2612270042b20-033": {
+   "status": "used",
+   "question": "step1-2612271449620d21-19",
+   "fact": "frontal-lobe-mass-crossing-the-midline-ac6023"
+  },
+  "rad1-2612270148b85-003": {
+   "status": "used",
+   "question": "step1-2612271449620d21-18",
+   "fact": "dense-lesion-in-the-right-posterior-pari-0bd2a1"
+  },
+  "rad1-261227011001a-056": {
+   "status": "used",
+   "question": "step1-2612271449620d21-05",
+   "fact": "thickened-galea-aponeurotica-899b65"
+  },
+  "rad1-26122621254a9-063": {
+   "status": "used",
+   "question": "step1-2612271449620d21-28",
+   "fact": "glomus-jugulare-tumor-0ad6ac"
+  },
+  "rad1-2612270012386-008": {
+   "status": "used",
+   "question": "step1-2612271449620d21-10",
+   "fact": "abnormal-mammillary-bodies-b1ff7d"
+  },
+  "rad1-2612270042f42-014": {
+   "status": "used",
+   "question": "step1-2612271449620d21-27",
+   "fact": "hydrocephalus-e1068d"
   }
  }
 }

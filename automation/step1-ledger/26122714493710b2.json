@@ -1,97 +1,49 @@
 {
  "run": "26122714493710b2",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:46+00:00",
  "questions": {
-  "rad1-26122617209fb-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-077": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-003": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-028": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-059": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-008": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-027": {
-   "status": "claimed"
+  "rad1-26122700571c6-021": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only 'the mass', no place given"
   },
   "rad1-2612270049eeb-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both ventricles enlarged, no cause and no single place"
   },
-  "rad1-26122700274d4-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-078": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-021": {
-   "status": "claimed"
+  "rad1-261227001218c-048": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the arrow points at the right atrium, not the right ventricle"
   },
   "rad1-26122621264f7-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation states 'This is a mass in the right ventricle', but the caption describes apical obliteration with only a mass-like appearance, so a true mass goes beyond the caption."
+  },
+  "rad1-2612270042f42-047": {
+   "status": "failed",
+   "note": "The key says the left sixth aortic arch formed the abnormal vessel, but the question's own tested fact and its cited source (PMID 29954473) say this anomaly arises because the proximal left sixth arch fails to develop, so the aberrant left pulmonary artery comes off the right pulmonary artery instea"
+  },
+  "rad1-2612262242a77-064": {
+   "status": "failed",
+   "note": "also defensible: Coronary arteries"
+  },
+  "rad1-26122701105c1-059": {
+   "status": "used",
+   "question": "step1-26122714493710b2-12",
+   "fact": "aortic-dissection-d097af"
+  },
+  "rad1-26122617209fb-089": {
+   "status": "used",
+   "question": "step1-26122714493710b2-00",
+   "fact": "pericardial-effusion-4e61a9"
+  },
+  "rad1-26122700274d4-067": {
+   "status": "used",
+   "question": "step1-26122714493710b2-17",
+   "fact": "cardiomegaly-8832fa"
   }
  }
 }

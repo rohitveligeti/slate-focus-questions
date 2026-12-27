@@ -1,97 +1,112 @@
 {
  "run": "2612271449d25d4c",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:51+00:00",
  "questions": {
-  "rad1-2612262037211-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-098": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-035": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-012": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no spinal level"
   },
   "rad1-26122700592be-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-021": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no level, only lesions invading the canal"
   },
   "rad1-2612270034e74-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says T2 coronal but the image is axial"
   },
   "rad1-261227012805a-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no spinal level"
+  },
+  "rad1-2612262355772-024": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Fluid space around nerve roots"
+  },
+  "rad1-261227002820a-023": {
+   "status": "failed",
+   "note": "'They carry position sense upward' is a defensible second right option, because the large sensory fibers of a lumbar dorsal root carry proprioception and their central branches continue up the dorsal columns; the explanation wrongly treats this as true only of fibers inside the cord."
+  },
+  "rad1-2612270021d9c-072": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%; The caption's cord signal runs down to L1, so it includes the L2-L4 cord segments (at about T11-T12 vertebral level) that carry the knee-jerk reflex arc; the explanation's claim that the knee jerks become brisk holds only if those segments are spared, and they could instead be reduced or absent."
+  },
+  "rad1-2612270034181-021": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612270011c2d-088": {
+   "status": "failed",
+   "note": "tester chose They carry position sense upward; finding not visible; The arrow tip sits at the anterolateral edge of the cord while the bright signal is central to posterior, so spinothalamic and dorsal column answers are both defensible"
+  },
+  "rad1-2612262354cff-068": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Low bone density; finding not visible; Without a fat-suppressed image the bright dorsal epidural band could also be epidural lipomatosis, which would make low bone density (steroid excess) defensible"
+  },
+  "rad1-2612270129bb7-036": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 42%"
+  },
+  "rad1-26122700211e5-078": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 40% and 42%"
+  },
+  "rad1-2612262037211-003": {
+   "status": "failed",
+   "note": "The reason for 'Low bone density' is misleading and the option is partly right: low bone density is well linked with idiopathic scoliosis itself (osteoporosis in about 20-38%, PubMed 18751741, https://doi.org/10.1007/s00586-008-0757-z), not only with collapsed vertebrae."
   },
   "rad1-26122700136a0-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Trouble swallowing; Second right option: a massive thoracic prevertebral collection can also compress the adjacent esophagus and cause trouble swallowing (C7-T9 collection with dysphagia, PubMed 22714602, https://doi.org/10.1136/bcr.07.2010.3176; also PubMed 36397918, https://doi.org/10.7759/cureus.30174), and the expl"
+  },
+  "rad1-2612270122af5-095": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-13",
+   "fact": "solid-breast-mass-with-small-calcificati-d44173"
+  },
+  "rad1-2612270035d77-026": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-17",
+   "fact": "mass-at-c2-c3-with-spinal-cord-compressi-2396bf"
+  },
+  "rad1-2612262355796-013": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-15",
+   "fact": "abnormal-enhancement-of-several-lumbar-v-7dcb9c"
   },
   "rad1-2612270148474-057": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449d25d4c-28",
+   "fact": "thinned-cervical-cord-with-bright-signal-1622e6"
+  },
+  "rad1-2612262124a08-035": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-04",
+   "fact": "spinal-hemangioblastoma-83f798"
   },
   "rad1-2612261630c29-058": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449d25d4c-29",
+   "fact": "spinal-canal-stenosis-at-the-craniocervi-5abc1c"
+  },
+  "rad1-261227002243c-012": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-02",
+   "fact": "prevertebral-fluid-collection-in-the-nec-28d72e"
+  },
+  "rad1-2612261513248-098": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-01",
+   "fact": "lumbar-vertebral-fractures-b9dc21"
+  },
+  "rad1-26122622286c6-012": {
+   "status": "used",
+   "question": "step1-2612271449d25d4c-05",
+   "fact": "cystic-mass-through-the-right-l1-l2-fora-6b8684"
   }
  }
 }

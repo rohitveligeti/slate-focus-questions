@@ -1,97 +1,96 @@
 {
  "run": "261227144926e5e6",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:47+00:00",
  "questions": {
-  "rad1-261226182173b-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-064": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-069": {
-   "status": "claimed"
-  },
   "rad1-2612270054d22-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged right heart on X-ray with no single place or cause"
   },
   "rad1-26122700484c0-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart shadow only"
   },
   "rad1-2612261630c29-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart with edema and effusions, several findings"
   },
   "rad1-261226232471b-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged heart shadow, cause not stated in the caption"
   },
-  "rad1-2612270110f7f-078": {
-   "status": "claimed"
+  "rad1-2612270148b85-071": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "three enlarged areas at once, so no single site to ask about"
   },
-  "rad1-261227002793e-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-087": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-081": {
-   "status": "claimed"
+  "rad1-2612262237589-007": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
   },
   "rad1-2612270017c2a-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Saphenous nerve; The body part cannot be identified with confidence from this single slice, so ulnar nerve and saphenous nerve cannot be separated reliably"
   },
-  "rad1-2612270122d52-092": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-048": {
-   "status": "claimed"
+  "rad1-2612262021965-027": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 50%"
   },
   "rad1-2612270012e3a-026": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
+  },
+  "rad1-2612262340ee7-024": {
+   "status": "failed",
+   "note": "also defensible: It receives both venae cavae"
+  },
+  "rad1-2612261618136-013": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-26122621565ef-032": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-22",
+   "fact": "mass-in-the-left-ventricle-c4cdf4"
+  },
+  "rad1-26122701228ad-050": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-07",
+   "fact": "deep-vein-thrombosis-of-the-femoral-vein-2a4cba"
+  },
+  "rad1-261226182173b-010": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-00",
+   "fact": "pericardial-effusion-497338"
+  },
+  "rad1-26122621274b9-064": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-02",
+   "fact": "aortic-dissection-19c6ee"
+  },
+  "rad1-2612270110fdf-087": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-19",
+   "fact": "mass-in-the-left-ventricular-wall-436757"
+  },
+  "rad1-2612270110f7f-078": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-14",
+   "fact": "right-atrial-mass-growing-from-the-liver-8471a1"
+  },
+  "rad1-26122701049c3-047": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-16",
+   "fact": "cyst-of-the-posterior-mediastinum-826c46"
+  },
+  "rad1-2612270129fbf-069": {
+   "status": "used",
+   "question": "step1-261227144926e5e6-17",
+   "fact": "dilated-right-ventricle-8d3af2"
   }
  }
 }

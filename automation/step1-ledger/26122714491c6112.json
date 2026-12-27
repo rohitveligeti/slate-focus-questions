@@ -1,97 +1,128 @@
 {
  "run": "26122714491c6112",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:17+00:00",
  "questions": {
-  "rad1-2612262045e18-096": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-043": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the organ cannot be recognized on this single endoscopic ultrasound image"
   },
   "rad1-2612270122af5-086": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MRCP, image is a CT"
   },
   "rad1-2612270110410-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse colon wall thickening with no cause"
   },
   "rad1-26122700592be-074": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only signs, no named finding or organ"
   },
   "rad1-26122620291d5-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-075": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-028": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-071": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hepatosplenomegaly: two organs, no cause"
   },
   "rad1-2612262355530-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "encapsulated mass with no stated site"
+  },
+  "rad1-26122700429ad-044": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122621582d0-083": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122701228ad-075": {
+   "status": "failed",
+   "note": "tester chose Comes from both midgut and hindgut; Segment is uncertain: the marked loop could be jejunum or left colon, which changes the answer"
+  },
+  "rad1-2612270011c2d-100": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; A nonspecific pelvic mass on one slice does not show which disease is meant"
+  },
+  "rad1-261227014814c-002": {
+   "status": "used",
+   "question": "step1-26122714491c6112-25",
+   "fact": "several-lesions-in-the-liver-d163d9"
+  },
+  "rad1-2612270034181-028": {
+   "status": "used",
+   "question": "step1-26122714491c6112-22",
+   "fact": "solid-pancreatic-mass-c8270d"
   },
   "rad1-2612262242a77-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714491c6112-28",
+   "fact": "liver-metastases-4a91db"
+  },
+  "rad1-2612262045e18-096": {
+   "status": "used",
+   "question": "step1-26122714491c6112-00",
+   "fact": "intussusception-b95a51"
+  },
+  "rad1-261227012805a-014": {
+   "status": "used",
+   "question": "step1-26122714491c6112-19",
+   "fact": "scirrhous-stomach-cancer-51bc8d"
+  },
+  "rad1-26122700136a0-024": {
+   "status": "used",
+   "question": "step1-26122714491c6112-08",
+   "fact": "liver-lesion-09b04a"
+  },
+  "rad1-2612262315cd8-025": {
+   "status": "used",
+   "question": "step1-26122714491c6112-26",
+   "fact": "esophageal-cancer-1aa0a1"
+  },
+  "rad1-26122700274d4-031": {
+   "status": "used",
+   "question": "step1-26122714491c6112-10",
+   "fact": "pancreatic-tumor-4a85d6"
+  },
+  "rad1-26122617209fb-017": {
+   "status": "used",
+   "question": "step1-26122714491c6112-23",
+   "fact": "gallbladder-mass-growing-into-the-liver-27451a"
+  },
+  "rad1-2612262354cff-071": {
+   "status": "used",
+   "question": "step1-26122714491c6112-24",
+   "fact": "metastasis-in-the-right-iliopsoas-muscle-ea3c80"
   },
   "rad1-2612270148fb2-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714491c6112-29",
+   "fact": "intussusception-50dc10"
+  },
+  "rad1-26122701487e4-062": {
+   "status": "used",
+   "question": "step1-26122714491c6112-13",
+   "fact": "small-bowel-mass-320e87"
+  },
+  "rad1-2612270129fbf-013": {
+   "status": "used",
+   "question": "step1-26122714491c6112-11",
+   "fact": "distended-colon-fdf934"
+  },
+  "rad1-2612270034f1f-067": {
+   "status": "used",
+   "question": "step1-26122714491c6112-15",
+   "fact": "adrenal-adenoma-0117b5"
+  },
+  "rad1-2612270013f13-072": {
+   "status": "used",
+   "question": "step1-26122714491c6112-12",
+   "fact": "thickened-sigmoid-colon-with-enlarged-ly-0f6356"
   }
  }
 }

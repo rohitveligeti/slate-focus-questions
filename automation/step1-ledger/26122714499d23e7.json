@@ -1,97 +1,118 @@
 {
  "run": "26122714499d23e7",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:37+00:00",
  "questions": {
-  "rad1-2612262132f08-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-084": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-074": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-26122701223d8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates, no cause"
   },
   "rad1-26122701488a3-063": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-098": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications and interstitial changes, no cause"
   },
   "rad1-2612270128199-064": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612270110410-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities, no cause"
   },
   "rad1-26122702027e8-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulonodular shadows, no cause"
   },
   "rad1-26122701481a3-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-050": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacity over two zones, no cause"
   },
   "rad1-261227014814c-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multifocal infiltrates, no cause"
   },
   "rad1-2612270055545-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated esophagus, cause not in the caption"
   },
   "rad1-2612270055a38-086": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulonodular infiltrate, no cause"
   },
   "rad1-26122700429ad-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-061": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bibasilar opacities, no cause"
   },
   "rad1-261227014824b-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause"
   },
   "rad1-2612270035faf-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "lesion blends with the left mediastinum on a blurred film"
+  },
+  "rad1-2612270122988-043": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "caption says lower lobe, but the mass looks mid lung on this single view"
+  },
+  "rad1-26122616190a6-065": {
+   "status": "failed",
+   "note": "also defensible: It settles first below the lung"
+  },
+  "rad1-26122700355ad-035": {
+   "status": "failed",
+   "note": "text alone: right at 21% and 30%"
+  },
+  "rad1-2612261513248-033": {
+   "status": "failed",
+   "note": "also defensible: Its bronchus also feeds the lingula"
+  },
+  "rad1-2612262020e1a-084": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%; The reason for 'It stops blood flow to the lung' is false: it says a lung clot would not cause this finding, but pulmonary embolism often causes a pleural effusion (23.8% of 1602 patients, PubMed 39537424, https://doi.org/10.1136/bmjresp-2023-002179)."
+  },
+  "rad1-2612262132f08-035": {
+   "status": "used",
+   "question": "step1-26122714499d23e7-00",
+   "fact": "pneumothorax-f4b880"
+  },
+  "rad1-261227011003d-033": {
+   "status": "used",
+   "question": "step1-26122714499d23e7-19",
+   "fact": "right-upper-lobe-nodule-8a017e"
+  },
+  "rad1-2612270122d52-014": {
+   "status": "used",
+   "question": "step1-26122714499d23e7-17",
+   "fact": "eosinophilic-pneumonia-in-the-left-upper-016dbe"
+  },
+  "rad1-26122616126cf-020": {
+   "status": "used",
+   "question": "step1-26122714499d23e7-23",
+   "fact": "right-hilar-mass-0a1df9"
+  },
+  "rad1-2612261525fd4-050": {
+   "status": "used",
+   "question": "step1-26122714499d23e7-18",
+   "fact": "right-lower-lobe-opacity-b10c7b"
   }
  }
 }

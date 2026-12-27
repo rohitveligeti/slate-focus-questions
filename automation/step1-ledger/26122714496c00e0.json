@@ -1,97 +1,100 @@
 {
  "run": "26122714496c00e0",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:21+00:00",
  "questions": {
-  "rad1-2612270034181-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-064": {
-   "status": "claimed"
-  },
   "rad1-2612262356905-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or single space named"
   },
   "rad1-2612270110f8b-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-045": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered liver hypodensities plus a splenic lesion, no cause given"
   },
   "rad1-26122700552ed-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no clear place on one sagittal slice"
   },
-  "rad1-2612270021e10-046": {
-   "status": "claimed"
+  "rad1-2612270011c2d-064": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Around the navel"
   },
-  "rad1-26122700211e5-014": {
-   "status": "claimed"
+  "rad1-26122701049c3-092": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Answers ACTH by making cortisol; also defensible: Releases proelastase into the gut"
   },
-  "rad1-2612270122ba6-002": {
-   "status": "claimed"
+  "rad1-2612270049eeb-079": {
+   "status": "failed",
+   "note": "confidence 66; finding not visible"
   },
-  "rad1-261227004912c-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-033": {
-   "status": "claimed"
+  "rad1-2612270034181-075": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%"
   },
   "rad1-2612270033928-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 30%; Second right options and false reasons: total pancreatectomy itself causes vitamin B12 malabsorption (no pancreatic proteases to free B12 from R protein; PubMed 4448322), so 'Low vitamin B12 level' is also true and is not only due to stomach loss, and because the spleen is usually removed with a tai"
   },
-  "rad1-26122701102e7-048": {
-   "status": "claimed"
+  "rad1-2612261530834-057": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Uses histamine to drive acid release"
   },
-  "rad1-26122701224d4-032": {
-   "status": "claimed"
+  "rad1-2612262124a08-070": {
+   "status": "failed",
+   "note": "also defensible: Releases proelastase into the gut"
   },
-  "rad1-2612262354373-014": {
-   "status": "claimed"
+  "rad1-2612270148b85-024": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-01",
+   "fact": "low-density-liver-lesion-6ce7d5"
+  },
+  "rad1-2612270021e10-046": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-21",
+   "fact": "free-air-under-the-diaphragm-3027eb"
+  },
+  "rad1-2612270025f03-004": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-13",
+   "fact": "left-kidney-mass-with-enlarged-lymph-nod-85575d"
+  },
+  "rad1-2612270122ba6-002": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-23",
+   "fact": "dense-mass-inside-the-terminal-ileum-12044f"
+  },
+  "rad1-2612270148d27-053": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-02",
+   "fact": "mass-in-the-spleen-6b4e11"
+  },
+  "rad1-26122701105c1-033": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-25",
+   "fact": "grossly-enlarged-stomach-473fd7"
+  },
+  "rad1-2612270028b94-051": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-14",
+   "fact": "severely-dilated-colon-767e3c"
+  },
+  "rad1-2612270012860-071": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-17",
+   "fact": "left-kidney-tumor-ab2b28"
+  },
+  "rad1-2612270202110-045": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-15",
+   "fact": "calcified-mass-of-the-mesentery-7df59b"
+  },
+  "rad1-261227002793e-027": {
+   "status": "used",
+   "question": "step1-26122714496c00e0-16",
+   "fact": "mass-at-the-porta-hepatis-c0730e"
   }
  }
 }

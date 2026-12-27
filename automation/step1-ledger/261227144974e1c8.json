@@ -1,97 +1,91 @@
 {
  "run": "261227144974e1c8",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:45+00:00",
  "questions": {
-  "rad1-26122701104e8-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-022": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-089": {
-   "status": "claimed"
-  },
   "rad1-261227014814c-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-080": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-013": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-008": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lucencies in several parts of both jaws, no single place and no cause"
   },
   "rad1-2612270129fbf-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the blurred left maxillary mass is hard to see and an impacted lower molar stands out more"
   },
   "rad1-2612270034181-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which jaw"
   },
-  "rad1-2612270110f7f-064": {
-   "status": "claimed"
+  "rad1-2612270110410-022": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-2612270042188-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Anterior superior alveolar nerve"
   },
-  "rad1-261227000371d-009": {
-   "status": "claimed"
+  "rad1-2612262354cff-036": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
   },
-  "rad1-2612270202110-016": {
-   "status": "claimed"
+  "rad1-26122701104e8-084": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Infraorbital artery; finding not visible; Arrow points at the skull base/posterior maxilla and no clear abnormality is visible there; the many unerupted teeth are a more obvious finding, so the abnormal area is ambiguous"
+  },
+  "rad1-2612270017c2a-055": {
+   "status": "failed",
+   "note": "tester chose Masseter; finding not visible; Unmarked panoramic film with a subtle finding; condyle versus mandibular angle cannot be told apart with confidence"
   },
   "rad1-2612270055545-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption does not say which jaw is affected (only 'between the left first molar and the right first premolar'), so placing the lesion in the front of the mandible goes beyond it, and in the maxilla 'Levator labii superioris' would be the better answer."
   },
-  "rad1-2612270048b26-031": {
-   "status": "claimed"
+  "rad1-261227000374e-004": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-06",
+   "fact": "micrognathia-f58565"
+  },
+  "rad1-2612270202110-016": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-27",
+   "fact": "expansile-lesion-of-the-mandible-fc6989"
+  },
+  "rad1-26122700136a0-059": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-20",
+   "fact": "hazy-lucency-around-the-roots-of-the-rig-187177"
+  },
+  "rad1-2612270027dcf-003": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-09",
+   "fact": "solitary-median-incisor-90de65"
+  },
+  "rad1-26122700274d4-002": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-10",
+   "fact": "lesion-of-the-mandible-99f6b0"
+  },
+  "rad1-261227000371d-009": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-26",
+   "fact": "lucent-lesion-at-the-tips-of-the-upper-l-04e127"
+  },
+  "rad1-2612270110f7f-064": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-24",
+   "fact": "enlarged-epiglottis-b6c65b"
+  },
+  "rad1-26122700484c0-051": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-18",
+   "fact": "lesion-of-the-maxilla-dff729"
+  },
+  "rad1-26122700546c0-016": {
+   "status": "used",
+   "question": "step1-261227144974e1c8-12",
+   "fact": "dense-masses-in-the-left-maxilla-d3ad99"
   }
  }
 }

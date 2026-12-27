@@ -1,97 +1,135 @@
 {
  "run": "2612271449b59583",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:20+00:00",
  "questions": {
-  "rad1-2612270027dcf-038": {
-   "status": "claimed"
-  },
   "rad1-2612270110fdf-027": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-004": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large retroperitoneal mass, no organ or side given"
   },
   "rad1-261227014804b-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominopelvic lesion, organ not named"
   },
   "rad1-26122700552ed-008": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-089": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal wall lump, layer not named, no checkable dermatome source"
   },
   "rad1-261227000374e-077": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint lesion at the liver edge, hard to see on one image"
   },
   "rad1-2612261620373-003": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-094": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic abdominopelvic mass, organ not named"
   },
   "rad1-26122621588e7-006": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "source organ uncertain in the caption"
   },
   "rad1-2612270025f03-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large abdominal mass, organ not named"
+  },
+  "rad1-26122700481b8-013": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%; The caption does not name the organ (only a low density space-occupying lesion in the abdomen), so the liver location on which the key depends goes beyond the caption and must be confirmed on the image or in the source article."
+  },
+  "rad1-26122700274d4-004": {
+   "status": "failed",
+   "note": "The caption does not name the organ (only multiple hypoattenuating lesions), so the spleen location on which the key depends goes beyond the caption and must be confirmed on the image or in the source article."
+  },
+  "rad1-26122621254a9-083": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: One bowel segment slides into the next; also defensible: Gas and fluid pool and stretch the bowel; finding not visible; Finding is not specific: cavitating mass, intussusception and fluid-filled loops can all be argued from this one slice"
+  },
+  "rad1-261227014824b-089": {
+   "status": "failed",
+   "note": "tester chose Inferior epigastric artery"
+  },
+  "rad1-2612262355a03-048": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-261227002793e-008": {
+   "status": "failed",
+   "note": "text alone: right at 29% and 40%"
+  },
+  "rad1-26122701224d4-036": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612270012386-019": {
+   "status": "used",
+   "question": "step1-2612271449b59583-16",
+   "fact": "liver-mass-d9c002"
+  },
+  "rad1-261227011003d-018": {
+   "status": "used",
+   "question": "step1-2612271449b59583-02",
+   "fact": "enlarged-adrenal-glands-on-both-sides-3f96ff"
+  },
+  "rad1-26122622286c6-029": {
+   "status": "used",
+   "question": "step1-2612271449b59583-12",
+   "fact": "right-retroperitoneal-tumor-0de62d"
+  },
+  "rad1-2612270027dcf-038": {
+   "status": "used",
+   "question": "step1-2612271449b59583-00",
+   "fact": "intussusception-94ef2e"
+  },
+  "rad1-2612262355772-060": {
+   "status": "used",
+   "question": "step1-2612271449b59583-20",
+   "fact": "rectus-sheath-hematoma-730d0b"
+  },
+  "rad1-2612270122988-036": {
+   "status": "used",
+   "question": "step1-2612271449b59583-22",
+   "fact": "left-adrenal-area-mass-87a78f"
+  },
+  "rad1-261227014814c-052": {
+   "status": "used",
+   "question": "step1-2612271449b59583-08",
+   "fact": "enlarged-left-supraclavicular-lymph-node-6ee7d1"
+  },
+  "rad1-261226232471b-091": {
+   "status": "used",
+   "question": "step1-2612271449b59583-27",
+   "fact": "obstruction-at-the-duodenojejunal-juncti-9275e7"
+  },
+  "rad1-2612270017c2a-047": {
+   "status": "used",
+   "question": "step1-2612271449b59583-15",
+   "fact": "foreign-body-in-the-rectum-963a9e"
+  },
+  "rad1-26122700216cd-021": {
+   "status": "used",
+   "question": "step1-2612271449b59583-19",
+   "fact": "acute-pancreatitis-2258b0"
+  },
+  "rad1-261227014824b-066": {
+   "status": "used",
+   "question": "step1-2612271449b59583-14",
+   "fact": "fluid-collection-in-the-wall-of-the-pylo-ea07b3"
+  },
+  "rad1-2612270148474-094": {
+   "status": "used",
+   "question": "step1-2612271449b59583-23",
+   "fact": "greatly-distended-stomach-fc50ff"
+  },
+  "rad1-2612270122ba6-055": {
+   "status": "used",
+   "question": "step1-2612271449b59583-28",
+   "fact": "stomach-mass-with-liver-metastases-a96ea8"
   }
  }
 }

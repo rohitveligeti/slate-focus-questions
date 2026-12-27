@@ -1,97 +1,124 @@
 {
  "run": "261227144983bc10",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:11+00:00",
  "questions": {
-  "rad1-2612262156138-042": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-076": {
-   "status": "claimed"
-  },
   "rad1-261227000371d-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass touches three bowel segments, no single place"
   },
   "rad1-261226215676c-034": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-037": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-072": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-017": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several collections, caption leaves the cause open"
   },
   "rad1-2612270148d27-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass, organ not stated"
   },
   "rad1-26122700211e5-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass beside the jejunal pouch, origin not stated"
   },
   "rad1-26122700545a0-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass touching small bowel, organ not stated"
   },
   "rad1-2612270122af5-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal mass, organ not stated"
   },
   "rad1-26122701223de-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass, organ not stated"
   },
   "rad1-2612270110f8b-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass next to the colon, origin not stated"
+  },
+  "rad1-26122700546c0-085": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 36%"
+  },
+  "rad1-2612262355772-047": {
+   "status": "failed",
+   "note": "also defensible: Turns cholesterol into bile acids; text alone: right at 30% and 42%"
+  },
+  "rad1-26122616126cf-046": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lipid-filled steroid-making cells"
+  },
+  "rad1-2612262156138-042": {
+   "status": "used",
+   "question": "step1-261227144983bc10-00",
+   "fact": "acute-pancreatitis-6ed158"
+  },
+  "rad1-2612270122ba6-061": {
+   "status": "used",
+   "question": "step1-261227144983bc10-20",
+   "fact": "torn-colon-wall-with-a-fluid-collection-f29a08"
+  },
+  "rad1-26122700545a0-053": {
+   "status": "used",
+   "question": "step1-261227144983bc10-14",
+   "fact": "right-adrenal-mass-a1f8c9"
+  },
+  "rad1-261227002820a-008": {
+   "status": "used",
+   "question": "step1-261227144983bc10-06",
+   "fact": "psoas-abscess-94e3bc"
+  },
+  "rad1-2612261815c73-076": {
+   "status": "used",
+   "question": "step1-261227144983bc10-02",
+   "fact": "intussusception-of-the-transverse-colon-065a42"
+  },
+  "rad1-2612270042188-037": {
+   "status": "used",
+   "question": "step1-261227144983bc10-22",
+   "fact": "dilated-common-bile-duct-6dc29a"
+  },
+  "rad1-261227011003d-037": {
+   "status": "used",
+   "question": "step1-261227144983bc10-05",
+   "fact": "liver-mass-in-segment-vii-1bbd96"
+  },
+  "rad1-2612270148148-008": {
+   "status": "used",
+   "question": "step1-261227144983bc10-19",
+   "fact": "umbilical-mass-b47c5b"
+  },
+  "rad1-2612270042b20-040": {
+   "status": "used",
+   "question": "step1-261227144983bc10-25",
+   "fact": "abnormally-long-and-enlarged-colon-592538"
+  },
+  "rad1-2612270122af5-077": {
+   "status": "used",
+   "question": "step1-261227144983bc10-09",
+   "fact": "gallbladder-mass-growing-into-the-liver-ebf65b"
+  },
+  "rad1-2612270148fb2-020": {
+   "status": "used",
+   "question": "step1-261227144983bc10-17",
+   "fact": "mass-growing-from-the-stomach-8151fc"
+  },
+  "rad1-26122701487e4-051": {
+   "status": "used",
+   "question": "step1-261227144983bc10-08",
+   "fact": "mass-in-the-tail-of-the-pancreas-e62454"
+  },
+  "rad1-2612270025f03-072": {
+   "status": "used",
+   "question": "step1-261227144983bc10-12",
+   "fact": "masses-in-both-adrenal-glands-9a67db"
   }
  }
 }

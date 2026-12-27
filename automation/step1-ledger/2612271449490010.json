@@ -1,97 +1,124 @@
 {
  "run": "2612271449490010",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:44+00:00",
  "questions": {
-  "rad1-2612262126cee-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-078": {
-   "status": "claimed"
-  },
   "rad1-2612270002330-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the parotid cannot be recognized on this ultrasound without labels"
   },
   "rad1-2612262315cd8-051": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-009": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-004": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Internal carotid artery; Location in the neck cannot be determined from this single ultrasound image, so more than one artery is defensible"
   },
   "rad1-2612262355a03-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-016": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Infraorbital nerve"
   },
   "rad1-2612262124a08-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Ducts within a chondromyxoid stroma; The enhancing mass is nonspecific; histology cannot be told from this image and a minor salivary gland tumor is possible"
   },
-  "rad1-26122701105c1-009": {
-   "status": "claimed"
+  "rad1-2612270013fb3-049": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
-  "rad1-2612270043fbd-044": {
-   "status": "claimed"
+  "rad1-2612262157df4-004": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612270011c2d-043": {
+   "status": "failed",
+   "note": "The stem says a 33-year-old, but the scan shows many unerupted permanent teeth in their follicles, so this is a child. The stem contradicts the image."
+  },
+  "rad1-2612270021c89-037": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-2612270110f8b-012": {
+   "status": "failed",
+   "note": "also defensible: Saliva that enters by the upper molars"
   },
   "rad1-26122621588e7-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Sheets of large CD20-positive cells"
+  },
+  "rad1-2612270042f42-059": {
+   "status": "failed",
+   "note": "also defensible: Great auricular nerve"
+  },
+  "rad1-2612270029119-046": {
+   "status": "failed",
+   "note": "Second right option: the lacrimal gland contains IgA-producing plasma cells and releases secretory IgA into tears (Khalil, Doc Ophthalmol 1989, doi 10.1007/BF00153500), so 'Antibodies made by plasma cells' is also a normal product; the explanation credits only lymph nodes."
+  },
+  "rad1-2612270012860-097": {
+   "status": "failed",
+   "note": "also defensible: Hormone that raises blood calcium"
   },
   "rad1-2612270122d52-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second right option: the caption says only 'right periorbital region', and the infraorbital nerve (inferior palpebral branch) is the main sensory supply of the lower eyelid (PubMed 28612406, https://doi.org/10.1002/ca.22940), so it also fits; the explanation limits the swelling to above the eye, whi"
   },
-  "rad1-2612270013fb3-013": {
-   "status": "claimed"
+  "rad1-2612262143ed4-009": {
+   "status": "used",
+   "question": "step1-2612271449490010-10",
+   "fact": "right-parotid-mass-ddd730"
+  },
+  "rad1-2612270025f03-009": {
+   "status": "used",
+   "question": "step1-2612271449490010-09",
+   "fact": "subcutaneous-emphysema-of-the-temples-34d354"
+  },
+  "rad1-2612261530834-030": {
+   "status": "used",
+   "question": "step1-2612271449490010-14",
+   "fact": "thickened-medial-rectus-muscle-72e39d"
+  },
+  "rad1-26122615209e0-042": {
+   "status": "used",
+   "question": "step1-2612271449490010-08",
+   "fact": "maxillary-sinusitis-fa7b4f"
+  },
+  "rad1-2612262333cd6-004": {
+   "status": "used",
+   "question": "step1-2612271449490010-13",
+   "fact": "dilated-superior-ophthalmic-vein-6f657e"
+  },
+  "rad1-2612270122d52-016": {
+   "status": "used",
+   "question": "step1-2612271449490010-23",
+   "fact": "left-orbital-mass-f560f1"
+  },
+  "rad1-2612270043fbd-044": {
+   "status": "used",
+   "question": "step1-2612271449490010-26",
+   "fact": "opacity-in-the-upper-right-nasal-cavity-ee6075"
+  },
+  "rad1-26122700546c0-078": {
+   "status": "used",
+   "question": "step1-2612271449490010-01",
+   "fact": "diffusely-enlarged-thyroid-97243b"
+  },
+  "rad1-261227012805a-028": {
+   "status": "used",
+   "question": "step1-2612271449490010-19",
+   "fact": "abnormal-signal-in-the-right-paravertebr-f46540"
+  },
+  "rad1-2612270012e3a-078": {
+   "status": "used",
+   "question": "step1-2612271449490010-20",
+   "fact": "enlarged-left-optic-nerve-938e0e"
+  },
+  "rad1-26122701105c1-009": {
+   "status": "used",
+   "question": "step1-2612271449490010-25",
+   "fact": "destructive-mass-at-the-left-hypoglossal-b0dfdc"
+  },
+  "rad1-2612262126cee-075": {
+   "status": "used",
+   "question": "step1-2612271449490010-00",
+   "fact": "papillary-thyroid-carcinoma-45c838"
   }
  }
 }

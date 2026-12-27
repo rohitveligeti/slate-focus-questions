@@ -1,97 +1,121 @@
 {
  "run": "2612271449d76324",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:34+00:00",
  "questions": {
-  "rad1-26122617295da-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-046": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-063": {
-   "status": "claimed"
-  },
   "rad1-26122622286c6-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground glass, no cause"
   },
   "rad1-2612262355796-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass in both lungs, no cause"
   },
   "rad1-2612270110f7f-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airspace opacities in both lungs, no cause"
   },
   "rad1-2612270045296-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass at both bases, no cause"
   },
   "rad1-2612270148d27-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-019": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule and nodes in two places, no cause"
   },
   "rad1-261226232956d-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612270148932-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered infiltrates and a node, no cause"
   },
   "rad1-2612262315cd8-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tree-in-bud pattern, no cause, faint"
   },
   "rad1-2612262158f09-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nodules and consolidation, no cause"
   },
   "rad1-2612270043fbd-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; also defensible: Lung bud; Pericardial versus lung or pleural origin is uncertain, so lung bud is defensible"
   },
-  "rad1-2612270049eeb-034": {
-   "status": "claimed"
+  "rad1-2612262356905-010": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
   },
   "rad1-26122621262b3-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
   },
-  "rad1-2612270055545-012": {
-   "status": "claimed"
+  "rad1-26122617295da-010": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 35%"
   },
-  "rad1-2612261826e3b-067": {
-   "status": "claimed"
+  "rad1-261227002243c-048": {
+   "status": "failed",
+   "note": "tester chose Blocks the bacterial ribosome; finding not visible; A calcified lesion at the right bronchus fits both tuberculous broncholithiasis and a calcified carcinoid, so a ribosome blocker and a somatostatin agonist are both defensible"
   },
-  "rad1-26122616178d9-028": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-040": {
-   "status": "claimed"
+  "rad1-2612262340ee7-019": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
   },
   "rad1-2612270049eeb-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449d76324-29",
+   "fact": "right-breast-mass-6121cc"
+  },
+  "rad1-26122617295da-047": {
+   "status": "used",
+   "question": "step1-2612271449d76324-00",
+   "fact": "pleural-effusion-ca4e4a"
+  },
+  "rad1-2612270035d77-036": {
+   "status": "used",
+   "question": "step1-2612271449d76324-17",
+   "fact": "rib-lesion-bf2107"
+  },
+  "rad1-261227002808b-040": {
+   "status": "used",
+   "question": "step1-2612271449d76324-28",
+   "fact": "large-mass-in-the-left-upper-lung-field-9cec6e"
+  },
+  "rad1-2612270049eeb-034": {
+   "status": "used",
+   "question": "step1-2612271449d76324-23",
+   "fact": "superior-mediastinal-mass-65391e"
+  },
+  "rad1-26122616178d9-028": {
+   "status": "used",
+   "question": "step1-2612271449d76324-27",
+   "fact": "left-lower-lobe-mass-b7fd59"
+  },
+  "rad1-2612261826e3b-067": {
+   "status": "used",
+   "question": "step1-2612271449d76324-26",
+   "fact": "left-lung-consolidation-e86a0f"
+  },
+  "rad1-2612261625c75-023": {
+   "status": "used",
+   "question": "step1-2612271449d76324-11",
+   "fact": "right-middle-lobe-mass-5535c2"
+  },
+  "rad1-2612262135cc8-010": {
+   "status": "used",
+   "question": "step1-2612271449d76324-02",
+   "fact": "covid-19-pneumonia-70318f"
   }
  }
 }

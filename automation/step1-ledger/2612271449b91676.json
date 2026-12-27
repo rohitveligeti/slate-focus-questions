@@ -1,97 +1,112 @@
 {
  "run": "2612271449b91676",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:36+00:00",
  "questions": {
-  "rad1-2612262237589-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-006": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-027": {
-   "status": "claimed"
-  },
   "rad1-2612270033928-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered opacities, no cause or single place"
   },
   "rad1-26122701049c3-038": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-074": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several loose findings, no cause"
   },
   "rad1-2612270202110-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place or cause"
   },
   "rad1-26122701105c1-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both upper lobes, no cause"
   },
   "rad1-2612270005409-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-022": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered peripheral opacities, no cause"
   },
   "rad1-2612270012386-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no side or compartment and no cause"
+  },
+  "rad1-2612262037211-052": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "rotated image; the mass fills the chest and its compartment cannot be recognized"
   },
   "rad1-2612262354373-073": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the nodes at the arrow are hard to tell from vessels"
   },
   "rad1-26122701481a3-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Anterior and medial basal segments fuse; No fissure is visible, so left upper and left lower lobe cannot be told apart on this single slice; both options have a defender"
+  },
+  "rad1-2612270148d27-020": {
+   "status": "failed",
+   "note": "also defensible: Esophagus"
+  },
+  "rad1-2612262020e1a-097": {
+   "status": "failed",
+   "note": "also defensible: Mucus and exudate fill the bronchioles"
+  },
+  "rad1-261226163458a-030": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261920338-030": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 25%"
+  },
+  "rad1-26122620291d5-004": {
+   "status": "used",
+   "question": "step1-2612271449b91676-03",
+   "fact": "pneumothorax-after-lung-biopsy-95e3a5"
+  },
+  "rad1-2612270122988-039": {
+   "status": "used",
+   "question": "step1-2612271449b91676-20",
+   "fact": "airspace-opacity-in-the-left-perihilar-r-5835ee"
+  },
+  "rad1-261227004211d-008": {
+   "status": "used",
+   "question": "step1-2612271449b91676-10",
+   "fact": "left-lower-lobe-mass-b7fd59"
+  },
+  "rad1-261226232956d-035": {
+   "status": "used",
+   "question": "step1-2612271449b91676-27",
+   "fact": "tree-in-bud-pattern-3c1754"
+  },
+  "rad1-2612261625c75-037": {
+   "status": "used",
+   "question": "step1-2612271449b91676-12",
+   "fact": "ground-glass-opacities-in-the-right-lowe-423cab"
+  },
+  "rad1-2612270005409-027": {
+   "status": "used",
+   "question": "step1-2612271449b91676-06",
+   "fact": "opacity-in-the-left-upper-lobe-cb0d2a"
+  },
+  "rad1-261227004211d-025": {
+   "status": "used",
+   "question": "step1-2612271449b91676-14",
+   "fact": "masses-in-the-right-lower-lobe-697701"
+  },
+  "rad1-2612261530834-029": {
+   "status": "used",
+   "question": "step1-2612271449b91676-19",
+   "fact": "left-lower-lobe-nodule-9e00e0"
+  },
+  "rad1-26122621262b3-006": {
+   "status": "used",
+   "question": "step1-2612271449b91676-02",
+   "fact": "tracheal-rupture-a5292d"
   }
  }
 }

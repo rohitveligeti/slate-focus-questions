@@ -1,97 +1,128 @@
 {
  "run": "2612271449039071",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:25+00:00",
  "questions": {
-  "rad1-2612261621f7b-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-003": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-054": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-039": {
-   "status": "claimed"
-  },
   "rad1-26122701228ad-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-006": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periprosthetic collection, metal artifact, no cause given"
   },
   "rad1-2612270110fdf-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-008": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periprosthetic collection with no cause given"
   },
   "rad1-2612270148148-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small marrow spots; caption gives only the letters MM"
   },
   "rad1-261227002793e-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-021": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many scattered pelvic lesions, no single place or cause"
   },
   "rad1-2612270013fb3-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MRI but the image is a CT"
   },
   "rad1-26122701223d8-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say where the mass is"
+  },
+  "rad1-26122700429ad-025": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612270116d5a-026": {
+   "status": "failed",
+   "note": "also defensible: Biceps femoris"
+  },
+  "rad1-26122700592be-020": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-26122701228ad-003": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612262333cd6-039": {
+   "status": "used",
+   "question": "step1-2612271449039071-07",
+   "fact": "hill-sachs-and-bankart-lesions-910326"
+  },
+  "rad1-2612261621f7b-062": {
+   "status": "used",
+   "question": "step1-2612271449039071-00",
+   "fact": "displaced-femoral-neck-fractures-4f75fe"
+  },
+  "rad1-261226182173b-013": {
+   "status": "used",
+   "question": "step1-2612271449039071-15",
+   "fact": "anterior-shoulder-dislocation-f8c0ce"
+  },
+  "rad1-26122701223d8-006": {
+   "status": "used",
+   "question": "step1-2612271449039071-11",
+   "fact": "sacral-fracture-87aed7"
+  },
+  "rad1-26122700592be-054": {
+   "status": "used",
+   "question": "step1-2612271449039071-10",
+   "fact": "scapula-fracture-70235b"
+  },
+  "rad1-2612270054d22-034": {
+   "status": "used",
+   "question": "step1-2612271449039071-19",
+   "fact": "clavicle-fracture-882863"
+  },
+  "rad1-261227002820a-014": {
+   "status": "used",
+   "question": "step1-2612271449039071-03",
+   "fact": "bone-destroying-lesion-of-the-scapula-a1d4b9"
   },
   "rad1-2612270054d22-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449039071-28",
+   "fact": "infiltrating-lesion-of-the-right-scapula-9adec1"
+  },
+  "rad1-2612270033928-014": {
+   "status": "used",
+   "question": "step1-2612271449039071-06",
+   "fact": "lytic-bone-lesions-2f9595"
+  },
+  "rad1-26122701223d8-044": {
+   "status": "used",
+   "question": "step1-2612271449039071-04",
+   "fact": "soft-tissue-mass-in-the-front-and-outer-079163"
+  },
+  "rad1-2612270148148-021": {
+   "status": "used",
+   "question": "step1-2612271449039071-22",
+   "fact": "lytic-lesion-of-the-left-12th-rib-2e6877"
+  },
+  "rad1-261227014814c-045": {
+   "status": "used",
+   "question": "step1-2612271449039071-12",
+   "fact": "comminuted-cuboid-fracture-b7154b"
+  },
+  "rad1-261227014804b-054": {
+   "status": "used",
+   "question": "step1-2612271449039071-23",
+   "fact": "ischial-tuberosity-avulsion-fracture-65578c"
+  },
+  "rad1-2612270034f1f-042": {
+   "status": "used",
+   "question": "step1-2612271449039071-21",
+   "fact": "first-rib-fracture-8b8271"
   },
   "rad1-2612270116d5a-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449039071-29",
+   "fact": "mass-destroying-the-sacrum-ccdc91"
   }
  }
 }

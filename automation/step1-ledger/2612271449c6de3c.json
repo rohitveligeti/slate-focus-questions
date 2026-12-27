@@ -1,97 +1,125 @@
 {
  "run": "2612271449c6de3c",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:49+00:00",
  "questions": {
-  "rad1-2612261513248-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-100": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-067": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the sagittal slice shows a retroperitoneal mass but no clear organ of origin"
   },
   "rad1-261226161402e-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "part of a name or initials and an exam date are printed on the scan"
   },
   "rad1-261226232956d-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption says only 'Enhanced CT' and gives no finding or place"
   },
   "rad1-2612270012e3a-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives no side, and a second large mass in front of the kidney makes the finding unclear"
   },
-  "rad1-26122617295da-082": {
-   "status": "claimed"
+  "rad1-261226182224c-100": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
   },
-  "rad1-2612270042f42-076": {
-   "status": "claimed"
+  "rad1-2612270122988-047": {
+   "status": "failed",
+   "note": "also defensible: Lipid-filled cells that make steroids; 'Umbrella cells that stretch' is a second right option and the reason for rejecting it is false, because umbrella cells line the renal pelvis, which is part of the kidney (PMID 38418202)."
   },
-  "rad1-2612270148fb2-008": {
-   "status": "claimed"
+  "rad1-2612270048b26-070": {
+   "status": "failed",
+   "note": "also defensible: Oxybutynin; text alone: right at 28% and 42%"
+  },
+  "rad1-26122621577a8-098": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Muscarinic M3 receptor; text alone: right at 30% and 42%"
+  },
+  "rad1-2612261620373-082": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Podocytes around capillary loops"
+  },
+  "rad1-2612270045296-100": {
+   "status": "failed",
+   "note": "also defensible: Umbrella cells that stretch; text alone: right at 25% and 42%"
+  },
+  "rad1-2612270042188-093": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Renin"
+  },
+  "rad1-26122621264f7-031": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-03",
+   "fact": "distended-urinary-bladder-d1eb09"
+  },
+  "rad1-26122701102e7-034": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-20",
+   "fact": "left-kidney-mass-4a03a7"
+  },
+  "rad1-2612270029119-037": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-18",
+   "fact": "emphysematous-cystitis-1527b9"
+  },
+  "rad1-2612262337178-057": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-06",
+   "fact": "left-adrenal-gland-mass-7746f2"
   },
   "rad1-2612270207a5d-014": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449c6de3c-29",
+   "fact": "prostate-cancer-a2e550"
+  },
+  "rad1-2612270034f1f-061": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-15",
+   "fact": "contrast-leaking-from-the-bladder-7662bd"
+  },
+  "rad1-2612270148fb2-008": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-28",
+   "fact": "right-adrenal-tumor-9a7b21"
+  },
+  "rad1-2612270128a91-009": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-04",
+   "fact": "large-left-kidney-tumor-4c428a"
+  },
+  "rad1-2612262354cff-027": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-16",
+   "fact": "adrenal-adenoma-6eb6b2"
+  },
+  "rad1-2612270042f42-076": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-27",
+   "fact": "prostate-abscess-d9a4fc"
+  },
+  "rad1-26122617295da-082": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-26",
+   "fact": "bladder-tumor-5a205e"
+  },
+  "rad1-2612270128199-067": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-13",
+   "fact": "bilateral-adrenal-masses-357284"
+  },
+  "rad1-26122701487e4-078": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-08",
+   "fact": "testicular-mass-29b4d2"
+  },
+  "rad1-2612270116d5a-046": {
+   "status": "used",
+   "question": "step1-2612271449c6de3c-09",
+   "fact": "mass-in-a-hydronephrotic-left-kidney-0e1933"
   }
  }
 }

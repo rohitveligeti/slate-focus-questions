@@ -1,97 +1,131 @@
 {
  "run": "26122714493092df",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:10+00:00",
  "questions": {
   "rad1-2612262135cc8-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives a target sign with wall edema, not one loop inside another"
   },
   "rad1-2612270043fbd-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass beside the aorta, organ or compartment not stated"
   },
   "rad1-26122700136a0-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large abdominal mass, origin not stated"
   },
   "rad1-2612270021e10-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right lower quadrant mass, organ not stated"
   },
   "rad1-26122701104e8-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-057": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal lymph nodes, group not stated"
   },
   "rad1-2612270012860-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says subcapsular collection but not of which organ"
   },
   "rad1-2612262315cd8-022": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says subdiaphragmatic, image shows the lower tip of the liver"
   },
   "rad1-2612270122d52-022": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-060": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass, organ not stated"
   },
   "rad1-26122702027e8-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "gallbladder cannot be named on this slice, liver lesions also marked"
+  },
+  "rad1-2612262156138-085": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-26122700570b5-032": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Lymphoid sleeves around arterioles; The organ of origin cannot be told with confidence; a wandering spleen on its vascular pedicle is a reasonable reading"
+  },
+  "rad1-26122621274b9-060": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 50%"
+  },
+  "rad1-2612262220634-062": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Digestive enzymes attack their own gland; The scan shows only nonspecific perihepatic fluid; nothing separates a bile leak from other causes such as pancreatitis or ascites"
+  },
+  "rad1-2612262355a03-073": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 48%"
+  },
+  "rad1-26122621262b3-050": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612270035d77-028": {
+   "status": "used",
+   "question": "step1-26122714493092df-26",
+   "fact": "liver-mass-in-segment-vii-1bbd96"
   },
   "rad1-2612270122d52-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714493092df-29",
+   "fact": "gastric-outlet-obstruction-dc1088"
+  },
+  "rad1-2612270034e74-026": {
+   "status": "used",
+   "question": "step1-26122714493092df-14",
+   "fact": "coarse-calcifications-in-the-pancreatic-93710a"
+  },
+  "rad1-2612262125a3b-100": {
+   "status": "used",
+   "question": "step1-26122714493092df-01",
+   "fact": "acute-pancreatitis-2e5899"
+  },
+  "rad1-26122701223de-029": {
+   "status": "used",
+   "question": "step1-26122714493092df-13",
+   "fact": "multiple-small-spleen-lesions-1a0068"
+  },
+  "rad1-2612270122205-075": {
+   "status": "used",
+   "question": "step1-26122714493092df-06",
+   "fact": "small-lesion-in-the-right-liver-lobe-698fb7"
+  },
+  "rad1-26122700286f3-057": {
+   "status": "used",
+   "question": "step1-26122714493092df-17",
+   "fact": "small-dark-lesion-in-the-left-lobe-of-th-9d25c0"
+  },
+  "rad1-26122616126cf-032": {
+   "status": "used",
+   "question": "step1-26122714493092df-21",
+   "fact": "abdominal-desmoid-tumor-362c28"
+  },
+  "rad1-2612270148d27-039": {
+   "status": "used",
+   "question": "step1-26122714493092df-10",
+   "fact": "nodule-in-the-stomach-wall-0e3c82"
+  },
+  "rad1-26122700546c0-009": {
+   "status": "used",
+   "question": "step1-26122714493092df-02",
+   "fact": "free-air-in-the-abdomen-3e0fa4"
+  },
+  "rad1-2612270034181-076": {
+   "status": "used",
+   "question": "step1-26122714493092df-27",
+   "fact": "torn-colon-wall-with-a-fluid-collection-f29a08"
   }
  }
 }

@@ -1,97 +1,140 @@
 {
  "run": "261227144910f0b0",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:26+00:00",
  "questions": {
-  "rad1-2612262224c4e-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-035": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered white matter spots without a named cause or single place"
   },
   "rad1-2612262333cd6-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-022": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-035": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "faint white matter foci, caption only suggests demyelination"
   },
   "rad1-261227004211d-041": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny nodules in many places, no cause given"
   },
   "rad1-2612270005409-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter change in several lobes, no cause given"
   },
   "rad1-2612270148433-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says CT and gives no side or lobe, image is an MRI"
   },
   "rad1-2612270128199-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny white matter spots, no cause given"
   },
-  "rad1-26122701228ad-041": {
-   "status": "claimed"
+  "rad1-261226232471b-012": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 46%"
+  },
+  "rad1-2612262125fd6-094": {
+   "status": "failed",
+   "note": "also defensible: Posterior inferior cerebellar artery"
+  },
+  "rad1-261226232956d-068": {
+   "status": "failed",
+   "note": "The explanation says the parietal cortex is 'not the abnormal area here', but the caption states that the lesion involves the adjacent parietal lobes, so the reason for rejecting 'Feeling touch on one side' is false and that option is partly defensible."
   },
   "rad1-2612262355a03-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Raised serum prolactin; 'Raised serum prolactin' is a defensible second answer and its rejection is false: the cavernous and sphenoid sinuses lie directly beside and below the sella, so the finding is near the sella, and the tumor in the question's own source (PubMed 6836484) was a prolactinoma with very high prolactin tha"
   },
-  "rad1-2612270148148-007": {
-   "status": "claimed"
+  "rad1-26122700136a0-022": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 38%; The caption places the signal in a subcortical band, that is, in the white matter under the cerebellar cortex, but the key and explanation name granule cells with parallel fibers, which lie in the cortex and are not normally found in the abnormal area."
+  },
+  "rad1-26122700286f3-035": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Telencephalon; The mass sits at the thalamus/basal ganglia border on a single coronal slice, so telencephalon is hard to exclude"
+  },
+  "rad1-261226232471b-006": {
+   "status": "failed",
+   "note": "The explanation says loss of sight in both eyes 'would need damage to both occipital lobes', which is false because damage to both optic nerves, both retinas or the chiasm region can also cause it."
+  },
+  "rad1-2612262354cff-058": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-11",
+   "fact": "small-lesion-in-the-left-frontal-cortex-8d25ee"
+  },
+  "rad1-2612270148433-003": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-20",
+   "fact": "right-cerebellar-mass-c472e4"
+  },
+  "rad1-2612262355a03-035": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-02",
+   "fact": "lesion-in-the-cerebellar-peduncle-c085ed"
+  },
+  "rad1-26122700353e0-027": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-22",
+   "fact": "right-insula-and-temporal-lobe-lesion-4d021d"
+  },
+  "rad1-2612270025f03-001": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-21",
+   "fact": "lesions-in-both-middle-cerebellar-pedunc-eea357"
   },
   "rad1-26122701228ad-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227144910f0b0-28",
+   "fact": "abnormal-signal-in-the-left-caudate-head-26703a"
   },
-  "rad1-2612270110410-042": {
-   "status": "claimed"
+  "rad1-26122701228ad-041": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-25",
+   "fact": "swelling-of-the-right-temporal-lobe-387146"
+  },
+  "rad1-2612270043fbd-039": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-18",
+   "fact": "right-cerebellar-mass-031af8"
+  },
+  "rad1-2612270012860-062": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-19",
+   "fact": "pituitary-macroadenoma-c353e7"
+  },
+  "rad1-2612270128199-012": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-08",
+   "fact": "optic-nerve-mass-reaching-the-optic-chia-410d66"
+  },
+  "rad1-2612270122af5-001": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-09",
+   "fact": "stroke-in-the-thalamus-8dcad6"
+  },
+  "rad1-2612262355772-034": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-16",
+   "fact": "abnormal-bright-signal-in-the-back-of-th-881db5"
+  },
+  "rad1-2612270148148-007": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-27",
+   "fact": "chiari-i-malformation-32a599"
+  },
+  "rad1-2612270003e25-059": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-10",
+   "fact": "abnormal-signal-around-the-cerebral-aque-f83276"
+  },
+  "rad1-2612262224c4e-013": {
+   "status": "used",
+   "question": "step1-261227144910f0b0-00",
+   "fact": "left-temporal-lobe-hemorrhage-9a1b60"
   }
  }
 }

@@ -1,97 +1,83 @@
 {
  "run": "2612271449715f5f",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:45+00:00",
  "questions": {
   "rad1-26122701487e4-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-040": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a radiolucent area, no place"
   },
   "rad1-2612270054d22-020": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-089": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-046": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-064": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-030": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which tooth or jaw"
   },
   "rad1-2612270128199-019": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-019": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlargement of half the face, no single place or cause"
   },
   "rad1-2612262124a08-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-039": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in several places in both jaws"
   },
   "rad1-2612270035faf-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place"
   },
   "rad1-261227002793e-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place"
   },
   "rad1-2612270012e3a-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place"
   },
-  "rad1-261227014814c-053": {
-   "status": "claimed"
+  "rad1-2612270110f7f-044": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Masseter"
+  },
+  "rad1-261227002820a-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 38%"
+  },
+  "rad1-2612262333cd6-038": {
+   "status": "failed",
+   "note": "also defensible: Masseter"
+  },
+  "rad1-261227004211d-012": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-26122700546c0-007": {
+   "status": "used",
+   "question": "step1-2612271449715f5f-15",
+   "fact": "impacted-lower-wisdom-teeth-cbd1fc"
+  },
+  "rad1-2612270122ba6-039": {
+   "status": "used",
+   "question": "step1-2612271449715f5f-21",
+   "fact": "large-lucency-around-the-root-tip-of-an-b15625"
   },
   "rad1-26122701488a3-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449715f5f-29",
+   "fact": "dense-mass-of-the-left-maxilla-that-exte-13b092"
+  },
+  "rad1-2612270148433-087": {
+   "status": "used",
+   "question": "step1-2612271449715f5f-20",
+   "fact": "maxillary-sinusitis-fa7b4f"
+  },
+  "rad1-2612270029119-040": {
+   "status": "used",
+   "question": "step1-2612271449715f5f-01",
+   "fact": "right-supraclavicular-lymphadenopathy-aea38d"
   }
  }
 }

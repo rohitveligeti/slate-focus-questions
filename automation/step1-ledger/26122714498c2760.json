@@ -1,97 +1,148 @@
 {
  "run": "26122714498c2760",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:19+00:00",
  "questions": {
-  "rad1-2612262027b41-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-073": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-033": {
-   "status": "claimed"
-  },
   "rad1-2612270148b85-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-100": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student could not name the pylorus from this single slice"
   },
   "rad1-26122700484c0-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "suprapubic mass, no organ named"
   },
   "rad1-2612270013fb3-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal wall mass invading colon, two places, no cause"
   },
   "rad1-26122700484c0-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left upper quadrant fluid, no organ or cause"
   },
   "rad1-2612270054d22-060": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-051": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel wall thickening, segment not named"
   },
   "rad1-2612270148932-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal mass with bleeding, organ not named"
   },
   "rad1-2612270055545-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid-filled mass beside small bowel, organ not named"
+  },
+  "rad1-2612262337178-071": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Shows antigen to naive T cells; Small bowel versus mesenteric origin is uncertain on this slice"
+  },
+  "rad1-2612270021c89-065": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Submucosal Brunner glands; text alone: right at 30% and 30%"
+  },
+  "rad1-26122702027e8-071": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%; The stem and key treat the finding as lying in the pancreas, but the caption only places the mass in the vicinity of the distal common bile duct and pancreatic head (the explanation itself says 'near'), so the organ of origin goes beyond the caption."
+  },
+  "rad1-2612261625c75-073": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Secretes enzymes when CCK rises; Organ of origin is uncertain on this single small image: adrenal and pancreatic tail both fit"
+  },
+  "rad1-2612270011c2d-087": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612270012860-055": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Packs dietary fat into chylomicrons; finding not visible; Arrows mark several dilated gas-filled loops that cannot be told apart reliably as small bowel or colon on this one slice, so sodium absorption and chylomicron packaging are both defensible."
+  },
+  "rad1-2612270021d9c-011": {
+   "status": "failed",
+   "note": "also defensible: Hepatoduodenal ligament nodes"
+  },
+  "rad1-26122701228ad-073": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Acini filled with zymogen; Duodenal and pancreatic head origin are hard to separate on this slice"
+  },
+  "rad1-26122621588e7-079": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Packs dietary fat into chylomicrons; The organ of origin of this huge unenhanced retroperitoneal mass cannot be determined from the single slice"
+  },
+  "rad1-2612270034f1f-051": {
+   "status": "used",
+   "question": "step1-26122714498c2760-22",
+   "fact": "left-gastric-vein-varices-2c193d"
+  },
+  "rad1-2612270122af5-067": {
+   "status": "used",
+   "question": "step1-26122714498c2760-27",
+   "fact": "avulsion-of-the-lesser-trochanter-d4b4a5"
+  },
+  "rad1-26122700570b5-066": {
+   "status": "used",
+   "question": "step1-26122714498c2760-18",
+   "fact": "mass-at-the-liver-hilum-with-dilated-bil-18c232"
+  },
+  "rad1-2612270003e25-014": {
+   "status": "used",
+   "question": "step1-26122714498c2760-14",
+   "fact": "large-mass-in-the-right-liver-lobe-300eb3"
+  },
+  "rad1-2612270013fb3-024": {
+   "status": "used",
+   "question": "step1-26122714498c2760-09",
+   "fact": "low-attenuation-lesions-in-the-right-hep-dceb83"
+  },
+  "rad1-2612270005409-017": {
+   "status": "used",
+   "question": "step1-26122714498c2760-28",
+   "fact": "large-subcapsular-fluid-collection-of-th-3d5e4d"
+  },
+  "rad1-2612270110f8b-048": {
+   "status": "used",
+   "question": "step1-26122714498c2760-08",
+   "fact": "multiple-liver-lesions-with-bright-rims-a1ff51"
+  },
+  "rad1-261226232956d-033": {
+   "status": "used",
+   "question": "step1-26122714498c2760-04",
+   "fact": "sigmoid-wall-thickening-with-diverticula-958055"
+  },
+  "rad1-2612270110f7f-043": {
+   "status": "used",
+   "question": "step1-26122714498c2760-24",
+   "fact": "mesenteric-fat-inside-the-jejunum-d1095f"
+  },
+  "rad1-2612270116d5a-100": {
+   "status": "used",
+   "question": "step1-26122714498c2760-06",
+   "fact": "rectal-cancer-4f9727"
+  },
+  "rad1-2612262027b41-066": {
+   "status": "used",
+   "question": "step1-26122714498c2760-00",
+   "fact": "intussusception-94ef2e"
+  },
+  "rad1-261227000371d-067": {
+   "status": "used",
+   "question": "step1-26122714498c2760-07",
+   "fact": "mass-in-the-sigmoid-colon-28ae1e"
+  },
+  "rad1-2612270055545-080": {
+   "status": "used",
+   "question": "step1-26122714498c2760-15",
+   "fact": "enlarged-lymph-node-beside-the-stomach-763be5"
+  },
+  "rad1-2612270116d5a-068": {
+   "status": "used",
+   "question": "step1-26122714498c2760-02",
+   "fact": "fluid-collection-under-the-diaphragm-88cc01"
   }
  }
 }

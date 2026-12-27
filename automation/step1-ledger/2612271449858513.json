@@ -1,97 +1,104 @@
 {
  "run": "2612271449858513",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:47+00:00",
  "questions": {
-  "rad1-26122621150eb-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-033": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-093": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-080": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-013": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-083": {
-   "status": "claimed"
-  },
   "rad1-2612270035faf-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-099": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "masses in two chambers, so no single site to ask about"
   },
   "rad1-26122700546c0-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vascular groin mass with no named structure or cause"
   },
-  "rad1-2612270028b94-026": {
-   "status": "claimed"
+  "rad1-26122701228ad-080": {
+   "status": "failed",
+   "note": "tester chose It lies the closest to the spine"
   },
-  "rad1-2612262355772-038": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-011": {
-   "status": "claimed"
+  "rad1-261227004912c-089": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612262356905-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-261227000374e-083": {
+   "status": "failed",
+   "note": "tester chose Ethinyl estradiol"
+  },
+  "rad1-2612262319dac-003": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122700571c6-085": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: About 25/5; finding not visible; The view does not make the chamber identifiable and the arrow points at a dark channel beside the mass, so the pressure asked for cannot be settled"
+  },
+  "rad1-2612270034e74-055": {
+   "status": "failed",
+   "note": "tester chose Three leaflets held by chordae; also defensible: Three cusps just below coronary openings; finding not visible; The arrow points at a mass in the right ventricle beside the aortic root, not at a clearly seen valve; tricuspid, pulmonary and aortic valves can all be argued"
   },
   "rad1-2612270122d52-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: About 120/8; finding not visible"
   },
-  "rad1-2612270129fbf-059": {
-   "status": "claimed"
+  "rad1-2612270148b85-018": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Right atrium; The arrow lies near the tricuspid annulus in one common cavity made of the right atrium and the atrialized right ventricle. Blood reaches the first from the venae cavae and the second from the right atrium, so two options can be defended."
+  },
+  "rad1-2612270148474-099": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 28% and 44%"
+  },
+  "rad1-2612262125fd6-033": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 42%"
+  },
+  "rad1-261227011003d-060": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Left atrium"
+  },
+  "rad1-2612270148433-059": {
+   "status": "failed",
+   "note": "also defensible: Three cusps just below coronary openings"
+  },
+  "rad1-26122700545a0-011": {
+   "status": "used",
+   "question": "step1-2612271449858513-08",
+   "fact": "right-atrial-mass-59fea8"
+  },
+  "rad1-2612262355772-038": {
+   "status": "used",
+   "question": "step1-2612271449858513-25",
+   "fact": "dilated-ascending-aorta-58b9ea"
+  },
+  "rad1-2612270028b94-026": {
+   "status": "used",
+   "question": "step1-2612271449858513-24",
+   "fact": "mass-on-the-tricuspid-valve-d66f57"
+  },
+  "rad1-2612270042b20-042": {
+   "status": "used",
+   "question": "step1-2612271449858513-18",
+   "fact": "bullet-in-the-heart-feaa22"
+  },
+  "rad1-2612270005409-013": {
+   "status": "used",
+   "question": "step1-2612271449858513-15",
+   "fact": "dilated-coronary-sinus-836bf0"
+  },
+  "rad1-26122700136a0-047": {
+   "status": "used",
+   "question": "step1-2612271449858513-20",
+   "fact": "dilated-right-ventricle-8d3af2"
+  },
+  "rad1-26122621150eb-089": {
+   "status": "used",
+   "question": "step1-2612271449858513-00",
+   "fact": "pericardial-effusion-6fe610"
   }
  }
 }

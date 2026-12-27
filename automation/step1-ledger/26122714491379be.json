@@ -1,97 +1,133 @@
 {
  "run": "26122714491379be",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:24+00:00",
  "questions": {
-  "rad1-2612262030e14-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-062": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-012": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-065": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-013": {
-   "status": "claimed"
-  },
   "rad1-2612262354cff-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-062": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications somewhere in the arm, no cause and no exact place"
   },
   "rad1-2612262355796-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither bone nor cause"
   },
   "rad1-26122701049c3-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only bony mass at the knee"
   },
   "rad1-26122700353e0-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only calcification on the knee"
+  },
+  "rad1-2612270004f09-048": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint speckles in both humeral heads"
   },
   "rad1-2612270110f8b-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mild swelling is hard to see on one small image"
   },
-  "rad1-2612262337178-067": {
-   "status": "claimed"
+  "rad1-261226182996d-013": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "osteoclast and femoral neck facts are used up"
   },
-  "rad1-2612270021d9c-013": {
-   "status": "claimed"
+  "rad1-261227000371d-078": {
+   "status": "failed",
+   "note": "The explanation says the red arrow marks a soft tissue mass behind the heel, but the caption says the red arrow marks permeative osteolysis."
   },
-  "rad1-2612270129bb7-053": {
-   "status": "claimed"
+  "rad1-26122621262b3-062": {
+   "status": "failed",
+   "note": "also defensible: The iliofemoral ligament attaches here; text alone: right at 26% and 50%"
+  },
+  "rad1-2612270110f7f-011": {
+   "status": "failed",
+   "note": "Pectineus is a second defensible answer: it inserts on the pectineal line of the upper posterior femoral shaft (PMID 33400248), the caption places the lesion only in the 'right femur' without a level, and the explanation dismisses pectineus by giving only its pubic origin."
+  },
+  "rad1-2612262237589-003": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
+  },
+  "rad1-261226182996d-091": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Vessels to a joint head climb along it; The fracture is mainly subtrochanteric, below the intertrochanteric line where the iliofemoral ligament attaches, so the keyed fact fits loosely"
+  },
+  "rad1-2612262319dac-009": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612270013f13-023": {
+   "status": "failed",
+   "note": "Stem says 33 years old but the X-ray shows a skeletally immature child (open growth plates and unfused elbow centers); text alone: right at 30% and 27%"
+  },
+  "rad1-26122700216cd-002": {
+   "status": "failed",
+   "note": "also defensible: Trapezius"
+  },
+  "rad1-2612270004f09-098": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: The leg's busiest growth plate is here; finding not visible; No definite abnormality can be seen on this knee X-ray, so the abnormal site cannot be identified"
+  },
+  "rad1-2612262030e14-015": {
+   "status": "used",
+   "question": "step1-26122714491379be-00",
+   "fact": "clavicle-fracture-22ff79"
+  },
+  "rad1-2612270034e74-014": {
+   "status": "used",
+   "question": "step1-26122714491379be-21",
+   "fact": "well-defined-lytic-lesion-of-the-calcane-6be7ec"
+  },
+  "rad1-2612270004f09-012": {
+   "status": "used",
+   "question": "step1-26122714491379be-03",
+   "fact": "distal-phalanx-fracture-5e292a"
   },
   "rad1-26122700592be-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714491379be-27",
+   "fact": "toe-mass-eroding-the-end-bone-7b6964"
   },
-  "rad1-2612270122988-046": {
-   "status": "claimed"
+  "rad1-2612270021d9c-013": {
+   "status": "used",
+   "question": "step1-26122714491379be-25",
+   "fact": "expanding-destructive-lesion-of-the-dist-d9dec4"
   },
   "rad1-26122700211e5-047": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714491379be-29",
+   "fact": "expansile-lytic-lesion-of-the-acromion-6746e8"
+  },
+  "rad1-2612270003ea2-062": {
+   "status": "used",
+   "question": "step1-26122714491379be-12",
+   "fact": "expansile-lesion-of-the-first-metatarsal-8a326d"
+  },
+  "rad1-2612270122988-046": {
+   "status": "used",
+   "question": "step1-26122714491379be-28",
+   "fact": "expansile-lytic-lesion-of-the-talus-dde6b3"
+  },
+  "rad1-2612262337178-067": {
+   "status": "used",
+   "question": "step1-26122714491379be-24",
+   "fact": "chondromyxoid-fibroma-of-the-superior-pu-c1a611"
+  },
+  "rad1-2612270129bb7-053": {
+   "status": "used",
+   "question": "step1-26122714491379be-26",
+   "fact": "lytic-lesion-of-the-left-tenth-rib-8432c7"
+  },
+  "rad1-2612270025f03-050": {
+   "status": "used",
+   "question": "step1-26122714491379be-11",
+   "fact": "lytic-lesion-of-the-greater-trochanter-4408c6"
   }
  }
 }

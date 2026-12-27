@@ -1,97 +1,123 @@
 {
  "run": "2612271449176f12",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:16+00:00",
  "questions": {
-  "rad1-2612262034a81-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-005": {
-   "status": "claimed"
-  },
   "rad1-2612270129bb7-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny dark node beside the rectum, hard to name on one small picture"
   },
   "rad1-2612270012860-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small dark area in the esophageal wall on a probe scan"
   },
   "rad1-26122701049c3-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-027": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no organ or space, only \"anterior to the aorta\""
   },
   "rad1-2612270027dcf-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell this is the pancreas"
   },
   "rad1-2612262237589-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "organ cannot be named on this endoscopic scan"
   },
   "rad1-261227001218c-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell this is the pancreas"
   },
   "rad1-2612262354cff-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nothing in the picture shows that this is the pancreas"
   },
   "rad1-2612262337178-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "nothing in the picture shows that this is the liver"
   },
   "rad1-2612262355796-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The printed scanner label 'Liver' names the organ the question asks about"
   },
-  "rad1-2612270049603-075": {
-   "status": "claimed"
+  "rad1-261227002243c-043": {
+   "status": "failed",
+   "note": "tester chose Nerve plexus between two muscle layers; finding not visible; Organ of origin cannot be told from this view: gastric wall mass and pancreatic mass both fit, giving two defensible answers"
+  },
+  "rad1-2612270128a91-048": {
+   "status": "failed",
+   "note": "Printed label 'SAG GB' names the organ being asked about"
+  },
+  "rad1-2612262220634-012": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612262354cff-049": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Nerve plexus between two muscle layers; The organ cannot be told from the picture; only the printed, ambiguous label \"LT LO LATERAL LOBE\" points to liver, and the central echoes also resemble a bowel pseudokidney"
+  },
+  "rad1-2612270122205-059": {
+   "status": "failed",
+   "note": "'Recycles iron from old red blood cells' is a second right option for the liver: liver macrophages also clear old red cells and recycle their iron (mouse data call the liver the primary organ for rapid on-demand clearance, https://doi.org/10.1038/nm.4146), and the explanation itself says the spleen "
+  },
+  "rad1-2612262034a81-052": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 40% and 36%"
+  },
+  "rad1-2612270021c89-068": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Stellate cells beside sinusoids; finding not visible; Organ of origin is not clear on this single poor ultrasound frame: gallbladder mass versus liver mass with a halo"
+  },
+  "rad1-2612270122205-068": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 40%"
+  },
+  "rad1-2612270035faf-005": {
+   "status": "used",
+   "question": "step1-2612271449176f12-03",
+   "fact": "liver-abscess-9200f2"
+  },
+  "rad1-2612262157ca5-076": {
+   "status": "used",
+   "question": "step1-2612271449176f12-21",
+   "fact": "common-bile-duct-stones-1965f7"
+  },
+  "rad1-2612270042188-052": {
+   "status": "used",
+   "question": "step1-2612271449176f12-05",
+   "fact": "ventral-hernia-bd9faf"
+  },
+  "rad1-26122701487e4-022": {
+   "status": "used",
+   "question": "step1-2612271449176f12-12",
+   "fact": "mass-in-the-rectus-abdominis-muscle-f96485"
+  },
+  "rad1-26122701224d4-037": {
+   "status": "used",
+   "question": "step1-2612271449176f12-23",
+   "fact": "submucosal-mass-arising-from-the-muscula-f789b5"
+  },
+  "rad1-2612270021e10-098": {
+   "status": "used",
+   "question": "step1-2612271449176f12-20",
+   "fact": "dilated-bowel-loops-e0f26b"
+  },
+  "rad1-2612270028b94-027": {
+   "status": "used",
+   "question": "step1-2612271449176f12-14",
+   "fact": "complex-liver-lesion-with-septations-e820c5"
+  },
+  "rad1-2612262125fd6-089": {
+   "status": "used",
+   "question": "step1-2612271449176f12-02",
+   "fact": "splenic-infarct-d6f135"
   }
  }
 }

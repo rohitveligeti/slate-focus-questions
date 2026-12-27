@@ -1,97 +1,95 @@
 {
  "run": "2612271449ddf626",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:50+00:00",
  "questions": {
-  "rad1-2612261630c29-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-080": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-062": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-039": {
-   "status": "claimed"
-  },
   "rad1-2612270110fdf-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Huge mass on the left with no organ named"
   },
   "rad1-2612270022437-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-047": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-078": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Masses in the pelvis with no organ named"
   },
   "rad1-2612270021d9c-084": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-044": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Fluid collection with no organ or cause named"
   },
   "rad1-2612270110410-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-26122700286f3-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-2612270012e3a-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-2612262337178-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-2612270110f8b-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
   },
   "rad1-2612262337178-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Pelvic mass with no organ named"
+  },
+  "rad1-26122700286f3-073": {
+   "status": "failed",
+   "note": "tester chose Forms the decidua; also defensible: Turns androgens into estradiol"
+  },
+  "rad1-261227011001a-044": {
+   "status": "failed",
+   "note": "also defensible: Ovarian artery"
+  },
+  "rad1-2612261630c29-073": {
+   "status": "failed",
+   "note": "tester chose A single sheet of cuboidal cells; finding not visible; The still image does not show whether the ring-like cystic lesion is ovarian or tubal (ectopic pregnancy), so ovary lining and tubal cilia are both defensible"
+  },
+  "rad1-2612270207a5d-017": {
+   "status": "failed",
+   "note": "also defensible: Ovarian artery; text alone: right at 28% and 36%"
+  },
+  "rad1-26122701228ad-018": {
+   "status": "failed",
+   "note": "also defensible: Forms the decidua"
+  },
+  "rad1-2612261620373-080": {
+   "status": "failed",
+   "note": "Second right option: the ovary is also supplied by the ovarian branch of the uterine artery (Konarska-Wlosinska, Folia Morphol, doi 10.5603/fm.101167), so with the wording 'supplies or borders' the uterine artery also fits, and the explanation that it supplies only the uterus and cervix is incomplet"
   },
   "rad1-2612270042188-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Makes mucus that sperm cross; Arrow sits near the junction of uterine body and cervix, and the C label may mean cervix, so cervical mucus is also defensible"
   },
-  "rad1-2612270122d52-066": {
-   "status": "claimed"
+  "rad1-2612270043fbd-048": {
+   "status": "used",
+   "question": "step1-2612271449ddf626-01",
+   "fact": "obliterated-uterine-cavity-d50535"
+  },
+  "rad1-2612270011c2d-097": {
+   "status": "used",
+   "question": "step1-2612271449ddf626-15",
+   "fact": "right-inguinal-lymphadenopathy-d05e9d"
+  },
+  "rad1-261226232956d-051": {
+   "status": "used",
+   "question": "step1-2612271449ddf626-14",
+   "fact": "ovarian-mass-f30406"
   }
  }
 }

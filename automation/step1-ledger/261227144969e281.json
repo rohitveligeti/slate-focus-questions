@@ -1,97 +1,97 @@
 {
  "run": "261227144969e281",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:48+00:00",
  "questions": {
-  "rad1-26122616126cf-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-014": {
-   "status": "claimed"
-  },
   "rad1-2612262333cd6-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption leaves the organ of origin open (right kidney or right adrenal gland)"
   },
   "rad1-2612270148932-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings in two places, no stated cause"
   },
   "rad1-2612270122af5-053": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "a second large pelvic mass on the image is not mentioned in the caption"
   },
   "rad1-2612270049eeb-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass fills the pelvis, so the prostate cannot be named from this slice"
   },
   "rad1-2612262021965-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 40; also defensible: Mitotane; finding not visible; Organ of origin (kidney versus adrenal) cannot be told from this single slice, so mitotane and dapagliflozin are both defensible"
   },
   "rad1-2612262126cee-050": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 52; also defensible: Calcitriol; Organ of origin is uncertain on this slice: right renal and right adrenal mass are both plausible, making calcitriol and aldosterone both defensible"
   },
-  "rad1-2612270129bb7-098": {
-   "status": "claimed"
+  "rad1-2612262157df4-098": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Higher pressure in Bowman space; Two defensible answers: a urinoma causes fat breakdown and a fibrous wall, but the same collection can compress the ureter and raise Bowman space pressure; The caption also shows a left ureteral stone, so 'Higher pressure in Bowman space' (from urinary obstruction) is a defensible second right option and the reason given for rejectin"
+  },
+  "rad1-26122616126cf-056": {
+   "status": "failed",
+   "note": "Two distractor reasons are medically untrue: \"Too little cortisol ... needs disease of both adrenal glands\" is false, because pituitary or hypothalamic disease and withdrawal of long-term steroids also cause it (secondary or tertiary adrenal insufficiency); and \"High-output heart failure ... needs a"
+  },
+  "rad1-2612270116d5a-029": {
+   "status": "failed",
+   "note": "The reason for 'High-output heart failure' is false: it says this needs a direct artery-to-vein shunt, but shunts were only 23% of cases, with obesity, liver disease, lung disease and myeloproliferative disease causing the rest (PubMed 27470455, https://doi.org/10.1016/j.jacc.2016.05.043)."
+  },
+  "rad1-2612261614554-072": {
+   "status": "used",
+   "question": "step1-261227144969e281-03",
+   "fact": "kidney-mass-dcd822"
+  },
+  "rad1-2612261620821-040": {
+   "status": "used",
+   "question": "step1-261227144969e281-14",
+   "fact": "bladder-tumor-adfc83"
+  },
+  "rad1-2612270110fdf-041": {
+   "status": "used",
+   "question": "step1-261227144969e281-08",
+   "fact": "bladder-mass-1499ab"
   },
   "rad1-2612270202110-008": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227144969e281-28",
+   "fact": "bladder-mass-0d70b0"
   },
-  "rad1-2612270034181-086": {
-   "status": "claimed"
+  "rad1-2612262155a7d-050": {
+   "status": "used",
+   "question": "step1-261227144969e281-11",
+   "fact": "left-adrenal-mass-1d1c13"
+  },
+  "rad1-26122620291d5-070": {
+   "status": "used",
+   "question": "step1-261227144969e281-20",
+   "fact": "enlarged-kidneys-full-of-cysts-a26b1c"
+  },
+  "rad1-26122700355ad-040": {
+   "status": "used",
+   "question": "step1-261227144969e281-07",
+   "fact": "kidney-stone-b85da6"
+  },
+  "rad1-2612270042b20-058": {
+   "status": "used",
+   "question": "step1-261227144969e281-06",
+   "fact": "bladder-lesion-304d45"
+  },
+  "rad1-2612270122d52-040": {
+   "status": "used",
+   "question": "step1-261227144969e281-16",
+   "fact": "large-solid-left-kidney-mass-with-enlarg-04bd5f"
+  },
+  "rad1-2612261525fd4-051": {
+   "status": "used",
+   "question": "step1-261227144969e281-21",
+   "fact": "left-adrenal-tumor-e52e91"
   }
  }
 }

@@ -1,97 +1,125 @@
 {
  "run": "2612271449dc42ea",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:24+00:00",
  "questions": {
-  "rad1-2612261614554-041": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-040": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-041": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-058": {
-   "status": "claimed"
-  },
   "rad1-2612262340ee7-031": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "osteoclast facts are used up"
   },
   "rad1-2612270122988-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-027": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "osteoblast facts are used up"
   },
   "rad1-2612270029119-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "osteoclast facts are used up"
+  },
+  "rad1-2612270055a38-030": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%; The caption names no body site (only a well-defined fluid collection on day 9), so the buttock/gluteus maximus location on which the key depends goes beyond the caption and must be confirmed on the image or in the source article."
+  },
+  "rad1-2612270148433-025": {
+   "status": "failed",
+   "note": "text alone: right at 60% and 42%"
+  },
+  "rad1-26122701223de-041": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 47%"
+  },
+  "rad1-2612270003e25-050": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612261614554-041": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 58%"
+  },
+  "rad1-2612261826e3b-082": {
+   "status": "failed",
+   "note": "also defensible: Medial circumflex femoral artery"
+  },
+  "rad1-26122700286f3-015": {
+   "status": "failed",
+   "note": "The key and explanation go beyond the caption: it says only an osteolytic region of the left clavicle, but 'its growth plate is the last to fuse' is true only of the medial end, which the caption does not state."
+  },
+  "rad1-2612270116d5a-016": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-11",
+   "fact": "thickened-parieto-occipital-skull-vault-d773ca"
+  },
+  "rad1-26122700286f3-006": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-10",
+   "fact": "bone-destroying-lesion-of-the-left-humer-69ac60"
+  },
+  "rad1-26122702027e8-010": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-04",
+   "fact": "iliac-bone-lesion-4a3bdf"
+  },
+  "rad1-2612270110fdf-045": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-24",
+   "fact": "lytic-lesion-of-the-left-scapula-64c82c"
+  },
+  "rad1-26122701488a3-006": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-12",
+   "fact": "well-defined-lytic-lesion-of-the-calcane-6be7ec"
+  },
+  "rad1-2612270122205-011": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-05",
+   "fact": "calcified-lesion-of-the-left-ilium-5b2954"
+  },
+  "rad1-2612270110fdf-001": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-14",
+   "fact": "calcified-mass-beside-the-left-hip-678958"
+  },
+  "rad1-26122621264f7-006": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-21",
+   "fact": "anterior-shoulder-dislocation-790c66"
+  },
+  "rad1-2612262333cd6-070": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-19",
+   "fact": "bony-mass-below-the-kneecap-5400c3"
+  },
+  "rad1-2612270055545-030": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-06",
+   "fact": "calcified-soft-tissue-swelling-at-the-se-a6cb7b"
+  },
+  "rad1-2612270128a91-082": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-28",
+   "fact": "bone-lesion-of-the-left-acetabulum-7c2251"
+  },
+  "rad1-2612270029119-027": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-22",
+   "fact": "soft-tissue-mass-in-the-inguinal-canal-e09011"
+  },
+  "rad1-2612270033928-015": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-20",
+   "fact": "calcification-in-the-adductor-muscles-of-a614f9"
+  },
+  "rad1-2612270013fb3-039": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-07",
+   "fact": "lytic-lesion-of-the-proximal-tibia-ab3bfa"
+  },
+  "rad1-2612270054d22-085": {
+   "status": "used",
+   "question": "step1-2612271449dc42ea-16",
+   "fact": "dense-lesion-on-the-back-of-the-middle-f-b93fe5"
   }
  }
 }

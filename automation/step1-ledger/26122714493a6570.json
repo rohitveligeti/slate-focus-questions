@@ -1,97 +1,124 @@
 {
  "run": "26122714493a6570",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:13+00:00",
  "questions": {
-  "rad1-2612262120163-018": {
-   "status": "claimed"
-  },
   "rad1-2612262237589-093": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-035": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the bowel-in-bowel loop is too small to find on this image"
   },
   "rad1-2612270148148-100": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-008": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-031": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-020": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fluid at the arrow is hard to tell from bowel and fat, and its place is mixed"
   },
   "rad1-261227002808b-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place for the collection beyond the abdomen"
+  },
+  "rad1-261227002243c-037": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a second large mass or cyst on the right side competes with the finding"
+  },
+  "rad1-2612270049eeb-056": {
+   "status": "failed",
+   "note": "tester chose Makes trypsinogen; also defensible: Filters lymph; finding not visible; The unmarked lesion cannot be assigned to one tissue; duodenal wall, lymph node and ectopic pancreas are all plausible"
+  },
+  "rad1-2612270021e10-025": {
+   "status": "failed",
+   "note": "tester chose Common bile duct; Two right-sided masses are seen: one at the pancreatic head, near the common bile duct, and one behind the inferior vena cava that already displaces it. With no arrow, both the bile duct and the vena cava can be defended."
+  },
+  "rad1-261227004912c-008": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612270148b85-095": {
+   "status": "failed",
+   "note": "also defensible: Superior mesenteric vein"
+  },
+  "rad1-261226232471b-082": {
+   "status": "failed",
+   "note": "tester chose Goblet cells; The small CT does not settle whether the circled mass is in the colon or the gastric antrum; goblet cells and foveolar cells are both options"
+  },
+  "rad1-2612270148d27-089": {
+   "status": "failed",
+   "note": "tester chose Splenic vein"
+  },
+  "rad1-26122700571c6-036": {
+   "status": "failed",
+   "note": "tester chose Filters lymph; finding not visible; The arrow marks low-density tissue that merges with the pancreatic head and the retroperitoneal nodes; pancreas and lymph node are both defensible"
+  },
+  "rad1-2612270022437-062": {
+   "status": "failed",
+   "note": "also defensible: Gastrosplenic ligament; The stem gives a 67-year-old man, but the caption states the patient is an 86-year-old man."
+  },
+  "rad1-2612270012386-020": {
+   "status": "used",
+   "question": "step1-26122714493a6570-14",
+   "fact": "enlarged-left-cervical-lymph-nodes-b292eb"
+  },
+  "rad1-2612262120163-018": {
+   "status": "used",
+   "question": "step1-26122714493a6570-00",
+   "fact": "acute-pancreatitis-5c6c32"
+  },
+  "rad1-261227011001a-046": {
+   "status": "used",
+   "question": "step1-26122714493a6570-02",
+   "fact": "pneumoperitoneum-c7f750"
+  },
+  "rad1-2612270122ba6-056": {
+   "status": "used",
+   "question": "step1-26122714493a6570-07",
+   "fact": "colon-cancer-3e809c"
   },
   "rad1-261227000374e-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714493a6570-25",
+   "fact": "large-dark-lesion-in-the-spleen-79ac79"
   },
-  "rad1-261227014804b-056": {
-   "status": "claimed"
+  "rad1-26122621254a9-031": {
+   "status": "used",
+   "question": "step1-26122714493a6570-12",
+   "fact": "large-retroperitoneal-cystic-mass-943987"
   },
   "rad1-2612270148433-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714493a6570-27",
+   "fact": "cystic-mass-in-the-bowel-mesentery-209046"
   },
-  "rad1-26122700211e5-028": {
-   "status": "claimed"
+  "rad1-2612270148fb2-035": {
+   "status": "used",
+   "question": "step1-26122714493a6570-03",
+   "fact": "dense-mass-inside-the-terminal-ileum-12044f"
+  },
+  "rad1-2612262355a03-036": {
+   "status": "used",
+   "question": "step1-26122714493a6570-06",
+   "fact": "splenic-angiosarcoma-f6d8d9"
+  },
+  "rad1-2612270049eeb-073": {
+   "status": "used",
+   "question": "step1-26122714493a6570-20",
+   "fact": "mass-in-the-uncinate-process-of-the-panc-9d5a73"
   },
   "rad1-2612270122ba6-066": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714493a6570-29",
+   "fact": "ascending-colon-mass-e33563"
+  },
+  "rad1-261227004211d-023": {
+   "status": "used",
+   "question": "step1-26122714493a6570-22",
+   "fact": "liver-tumors-022c24"
+  },
+  "rad1-261227012805a-069": {
+   "status": "used",
+   "question": "step1-26122714493a6570-04",
+   "fact": "dilated-common-bile-duct-and-pancreatic-9e3766"
   }
  }
 }

@@ -1,97 +1,125 @@
 {
  "run": "2612271449bde823",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:51+00:00",
  "questions": {
-  "rad1-261226182224c-069": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-029": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-048": {
-   "status": "claimed"
-  },
   "rad1-2612270148474-064": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-028": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-038": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-017": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no spinal level or compartment"
   },
   "rad1-2612262337178-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names no site for the mass"
   },
   "rad1-2612270042188-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-025": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no spinal level"
   },
   "rad1-26122700546c0-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only segmental lesions, no cause"
+  },
+  "rad1-26122617209fb-048": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-26122701102e7-004": {
+   "status": "failed",
+   "note": "Printed text on the image appears to read F 21Y, contradicting the 43-year-old man in the stem; text alone: right at 31% and 42%"
+  },
+  "rad1-261227011001a-049": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Water-rich gel without blood vessels; also defensible: Collagen cords that join two bones; Arrows lie at the front edge of the spine and could mean marrow, disc or anterior longitudinal ligament, so more than one option fits"
+  },
+  "rad1-2612270055a38-064": {
+   "status": "failed",
+   "note": "finding not visible; Cord change is faint and the bracket and arrow lie over the posterior neck tissues, so a reader could take ligament or muscle as the abnormal tissue"
   },
   "rad1-2612270148148-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood-forming cells between bone struts; text alone: right at 35% and 44%"
+  },
+  "rad1-26122621262b3-081": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
+  },
+  "rad1-2612270129fbf-048": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Weak anal squeeze, normal knee jerks; The level is not shown on this single axial slice; at the conus the anal squeeze answer would also be defensible"
+  },
+  "rad1-26122616190a6-002": {
+   "status": "used",
+   "question": "step1-2612271449bde823-01",
+   "fact": "scoliosis-29ef04"
+  },
+  "rad1-2612270021d9c-003": {
+   "status": "used",
+   "question": "step1-2612271449bde823-25",
+   "fact": "cystic-mass-in-the-posterior-neck-muscle-599a5e"
+  },
+  "rad1-26122622286c6-015": {
+   "status": "used",
+   "question": "step1-2612271449bde823-06",
+   "fact": "tumor-in-the-sacrum-that-fills-the-canal-5d8b53"
+  },
+  "rad1-2612270004f09-017": {
+   "status": "used",
+   "question": "step1-2612271449bde823-14",
+   "fact": "psoas-abscess-80dd38"
+  },
+  "rad1-2612270148474-006": {
+   "status": "used",
+   "question": "step1-2612271449bde823-09",
+   "fact": "colonic-obstruction-at-the-splenic-flexu-003cc0"
+  },
+  "rad1-2612270110f7f-038": {
+   "status": "used",
+   "question": "step1-2612271449bde823-11",
+   "fact": "thickened-c5-nerve-root-7bd31c"
+  },
+  "rad1-261227002820a-043": {
+   "status": "used",
+   "question": "step1-2612271449bde823-19",
+   "fact": "low-lying-conus-with-extradural-fat-73dfff"
+  },
+  "rad1-2612262355796-055": {
+   "status": "used",
+   "question": "step1-2612271449bde823-20",
+   "fact": "bone-destroying-lesion-of-a-thoracic-ver-d06044"
+  },
+  "rad1-261226182224c-069": {
+   "status": "used",
+   "question": "step1-2612271449bde823-00",
+   "fact": "vertebral-compression-fracture-6acf91"
+  },
+  "rad1-2612270148932-025": {
+   "status": "used",
+   "question": "step1-2612271449bde823-18",
+   "fact": "right-paraspinal-mass-in-the-mid-thoraci-b39d6e"
+  },
+  "rad1-2612261625c75-029": {
+   "status": "used",
+   "question": "step1-2612271449bde823-02",
+   "fact": "spondylodiscitis-f3696a"
+  },
+  "rad1-261227004912c-021": {
+   "status": "used",
+   "question": "step1-2612271449bde823-12",
+   "fact": "oblique-fracture-through-t8-and-t9-dcbdd8"
+  },
+  "rad1-2612270148932-061": {
+   "status": "used",
+   "question": "step1-2612271449bde823-24",
+   "fact": "mass-compressing-the-cord-at-c7-to-t2-66f493"
+  },
+  "rad1-2612270148433-085": {
+   "status": "used",
+   "question": "step1-2612271449bde823-26",
+   "fact": "mediastinal-liposarcoma-686d54"
   }
  }
 }

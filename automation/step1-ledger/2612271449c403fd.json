@@ -1,97 +1,112 @@
 {
  "run": "2612271449c403fd",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:47+00:00",
  "questions": {
-  "rad1-2612261621f7b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-094": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-082": {
-   "status": "claimed"
+  "rad1-2612270122ba6-026": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "circled masses sit between kidney and adrenal, so a student cannot name the organ"
   },
   "rad1-2612270012386-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-024": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-100": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second defensible option: unilateral hydronephrosis itself can raise renin release from the obstructed kidney and cause renin-dependent hypertension (PMID 907242, 1114552, 38015311), so 'Renin release by a squeezed kidney' could also result, and the statement that this needs something pressing on th"
   },
   "rad1-26122701481a3-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Tumor fragments lodge in the lungs"
+  },
+  "rad1-26122700355ad-064": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 33%"
+  },
+  "rad1-2612270148d27-094": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Renin; The left kidney is obviously hydronephrotic, so \"the abnormal organ\" can be the kidney (renin) as well as the adrenal at the arrow (aldosterone)"
+  },
+  "rad1-2612270027dcf-074": {
+   "status": "failed",
+   "note": "also defensible: Concentrates bile between meals"
+  },
+  "rad1-2612270110fdf-070": {
+   "status": "failed",
+   "note": "The explanation states that the abnormal organ is the adrenal gland, but the caption gives only a soft tissue lesion in the left suprarenal region and never says it arises from the adrenal, so the organ goes beyond the caption."
+  },
+  "rad1-26122701481a3-055": {
+   "status": "failed",
+   "note": "tester chose Tubular atrophy from back-pressure; finding not visible; Two distractor reasons are medically untrue: \"Too little cortisol ... needs disease of both adrenal glands\" is false, because pituitary or hypothalamic disease and withdrawal of long-term steroids also cause it (secondary or tertiary adrenal insufficiency); and \"High-output heart failure ... needs a"
   },
   "rad1-26122700353e0-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Uroplakins"
   },
-  "rad1-2612270035d77-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-028": {
-   "status": "claimed"
+  "rad1-2612270048fb6-085": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 32%"
   },
   "rad1-2612270055545-059": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Goes beyond the caption: the caption says only 'intraluminal calcified polypoid lesion' and names no organ, but the key and explanation depend on the lesion being in the urinary bladder."
   },
-  "rad1-2612270043fbd-073": {
-   "status": "claimed"
+  "rad1-2612270122ba6-020": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-19",
+   "fact": "large-left-kidney-tumor-4c428a"
+  },
+  "rad1-2612270043fbd-006": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-13",
+   "fact": "solid-left-renal-lesion-024899"
+  },
+  "rad1-26122621262b3-015": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-18",
+   "fact": "left-adrenal-mass-5c544a"
+  },
+  "rad1-2612262237589-024": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-03",
+   "fact": "testicular-masses-8975ac"
+  },
+  "rad1-2612262125a3b-086": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-01",
+   "fact": "testicular-tumor-b246b0"
+  },
+  "rad1-26122700484c0-028": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-27",
+   "fact": "bladder-mass-0d70b0"
+  },
+  "rad1-2612262337178-028": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-26",
+   "fact": "bladder-mass-1499ab"
+  },
+  "rad1-2612262158f09-009": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-17",
+   "fact": "enlarged-kidneys-full-of-cysts-a26b1c"
+  },
+  "rad1-26122622286c6-039": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-09",
+   "fact": "left-adrenal-gland-mass-7746f2"
+  },
+  "rad1-26122700484c0-044": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-20",
+   "fact": "bilateral-adrenal-masses-357284"
+  },
+  "rad1-2612270035d77-025": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-25",
+   "fact": "perinephric-hematoma-4e78c3"
+  },
+  "rad1-2612270148474-100": {
+   "status": "used",
+   "question": "step1-2612271449c403fd-14",
+   "fact": "enhancing-bladder-mass-137cf2"
   }
  }
 }

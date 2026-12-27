@@ -1198,3 +1198,96 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271422402a94-09
 - The T10 dermatome lies at the umbilicus. StatPearls: Dermatomes <https://www.statpearls.com/point-of-care/29335>
 - Image from rad1-26122701102e7-073: Image: Kamio S et al. (2021), CC BY, via PubMed Central (PMC8364545). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364545>. Published caption: "Antero–posterior view of the thoracic spine radiograph. Soft tissue density mass is visualized on the left of Th9–10 (white arrow). The mass makes the left transverse process and posterior rib indistinct. This suggests paravertebral lesion"
+
+## step1-2612271449bde823-01
+- Scoliosis is a three-dimensional deformity with lateral curvature of the spine accompanied by vertebral rotation and sagittal imbalance. Effect of growth hormone to spinal growth and recombinant human growth hormone to scoliosis, PubMed <https://pubmed.ncbi.nlm.nih.gov/39524395/>
+- Image from rad1-26122616190a6-002: Image: Sarlak AY et al. (2009), CC BY, via PubMed Central (PMC2633314). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633314>. Published caption: "Eight-year-old girl with Lenke type 3BN scoliosis (Patient no 1). Preoperative anteroposterior radiograph shows 60.2° main thoracic curve and 44.8° lumbar curve."
+
+## step1-2612271449bde823-25
+- The greater and third occipital nerves run through the semispinalis capitis, and a block between the semispinalis muscles can numb the dorsal rami of the C4 to T4 spinal nerves. The tendinous septum of the semispinalis capitis muscle spatially separates the dorsal ramus between C3 and C4 (PubMed 30128749) <https://pubmed.ncbi.nlm.nih.gov/30128749/>
+- Image from rad1-2612270021d9c-003: Image: Goldstein A et al. (2018), CC BY, via PubMed Central (PMC6188173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6188173>. Published caption: "Axial MRI of lesion.T1 weighted MRI of cervical spine with axial images showing a hypointense mass in posterior elements from C2 to C4 measuring approximately 3.5 cm x 1.7 cm x 1.6 cm."
+
+## step1-2612271449bde823-06
+- The external anal sphincter responds to S2 root stimulation and is supplied through the pudendal nerve from S2, S3 and S4. Usefulness of external anal sphincter EMG recording for intraoperative neuromonitoring of the sacral roots <https://pubmed.ncbi.nlm.nih.gov/33064201/>
+- Image from rad1-26122622286c6-015: Image: Chen JH et al. (2014), CC BY, via PubMed Central (PMC4063649). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063649>. Published caption: "(A) Gadolinium contrast-enhanced magnetic resonance imaging shows a large tumor at the sacrum, with compression of the intestine and urinary bladder. The pink arrows indicate the tumor edge and the asterisk indicates the center of the tumor. (B) Multiple metastases in the bilateral lung fields. The pink arrows indicate the the tumor edge."
+
+## step1-2612271449bde823-14
+- At the level of L4 to L5, the femoral nerve lies within the psoas major muscle in the vast majority of specimens. Kirchmair et al., Lumbar plexus and psoas major muscle: not always as expected <https://pubmed.ncbi.nlm.nih.gov/18299090/>
+- Image from rad1-2612270004f09-017: Image: Antonopoulos C et al. (2009), CC BY, via PubMed Central (PMC2806391). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806391>. Published caption: "Abdominal MRI showing a well-defined encapsulated mass, in the left paraspinal region at the L5 level along the posterior side of left psoas muscle."
+
+## step1-2612271449bde823-09
+- The pelvic splanchnic nerves (S2 to S4) give parasympathetic supply to the descending colon, sigmoid colon and rectum, while the vagus supplies the foregut and midgut. StatPearls, Anatomy, Abdomen and Pelvis, Splanchnic Nerves <https://www.ncbi.nlm.nih.gov/books/NBK560504/>
+- Image from rad1-2612270148474-006: Image: Alshahri J et al. (2021), CC BY, via PubMed Central (PMC8040199). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8040199>. Published caption: "Magnetic resonance imaging of the pelvis showed a large midline, well-defined, oval shaped lesion replacing the sacrococcygeal portion of the spine, with extension to the presacral region"
+
+## step1-2612271449bde823-11
+- C5 palsy is most often defined as loss of deltoid muscle strength, sometimes with biceps weakness. Deshpande et al., Defining postoperative C5 palsy and recovery, J Neurosurg Spine 2023 <https://pubmed.ncbi.nlm.nih.gov/36585862/>
+- Image from rad1-2612270110f7f-038: Image: Haykal T et al. (2018), CC BY, via PubMed Central (PMC5985991). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5985991>. Published caption: "T2‐Weighted sequence of MRI of the cervical spine in sagittal view, showing a 2.1*1.3 centimeter heterogeneous enhancing solid intramedullary mass involving the cervical spine at C4‐C5 level with expansion of the cord."
+
+## step1-2612271449bde823-19
+- The conus medullaris regularly ascends during fetal life, and most fetuses reach the normal adult range by 33 weeks. Arthurs OJ et al., Normal ascent of the conus medullaris: a post-mortem foetal MRI study <https://pubmed.ncbi.nlm.nih.gov/23211127/>
+- Image from rad1-261227002820a-043: Image: Moens M et al. (2010), CC BY, via PubMed Central (PMC2843712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843712>. Published caption: "T2-weighted sagittal magnetic resonance imaging of the lower spinal cord. Green arrow points to elongated spinal cord."
+
+## step1-2612271449bde823-20
+- The greater splanchnic nerve is formed by branches of the T4 to T11 sympathetic ganglia, most often T5 to T9. Anatomy of thoracic splanchnic nerves for surgical resection, 2008 <https://pubmed.ncbi.nlm.nih.gov/18288763/>
+- Image from rad1-2612262355796-055: Image: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Axial T1 weighted MRI of the thoracic spine with contrast. Axial T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast at the level of T7 vertebral body shows the mass extending into the right pedicle, invading into the spinal canal, and displacing the spinal cord to the left."
+
+## step1-2612271449bde823-00
+- In a drop test of cadaver lumbar spines, a high axial force with a flexion moment produced a wedge fracture of a vertebral body. Stemper BD et al., lumbar spine injuries during vertical acceleration <https://pubmed.ncbi.nlm.nih.gov/21950895/>
+- Image from rad1-261226182224c-069: Image: Huang D et al. (2022), CC BY, via PubMed Central (PMC8897967). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897967>. Published caption: "Lumbosacral spine, lateral view. Depression of the superior endplate of the T12 vertebra with wedging suggests a compression fracture (white arrow)."
+
+## step1-2612271449bde823-18
+- In cadaver dissections, the rectus abdominis was innervated by segments T6 to L1. Rozen WM et al., innervation of the anterior abdominal wall <https://pubmed.ncbi.nlm.nih.gov/18428988/>
+- Image from rad1-2612270148932-025: Image: Giblin E et al. (2007), CC BY, via PubMed Central (PMC2910379). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2910379>. Published caption: "Sagital MRI depicting a right paraspinal mass in the mid thoracic spine"
+
+## step1-2612271449bde823-02
+- Infectious agents that cause vertebral osteomyelitis usually reach the vertebra by hematogenous spread, and the most common one is Staphylococcus aureus. Infectious spondylitis (review) <https://pubmed.ncbi.nlm.nih.gov/16421642/>
+- Image from rad1-2612261625c75-029: Image: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 fat saturation weighing: Hyperintense L5-S1 vertebrae and surrounding tissue, showing spondylodiscitis (yellow arrow). There is slight anterolisthesis of L5 upon S1."
+
+## step1-2612271449bde823-12
+- The femoral nerve arises from the L2, L3 and L4 roots and drives hip flexion as well as knee extension. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Damage in the thoracic cord can impair the legs while arm function is spared. <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-261227004912c-021: Image: Pourtsidis A et al. (2014), CC BY, via PubMed Central (PMC4182008). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4182008>. Published caption: "MRI revealed a huge mass adjacent to the first and second lumbar vertebrae with extension into the spinal canal."
+
+## step1-2612271449bde823-24
+- The first dorsal interosseous and abductor digiti minimi, which spread the fingers, seem to be innervated by both the C8 and T1 roots. Chiba T et al., C8 and T1 innervation of forearm muscles <https://pubmed.ncbi.nlm.nih.gov/25227217/>
+- Image from rad1-2612270148932-061: Image: Ralapanawa DM et al. (2015), CC BY, via PubMed Central (PMC4495625). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4495625>. Published caption: "MRI image of cervical and thoracic spine. There is an intradural extra-medullary mass with an extraspinal component at C7-D2 level causing cord compression and there is a paraspinal component at this level which shows some degree of enhancement. Intervening intervertebral discs are normal."
+
+## step1-2612271449bde823-26
+- The recurrent laryngeal nerve loops around the subclavian artery on the right and the aortic arch on the left, then climbs to the neck in the tracheoesophageal groove. Reliability of the tracheoesophageal groove and ligament of Berry as landmarks for the recurrent laryngeal nerve <https://pubmed.ncbi.nlm.nih.gov/28271065/>
+- Image from rad1-2612270148433-085: Image: Nawawi O et al. (2012), CC BY, via PubMed Central (PMC3569554). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3569554>. Published caption: "Axial T2 fat suppressed MR image at the level of T3 showing a paravertebral mass extending into the spinal canal causing spinal cord displacement and compression. The mass has also indented the posterior wall of the trachea (white arrow) and displacing the esophagus anteriorly (black arrow)."
+
+## step1-2612271449d25d4c-13
+- The breast is innervated by the lateral and anterior cutaneous branches of the second to sixth intercostal nerves, with a contribution from the supraclavicular nerves. Sarhadi et al, An anatomical study of the nerve supply of the breast <https://pubmed.ncbi.nlm.nih.gov/8785595/>
+- Image from rad1-2612270122af5-095: Image: Ghanchi H et al. (2020), CC BY, via PubMed Central (PMC7455467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455467>. Published caption: "Preoperative T2 sequence MRI, midsagittal cut, of the thoracic spine demonstrating dorsal lesion centered at Thoracic 5 causing spinal cord compression"
+
+## step1-2612271449d25d4c-17
+- A lesion at C2-C3 that compressed the spinal cord caused rapid weakness of all four limbs, which improved after its removal. Yabuno S et al., calcified upper cervical meningioma <https://pubmed.ncbi.nlm.nih.gov/41783208/>
+- Image from rad1-2612270035d77-026: Image: Ayyadurai P et al. (2017), CC BY, via PubMed Central (PMC5337315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5337315>. Published caption: "MRI of cervical spine: destructive enhancing mass at level of C2-C3 with evidence of spinal cord compression."
+
+## step1-2612271449d25d4c-15
+- Red bone marrow mainly contains hematopoietic cells, and in adults it is located principally in the axial skeleton. MRI fat fraction and relaxation times at five bone marrow sites <https://pubmed.ncbi.nlm.nih.gov/28263827/>
+- Image from rad1-2612262355796-013: Image: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Magnetic resonance imaging showing the 12th thoracic vertebra and the pedicle of the 4th lumbar vertebral arch with an abnormal signal."
+
+## step1-2612271449d25d4c-28
+- The greater occipital nerve originates from the C2 spinal nerve and supplies the posterior scalp. Anatomy of the greater occipital nerve block in infants <https://pubmed.ncbi.nlm.nih.gov/31270900/>
+- Image from rad1-2612270148474-057: Image: Chan SK et al. (2022), CC BY, via PubMed Central (PMC9444833). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9444833>. Published caption: "Sagittal MRI of the cervical spine This is the MRI from the time of clinical presentation. The light blue arrows show the lesion contained within the C2 vertebra and involving anterior and posterior columns."
+
+## step1-2612271449d25d4c-04
+- Von Hippel-Lindau syndrome raises the risk of hemangioblastomas of the brain, spinal cord and retina. Harbi E and Aschner M, Von Hippel-Lindau syndrome review <https://pubmed.ncbi.nlm.nih.gov/40042715/>
+- Image from rad1-2612262124a08-035: Image: Neupane D et al. (2022), CC BY, via PubMed Central (PMC9403169). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403169>. Published caption: "T1-weighted postcontrast MRI showing spinal hemangioblastoma at C2/C3/C4 cervical vertebrae level (arrow)."
+
+## step1-2612271449d25d4c-29
+- Compression where the medulla meets the cervical cord often causes hyperreflexia, a Hoffmann sign, clonus and weakness of all four limbs. Kotil et al., Management of cervicomedullary compression, J Clin Neurosci 2007 <https://pubmed.ncbi.nlm.nih.gov/17336528/>
+- Image from rad1-2612261630c29-058: Image: Chandrikasing R et al. (2021), CC BY, via PubMed Central (PMC8903714). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8903714>. Published caption: "T2_tse sagittal images of the cervical spine showing major edema and minimal syrinx formation of the myelum extending all the way from C1 to C6"
+
+## step1-2612271449d25d4c-02
+- A woman with a prevertebral and retropharyngeal fluid collection from the dens to C4 had neck fullness and trouble swallowing. Retropharyngeal abscess in an adult with neck fullness and dysphagia (case report) <https://pubmed.ncbi.nlm.nih.gov/39926252/>
+- Image from rad1-261227002243c-012: Image: Pollak N et al. (2013), CC BY, via PubMed Central (PMC3728529). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728529>. Published caption: "Sagittal T2-weighted MRI of the neck shows bright signal representing a prevertebral fluid collection."
+
+## step1-2612271449d25d4c-01
+- The femoral nerve arises from the L2, L3 and L4 roots, and its main job is knee extension and hip flexion. Femoral and obturator neuropathies <https://pubmed.ncbi.nlm.nih.gov/38697739/>
+- Image from rad1-2612261513248-098: Image: Chalhoub G et al. (2020), CC BY, via PubMed Central (PMC7574981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574981>. Published caption: "Preoperative MRI, sagittal plane, showing subacute L3 compression fracture with a 50%-60% loss of height"
+
+## step1-2612271449d25d4c-05
+- Groin pain from ilioinguinal, iliohypogastric or genitofemoral neuralgia can come from an L1 nerve root lesion. Kale A et al., selective spinal nerve block in groin neuralgia <https://pubmed.ncbi.nlm.nih.gov/30829381/>
+- Image from rad1-26122622286c6-012: Image: Tian Y et al. (2020), CC BY, via PubMed Central (PMC7732459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732459>. Published caption: "MRI T2WI (axis image) showing hyperintense signal of an oval solid-cystic cavity at the right side of the vertebral body and across through the enlarged L1~L2 intervertebral foramen. Left arrow: The part outside of the spinal canal. Right arrow: The part passing through the intervertebral foramen and inside of the spinal canal."

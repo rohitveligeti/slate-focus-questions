@@ -1,97 +1,119 @@
 {
  "run": "2612271449923cf3",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:32+00:00",
  "questions": {
-  "rad1-261226201373d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-017": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-094": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-084": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-033": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-040": {
-   "status": "claimed"
-  },
   "rad1-261227014814c-081": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities in both lungs, no cause"
   },
   "rad1-26122701228ad-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse nodular opacities, no cause"
   },
   "rad1-26122700353e0-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint haze only"
   },
   "rad1-2612270148bae-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cavity too faint for a student"
   },
   "rad1-2612270122988-094": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy infiltrates, no cause"
   },
   "rad1-261227000371d-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "density in all zones, no cause"
   },
   "rad1-261227014824b-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause"
   },
   "rad1-261227002243c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bibasilar infiltrate, no cause"
   },
   "rad1-261227011001a-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "middle and lower zone opacities, no cause"
   },
   "rad1-26122701224d4-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulonodular pattern, no cause"
   },
   "rad1-2612262340ee7-059": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse alveolar infiltrates, no cause"
   },
   "rad1-2612270035d77-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities, no cause"
   },
   "rad1-261227001077c-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lower zone ground-glass, no cause"
   },
   "rad1-2612270148474-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse density during ECMO, no cause"
+  },
+  "rad1-2612270148d27-076": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Right phrenic nerve"
+  },
+  "rad1-2612262037211-033": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 30%"
+  },
+  "rad1-2612270017c2a-068": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Sclerotome of a somite"
+  },
+  "rad1-261226182224c-059": {
+   "status": "used",
+   "question": "step1-2612271449923cf3-06",
+   "fact": "mass-in-the-right-lower-lung-004135"
+  },
+  "rad1-2612270122af5-040": {
+   "status": "used",
+   "question": "step1-2612271449923cf3-07",
+   "fact": "left-chest-wall-mass-eroding-the-ribs-ab7cea"
+  },
+  "rad1-26122701105c1-083": {
+   "status": "used",
+   "question": "step1-2612271449923cf3-25",
+   "fact": "right-hilar-mass-25dcc6"
+  },
+  "rad1-261227014824b-050": {
+   "status": "used",
+   "question": "step1-2612271449923cf3-09",
+   "fact": "rib-lesion-bf2107"
+  },
+  "rad1-26122617209fb-084": {
+   "status": "used",
+   "question": "step1-2612271449923cf3-04",
+   "fact": "pulmonary-embolism-in-the-right-pulmonar-6b9cf1"
   },
   "rad1-2612270048b26-054": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449923cf3-29",
+   "fact": "stomach-mass-8d41b6"
   }
  }
 }

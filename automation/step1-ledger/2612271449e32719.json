@@ -1,97 +1,117 @@
 {
  "run": "2612271449e32719",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:12+00:00",
  "questions": {
-  "rad1-26122617150d7-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-016": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-015": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "on this one slice the calcified mass cannot be told from a gallbladder"
   },
   "rad1-26122700570b5-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ascites with nodules, no cause in the caption and no single organ"
   },
   "rad1-261227002808b-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-049": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "a node and a spleen lesion, two places and no cause"
   },
   "rad1-26122701487e4-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the widened ducts are too subtle on one small image"
+  },
+  "rad1-261227002808b-044": {
+   "status": "failed",
+   "note": "tester chose Pancreatic polypeptide"
+  },
+  "rad1-2612270129bb7-055": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Ureteric bud meets the blastema"
+  },
+  "rad1-2612270148474-035": {
+   "status": "failed",
+   "note": "also defensible: Crypts with goblet cells, no villi"
+  },
+  "rad1-2612262355772-064": {
+   "status": "failed",
+   "note": "also defensible: Villi with a central lacteal"
+  },
+  "rad1-261227001077c-049": {
+   "status": "failed",
+   "note": "also defensible: Ileocolic artery"
   },
   "rad1-2612270129fbf-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262125fd6-036": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 40%"
+  },
+  "rad1-2612262125fd6-067": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 46%"
+  },
+  "rad1-2612270012e3a-049": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262319dac-062": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Holds most gut bacteria"
+  },
+  "rad1-26122701049c3-022": {
+   "status": "used",
+   "question": "step1-2612271449e32719-03",
+   "fact": "liver-metastases-fbbb6a"
+  },
+  "rad1-2612270029119-016": {
+   "status": "used",
+   "question": "step1-2612271449e32719-06",
+   "fact": "multiple-small-spleen-lesions-1a0068"
+  },
+  "rad1-2612270122205-015": {
+   "status": "used",
+   "question": "step1-2612271449e32719-11",
+   "fact": "polypoid-gastric-lesion-on-the-greater-c-b64b23"
+  },
+  "rad1-26122701488a3-016": {
+   "status": "used",
+   "question": "step1-2612271449e32719-07",
+   "fact": "nodules-under-the-skin-of-the-abdomen-0aa64d"
+  },
+  "rad1-26122617150d7-056": {
+   "status": "used",
+   "question": "step1-2612271449e32719-00",
+   "fact": "pancreatic-tumor-4a85d6"
+  },
+  "rad1-2612270128199-050": {
+   "status": "used",
+   "question": "step1-2612271449e32719-17",
+   "fact": "solid-pancreatic-mass-c8270d"
+  },
+  "rad1-2612270148bae-049": {
+   "status": "used",
+   "question": "step1-2612271449e32719-24",
+   "fact": "cecal-mass-f847eb"
+  },
+  "rad1-26122621150eb-041": {
+   "status": "used",
+   "question": "step1-2612271449e32719-01",
+   "fact": "intussusception-of-the-descending-colon-f34ba6"
+  },
+  "rad1-2612270148474-058": {
+   "status": "used",
+   "question": "step1-2612271449e32719-10",
+   "fact": "collateral-veins-around-the-duodenum-520ae3"
   },
   "rad1-2612270004f09-094": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449e32719-29",
+   "fact": "massively-dilated-colon-67de69"
   }
  }
 }

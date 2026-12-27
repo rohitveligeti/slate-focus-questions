@@ -1,97 +1,126 @@
 {
  "run": "2612271449b2a56d",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:15+00:00",
  "questions": {
-  "rad1-2612262333cd6-083": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-021": {
-   "status": "claimed"
-  },
   "rad1-261227012805a-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-067": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right abdomen, no organ or space named"
   },
   "rad1-2612270055a38-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection, cause not named"
   },
   "rad1-26122701223de-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-062": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-015": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lower abdominal mass, no organ named"
   },
   "rad1-2612270129fbf-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass fills the whole abdomen, no organ named"
   },
-  "rad1-261227004912c-022": {
-   "status": "claimed"
+  "rad1-2612262333cd6-083": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
   },
   "rad1-2612262034a81-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
   },
-  "rad1-261227014804b-098": {
-   "status": "claimed"
+  "rad1-2612262356905-001": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 36%"
+  },
+  "rad1-26122701487e4-060": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Sausage-shaped mass on palpation; finding not visible; The image shows a nonspecific right lower quadrant mass around the cecum; appendicitis and intussusception cannot be told apart, so two options are defensible."
   },
   "rad1-26122700571c6-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 42; also defensible: The greater omentum hangs in front of it; finding not visible; Tiny low-resolution image; the arrow and asterisks do not show clearly which organ is abnormal"
+  },
+  "rad1-2612270148433-008": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-261227004912c-022": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-25",
+   "fact": "splenomegaly-abd690"
+  },
+  "rad1-26122700546c0-041": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-03",
+   "fact": "liver-metastasis-ea28f6"
+  },
+  "rad1-2612270122988-051": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-16",
+   "fact": "gallbladder-mass-on-a-stalk-dd5fcc"
+  },
+  "rad1-261227000371d-012": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-09",
+   "fact": "mass-in-the-pancreatic-body-0a1754"
+  },
+  "rad1-26122702027e8-032": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-22",
+   "fact": "gallbladder-carcinoma-e698a0"
+  },
+  "rad1-2612261620373-015": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-21",
+   "fact": "pancreatic-head-mass-blocking-the-bile-d-cf2dec"
   },
   "rad1-2612270148bae-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271449b2a56d-29",
+   "fact": "dilated-loops-of-ileum-c90809"
+  },
+  "rad1-261227014804b-098": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-27",
+   "fact": "filling-defect-in-the-common-bile-duct-9176d2"
+  },
+  "rad1-26122616190a6-055": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-01",
+   "fact": "intussusception-bcc586"
+  },
+  "rad1-2612270005409-021": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-05",
+   "fact": "mass-encasing-the-abdominal-aorta-77c833"
+  },
+  "rad1-261227004211d-070": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-20",
+   "fact": "large-liver-mass-c0b525"
+  },
+  "rad1-2612270048b26-034": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-10",
+   "fact": "dilated-stomach-2f72dd"
+  },
+  "rad1-2612270049eeb-032": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-04",
+   "fact": "prostate-cancer-847142"
+  },
+  "rad1-26122700545a0-042": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-07",
+   "fact": "external-iliac-artery-occlusion-666f93"
+  },
+  "rad1-2612262125a3b-062": {
+   "status": "used",
+   "question": "step1-2612271449b2a56d-19",
+   "fact": "cystic-neuroendocrine-tumor-of-the-pancr-49d77e"
   }
  }
 }

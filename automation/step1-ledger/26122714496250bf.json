@@ -1,97 +1,120 @@
 {
  "run": "26122714496250bf",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:14+00:00",
  "questions": {
-  "rad1-26122617295da-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-096": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-076": {
-   "status": "claimed"
-  },
   "rad1-2612262155a7d-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "organ of origin not clear in the caption"
   },
   "rad1-2612270148bae-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel mass, segment not named in the caption"
   },
   "rad1-2612270110fdf-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-004": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small node and thin mark, hard to see"
   },
   "rad1-26122700484c0-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass, no organ or space named"
   },
   "rad1-2612270034f1f-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-004": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass, organ and cause not named"
   },
   "rad1-2612270021e10-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in front of the aorta, no organ or space named"
   },
-  "rad1-2612262037211-025": {
-   "status": "claimed"
+  "rad1-2612270021d9c-064": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Islets of hormone-making cells; Organ of origin is uncertain: a huge left upper quadrant cyst abutting the stretched pancreas can be read as a splenic cyst or a pancreatic cyst/pseudocyst, and both organs are options"
   },
-  "rad1-26122701049c3-076": {
-   "status": "claimed"
+  "rad1-2612270042188-066": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Filters lymph from the left testis; Organ of origin is not clear: mass sits between pancreatic tail, left adrenal and left para-aortic nodes, so two options are defensible"
+  },
+  "rad1-2612270148932-081": {
+   "status": "failed",
+   "note": "also defensible: Villi with a central lacteal"
+  },
+  "rad1-2612270110fdf-061": {
+   "status": "failed",
+   "note": "The key and explanation go beyond the caption: it says only an enlarged lymph node on abdominal CT, but 'filters lymph from the left testis' depends on a left para-aortic position that the caption does not state."
   },
   "rad1-261226232471b-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
   },
-  "rad1-261227011003d-055": {
-   "status": "claimed"
+  "rad1-26122700353e0-053": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
   },
-  "rad1-26122621588e7-024": {
-   "status": "claimed"
+  "rad1-26122701228ad-046": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 26%"
+  },
+  "rad1-2612270128199-004": {
+   "status": "used",
+   "question": "step1-26122714496250bf-19",
+   "fact": "large-mass-in-the-right-liver-lobe-300eb3"
+  },
+  "rad1-261227011003d-001": {
+   "status": "used",
+   "question": "step1-26122714496250bf-02",
+   "fact": "free-air-under-the-diaphragm-3027eb"
+  },
+  "rad1-2612270128199-020": {
+   "status": "used",
+   "question": "step1-26122714496250bf-21",
+   "fact": "liver-metastases-fbbb6a"
+  },
+  "rad1-261226232471b-023": {
+   "status": "used",
+   "question": "step1-26122714496250bf-09",
+   "fact": "mass-in-the-spleen-6b4e11"
+  },
+  "rad1-2612270017c2a-004": {
+   "status": "used",
+   "question": "step1-26122714496250bf-08",
+   "fact": "retroperitoneal-cyst-3326b7"
+  },
+  "rad1-261227014804b-015": {
+   "status": "used",
+   "question": "step1-26122714496250bf-20",
+   "fact": "collateral-veins-across-the-lower-abdomi-5f12e9"
+  },
+  "rad1-26122617295da-095": {
+   "status": "used",
+   "question": "step1-26122714496250bf-00",
+   "fact": "acute-pancreatitis-5c6c32"
+  },
+  "rad1-26122700546c0-015": {
+   "status": "used",
+   "question": "step1-26122714496250bf-03",
+   "fact": "mass-in-the-head-of-the-pancreas-3f1851"
+  },
+  "rad1-26122700592be-043": {
+   "status": "used",
+   "question": "step1-26122714496250bf-16",
+   "fact": "gallbladder-polyps-6771f9"
   },
   "rad1-261227002243c-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714496250bf-28",
+   "fact": "grossly-enlarged-stomach-473fd7"
   },
-  "rad1-26122700211e5-024": {
-   "status": "claimed"
+  "rad1-2612262139bb0-096": {
+   "status": "used",
+   "question": "step1-26122714496250bf-01",
+   "fact": "intussusception-1af94a"
   }
  }
 }

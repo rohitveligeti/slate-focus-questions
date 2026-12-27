@@ -1,97 +1,137 @@
 {
  "run": "2612271449ebd410",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:38+00:00",
  "questions": {
-  "rad1-2612262135cc8-070": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-086": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122701223d8-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both bases, no cause"
   },
   "rad1-2612270027dcf-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122701105c1-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pleural opacities at both bases, no cause"
   },
   "rad1-2612270110f7f-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lower zones, no cause"
   },
   "rad1-2612270116d5a-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612262355772-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612270148433-076": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-2612262157ca5-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large heart shadow and effusions together, no cause"
   },
   "rad1-26122620151fe-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large heart shadow and effusion together, no cause"
   },
   "rad1-261227002243c-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-048": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause"
   },
   "rad1-2612270128a91-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-26122700286f3-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "patches faint on the image"
   },
   "rad1-2612270122d52-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "both lungs, no cause"
   },
   "rad1-261226182224c-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy consolidation, no lobe or cause"
   },
   "rad1-2612270034e74-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only the left side"
+  },
+  "rad1-2612262242a77-002": {
+   "status": "failed",
+   "note": "The caption says only 'right upper lobe', not apex or Pancoast tumor, so 'Right phrenic nerve' is a second defensible answer: it descends along the superior vena cava against the medial surface of the right upper lobe (minimum 0.3 mm from the SVC in cadavers, https://doi.org/10.1046/j.1540-8167.2005"
+  },
+  "rad1-2612270148932-086": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Lung bud from the foregut; also defensible: Septum transversum; finding not visible; The left base opacity could be pleural, in the lung or from the diaphragm, and the film does not settle which. Lung bud and septum transversum can both be defended along with lateral plate mesoderm."
+  },
+  "rad1-26122616190a6-098": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 46%"
+  },
+  "rad1-2612270055545-049": {
+   "status": "failed",
+   "note": "also defensible: Lateral plate mesoderm; text alone: right at 25% and 31%; Second right option: the lung's connective tissue, smooth muscle and vessels come from splanchnic (lateral plate) mesoderm, so 'Lateral plate mesoderm' also forms tissue normally found there; the explanation wrongly limits it to the pleura. Asking for the origin of the airway lining would fix it."
+  },
+  "rad1-2612270055a38-067": {
+   "status": "failed",
+   "note": "tester chose Left upper lobe bronchus; Lobe is uncertain on one frontal film; if the opacity is in the left lower lobe, only the left main bronchus is right"
+  },
+  "rad1-2612262135cc8-070": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-00",
+   "fact": "hydropneumothorax-913601"
+  },
+  "rad1-261227002820a-012": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-15",
+   "fact": "anterior-mediastinal-mass-on-the-right-s-f8c382"
+  },
+  "rad1-2612270042b20-032": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-02",
+   "fact": "covid-19-pneumonia-bc260b"
+  },
+  "rad1-2612270148433-064": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-18",
+   "fact": "nodule-in-the-right-upper-lobe-e7b820"
+  },
+  "rad1-26122702027e8-048": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-22",
+   "fact": "neurogenic-tumor-of-the-posterior-medias-4caf25"
+  },
+  "rad1-2612262045e18-061": {
+   "status": "used",
+   "question": "step1-2612271449ebd410-05",
+   "fact": "paralyzed-left-diaphragm-95cc06"
   }
  }
 }

@@ -1,97 +1,114 @@
 {
  "run": "261227144989c6df",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:25+00:00",
  "questions": {
-  "rad1-2612262224c4e-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-019": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-051": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-049": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swelling of the lower leg with no cause"
   },
   "rad1-2612270128a91-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-038": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say which muscle or limb"
   },
   "rad1-2612270122ba6-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many masses and marrow lesions in several compartments"
   },
   "rad1-261227002808b-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say hand or foot"
   },
   "rad1-2612270148d27-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-072": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say where the mass is"
   },
   "rad1-2612262155a7d-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hip muscle edema with no named muscle or cause"
   },
-  "rad1-26122701049c3-004": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-014": {
-   "status": "claimed"
+  "rad1-2612262355a03-072": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 52%"
   },
   "rad1-261227002808b-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-2612262224c4e-094": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 43%"
+  },
+  "rad1-261227011001a-012": {
+   "status": "failed",
+   "note": "also defensible: Brachialis"
+  },
+  "rad1-2612270148932-032": {
+   "status": "failed",
+   "note": "also defensible: Little finger"
+  },
+  "rad1-26122701104e8-010": {
+   "status": "failed",
+   "note": "The caption says only 'upper arm', where the median and ulnar nerves also run, so 'Index fingertip' and 'Little finger' are not excluded by the reason 'the finding is in the upper arm', and the position beside the top of the humerus that the key needs is not in the caption."
+  },
+  "rad1-2612270013f13-008": {
+   "status": "failed",
+   "note": "also defensible: Sole of the foot; Second right option: the caption says the mass also extends into the right gluteal region and displaces the gluteal muscles, so the sciatic nerve is beside it too and 'Sole of the foot' (sciatic/tibial) is defensible; the explanation dismisses it only because the finding is 'in the right iliac bone'"
+  },
+  "rad1-26122702027e8-047": {
+   "status": "failed",
+   "note": "also defensible: Accessory nerve"
+  },
+  "rad1-2612270034181-016": {
+   "status": "used",
+   "question": "step1-261227144989c6df-18",
+   "fact": "enlarged-nerve-with-fat-between-its-bund-ce4206"
+  },
+  "rad1-26122700286f3-014": {
+   "status": "used",
+   "question": "step1-261227144989c6df-28",
+   "fact": "lesion-in-the-infrapatellar-region-d429e1"
+  },
+  "rad1-26122701049c3-004": {
+   "status": "used",
+   "question": "step1-261227144989c6df-25",
+   "fact": "soft-tissue-mass-under-the-skin-of-the-l-14201e"
+  },
+  "rad1-2612270148433-051": {
+   "status": "used",
+   "question": "step1-261227144989c6df-05",
+   "fact": "glenoid-labral-tear-with-a-paralabral-cy-942360"
+  },
+  "rad1-26122621274b9-048": {
+   "status": "used",
+   "question": "step1-261227144989c6df-27",
+   "fact": "injury-of-the-rectus-femoris-muscle-3a0a12"
+  },
+  "rad1-2612270116d5a-013": {
+   "status": "used",
+   "question": "step1-261227144989c6df-01",
+   "fact": "lytic-lesion-of-the-left-iliac-wing-681985"
+  },
+  "rad1-2612270049603-049": {
+   "status": "used",
+   "question": "step1-261227144989c6df-07",
+   "fact": "abnormal-marrow-signal-in-both-intertroc-5ea729"
+  },
+  "rad1-2612262354cff-008": {
+   "status": "used",
+   "question": "step1-261227144989c6df-09",
+   "fact": "fish-bone-in-the-sternocleidomastoid-mus-613994"
+  },
+  "rad1-2612270054d22-050": {
+   "status": "used",
+   "question": "step1-261227144989c6df-17",
+   "fact": "small-mass-in-the-palm-9d3f74"
   }
  }
 }

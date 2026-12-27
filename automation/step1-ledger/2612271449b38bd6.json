@@ -1,97 +1,133 @@
 {
  "run": "2612271449b38bd6",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:27+00:00",
  "questions": {
-  "rad1-2612262158f09-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-002": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-049": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-017": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no place and no tumor type"
   },
   "rad1-2612262158f09-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no lobe, side or cause"
   },
   "rad1-2612270148d27-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-035": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-053": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "postoperative collection under a skull implant"
   },
   "rad1-2612270128199-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right skull base only, exact site not stated"
   },
   "rad1-261227014824b-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-087": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periventricular signal without a cause"
   },
   "rad1-2612270049603-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-006": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two lesions, no place or type in the caption"
   },
   "rad1-2612270122205-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "open ring lesion, no place or cause in the caption"
   },
   "rad1-261227001218c-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass has the same gray as the brain and its edge cannot be seen"
   },
-  "rad1-261227001218c-010": {
-   "status": "claimed"
+  "rad1-2612270012860-053": {
+   "status": "failed",
+   "note": "tester chose Medium spiny neurons; Exact site is unclear: basal ganglia versus amygdala/hippocampal head, so two options are defensible; a second lesion is seen in the right frontal bone"
+  },
+  "rad1-2612261525fd4-031": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612270148433-060": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-26122700552ed-011": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 38%"
+  },
+  "rad1-2612270028b94-002": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-01",
+   "fact": "abnormal-signal-in-both-sides-of-the-cer-aa5a3b"
+  },
+  "rad1-261227002793e-047": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-23",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-63e294"
+  },
+  "rad1-26122701223d8-003": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-09",
+   "fact": "masses-in-the-cerebellum-db1e9a"
+  },
+  "rad1-26122701049c3-005": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-04",
+   "fact": "large-right-frontal-lobe-mass-d9c561"
+  },
+  "rad1-26122616190a6-013": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-12",
+   "fact": "pineal-gland-mass-ed4f81"
+  },
+  "rad1-261227002243c-017": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-19",
+   "fact": "mass-in-the-right-temporal-lobe-e3ae61"
+  },
+  "rad1-2612262158f09-003": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-00",
+   "fact": "acute-ischemic-stroke-5e9047"
+  },
+  "rad1-261227001218c-010": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-28",
+   "fact": "midbrain-lesion-d8adef"
+  },
+  "rad1-2612270148932-017": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-05",
+   "fact": "abnormal-signal-in-the-left-caudate-head-26703a"
+  },
+  "rad1-261227012805a-049": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-02",
+   "fact": "ring-enhancing-lesion-in-the-thalamus-41adab"
+  },
+  "rad1-2612270042188-041": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-26",
+   "fact": "enhancing-lesion-in-both-cavernous-sinus-3b7e26"
+  },
+  "rad1-26122701488a3-008": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-03",
+   "fact": "skull-base-mass-close-to-the-left-optic-c8f78b"
+  },
+  "rad1-2612262333cd6-079": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-20",
+   "fact": "symmetric-lesions-of-both-thalami-544cc5"
+  },
+  "rad1-2612270128199-086": {
+   "status": "used",
+   "question": "step1-2612271449b38bd6-13",
+   "fact": "brain-atrophy-worst-in-one-temporal-lobe-fbf7b8"
   }
  }
 }

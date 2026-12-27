@@ -1,97 +1,113 @@
 {
  "run": "2612271449d5867e",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:35+00:00",
  "questions": {
   "rad1-2612261618136-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-014": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Hamman sign, crepitus and air tracking facts are all used up"
   },
   "rad1-2612270148b85-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrating mediastinal mass, no compartment given"
   },
   "rad1-2612270122af5-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-034": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-042": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-015": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-048": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-006": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung lesion, no lobe or side in caption"
   },
   "rad1-26122701223de-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-053": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "15 cm chest mass, no place in caption"
   },
   "rad1-2612270021e10-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-036": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "two tiny nodules on a soft tissue window"
   },
   "rad1-261226232956d-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "atypical pneumonia, no lobe or organism in caption"
+  },
+  "rad1-261227014804b-077": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227002820a-006": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 42%"
+  },
+  "rad1-2612270148bae-034": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612261613755-009": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Dull percussion, increased fremitus; Arrows mark both effusion and consolidated lung, so increased and reduced fremitus are both defensible; text alone: right at 30% and 38%"
+  },
+  "rad1-26122617256b0-005": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-04",
+   "fact": "pulmonary-embolism-eff742"
+  },
+  "rad1-2612261915812-014": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-03",
+   "fact": "mediastinal-shift-0536e7"
+  },
+  "rad1-2612270021c89-017": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-05",
+   "fact": "enlarged-mediastinal-lymph-nodes-0410b5"
+  },
+  "rad1-261227004912c-033": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-19",
+   "fact": "cyst-of-the-posterior-mediastinum-b0bba4"
+  },
+  "rad1-261226232471b-088": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-24",
+   "fact": "enlarged-left-axillary-lymph-node-4ad355"
+  },
+  "rad1-2612270012860-020": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-10",
+   "fact": "left-perihilar-mass-1fc6f4"
+  },
+  "rad1-261226182173b-047": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-16",
+   "fact": "necrotizing-lesion-of-the-left-upper-lob-95987f"
+  },
+  "rad1-26122701102e7-008": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-08",
+   "fact": "ascites-faba0f"
+  },
+  "rad1-26122700216cd-036": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-27",
+   "fact": "pulmonary-edema-f2b47c"
+  },
+  "rad1-26122621582d0-007": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-11",
+   "fact": "lower-lobe-finding-f7432c"
+  },
+  "rad1-261227002808b-021": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-14",
+   "fact": "right-apical-nodule-c43c3f"
+  },
+  "rad1-26122621269c7-048": {
+   "status": "used",
+   "question": "step1-2612271449d5867e-17",
+   "fact": "hodgkin-lymphoma-c732b9"
   }
  }
 }

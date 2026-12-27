@@ -1,97 +1,131 @@
 {
  "run": "2612271449e0b68c",
- "state": "working",
- "started": "2026-12-27T14:49:03+00:00",
+ "state": "done",
+ "finished": "2026-12-27T15:26:42+00:00",
  "questions": {
   "rad1-261227012805a-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-073": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-088": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-089": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a calcified neck mass, no site"
   },
   "rad1-2612270148bae-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a large neck lesion pushing the larynx, no site"
   },
-  "rad1-2612262246b51-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-022": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-040": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-061": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-019": {
-   "status": "claimed"
+  "rad1-261227000371d-032": {
+   "status": "failed",
+   "note": "also defensible: Wrinkling the forehead"
   },
   "rad1-26122701105c1-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The stem gives a 'painful swelling', but the caption says the right thyroid nodule was discovered incidentally."
   },
   "rad1-2612270148433-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Parathyroid glands"
   },
-  "rad1-2612270012e3a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-018": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-078": {
-   "status": "claimed"
+  "rad1-2612270122205-073": {
+   "status": "failed",
+   "note": "tester chose Internal laryngeal nerve"
   },
   "rad1-2612270012860-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Feeling a touch on the cheek"
   },
-  "rad1-2612270054d22-058": {
-   "status": "claimed"
+  "rad1-26122700484c0-019": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-26122616158d9-061": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-18",
+   "fact": "pott-puffy-tumor-f140a7"
+  },
+  "rad1-2612270017c2a-040": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-17",
+   "fact": "absent-thyroid-gland-199aa8"
+  },
+  "rad1-2612270128a91-004": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-12",
+   "fact": "right-nasal-cavity-mass-18a7d3"
+  },
+  "rad1-26122700484c0-018": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-01",
+   "fact": "tonsil-calcifications-75c20c"
+  },
+  "rad1-26122700216cd-018": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-26",
+   "fact": "lesion-extending-into-the-left-sphenoid-b57d75"
+  },
+  "rad1-2612270029119-008": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-03",
+   "fact": "buccal-space-mass-invading-the-masseter-421d6d"
+  },
+  "rad1-2612270028b94-022": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-15",
+   "fact": "mass-in-the-right-side-of-the-thyroid-ee906c"
+  },
+  "rad1-261227002808b-026": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-19",
+   "fact": "enlarged-thyroid-gland-41a546"
+  },
+  "rad1-2612270013f13-039": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-02",
+   "fact": "small-mass-in-the-nasopharynx-5d8838"
+  },
+  "rad1-261227014804b-082": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-06",
+   "fact": "necrotic-left-thyroid-mass-32d97a"
+  },
+  "rad1-26122700552ed-088": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-07",
+   "fact": "diffuse-mucosal-thickening-of-the-larynx-a2b7c5"
+  },
+  "rad1-2612270049eeb-070": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-22",
+   "fact": "left-supraglottic-mass-c6312b"
+  },
+  "rad1-2612270055a38-014": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-09",
+   "fact": "mass-in-the-temporal-region-8c33b6"
+  },
+  "rad1-2612262246b51-069": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-14",
+   "fact": "enlarged-left-optic-nerve-938e0e"
+  },
+  "rad1-2612270012e3a-036": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-24",
+   "fact": "left-supraclavicular-mass-with-internal-a47782"
+  },
+  "rad1-2612270148932-075": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-25",
+   "fact": "retropharyngeal-or-prevertebral-abscess-9e3a5b"
+  },
+  "rad1-26122701105c1-003": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-11",
+   "fact": "left-infraorbital-lesion-841cad"
+  },
+  "rad1-2612270122ba6-089": {
+   "status": "used",
+   "question": "step1-2612271449e0b68c-10",
+   "fact": "right-parotid-gland-lesion-0e0123"
   }
  }
 }
