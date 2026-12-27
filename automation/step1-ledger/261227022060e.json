@@ -1,0 +1,41 @@
+{
+ "run": "261227022060e",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-261226202563a-019": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives scrotal gas only, with no cause"
+  },
+  "rad1-26122701223de-043": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives an empty right kidney space only; agenesis, ectopic kidney and nephrectomy are not told apart"
+  },
+  "rad1-26122700592be-018": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives bladder air only; the cause (stent, infection or fistula) is not stated"
+  },
+  "rad1-26122700481b8-051": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says absent right kidney; the article describes a small multicystic dysplastic right kidney"
+  },
+  "rad1-2612270042f42-042": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the article gives amyloid as the cause, so the usual tissue change does not apply"
+  },
+  "rad1-2612262003b9f-074": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-2612262242a77-041": {
+   "status": "used",
+   "question": "step1-261227022060e-05",
+   "fact": "pelvic-kidney-fa3866"
+  }
+ }
+}

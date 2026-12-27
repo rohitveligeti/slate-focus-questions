@@ -1,0 +1,41 @@
+{
+ "run": "26122702200c5",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-261227004211d-003": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "the image shows only a nail in the chest wall; the caption gives no injury to build a second step on"
+  },
+  "rad1-2612270110f8b-043": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules only, with no cause in the caption"
+  },
+  "rad1-26122620151fe-027": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the caption reports only tracheal narrowing at end expiration and never names tracheomalacia"
+  },
+  "rad1-2612261826e3b-087": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
+  },
+  "rad1-26122617256b0-002": {
+   "status": "used",
+   "question": "step1-26122702200c5-06",
+   "fact": "pneumothorax-eeb236"
+  },
+  "rad1-2612262041548-020": {
+   "status": "used",
+   "question": "step1-26122702200c5-01",
+   "fact": "pleural-effusion-772ac0"
+  },
+  "rad1-2612262120163-076": {
+   "status": "used",
+   "question": "step1-26122702200c5-04",
+   "fact": "acute-respiratory-distress-syndrome-a2a1ad"
+  }
+ }
+}

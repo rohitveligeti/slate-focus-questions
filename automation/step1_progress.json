@@ -1,0 +1,28 @@
+{
+ "updated": "2026-12-27T02:41:46Z",
+ "published": 30,
+ "byPack": {
+  "step-1-chest": 3,
+  "step-1-abdomen": 3,
+  "step-1-kidney-urinary": 1,
+  "step-1-brain-head": 4,
+  "step-1-spine": 2,
+  "step-1-bones-joints": 2,
+  "step-1-pelvis-pregnancy": 2,
+  "step-1-face-neck": 5,
+  "step-1-pediatrics": 3,
+  "step-1-heart-vessels": 5
+ },
+ "sourceQuestions": 18917,
+ "used": 30,
+ "unusable": 18,
+ "failedTest": 22,
+ "left": 18847,
+ "unusableReasons": {
+  "no-step1-angle": 3,
+  "caption-mismatch": 5,
+  "vague-answer": 8,
+  "not-visible": 2
+ },
+ "facts": 30
+}

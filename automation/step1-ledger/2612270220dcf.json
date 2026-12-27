@@ -1,0 +1,41 @@
+{
+ "run": "2612270220dcf",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-26122700274d4-036": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives only expansion of the lower mandible border, with no cause"
+  },
+  "rad1-261226212503b-013": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 70%; The explanation states 'This is a large cyst', but the caption reports only a 'cystic image' with an impacted canine, which could also be a tumor such as ameloblastoma; say 'cyst-like lesion' instead (the key is still right)."
+  },
+  "rad1-26122620151fe-019": {
+   "status": "used",
+   "question": "step1-2612270220dcf-01",
+   "fact": "ethmoid-osteoma-ab0892"
+  },
+  "rad1-2612262315cd8-040": {
+   "status": "used",
+   "question": "step1-2612270220dcf-02",
+   "fact": "perforation-of-the-hypopharynx-6123df"
+  },
+  "rad1-2612261625c75-027": {
+   "status": "used",
+   "question": "step1-2612270220dcf-06",
+   "fact": "laryngeal-cancer-2e7acf"
+  },
+  "rad1-2612261925fa9-088": {
+   "status": "used",
+   "question": "step1-2612270220dcf-05",
+   "fact": "cysticercosis-of-an-eye-muscle-ca5547"
+  },
+  "rad1-2612262220634-070": {
+   "status": "used",
+   "question": "step1-2612270220dcf-00",
+   "fact": "orbital-infantile-hemangioma-c28ae0"
+  }
+ }
+}

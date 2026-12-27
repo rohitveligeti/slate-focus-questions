@@ -1,0 +1,38 @@
+{
+ "run": "261227022028f",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-2612262045e18-080": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 42%"
+  },
+  "rad1-2612262124fa1-049": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
+  },
+  "rad1-2612261630c29-040": {
+   "status": "failed",
+   "note": "text alone: right at 50% and 52%"
+  },
+  "rad1-2612261621f7b-056": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612262132f08-017": {
+   "status": "used",
+   "question": "step1-261227022028f-03",
+   "fact": "colorectal-cancer-9864e5"
+  },
+  "rad1-2612262340ee7-029": {
+   "status": "used",
+   "question": "step1-261227022028f-04",
+   "fact": "mesenteric-panniculitis-c03440"
+  },
+  "rad1-26122620291d5-051": {
+   "status": "used",
+   "question": "step1-261227022028f-06",
+   "fact": "splenic-infarction-965956"
+  }
+ }
+}

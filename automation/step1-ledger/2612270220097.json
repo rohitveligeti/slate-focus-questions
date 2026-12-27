@@ -1,0 +1,38 @@
+{
+ "run": "2612270220097",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-2612262155a7d-047": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only erosions with synovitis, no cause"
+  },
+  "rad1-26122621565ef-018": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%"
+  },
+  "rad1-2612262125a3b-077": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 58%"
+  },
+  "rad1-2612261525fd4-067": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-26122617295da-063": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612262017f26-007": {
+   "status": "used",
+   "question": "step1-2612270220097-03",
+   "fact": "colles-fracture-e7fc35"
+  },
+  "rad1-261226212503b-078": {
+   "status": "used",
+   "question": "step1-2612270220097-06",
+   "fact": "lateral-clavicle-fracture-48d6c0"
+  }
+ }
+}

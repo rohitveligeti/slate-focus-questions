@@ -1,0 +1,39 @@
+{
+ "run": "261227022002e",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-2612270049603-072": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Swab placed on purpose to pack a bleeding pelvis; a treatment, not a disease"
+  },
+  "rad1-2612262030e14-052": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption describes only a cyst with low-level echoes and never names endometrioma"
+  },
+  "rad1-2612270110410-051": {
+   "status": "failed",
+   "note": "text alone: right at 70% and 60%"
+  },
+  "rad1-2612270022437-053": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 33%; The caption calls this a dorsal diverticulum, and in women the dorsal side of the urethra faces the pubis, away from the vagina, but the explanation places the pouch between the urethral lumen and the vagina (the ventral side); the key is still right, but the image sentence must be checked against t"
+  },
+  "rad1-261227014814c-025": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-261227011001a-058": {
+   "status": "used",
+   "question": "step1-261227022002e-01",
+   "fact": "pudendal-nerve-abnormality-thickened-bri-0bcf6c"
+  },
+  "rad1-2612262355796-048": {
+   "status": "used",
+   "question": "step1-261227022002e-02",
+   "fact": "hydrosalpinx-143195"
+  }
+ }
+}

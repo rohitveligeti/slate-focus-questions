@@ -1,0 +1,41 @@
+{
+ "run": "2612270220938",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-261227002820a-018": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Small head with folded scalp skin; the published caption gives no cause"
+  },
+  "rad1-2612261620821-071": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "Small low-detail image; the stomach cannot be told from a lung cyst"
+  },
+  "rad1-2612262034a81-043": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption reports only dense bones and a large heart and never names osteopetrosis"
+  },
+  "rad1-2612270028b94-018": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 60%"
+  },
+  "rad1-26122620151fe-006": {
+   "status": "used",
+   "question": "step1-2612270220938-04",
+   "fact": "congenital-diaphragmatic-hernia-556718"
+  },
+  "rad1-2612262215b45-035": {
+   "status": "used",
+   "question": "step1-2612270220938-02",
+   "fact": "omental-lymphangioma-3b7368"
+  },
+  "rad1-2612270128199-091": {
+   "status": "used",
+   "question": "step1-2612270220938-01",
+   "fact": "hypophosphatemic-rickets-e0b77c"
+  }
+ }
+}

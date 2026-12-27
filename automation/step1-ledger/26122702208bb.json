@@ -1,0 +1,39 @@
+{
+ "run": "26122702208bb",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-2612270003ea2-007": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only bone destruction and an iliac mass, no cause"
+  },
+  "rad1-dx-060": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "mild curve with no type or cause in the caption; rotation facts may not hold"
+  },
+  "rad1-261226212503b-076": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 55%"
+  },
+  "rad1-2612262215b45-038": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Gel left over from the notochord; finding not visible; The diseased area is not identified: four arrows point to different structures, some at the spinous processes and posterior soft tissue rather than the epidural space, and the stem names none of them. With back pain, a numb leg and dark lumbar discs, the disc answer (gel from the notochord) can be d"
+  },
+  "rad1-2612262124a08-039": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-2612270055545-034": {
+   "status": "used",
+   "question": "step1-26122702208bb-02",
+   "fact": "multiple-vertebral-and-rib-malformations-16ffdc"
+  },
+  "rad1-2612262215b45-075": {
+   "status": "used",
+   "question": "step1-26122702208bb-05",
+   "fact": "caudal-regression-syndrome-c79b2f"
+  }
+ }
+}

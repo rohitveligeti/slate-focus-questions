@@ -92,6 +92,76 @@
       "version": 198,
       "recommended": true,
       "level": 1
+    },
+    {
+      "id": "step-1-abdomen",
+      "name": "Step 1: Abdomen",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-bones-joints",
+      "name": "Step 1: Bones and Joints",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-brain-head",
+      "name": "Step 1: Brain and Head",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-chest",
+      "name": "Step 1: Chest",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-face-neck",
+      "name": "Step 1: Face and Neck",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-heart-vessels",
+      "name": "Step 1: Heart and Vessels",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-kidney-urinary",
+      "name": "Step 1: Kidney and Urinary",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-pediatrics",
+      "name": "Step 1: Pediatrics",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-pelvis-pregnancy",
+      "name": "Step 1: Pelvis and Pregnancy",
+      "version": 1,
+      "recommended": true,
+      "level": 2
+    },
+    {
+      "id": "step-1-spine",
+      "name": "Step 1: Spine",
+      "version": 1,
+      "recommended": true,
+      "level": 2
     }
   ]
 }

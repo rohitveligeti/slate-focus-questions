@@ -1,0 +1,39 @@
+{
+ "run": "26122702202e4",
+ "state": "done",
+ "finished": "2026-12-27T02:41:46+00:00",
+ "questions": {
+  "rad1-261227014824b-017": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-261226182173b-060": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 60%"
+  },
+  "rad1-261226182224c-032": {
+   "status": "failed",
+   "note": "The explanation calls this a primary CNS lymphoma, but the caption says only \"lymphoma affecting callosal genu\", so \"primary\" is not supported (the key itself still holds; say \"lymphoma of the brain, most often diffuse large B-cell\")."
+  },
+  "rad1-26122701487e4-010": {
+   "status": "used",
+   "question": "step1-26122702202e4-05",
+   "fact": "bright-signal-in-the-right-putamen-and-c-8e803d"
+  },
+  "rad1-2612270128199-008": {
+   "status": "used",
+   "question": "step1-26122702202e4-03",
+   "fact": "thickened-enhancing-dura-872c4e"
+  },
+  "rad1-26122700552ed-021": {
+   "status": "used",
+   "question": "step1-26122702202e4-02",
+   "fact": "absent-septum-pellucidum-8a790b"
+  },
+  "rad1-2612270122ba6-097": {
+   "status": "used",
+   "question": "step1-26122702202e4-01",
+   "fact": "age-related-brain-shrinkage-855dd9"
+  }
+ }
+}
