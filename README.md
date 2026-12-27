@@ -37,8 +37,9 @@ The files are public, so the app needs no GitHub token. Never put one in the app
 - A pack with images has `imagesPath` in the catalog. A question's image is `<raw base>/<imagesPath><imageName>.jpg`. Always show `imageCredit`.
 - `imageCount` and `imageBytes` give the download size to show the user.
 - The number of answer choices varies by question (4 to 7 today, 10 at most), so draw one button per entry in `options`.
-- A pack's `level` is 1 (name the diagnosis) or 2 (a second step, such as the next test).
+- A pack's `level` is 1 (name the diagnosis) or 2 (a second step, such as the mechanism or the next test).
 - The `radiology` dataset grows through the day. When a pack's `version` rises above the saved one, download the pack JSON again, check `sha256`, and fetch only the images the device does not have. Question ids never change, so keep the user's answer history by id.
+- Packs `step-1-<area>` ("Step 1: Chest" and so on, level 2) hold USMLE Step 1 questions: work out the diagnosis from the image, then answer a basic science question about it. They reuse the Level 1 images, so an image may already be on the device: `imageName` is the Level 1 one. Stems are at most 160 characters and options at most 40, to fit in a notification. AI writes and tests them, and no clinician reviews them. `automation/STEP1.md` says how they are made, and `automation/step1_progress.json` has the totals.
 - `automation/progress.json` says how much of the image library is done, overall and per deck (`decks[].packId` matches a pack `id`). `percentDone` is null for a deck with no image folder of its own.
 - `automation/` holds the instructions and tools that make these questions. Images already used are listed in `automation/used.json`.
 
