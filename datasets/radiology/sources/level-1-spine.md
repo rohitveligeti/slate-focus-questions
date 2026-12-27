@@ -1531,3 +1531,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-067
 - Image rocov2-train-026650: Speirs E et al. (2014), CC BY, via PubMed Central (PMC4111115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4111115>. Published caption: "Pre-operative MRI lumbar spine showing a L5/S1 prolapse."
+
+## rad1-261227004912c-004
+- Image rocov2-train-059519: Mazouz A et al. (2015), CC BY, via PubMed Central (PMC4506800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4506800>. Published caption: "Positron emission tomography scans with FDG showing an intense hypermetabolisme in the eighth dorsal vertebra and pulmonary hilar nodes (SUV max: 3.8)"
+
+## rad1-261227004912c-021
+- Image rocov2-train-018111: Pourtsidis A et al. (2014), CC BY, via PubMed Central (PMC4182008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4182008>. Published caption: "MRI revealed a huge mass adjacent to the first and second lumbar vertebrae with extension into the spinal canal."
+
+## rad1-261227004912c-079
+- Image rocov2-train-005362: Papaioannou I et al. (2021), CC BY, via PubMed Central (PMC7948729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948729>. Published caption: "Preoperative axial CT scan at the segment L4-L5 showing double contour (white arrow), indication of olisthesis."
+
+## rad1-261227004912c-094
+- Image rocov2-train-052103: Lee YM et al. (2020), CC BY, via PubMed Central (PMC7557577) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7557577>. Published caption: "Lumbar spine magnetic resonance imaging (MRI). (A) Fast spin-echo T1-weighted MRI and (B) T2-weighted MRI. Lumbar spine MRI showed diffuse inflammation in the back muscle at the lumbar 3-sacral 1 level."

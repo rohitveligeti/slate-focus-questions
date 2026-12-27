@@ -8956,3 +8956,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-081
 - Image rocov2-train-023927: Mehmood M et al. (2021), CC BY, via PubMed Central (PMC7984903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984903>. Published caption: "Computed tomography of chest showing transverse view of lungs with multiple patchy ground glass opacities with predominant lower lobe involvement, more than a month after initial presentation."
+
+## rad1-261227004912c-001
+- Image rocov2-train-019804: Banimostafavi ES et al. (2017), CC BY, via PubMed Central (PMC5754747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5754747>. Published caption: "Breast mammography.An irregular speculated hyperdensity mass in the right breast upper outer quadrant."
+
+## rad1-261227004912c-002
+- Image rocov2-valid-007142: Aya A et al. (2022), CC BY, via PubMed Central (PMC9475388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9475388>. Published caption: "CT angiography of the chest showing the largest right lower lobe nodule (blue arrow)."
+
+## rad1-261227004912c-006
+- Image rocov2-train-003011: Pasumarthi A et al. (2020), CC BY, via PubMed Central (PMC7748571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748571>. Published caption: "CT scan demonstrating a fluid-filled dilated esophagus"
+
+## rad1-261227004912c-007
+- Image rocov2-test-005826: Seynulabdeen V (2022), CC BY, via PubMed Central (PMC9542043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542043>. Published caption: "Erect chest radiograph demonstrating sub-diaphragmatic free air (white arrow)."
+
+## rad1-261227004912c-015
+- Image rocov2-valid-000167: Surbhi S et al. (2021), CC BY, via PubMed Central (PMC8529101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8529101>. Published caption: "Chest X-ray PA view (bilateral diffuse opacities)."
+
+## rad1-261227004912c-020
+- Image rocov2-train-044006: Krogh K et al. (2019), CC BY, via PubMed Central (PMC6535815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6535815>. Published caption: "Chest X-ray is showing massive subcutaneous emphysema after CICO and reestablishing a surgical airway."
+
+## rad1-261227004912c-030
+- Image rocov2-train-048752: Patial T et al. (2017), CC BY, via PubMed Central (PMC5630465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630465>. Published caption: "Chest radiograph posteroanterior view showing right dome of diaphragm being raised, with a non-homogenous opacity rising towards the right axilla (blue arrow)."
+
+## rad1-261227004912c-031
+- Image rocov2-train-023363: Sampathkumar K et al. (2010), CC BY, via PubMed Central (PMC2878411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878411>. Published caption: "Multiple pulmonary cavities in case 2. The patient succumbed to massive hemoptysis"
+
+## rad1-261227004912c-033
+- Image rocov2-train-006108: Rozen E et al. (2011), CC BY, via PubMed Central (PMC3168383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168383>. Published caption: "The CT scan showing a 4.5 × 3.3 cm mildly enhancing soft tissue mass in the right posterior mediastinum."
+
+## rad1-261227004912c-043
+- Image rocov2-train-000676: Bharat A et al. (2020), CC BY, via PubMed Central (PMC7676822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676822>. Published caption: "PET/CT showing FDG avid 2.9 x 1.8 x 1.8 cm hilar LN at station 11L-12L (red arrow) metastatic atypical carcinoid (max SUV 12.6)PET/CT: positive emission tomography/computed tomography; FDG: fluorodeoxyglucose; cm: centimeter; LN: lymph node; SUV: standardized "
+
+## rad1-261227004912c-047
+- Image rocov2-train-040357: Dzemali O et al. (2009), CC BY, via PubMed Central (PMC2769309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769309>. Published caption: "1.4 × 3.1 cm pulmonary mass in the lateral segment of the RUL associated with enlarged mediastinal lymph nodes."
+
+## rad1-261227004912c-055
+- Image rocov2-train-014523: Naidoo NG et al. (2014), CC BY, via PubMed Central (PMC4198782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4198782>. Published caption: "X-ray of chest showing location of the surgical swab (arrow)."
+
+## rad1-261227004912c-058
+- Image rocov2-valid-009927: Jaiswal LS et al. (2022), CC BY, via PubMed Central (PMC9197299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197299>. Published caption: "CT image showing well defined lesion in skin and subcutaneous tissue (arrow)."
+
+## rad1-261227004912c-059
+- Image rocov2-test-006940: Alqaisi S et al. (2022), CC BY, via PubMed Central (PMC9012597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012597>. Published caption: "Ultrasound image of the breast demonstrating a hypoechoic solid lesion with posterior shadowing and associated internal vascularity"
+
+## rad1-261227004912c-061
+- Image rocov2-train-009909: Thomas PM et al. (2021), CC BY, via PubMed Central (PMC8293858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293858>. Published caption: "CTA image of lymphadenopathy near the carina of 1.1 cm. CTA: computed tomography angiography"
+
+## rad1-261227004912c-062
+- Image rocov2-train-014010: Asteriou C et al. (2009), CC BY, via PubMed Central (PMC2804581) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804581>. Published caption: "Computed Tomography of the chest revealing a large mass originating from median esophagus (red arrows)."
+
+## rad1-261227004912c-066
+- Image rocov2-train-003192: Shroff NK et al. (2021), CC BY, via PubMed Central (PMC8318609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318609>. Published caption: "Post-biopsy image.Post-biopsy right lateromedial view with a coil marker clip (white arrow) at the edge of the retroareolar mass."
+
+## rad1-261227004912c-070
+- Image rocov2-train-047538: Abughanimeh O et al. (2018), CC BY, via PubMed Central (PMC6107036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6107036>. Published caption: "A CT pulmonary angiogram showing a 3.6-cm speculated mass within the anterior right upper lobe. CT: computed tomography"
+
+## rad1-261227004912c-075
+- Image rocov2-valid-005945: Manabe T et al. (2022), CC BY, via PubMed Central (PMC8800978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8800978>. Published caption: "Pre-operative chest X-ray showed an abnormal mass in the left hilum region (arrowheads)"
+
+## rad1-261227004912c-085
+- Image rocov2-train-022132: Thapa SS et al. (2018), CC BY, via PubMed Central (PMC6110567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6110567>. Published caption: "Chest X-ray showing bilateral patchy nodular infiltrate, classically seen in HAPE"
+
+## rad1-261227004912c-088
+- Image rocov2-train-044765: Mehta P et al. (2008), CC BY, via PubMed Central (PMC2517056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2517056>. Published caption: "Chest radiograph showing bilateral interstitial reticular shadowing with loss of lung volume."
+
+## rad1-261227004912c-092
+- Image rocov2-train-026783: Bressieux-Degueldre S et al. (2014), CC BY, via PubMed Central (PMC4078007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4078007>. Published caption: "Chest computerized tomography scan showing diffuse ground-glass opacities with air-bronchograms in the upper lobes and the left lower lobe."
+
+## rad1-261227004912c-095
+- Image rocov2-valid-001930: Komisarof J et al. (2022), CC BY, via PubMed Central (PMC8885275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885275>. Published caption: "CT scan of the chest on presentation to hospital revealing very large (14 × 14 × 12 cm) lung mass."
+
+## rad1-261227004912c-097
+- Image rocov2-train-002848: Jerraya H et al. (2011), CC BY, via PubMed Central (PMC3085331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3085331>. Published caption: "Elevation of the right diaphragmatic dome."

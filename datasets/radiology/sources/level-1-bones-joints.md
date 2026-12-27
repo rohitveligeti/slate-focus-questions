@@ -3946,3 +3946,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-072
 - Image rocov2-train-031637: Lin XJ et al. (2013), CC BY, via PubMed Central (PMC3668258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668258>. Published caption: "Ultrasonography of the right biceps brachii showed a hypo-echoic lesion within the muscle in which blood supply could be detected by color Doppler flow imaging."
+
+## rad1-261227004912c-016
+- Image rocov2-train-031201: Ebrahimi A et al. (2007), CC BY, via PubMed Central (PMC2045672) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2045672>. Published caption: "Plain x-ray of right femur showed advanced lytic destruction of bone, centered at the proximal two thirds of the right femur. There is also a nailing due to previous surgery."
+
+## rad1-261227004912c-018
+- Image rocov2-train-020885: De Vleeschhouwer M et al. (2016), CC BY, via PubMed Central (PMC4884798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4884798>. Published caption: "Sagittal proton-density weighted fast spin echo image through the medial femorotibial compartment showing not only a villous fatty proliferation of the synovial membrane in the suprapatellar recess (asterisk) but also a fatty mass posterior to the femoral cond"
+
+## rad1-261227004912c-025
+- Image rocov2-train-016434: Rüegg E et al. (2015), CC BY, via PubMed Central (PMC4393936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4393936>. Published caption: "MRI shows T1 phase with gadolinium contrast, showing a small superficial gluteal collection joining large deep subcutaneous collections in contact with the muscular fascia, associated with diffuse infiltration of the neighbouring subcutaneous tissue and the gl"
+
+## rad1-261227004912c-036
+- Image rocov2-train-059771: Ohno H et al. (2021), CC BY, via PubMed Central (PMC8143812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143812>. Published caption: "T2-weighted magnetic resonance imaging showing a high-intensity lesion in the right iliac muscle (arrows)."
+
+## rad1-261227004912c-049
+- Image rocov2-train-012356: Gouse M et al. (2014), CC BY, via PubMed Central (PMC4170923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170923>. Published caption: "Plain radiograph of Pelvis showing an osteolytic lesion with indistinct margins, cortical erosion, and narrow transitional zone over the left ilium."
+
+## rad1-261227004912c-051
+- Image rocov2-train-037508: Schneider KN et al. (2021), CC BY, via PubMed Central (PMC8231411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8231411>. Published caption: "CT scan showing enlargement of the left IPS in a 16-year-old female patient with VND."
+
+## rad1-261227004912c-056
+- Image rocov2-test-005893: Makiev KG et al. (2022), CC BY, via PubMed Central (PMC9290229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9290229>. Published caption: "Magnetic resonance imaging (MRI) mid-coronal view of the right knee, where the tibial eminences are most prominent. Medial meniscal extrusion (MME) is measured 5.6 mm"

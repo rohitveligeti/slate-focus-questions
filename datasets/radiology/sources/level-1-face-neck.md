@@ -3562,3 +3562,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-077
 - Image rocov2-train-041909: Kietdumrongwong P et al. (2005), CC BY, via PubMed Central (PMC1282576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1282576>. Published caption: "Lateral neck X-Ray showed air in retropharyngeal space."
+
+## rad1-261227004912c-010
+- Image rocov2-train-040948: Adeel M et al. (2018), CC BY, via PubMed Central (PMC6289562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6289562>. Published caption: "Patient 14. A 38-year-old male with right-sided facial swelling. Preoperative orthopantomogram revealed multilocular lucencies (arrows) on the right side."
+
+## rad1-261227004912c-013
+- Image rocov2-train-027039: Ono Y et al. (2017), CC BY, via PubMed Central (PMC5412042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5412042>. Published caption: "Computed tomography scan showing air in the regions of the left mandible and right styloid process of the temporal bone (white arrows), suggesting a penetrating neck injury extending to the skull base"
+
+## rad1-261227004912c-035
+- Image rocov2-train-047440: Çelik GK et al. (2016), CC BY, via PubMed Central (PMC5204081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5204081>. Published caption: "Axial T1-weighed magnetic resonance imaging with contrast demonstrating a greatly dilated left superior ophthalmic vein (white arrow) and normal right superior ophthalmic vein (black arrow)."
+
+## rad1-261227004912c-039
+- Image rocov2-train-056175: Hosseini M et al. (2012), CC BY, via PubMed Central (PMC3517344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517344>. Published caption: "Plain cervical X-ray (Lateral views) of the patient. Screening X-rays showed the location of the pellet."
+
+## rad1-261227004912c-042
+- Image rocov2-train-006412: Sandhu SV et al. (2010), CC BY, via PubMed Central (PMC2996001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2996001>. Published caption: "Axial computed tomography images showing expansion and thinning of the bony sinus wall that was absent at places"
+
+## rad1-261227004912c-048
+- Image rocov2-test-005090: Tahiri I et al. (2022), CC BY, via PubMed Central (PMC9451107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9451107>. Published caption: "Scannographic presentation of the right submandibular swelling (heterogeneous mass with irregular contours extending into the right parapharyngeal space and palatine fossa)."
+
+## rad1-261227004912c-054
+- Image rocov2-train-058251: Gebert TJ et al. (2014), CC BY, via PubMed Central (PMC4299428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299428>. Published caption: "Occlusal radiograph revealing impaction of tooth #21 with complete root formation."
+
+## rad1-261227004912c-068
+- Image rocov2-test-009178: Latifa H et al. (2022), CC BY, via PubMed Central (PMC8811183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811183>. Published caption: "Panoramic radiograph revealed a deep carious lesion with exposed pulp on the tooth 46 and a large periapical radiolucency in relation with the two roots of 46"
+
+## rad1-261227004912c-073
+- Image rocov2-train-031084: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Periapical radiographs of cases 4 showing DBIs (see arrows) in the mandibular left quadrant, in close proximity with the roots of the adjacent teeth"

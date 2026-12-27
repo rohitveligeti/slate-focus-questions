@@ -8707,3 +8707,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-083
 - Image rocov2-train-004917: Maheshkumar GS et al. (2007), CC BY, via PubMed Central (PMC2749186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749186>. Published caption: "Barium meal picture showing intrathoracic migration of fundoplication wrap"
+
+## rad1-261227004912c-008
+- Image rocov2-train-000129: Kasper P et al. (2018), CC BY, via PubMed Central (PMC6132106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132106>. Published caption: "Abdominal CT scan. An axial contrast‐enhanced computed tomography (CT) image of the abdomen shows an inhomogeneous, large, nonenhanced hypodense lesion measuring 13.6 × 11.6 × 20 cm, occupying most of the right liver with exophytic components encroaching the u"
+
+## rad1-261227004912c-009
+- Image rocov2-train-036882: Shakuo T et al. (2017), CC BY, via PubMed Central (PMC5804609) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804609>. Published caption: "Postoperative abdominal CT revealed fluid accumulation in the peritoneal cavity and retroperitoneum"
+
+## rad1-261227004912c-022
+- Image rocov2-train-010576: Sharma R et al. (2021), CC BY, via PubMed Central (PMC7945620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7945620>. Published caption: "CT scan of the abdomen showing multiple hypodense lesions in the spleen (marked by yellow arrows)"
+
+## rad1-261227004912c-027
+- Image rocov2-test-008189: Pavan H et al. (2022), CC BY, via PubMed Central (PMC9254702) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254702>. Published caption: "A 52-year-old male with dyspnea. Unenhanced axial CT image showing hyperattenuating gallbladder content (arrow)."
+
+## rad1-261227004912c-029
+- Image rocov2-train-056344: Petrides C et al. (2015), CC BY, via PubMed Central (PMC4329742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4329742>. Published caption: "Computed tomography showing air in the intestinal wall."
+
+## rad1-261227004912c-037
+- Image rocov2-train-047661: Řezáč T et al. (2019), CC BY, via PubMed Central (PMC6630029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6630029>. Published caption: "CT scan of an anastomotic leak and infection of the soft tissue in the right lower abdomen."
+
+## rad1-261227004912c-044
+- Image rocov2-train-031750: Aithal Sitharama S et al. (2016), CC BY, via PubMed Central (PMC6243312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243312>. Published caption: "Contrast-enhanced CT scan shows a homogeneous focal mass (arrow) on the pancreatic head. The mass was isodense with fatty tissue and interlobular septa, and without central or peripheral contrast enhancement (arrow)."
+
+## rad1-261227004912c-046
+- Image rocov2-valid-006157: Itoh N et al. (2022), CC BY, via PubMed Central (PMC9171735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9171735>. Published caption: "Computed tomography showing hepatic metastases and dilated peripheral bile ducts (yellow triangle) and hepaticogastrostomy stenting"
+
+## rad1-261227004912c-052
+- Image rocov2-train-055685: Ocampo Toro WA et al. (2018), CC BY, via PubMed Central (PMC6193570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6193570>. Published caption: "Small bowel study with barium.Irregular contour thickening is shown in the ileum (white arrow)."
+
+## rad1-261227004912c-053
+- Image rocov2-train-007788: Khan A et al. (2020), CC BY, via PubMed Central (PMC7746008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746008>. Published caption: "Coronal section showing mass-like thickening of the gastric wall."
+
+## rad1-261227004912c-065
+- Image rocov2-train-007374: Lauterio A et al. (2009), CC BY, via PubMed Central (PMC2809321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809321>. Published caption: "Percutaneous transhepatic cholangiography (PTC) showing the dilated segmental intrahepatic ducts excluded by the main biliary duct. A plastic stent is placed in the main duct."
+
+## rad1-261227004912c-069
+- Image rocov2-train-049598: Govarjin HM et al. (2010), CC BY, via PubMed Central (PMC3082787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3082787>. Published caption: "Patient’s fistulography showing retained gauze in intestine"
+
+## rad1-261227004912c-071
+- Image rocov2-valid-003688: Matli VVK et al. (2022), CC BY, via PubMed Central (PMC8793321) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8793321>. Published caption: "CT abdomen and pelvis with contrast showed a soft tissue density nodule seen at the level of ampulla measuring 1.2 cm X 1.1 cm (yellow arrowheads pointed towards density in the white circle) and common bile duct diameter measured 10 mm and the pancreatic duct "
+
+## rad1-261227004912c-072
+- Image rocov2-valid-005733: Xenou A et al. (2021), CC BY, via PubMed Central (PMC8538012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8538012>. Published caption: "CT revealed no features of pulmonary infection, liver surface nodularity, mild ascites at Morrison and Douglas pouch with 35–45 HU density, a persistent hypoattenuating in all phases peripheral segment III nodule with active intravenous contrast extravasation "
+
+## rad1-261227004912c-076
+- Image rocov2-train-052642: Furutani Y et al. (2020), CC BY, via PubMed Central (PMC7726076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7726076>. Published caption: "CT findings 10 days after surgery. CT showed wall thickening and a decrease in contrast effect in some small intestines (arrowhead)"
+
+## rad1-261227004912c-077
+- Image rocov2-train-005324: Ogawa S et al. (2013), CC BY, via PubMed Central (PMC3776553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776553>. Published caption: "Free intraperitoneal air is identified (arrowhead)."
+
+## rad1-261227004912c-082
+- Image rocov2-train-057072: Powell AG et al. (2011), CC BY, via PubMed Central (PMC3033829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3033829>. Published caption: "CT Abdomen and Pelvis. Loculated fluid and inflammatory change anterior to the left psoas muscle."
+
+## rad1-261227004912c-084
+- Image rocov2-test-009059: Sasaki T et al. (2022), CC BY, via PubMed Central (PMC8983120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8983120>. Published caption: "Endoscopic ultrasonography. Endoscopic ultrasonography demonstrated a 10-mm brightly echogenic, pedunculated, intraluminal polypoid lesion without foci."
+
+## rad1-261227004912c-086
+- Image rocov2-test-007988: Pansari M et al. (2022), CC BY, via PubMed Central (PMC9076040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9076040>. Published caption: "Dilation of the main pancreatic duct to 1 cm secondary to pancreaticojejunostomy stricture"
+
+## rad1-261227004912c-087
+- Image rocov2-train-039725: Rafailidis V et al. (2014), CC BY, via PubMed Central (PMC3971497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971497>. Published caption: "Long axis view of the gallbladder shows it extending from the hilum to the lateral border of the liver. We observed a folding of the fundus which is known as the “Phrygian cap” deformity."
+
+## rad1-261227004912c-090
+- Image rocov2-train-041102: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7497767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497767>. Published caption: "Progression in the position of the bullet, postoperative day 5"
+
+## rad1-261227004912c-096
+- Image rocov2-train-022920: Tiang KW et al. (2014), CC BY, via PubMed Central (PMC5345512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5345512>. Published caption: "T1 weighted MRI (axial view): Liver lesion consistent with focal nodular hyperplasia (arrow)."

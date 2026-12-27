@@ -1234,3 +1234,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-065
 - Image rocov2-valid-001531: Stabile G et al. (2021), CC BY, via PubMed Central (PMC8586200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8586200>. Published caption: "CT: purulent collection of the pelvis between the vagina and the rectum (arrow). CT, computed tomography."
+
+## rad1-261227004912c-063
+- Image rocov2-train-044789: Swartzberg K et al. (2017), CC BY, via PubMed Central (PMC5576393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5576393>. Published caption: "Abdominopelvic ultrasound study showing a well-defined uterine mass measuring 10,5 cm × 10,6 cm."
+
+## rad1-261227004912c-091
+- Image rocov2-train-037836: Tannus SR et al. (2009), CC BY, via PubMed Central (PMC2804732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804732>. Published caption: "Ct scan of the abdomen reveals a uterus (U) with dilated cavity (arrow) on top of the dilated cervix (C)."

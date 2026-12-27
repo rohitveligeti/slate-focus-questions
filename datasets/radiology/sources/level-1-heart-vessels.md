@@ -5317,3 +5317,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-080
 - Image rocov2-test-004611: Iwai K et al. (2022), CC BY, via PubMed Central (PMC8849505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849505>. Published caption: "Contrast-enhanced CTInternal jugular veins are distended due to the compression of the superior vena cava."
+
+## rad1-261227004912c-014
+- Image rocov2-valid-008364: Al-Musawi M et al. (2021), CC BY, via PubMed Central (PMC8562992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8562992>. Published caption: "CTA image 1The image shows the narrowing of abdominal aorta distal to celiac artery and superior mesenteric artery and proximal to the inferior mesenteric artery (black arrows), and the internal thoracic artery-inferior epigastric artery collateral is one of t"
+
+## rad1-261227004912c-019
+- Image rocov2-train-015819: Bardo DM et al. (2008), CC BY, via PubMed Central (PMC2780825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2780825>. Published caption: "Calcified (double arrow) and non-calcified (single arrow) atherosclerotic plaque causes narrowing of the proximal LAD shown in this 2D curved planar reformatted image from a retrospectively ECG-gated MDCT data set."
+
+## rad1-261227004912c-023
+- Image rocov2-train-006579: Pokharel S et al. (2016), CC BY, via PubMed Central (PMC4857254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4857254>. Published caption: "Struts of filter penetrating into the lumen of third portion of duodenum. Arrow pointing to the struts of inferior vena cava filter entering the third portion of duodenum"
+
+## rad1-261227004912c-026
+- Image rocov2-valid-008908: Muñoz-Rodríguez R et al. (2022), CC BY, via PubMed Central (PMC9319327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9319327>. Published caption: "Transesophageal echocardiography. Disproportional mitral regurgitation in a non-ischemic dilated cardiomyopathy."
+
+## rad1-261227004912c-028
+- Image rocov2-test-007672: Hwang J et al. (2022), CC BY, via PubMed Central (PMC9526020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9526020>. Published caption: "Axial contrast-enhanced CTA maximum intensity projection image: the proximal portion of the LCX CAF (blue arrow) is demonstrated connecting to the dilated left main coronary artery (blue star)."
+
+## rad1-261227004912c-032
+- Image rocov2-train-048458: Kawabata A et al. (2021), CC BY, via PubMed Central (PMC8287556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8287556>. Published caption: "Transthoracic echocardiography with Doppler revealed a severe mitral valve regurgitation from the apical four chamber view"
+
+## rad1-261227004912c-038
+- Image rocov2-train-008712: Ho S et al. (2017), CC BY, via PubMed Central (PMC5298934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5298934>. Published caption: "Axial contrast-enhanced computed tomography (CT)Axial contrast-enhanced computed tomography (CT) image of the abdomen showing nail tip adjacent to the abdominal aorta (arrow)."
+
+## rad1-261227004912c-041
+- Image rocov2-test-006685: Hamid K et al. (2022), CC BY, via PubMed Central (PMC9275549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275549>. Published caption: "Transthoracic echocardiogram. Yellow arrow showing right atrial mass."
+
+## rad1-261227004912c-045
+- Image rocov2-valid-008770: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Sagittal view CT demonstrating a migrated stent in the right ventricular outflow tract (white arrow)."
+
+## rad1-261227004912c-050
+- Image rocov2-train-038811: Puślecki M et al. (2017), CC BY, via PubMed Central (PMC5488048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5488048>. Published caption: "Pre-operative MRI. The 180-mm-long narrowing of the descending aorta with a critical (3-4 mm) coarctation. The excessively developed collateral circulation, mainly through intercostal branches and dilated left and right mammary arteries."
+
+## rad1-261227004912c-057
+- Image rocov2-train-005839: Antonelli D et al. (2007), CC BY, via PubMed Central (PMC2018737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2018737>. Published caption: "AP projection: the left ventricular lead runs via the PLSVC - coronary sinus to the postero lateral vein."
+
+## rad1-261227004912c-060
+- Image rocov2-test-008541: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Coronal view of a CT chest showing another view of the eccentric, partially calcified, hypodense nodule (1.1 x 1.4 cm, white arrow) abutting and encroaching into the lower SVCCT: Computed Tomography, SVC: Superior Vena Cava"
+
+## rad1-261227004912c-067
+- Image rocov2-train-043413: Miyazaki M et al. (2011), CC BY, via PubMed Central (PMC3164626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3164626>. Published caption: "Celiac angiogram showing the replaced left hepatic artery (arrow) arising from the left gastric artery."
+
+## rad1-261227004912c-078
+- Image rocov2-train-001315: Rankin I et al. (2013), CC BY, via PubMed Central (PMC3816040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816040>. Published caption: "CT showing a calcified plaque at the origin of the celiac axis (Case 1)."
+
+## rad1-261227004912c-081
+- Image rocov2-test-005856: Devarakonda PK et al. (2022), CC BY, via PubMed Central (PMC8956490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956490>. Published caption: "PLAX-vegetations on the right and non-coronary cusps of aortic leaflets on the ventricular side at the start of systole.PLAX: parasternal long-axis view."
+
+## rad1-261227004912c-083
+- Image rocov2-valid-004054: Eftekharzadeh P et al. (2021), CC BY, via PubMed Central (PMC8614161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614161>. Published caption: "Large oval-shaped heterogeneous intracardiac mass (encircled by black wedges) measuring 3.3 x 4.2 cm in the right atrium. LA: Left atrium, LV: Left ventricle"
+
+## rad1-261227004912c-089
+- Image rocov2-test-003037: Bux A et al. (2022), CC BY, via PubMed Central (PMC9051968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9051968>. Published caption: "Arrow showing echogenic mobile density on the left pulmonic valve leaflet"
+
+## rad1-261227004912c-093
+- Image rocov2-valid-009534: Tokonami A et al. (2022), CC BY, via PubMed Central (PMC8863119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863119>. Published caption: "Cardiac tamponade on the subsequent CT (arrows)CT: computed tomography"

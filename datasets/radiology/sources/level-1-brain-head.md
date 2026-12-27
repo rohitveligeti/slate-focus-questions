@@ -3637,3 +3637,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-039
 - Image rocov2-train-038104: Kumar P et al. (2006), CC BY, via PubMed Central (PMC2913650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913650>. Published caption: "T2W axial image at the level of the centrum semi-ovale. Confluent and discrete T2 hyperintense lesions are seen in the subcortical white matter with the involvement of ‘u’ fibres bilaterally in an asymmetrical distribution."
+
+## rad1-261227004912c-003
+- Image rocov2-valid-001119: Yang TH et al. (2022), CC BY, via PubMed Central (PMC9009014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009014>. Published caption: "Multiple patches of high signal intensities involving bilateral periventricular white matter on T2-weighted and FLAIR image (Red stars.)"
+
+## rad1-261227004912c-005
+- Image rocov2-train-013423: Chandran CJ et al. (2010), CC BY, via PubMed Central (PMC2924518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924518>. Published caption: "Axial T2 image showing hyperintensity in the right pons and cerebellum"
+
+## rad1-261227004912c-012
+- Image rocov2-train-038183: Garg N et al. (2015), CC BY, via PubMed Central (PMC4589809) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4589809>. Published caption: "Brain MRI axial fluid attenuated inversion recovery (FLAIR) image shows the characteristic periventricular areas of increased signal intensity (arrows) that are oriented perpendicular to and often contiguous with the lateral ventricles."
+
+## rad1-261227004912c-040
+- Image rocov2-train-059293: D'Ignazio T et al. (2021), CC BY, via PubMed Central (PMC8357512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357512>. Published caption: "Brain scan demonstrating beginning of pneumocephalus."
+
+## rad1-261227004912c-064
+- Image rocov2-train-053454: Dosani M et al. (2017), CC BY, via PubMed Central (PMC5593749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5593749>. Published caption: "Magnetic resonance imaging (MRI) showing solitary metastasis in the left frontal lobe"
+
+## rad1-261227004912c-080
+- Image rocov2-train-016139: Hammed A et al. (2021), CC BY, via PubMed Central (PMC8055212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055212>. Published caption: "Intra-operation skull X-ray revealed that bullet had inversed and migrated upwards inside the left cerebellar hemisphere."

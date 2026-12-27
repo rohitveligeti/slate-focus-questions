@@ -2788,3 +2788,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270048fb6-086
 - Image rocov2-train-057736: Derweesh IH et al. (2010), CC BY, via PubMed Central (PMC2901611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901611>. Published caption: "Representative image of a large (7 × 8 cm right upper pole mass) which underwent LESS-RN."
+
+## rad1-261227004912c-011
+- Image rocov2-train-004247: Sakamoto K et al. (2005), CC BY, via PubMed Central (PMC3001170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3001170>. Published caption: "Postoperative MRI (Coronal T2-weighted image) showing a pelvic kidney with a normal nephrogram and the surrounding fatty tissue"
+
+## rad1-261227004912c-017
+- Image rocov2-train-010212: Goel A et al. (2009), CC BY, via PubMed Central (PMC2779975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2779975>. Published caption: "Combined antegrade and retrograde urethrogram in a patient with posterior urethral distraction injury. On pushing contrast, the contrast immediately enters the bladder without filling the proximal urethral segment"
+
+## rad1-261227004912c-024
+- Image rocov2-train-028609: Motta JC et al. (2020), CC BY, via PubMed Central (PMC7452247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7452247>. Published caption: "(Case 2) Day +6Abdominal MRI: 33 mm diameter right adrenal focal lesion, which shows intermediate signal intensity at T2 and T1. The lesion is not associated with intra- or extra-cellular "fat" and presents restricted diffusion. (Red Arrow). (For interpretatio"
+
+## rad1-261227004912c-034
+- Image rocov2-train-056482: Boulanger Y et al. (2016), CC BY, via PubMed Central (PMC6100686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100686>. Published caption: "Follow-up ultrasonography shows calcification in the right kidney with posterior shadowing (arrowhead)."
+
+## rad1-261227004912c-074
+- Image rocov2-train-023279: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2827048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827048>. Published caption: "Computerized tomography scan showing urinary bladder wall thickening."
