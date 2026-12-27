@@ -3673,3 +3673,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-085
 - Image rocov2-train-024815: Nozaka K et al. (2014), CC BY, via PubMed Central (PMC4109381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4109381>. Published caption: "Admission radiograph showing beaking and cortical thickening (arrow) in the left femur."
+
+## rad1-2612270034e74-002
+- Image rocov2-train-018693: Gouse M et al. (2015), CC BY, via PubMed Central (PMC4427095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427095>. Published caption: "Plain radiograph showing a lytic lesion in the right iliac wing with minimal periosteal reaction."
+
+## rad1-2612270034e74-004
+- Image rocov2-valid-009706: Sousa FC et al. (2021), CC BY, via PubMed Central (PMC8856974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8856974>. Published caption: "pelvic X-ray showing extensive soft tissue calcification"
+
+## rad1-2612270034e74-014
+- Image rocov2-valid-009719: Alnooh AM et al. (2022), CC BY, via PubMed Central (PMC8831753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831753>. Published caption: "Plain radiograph of left ankle showing a radiolucent lesion (arrow) in the calcaneum with well-defined margins."
+
+## rad1-2612270034e74-018
+- Image rocov2-train-027250: Ali HM (2018), CC BY, via PubMed Central (PMC6159151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Coronal T2 fast spin echo MR image showed heterogeneous, predominantly hyperintense lesion (white arrows) involving the right iliac wing and extending to the false pelvis, approaching the right paraspinal region and right gluteal region."
+
+## rad1-2612270034e74-021
+- Image rocov2-train-050975: George N et al. (2015), CC BY, via PubMed Central (PMC5295570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295570>. Published caption: "Contrast-enhanced computed tomography of the pelvis showing an area of contrast extravasations in the left gluteus medius muscle."
+
+## rad1-2612270034e74-031
+- Image rocov2-train-002056: Martinez-Romo MA et al. (2021), CC BY, via PubMed Central (PMC8143815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143815>. Published caption: "Right shoulder radiograph demonstrating the shaft of the humerus (yellow arrow) in fixed abduction. The humeral head (blue arrow) is inferior to the glenoid fossa (star). Note the scapular spine (white arrow) is almost parallel to the shaft of the humerus (yel"
+
+## rad1-2612270034e74-062
+- Image rocov2-train-049894: Singh S et al. (2021), CC BY, via PubMed Central (PMC8345911) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345911>. Published caption: "At time of hospital admission, anterior-posterior radiograph of the pelvis revealing worsening left hip subluxation with a Reimers migration index of 80%."

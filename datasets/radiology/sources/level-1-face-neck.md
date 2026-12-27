@@ -3085,3 +3085,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-079
 - Image rocov2-test-009876: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a predominantly solid nodule with smooth margins that is less echogenic than the rest of the thyroid parenchyma. The nodule pictured was solid (2 points), hypoechoic (2 points), and wider-than-tall (0 points), with well-defined margins (0 points) and "
+
+## rad1-2612270034e74-027
+- Image rocov2-train-012374: Olaleye O et al. (2010), CC BY, via PubMed Central (PMC2876251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876251>. Published caption: "Axial CT scan of the neck showing extension of left supraclavicular mass posteriorly."
+
+## rad1-2612270034e74-037
+- Image rocov2-train-005151: George R et al. (2019), CC BY, via PubMed Central (PMC6721909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6721909>. Published caption: "Preoperative orthopantomogram showing radiolucent areas in the right body and ramus of the mandible indicating erosions"
+
+## rad1-2612270034e74-038
+- Image rocov2-train-051357: Kitazawa T et al. (2017), CC BY, via PubMed Central (PMC5712529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5712529>. Published caption: "Computed tomographic scan shows a smooth mass of partial calcification at the mental region."
+
+## rad1-2612270034e74-048
+- Image rocov2-train-057719: da Silva Ferreira M et al. (2020), CC BY, via PubMed Central (PMC7752596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752596>. Published caption: "CT scan (sagittal plane)—homogeneous 22 × 18 mm nodular formation in the posterior region of the base of the tongue"
+
+## rad1-2612270034e74-054
+- Image rocov2-train-059103: Yuwanati MB et al. (2011), CC BY, via PubMed Central (PMC3335480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335480>. Published caption: "Lateral oblique—osteolytic lesion in nos. 46, 47, 48 regions. S/o destructive bony lesion."
+
+## rad1-2612270034e74-056
+- Image rocov2-train-057893: Van Hoe S et al. (2021), CC BY, via PubMed Central (PMC8034399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8034399>. Published caption: "Axial CT showing torus mandibularis."
+
+## rad1-2612270034e74-059
+- Image rocov2-train-033758: AlAbdulsalam A et al. (2016), CC BY, via PubMed Central (PMC5203870) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5203870>. Published caption: "Contrast-enhanced CT scan of the neck. A well circumscribed, focally enhancing mass is noted in the left pyriform sinus (arrow)."

@@ -8041,3 +8041,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-089
 - Image rocov2-train-016759: Cornelissen R et al. (2007), CC BY, via PubMed Central (PMC1780052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1780052>. Published caption: "CT shows patchy areas in the left lung and patchy areas in the middle lobe of the right lung."
+
+## rad1-2612270034e74-003
+- Image rocov2-train-042065: Attia N et al. (2020), CC BY, via PubMed Central (PMC7721817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721817>. Published caption: "A 65-year-old man who presented with fever, headache, fatigue, and myalgias of 5 days duration. His PaO2/FiO2 ratio was 410 mmHg. Axial thin-section unenhanced CT image shows peripheral posterior ground-glass opacities in the left lower lobe with a rounded mor"
+
+## rad1-2612270034e74-005
+- Image rocov2-train-031421: Michaelides SA et al. (2015), CC BY, via PubMed Central (PMC4670640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670640>. Published caption: "CT-scan of the chest showing an irregular elongated shadow in apical segment of right upper lobe."
+
+## rad1-2612270034e74-009
+- Image rocov2-train-020524: van Straaten A et al. (2018), CC BY, via PubMed Central (PMC8432927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432927>. Published caption: "A computed tomography scan of the patient’s chest showing an anterior mediastinal mass."
+
+## rad1-2612270034e74-010
+- Image rocov2-test-001010: Chiong OJ et al. (2021), CC BY, via PubMed Central (PMC8570451) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570451>. Published caption: "CT chest showing bilateral infiltrates from posterior coronal view"
+
+## rad1-2612270034e74-015
+- Image rocov2-train-016613: Grover K et al. (2015), CC BY, via PubMed Central (PMC4578829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578829>. Published caption: "Computed tomography on admission showing bilateral pulmonary opacities."
+
+## rad1-2612270034e74-017
+- Image rocov2-train-058324: Ishibashi K et al. (2021), CC BY, via PubMed Central (PMC7984959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984959>. Published caption: "Chest X-ray findings at admission. The chest X-ray shows a large mediastinum and right pericardiac mass (white arrow)."
+
+## rad1-2612270034e74-023
+- Image rocov2-train-049167: Zhou Q et al. (2012), CC BY, via PubMed Central (PMC3487864) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3487864>. Published caption: "Preoperative radiological features: large mass involving the left upper lobe."
+
+## rad1-2612270034e74-028
+- Image rocov2-valid-001758: Mogami R et al. (2022), CC BY, via PubMed Central (PMC9098330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9098330>. Published caption: "Chest CT in a lung window. Expiratory apnoea. An axial section at the level of the lower lobes highlights areas of air trapping (arrows)."
+
+## rad1-2612270034e74-034
+- Image rocov2-valid-003649: Robinson B et al. (2022), CC BY, via PubMed Central (PMC9385214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385214>. Published caption: "CT scan, transverse view, two months later, illustrating new consolidative changes involving the left mid and lower lungs."
+
+## rad1-2612270034e74-045
+- Image rocov2-train-026071: Giassi KS et al. (2018), CC BY, via PubMed Central (PMC5844445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844445>. Published caption: "CT scan of a 29-year-old female with acute pleuritic chest pain showing a soft, round, fatty attenuating lesion in the epipericardial fat, the pain and the lesion both being features that are characteristic of EFN."
+
+## rad1-2612270034e74-046
+- Image rocov2-train-049257: Arora K et al. (2014), CC BY, via PubMed Central (PMC4207236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4207236>. Published caption: "Figure 1:Chest X-ray (AP view) showing bilateral pneumothoraces"
+
+## rad1-2612270034e74-049
+- Image rocov2-valid-001048: McCraw C et al. (2022), CC BY, via PubMed Central (PMC8918236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918236>. Published caption: "Follow-up CT showing persistent loculations in the right pleural space.CT: computerized tomography"
+
+## rad1-2612270034e74-050
+- Image rocov2-train-012512: Chopra V et al. (2008), CC BY, via PubMed Central (PMC2822335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822335>. Published caption: "Xray chest PA view showing heterogeneous opacity in the right upper zone with blunting of the right costophrenic angle."
+
+## rad1-2612270034e74-052
+- Image rocov2-train-034858: Fukusumi M et al. (2013), CC BY, via PubMed Central (PMC3751366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751366>. Published caption: "Chest X-ray in June 2006 showed a new solid nodule in the left lung field that gradually enlarged."
+
+## rad1-2612270034e74-053
+- Image rocov2-train-027367: Barbetakis N et al. (2007), CC BY, via PubMed Central (PMC2222671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2222671>. Published caption: "Chest x-ray revealed a soft tissue density mass on the left."
+
+## rad1-2612270034e74-060
+- Image rocov2-test-001659: Ajmal M et al. (2022), CC BY, via PubMed Central (PMC8925978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8925978>. Published caption: "Chest x-ray showing dense right lower lobe infiltrate (arrow)"
+
+## rad1-2612270034e74-064
+- Image rocov2-train-038206: D'Souza D et al. (2020), CC BY, via PubMed Central (PMC7524020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7524020>. Published caption: "Axial CT slice showing bilateral pulmonary infiltrates"
+
+## rad1-2612270034e74-066
+- Image rocov2-train-037766: Rodriguez JA et al. (2020), CC BY, via PubMed Central (PMC7655238) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655238>. Published caption: "Chest X-ray: diffuse bilateral lung infiltrates with basilar predominance."

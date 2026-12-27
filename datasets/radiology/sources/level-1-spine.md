@@ -1372,3 +1372,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-027
 - Image rocov2-train-036071: Kaballo MA et al. (2011), CC BY, via PubMed Central (PMC3163608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3163608>. Published caption: "Sagittal fused PET-CT scan of his cervical spine showing a small focus of intense tracer uptake in the spinal canal at C2-C3 level in his neck."
+
+## rad1-2612270034e74-008
+- Image rocov2-train-019444: Zhang Z et al. (2015), CC BY, via PubMed Central (PMC4458344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458344>. Published caption: "CT scan shows obvious retropulsion of bony fragments into the spinal canal"
+
+## rad1-2612270034e74-029
+- Image rocov2-train-031980: Thango NS et al. (2015), CC BY, via PubMed Central (PMC4689596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689596>. Published caption: "T2 coronal MRI spine demonstrates a large paraspinal thoracic mass with compression and infiltration of the spinal canal"
+
+## rad1-2612270034e74-032
+- Image rocov2-train-025242: Makdsi F et al. (2009), CC BY, via PubMed Central (PMC2769328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769328>. Published caption: "Flamed-shaped area of increased signal intensity within the posterior column of the cervical spine on the sagittal T2 weighted MRI."
+
+## rad1-2612270034e74-063
+- Image rocov2-valid-009177: Fatima M et al. (2022), CC BY, via PubMed Central (PMC9270092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270092>. Published caption: "T1-weighted MRI lumbar spine without contrast demonstrated L5-S1 disc space narrowing with posterior disc bulge."

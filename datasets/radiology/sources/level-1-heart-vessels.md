@@ -4936,3 +4936,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-083
 - Image rocov2-train-009325: Leye M et al. (2013), CC BY, via PubMed Central (PMC3878254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3878254>. Published caption: "Bidimensionnal multiplane transoesophageal echocardiography: apical 4-chamber view incidence 0° showing mass in the pericarial mass around the right auriculo-ventricular junction."
+
+## rad1-2612270034e74-001
+- Image rocov2-train-025598: Fujimoto Y et al. (2021), CC BY, via PubMed Central (PMC7788143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788143>. Published caption: "Computed tomography angiography image of the lower extremities taken at acute limb ischemia onset. The upper arrow indicates that the left popliteal artery is occluded, and the lower arrow indicates that the left dorsalis pedis artery cannot be seen clearly"
+
+## rad1-2612270034e74-025
+- Image rocov2-test-002162: Yan XL et al. (2021), CC BY, via PubMed Central (PMC8587181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8587181>. Published caption: "Revealed an outright knot within right brachial artery with fluoroscopy"
+
+## rad1-2612270034e74-039
+- Image rocov2-test-002947: Feghaly J et al. (2022), CC BY, via PubMed Central (PMC9085717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9085717>. Published caption: "Transthoracic echocardiogram parasternal long axis aortic valve focused view. An approximately 1.2 x 0.4 centimeter echogenic density (arrow) is attached to the aortic valve towards the left ventricular outflow tract."
+
+## rad1-2612270034e74-041
+- Image rocov2-train-019573: Aryasinghe L et al. (2016), CC BY, via PubMed Central (PMC4771644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4771644>. Published caption: "CT angiography (sagittal view) revealed a 1-cm filling defect of the basilar artery (arrow)"
+
+## rad1-2612270034e74-044
+- Image rocov2-train-046473: Martins AC et al. (2014), CC BY, via PubMed Central (PMC3945074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945074>. Published caption: "Four-chamber echocardiographic image showing marked dilation of the left ventricle. RA = right atrium, LA = left atrium, RV = right ventricle, LV = Left ventricle."
+
+## rad1-2612270034e74-055
+- Image rocov2-valid-005898: Jilani D et al. (2022), CC BY, via PubMed Central (PMC9309010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309010>. Published caption: "A pedunculated mass attached to the pulmonic valve is seen on a transthoracic echocardiogram."
+
+## rad1-2612270034e74-058
+- Image rocov2-train-017290: Carvalho PM et al. (2009), CC BY, via PubMed Central (PMC2806398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806398>. Published caption: "Abdominal CT scan. An angio CT scan showed calcic atheromatous plaques in the abdominal aorta and iliac arteries."

@@ -1075,3 +1075,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-069
 - Image rocov2-test-000011: Gyliene A et al. (2022), CC BY, via PubMed Central (PMC9210988) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210988>. Published caption: "Transverse US image of the left ovary demonstrates the “string of pearls” sign."
+
+## rad1-2612270034e74-011
+- Image rocov2-train-040034: Narayan R et al. (2020), CC BY, via PubMed Central (PMC7719477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719477>. Published caption: "Sagittal MRI scan showing a mixed intensity mass with a stalk seen protruding through jaws into the amniotic fluid. The internal portion of mass emerging in relation to the hard palate and filling the oropharynx. There is no associated brain anomaly or intracr"

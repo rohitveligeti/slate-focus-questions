@@ -937,3 +937,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-033
 - Image rocov2-valid-005600: Twayana AR et al. (2022), CC BY, via PubMed Central (PMC9446493) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9446493>. Published caption: "X-ray image of the child with congenital upper limb deficiency."
+
+## rad1-2612270034e74-035
+- Image rocov2-train-059734: Sheng Q et al. (2016), CC BY, via PubMed Central (PMC5265866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265866>. Published caption: "Contrast enema shows intestinal stricture in the ascending colon."

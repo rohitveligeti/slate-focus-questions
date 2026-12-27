@@ -2563,3 +2563,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-086
 - Image rocov2-train-037369: Einama T et al. (2009), CC BY, via PubMed Central (PMC2858885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2858885>. Published caption: "Preoperative abdominal enhanced computed tomography (a large solid mass can be noted in the left kidney; the abdominal lymph nodes were not swollen)"
+
+## rad1-2612270034e74-040
+- Image rocov2-train-044154: de Oliveira JL et al. (2011), CC BY, via PubMed Central (PMC3110373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110373>. Published caption: "Pyelogram showing right kidney silence."

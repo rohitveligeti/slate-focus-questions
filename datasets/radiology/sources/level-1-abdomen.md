@@ -7924,3 +7924,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-081
 - Image rocov2-train-049496: Sistla SC et al. (2008), CC BY, via PubMed Central (PMC2613897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2613897>. Published caption: "Fistulogram demonstrating communication with the bowel."
+
+## rad1-2612270034e74-007
+- Image rocov2-train-058395: Zou H et al. (2016), CC BY, via PubMed Central (PMC4891064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4891064>. Published caption: "Contrast abdomen computed tomography shows multiple mesenteric and retroperitoneal lymph node enlargement and integration into masses with mild-middle enhancement, the mesenteric vessels embedded (sandwich sign)"
+
+## rad1-2612270034e74-013
+- Image rocov2-train-026130: Kodavatiganti R et al. (2012), CC BY, via PubMed Central (PMC3460769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3460769>. Published caption: "Computed tomography scan showing multiple liver metastases prior to second-line palliative chemotherapy."
+
+## rad1-2612270034e74-016
+- Image rocov2-train-028041: Hambali NL et al. (2020), CC BY, via PubMed Central (PMC7701301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7701301>. Published caption: "CT liver 4 phase. Key images of two scans of the same patient, at the same slice taken 3 weeks apart. Subsequent CT shows enlarging right liver mass with multiple new left liver lobe lesions (multiple blue arrows)."
+
+## rad1-2612270034e74-019
+- Image rocov2-valid-003749: Espinal Alvarez FF et al. (2021), CC BY, via PubMed Central (PMC8542405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8542405>. Published caption: "Right-sided pelvic mass within the iliopsoas muscle extending to the pelvic sidewall."
+
+## rad1-2612270034e74-020
+- Image rocov2-train-059874: Holleb P et al. (2021), CC BY, via PubMed Central (PMC8163420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163420>. Published caption: "Abdominal X-ray showing dilated loops of bowel on Day 9 of admission."
+
+## rad1-2612270034e74-026
+- Image rocov2-valid-005785: Odhiambo J et al. (2022), CC BY, via PubMed Central (PMC9325594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9325594>. Published caption: "Axial noncontrast CT through the head of the pancreas shows coarse calcifications within the pancreatic parenchyma more pronounced in the head and uncinate process and are also seen in bilateral perinephric fat stranding."
+
+## rad1-2612270034e74-030
+- Image rocov2-train-015585: Licina A (2017), CC BY, via PubMed Central (PMC5468565) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5468565>. Published caption: "Sagittal CT scan illustrating fluid accumulation around the liver and in the R paracolic gutter."
+
+## rad1-2612270034e74-036
+- Image rocov2-valid-007444: Ferzeliyev O et al. (2022), CC BY, via PubMed Central (PMC9524491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524491>. Published caption: "Transverse abdominal US of the gallbladder (case number 8) shows an echogenic polyp (arrow) in the gallbladder. GB, gallbladder; US, ultrasonography."
+
+## rad1-2612270034e74-042
+- Image rocov2-train-033891: Kasanga TK et al. (2021), CC BY, via PubMed Central (PMC8051222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051222>. Published caption: "plain abdominal X-ray showing a distended intestinal loop without air-fluid level in the left lumbar region (yellow arrow)"
+
+## rad1-2612270034e74-043
+- Image rocov2-train-034868: Danawar NA et al. (2021), CC BY, via PubMed Central (PMC8515304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8515304>. Published caption: "Axial CT abdomen demonstrating multiple intra-abdominal collections among bowel loops (red arrows)"
+
+## rad1-2612270034e74-047
+- Image rocov2-train-027068: van der Vlies CH et al. (2011), CC BY, via PubMed Central (PMC3170179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170179>. Published caption: "Computed tomography with intravenous contrast shows small amounts of hemoperitoneum around the spleen and a contrast 'blush' confined to the splenic parenchyma."
+
+## rad1-2612270034e74-061
+- Image rocov2-train-037494: Anastasopoulos G et al. (2008), CC BY, via PubMed Central (PMC2566573) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2566573>. Published caption: "Computed tomography of the abdomen depicting a mass (arrows) in the duodenum."
+
+## rad1-2612270034e74-065
+- Image rocov2-test-001921: Moore KJ et al. (2022), CC BY, via PubMed Central (PMC8946941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8946941>. Published caption: "Baseline unenhanced CT scan showing multiple liver metastases."

@@ -3274,3 +3274,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270034181-046
 - Image rocov2-train-047368: Mingo M et al. (2020), CC BY, via PubMed Central (PMC7769735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769735>. Published caption: "CT head without contrast. Arrow=Pellet in right facial soft tissues"
+
+## rad1-2612270034e74-006
+- Image rocov2-test-005278: Heritage S et al. (2021), CC BY, via PubMed Central (PMC8530748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8530748>. Published caption: "Post-contrast T1-weighted coronal reformat: a large enhancing mass has replaced the clivus and pituitary fossa, involving the posterior ethmoid region, nasopharynx and suprasellar cistern as well as the cavernous sinus bilaterally."
+
+## rad1-2612270034e74-012
+- Image rocov2-train-029458: Schmitt R et al. (2006), CC BY, via PubMed Central (PMC1501004) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1501004>. Published caption: "Magnetic resonance imaging of the brain revealed a left frontal, invasive, multilocular, infiltrating process."
+
+## rad1-2612270034e74-022
+- Image rocov2-train-058058: Carvalho AT et al. (2014), CC BY, via PubMed Central (PMC4142296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4142296>. Published caption: "Cerebral MRI (2003): large left frontal lobe lesion (arrow) suggesting a tumefactive demyelinating lesion."
+
+## rad1-2612270034e74-024
+- Image rocov2-train-002218: Zribi A et al. (2020), CC BY, via PubMed Central (PMC7648472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7648472>. Published caption: "cerebro-spinal MRI, a locally aggressive lesion of the clivus invading the right cavernous sinus (coronal cut of brain)"
+
+## rad1-2612270034e74-033
+- Image rocov2-train-017994: Sedghi M et al. (2018), CC BY, via PubMed Central (PMC6283458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6283458>. Published caption: "Sagittal T1-weighted MRI of brain. Brain MRI from the index case (V:2) shows significant atrophy of the cerebellar vermis. The brainstem is relatively preserved."
+
+## rad1-2612270034e74-051
+- Image rocov2-train-024799: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5354398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5354398>. Published caption: "Sagittal T2 brain MRI demonstrating low-lying cerebellar tonsils with a decrease in the mamillo-pontine distance and draping of the optic chiasm over the dorsum sellae"
+
+## rad1-2612270034e74-057
+- Image rocov2-train-012120: Noriega Aldave AP et al. (2014), CC BY, via PubMed Central (PMC4227449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4227449>. Published caption: "Computed tomography of brain (bone window). Computed tomography brain scan showing multiple lytic lesions in the calvarium (arrow)."
