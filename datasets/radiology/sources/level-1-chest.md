@@ -6625,3 +6625,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-075
 - Image rocov2-train-045754: Kobayashi J et al. (2012), CC BY, via PubMed Central (PMC3414787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3414787>. Published caption: "CT findings showed multiple metastases to the lungs."
+
+## rad1-2612270011c2d-001
+- Image rocov2-train-010502: Ding LY et al. (2016), CC BY, via PubMed Central (PMC5350003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5350003>. Published caption: "CT scan showing the mass in the right lower lung"
+
+## rad1-2612270011c2d-011
+- Image rocov2-train-048729: Kubeček O et al. (2016), CC BY, via PubMed Central (PMC5000476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5000476>. Published caption: "PET/CT showing multiple FDG-avid lymph nodes in the left axilla and under the pectoralis major muscle"
+
+## rad1-2612270011c2d-012
+- Image rocov2-train-060121: Tsarna E et al. (2020), CC BY, via PubMed Central (PMC7749808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749808>. Published caption: "Chest CT scan that shows a nodule at the right upper pulmonary lobe."
+
+## rad1-2612270011c2d-013
+- Image rocov2-test-007473: Daniel J et al. (2022), CC BY, via PubMed Central (PMC8652043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8652043>. Published caption: "Computed tomography thorax in April 2021 shows bilateral new‐onset ground‐glass opacities"
+
+## rad1-2612270011c2d-018
+- Image rocov2-train-038803: Chekhlabi N et al. (2021), CC BY, via PubMed Central (PMC7861058) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7861058>. Published caption: "Standard chest x-ray showing massive right pleurisy"
+
+## rad1-2612270011c2d-024
+- Image rocov2-train-041769: Dixit R et al. (2010), CC BY, via PubMed Central (PMC2883195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883195>. Published caption: "Skiagram chest showing a large mass lesion occupying the right upper and mid zone with mediastinal shift to opposite side"
+
+## rad1-2612270011c2d-025
+- Image rocov2-train-040630: Ozmen CA et al. (2010), CC BY, via PubMed Central (PMC2873260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873260>. Published caption: "CT images of a 29-year-old man who worked as a denim sandblaster for 20 months. Paratracheal and left side hilar lymph nodes with central and eccentric calcification are shown."
+
+## rad1-2612270011c2d-027
+- Image rocov2-train-044718: Wang W et al. (2021), CC BY, via PubMed Central (PMC7807223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7807223>. Published caption: "The bedside chest radiograph after surgery. The X-ray found bilateral diffuse opacities in the lung after surgery"
+
+## rad1-2612270011c2d-028
+- Image rocov2-train-031474: Anderson BR et al. (2018), CC BY, via PubMed Central (PMC5817307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5817307>. Published caption: "Contrasted CT of the chest showing a 16 mm right lower lobe nodule."
+
+## rad1-2612270011c2d-034
+- Image rocov2-train-005771: Reginelli A et al. (2021), CC BY, via PubMed Central (PMC7911408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7911408>. Published caption: "CT examination of a patient with a positive RT-PCR test for COVID-19 infection. The same CT shows a single localization of GGO in the right lower lobe with a rounded morphology."
+
+## rad1-2612270011c2d-035
+- Image rocov2-test-008293: Dluzewski S et al. (2022), CC BY, via PubMed Central (PMC9461741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9461741>. Published caption: "Ultrasound of the left breast with enlarged axillary lymph nodes."
+
+## rad1-2612270011c2d-038
+- Image rocov2-train-021707: Tasleem A et al. (2020), CC BY, via PubMed Central (PMC7535871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535871>. Published caption: "CT angiography chest transverse view showing enlarged subcarinal lymph node measuring 3.7 cm × 5.4 cm (dimensions marked in white)."
+
+## rad1-2612270011c2d-039
+- Image rocov2-valid-004626: Khan Z et al. (2022), CC BY, via PubMed Central (PMC8901165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901165>. Published caption: "CT chest showing interstitial infiltrates in both lung fields.CT: Computed tomography"
+
+## rad1-2612270011c2d-040
+- Image rocov2-train-037450: He C et al. (2012), CC BY, via PubMed Central (PMC3488534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3488534>. Published caption: "Computed tomography scan of Case 1 obtained in 2010. Computed tomography scan obtained in 2010 showing a huge soft-tissue mass with a clear periphery in the left side of the chest, measuring 8.2 cm × 8.6 cm."
+
+## rad1-2612270011c2d-048
+- Image rocov2-train-020869: Kawamura YJ et al. (2015), CC BY, via PubMed Central (PMC4560142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560142>. Published caption: "CT demonstrating an enlarged lymph node of 3 cm in diameter in the right axillary region (white arrow)"
+
+## rad1-2612270011c2d-057
+- Image rocov2-train-037610: Rizqallah JJ et al. (2011), CC BY, via PubMed Central (PMC3336229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336229>. Published caption: "Computed tomography of the thorax showing extensive nodular, reticular, and groundglass opacities in both lungs along with mediastinal enlargement."
+
+## rad1-2612270011c2d-059
+- Image rocov2-valid-007659: Tominaga N et al. (2022), CC BY, via PubMed Central (PMC9218535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9218535>. Published caption: "Typical blush in lung contusion. Arrows indicate extravasation of contrast media in the lung contusion, which is defined as blush."
+
+## rad1-2612270011c2d-066
+- Image rocov2-train-009908: Thomas PM et al. (2021), CC BY, via PubMed Central (PMC8293858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8293858>. Published caption: "CTA showing right hilar lymphadenopathy of 1.3 cm. CTA: computed tomography angiography"
+
+## rad1-2612270011c2d-067
+- Image rocov2-valid-000475: Khan N et al. (2022), CC BY, via PubMed Central (PMC8921382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8921382>. Published caption: "Enlarged right hilar lymph nodes, 13.0 mm."
+
+## rad1-2612270011c2d-073
+- Image rocov2-train-042957: Gil H et al. (2020), CC BY, via PubMed Central (PMC7434236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434236>. Published caption: "Chest radiograph with peripheral airspace opacities (arrows)."
+
+## rad1-2612270011c2d-078
+- Image rocov2-valid-009157: Ohta R et al. (2022), CC BY, via PubMed Central (PMC8897719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8897719>. Published caption: "Computed tomography of the chest shows gas-accumulated lesions on the wall of the esophagus."
+
+## rad1-2612270011c2d-082
+- Image rocov2-train-006314: Walsh LT et al. (2018), CC BY, via PubMed Central (PMC6318094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318094>. Published caption: "Chest CT showing bilateral axillary lymphadenopathy and enlarged retroperitoneal lymph nodes. CT: computed tomography"
+
+## rad1-2612270011c2d-084
+- Image rocov2-train-011456: Asif T et al. (2017), CC BY, via PubMed Central (PMC5510979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510979>. Published caption: "Computed tomography (CT) of the chest without contrast showing multifocal cavitary lesions seen throughout the lungs with largest cavitary lesion (read arrow) seen in the right middle lobe"
+
+## rad1-2612270011c2d-089
+- Image rocov2-valid-001668: Chowdhury T et al. (2022), CC BY, via PubMed Central (PMC8920829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920829>. Published caption: "A CT scan of the chest taken during this admission showing bilateral areas of patchy airspaces and infiltrates (red arrows)"
+
+## rad1-2612270011c2d-093
+- Image rocov2-train-031735: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Computed Tomography Pulmonary Angiogram Showing an Anterior Mediastinal Mass"

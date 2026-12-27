@@ -796,3 +796,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-078
 - Image rocov2-train-010206: Qinghua L et al. (2015), CC BY, via PubMed Central (PMC4517646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4517646>. Published caption: "Ultrasonography showing dilatation of the duodenum and proximal jejunum. A membrane (arrow) and a pinhole (small arrowhead) are seen in the jejunal membrane"
+
+## rad1-2612270011c2d-077
+- Image rocov2-train-046838: Khan YA et al. (2012), CC BY, via PubMed Central (PMC4420388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420388>. Published caption: "Figure 1: Upper GI barium study of the baby showing dilated stomach with failure of the passage of contrast beyond."

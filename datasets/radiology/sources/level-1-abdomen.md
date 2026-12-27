@@ -6541,3 +6541,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-076
 - Image rocov2-test-000286: Thant PC et al. (2022), CC BY, via PubMed Central (PMC8991100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8991100>. Published caption: "CT scan of the abdomen showing free fluid in the pelvis and upper abdomen."
+
+## rad1-2612270011c2d-015
+- Image rocov2-test-007326: Choi EY et al. (2022), CC BY, via PubMed Central (PMC9306396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306396>. Published caption: "Computed tomography (CT) scan of abdomen and pelvis showing a septated hypodense lesion of 4.8 x 4.5 cm in central liver (arrow)."
+
+## rad1-2612270011c2d-017
+- Image rocov2-test-002155: Akoum A et al. (2021), CC BY, via PubMed Central (PMC8664403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664403>. Published caption: "CT scan of the abdomen and pelvis showing distended common bile duct with dilation of the Wirsung duct"
+
+## rad1-2612270011c2d-020
+- Image rocov2-train-004037: Kitamura A et al. (2021), CC BY, via PubMed Central (PMC7700917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7700917>. Published caption: "X‐ray of the abdomen demonstrated dilatation of the intestinal tract."
+
+## rad1-2612270011c2d-023
+- Image rocov2-train-034949: Li B et al. (2020), CC BY, via PubMed Central (PMC7439623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7439623>. Published caption: "Enhanced CT showed a mass in segment VII of the liver with marked enhancement in the arterial phase and attenuation in the portal and delayed phases, presenting as a “fast in and fast out” pattern"
+
+## rad1-2612270011c2d-030
+- Image rocov2-train-016954: Gaziano D et al. (2020), CC BY, via PubMed Central (PMC7707139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7707139>. Published caption: "CT scan shows the large retroperitoneal mass."
+
+## rad1-2612270011c2d-031
+- Image rocov2-train-036203: Ramadori G et al. (2007), CC BY, via PubMed Central (PMC1847445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1847445>. Published caption: "Abdominal X-ray of patient 1 at first presentation. Note heavily dilated colon frame."
+
+## rad1-2612270011c2d-033
+- Image rocov2-test-007355: Silangruz K et al. (2022), CC BY, via PubMed Central (PMC8930494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930494>. Published caption: "Free air under the hemidiaphragm."
+
+## rad1-2612270011c2d-042
+- Image rocov2-train-013842: Hong D et al. (2012), CC BY, via PubMed Central (PMC3500719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3500719>. Published caption: "MRI disclosed a mass in the pancreatic neck."
+
+## rad1-2612270011c2d-046
+- Image rocov2-train-043579: Zhang JL et al. (2018), CC BY, via PubMed Central (PMC5901933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5901933>. Published caption: "CT image obtained in a 50-year-old man. Isolated but multiple (>7) lymph nodes are seen around the lesser curvature of the stomach."
+
+## rad1-2612270011c2d-047
+- Image rocov2-valid-005751: Bukhari N et al. (2021), CC BY, via PubMed Central (PMC8589452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589452>. Published caption: "CT abdomen shows newly developed lesions in the liver (red arrows) after 12 months of starting second-line GNP (Case 3).The pancreatic mass showing interval regression (white arrow)"
+
+## rad1-2612270011c2d-060
+- Image rocov2-train-000388: Terryn FX et al. (2018), CC BY, via PubMed Central (PMC6216075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6216075>. Published caption: "One day after laparoscopic gastric banding conversion to sleeve gastrectomy: sagittal plane of CT scan with obvious anterior cardial leak (red arrow)."
+
+## rad1-2612270011c2d-061
+- Image rocov2-train-032920: Nidimusili AJ et al. (2013), CC BY, via PubMed Central (PMC3628491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3628491>. Published caption: "Computed tomography of the abdomen with oral contrast showing the gallbladder markedly distended (long arrow). Air bubbles project over the region of gallbladder neck are seen, suggestive of infection with gas-producing organism (short arrows)."
+
+## rad1-2612270011c2d-062
+- Image rocov2-train-044675: El-Ghazzawy OS et al. (2020), CC BY, via PubMed Central (PMC7413569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7413569>. Published caption: "Axial image of right pararenal and retroperitoneal fluid collections"
+
+## rad1-2612270011c2d-064
+- Image rocov2-train-000278: Alzahrani AM et al. (2020), CC BY, via PubMed Central (PMC7671169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7671169>. Published caption: "A cross-sectional slice of CT abdomen showing left colonic mass with extramural extension."
+
+## rad1-2612270011c2d-065
+- Image rocov2-train-048963: Fonseca EKUN et al. (2018), CC BY, via PubMed Central (PMC6223945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6223945>. Published caption: "Axial computed tomography showing minimal pneumoperitoneum (arrow)"
+
+## rad1-2612270011c2d-072
+- Image rocov2-train-012526: Bensaad A et al. (2017), CC BY, via PubMed Central (PMC5878843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5878843>. Published caption: "Riedel’s lobe of the liver"
+
+## rad1-2612270011c2d-076
+- Image rocov2-train-009276: Saha AK et al. (2009), CC BY, via PubMed Central (PMC2726477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726477>. Published caption: "Plain supine abdominal radiograph showing widespread colonic dilatation."
+
+## rad1-2612270011c2d-087
+- Image rocov2-train-003169: Wang H et al. (2013), CC BY, via PubMed Central (PMC3669029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3669029>. Published caption: "Nonenhanced abdominal computed tomography scan. The scan revealed para-aortic lymph node enlargement measuring approximately 4 cm in diameter (arrows)."
+
+## rad1-2612270011c2d-092
+- Image rocov2-train-005612: Meloni F et al. (2009), CC BY, via PubMed Central (PMC3614784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3614784>. Published caption: "CT scan showed an abdominal mass extended from the hepatic hilus to the pelvis; it was composed of fatty areas (−85HU) near the mesentery and a hyperdense (32HU) portion located dorsally."
+
+## rad1-2612270011c2d-098
+- Image rocov2-valid-005088: Nadi A et al. (2022), CC BY, via PubMed Central (PMC9357350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9357350>. Published caption: "Magnetic resonance cholangiopancreatography showing enlarged pancreas"
+
+## rad1-2612270011c2d-100
+- Image rocov2-train-055125: Seidel C et al. (2012), CC BY, via PubMed Central (PMC3404905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3404905>. Published caption: "CT scan of the patient. GIST of the small bowel 18 x 10 cm in size when it was first diagnosed prior nedoadjuvant treatment."

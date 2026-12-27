@@ -4249,3 +4249,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-080
 - Image rocov2-valid-007280: Adeniyi A et al. (2022), CC BY, via PubMed Central (PMC8900971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900971>. Published caption: "Transesophageal echocardiogram with Definity® contrast perfusion study showing contrast uptake by the right ventricle (RV) mass. The mass in the right ventricle (RV) has irregular borders and shows significant contrast uptake."
+
+## rad1-2612270011c2d-005
+- Image rocov2-train-046875: Joshi M et al. (2009), CC BY, via PubMed Central (PMC2699334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2699334>. Published caption: "Contrasted computed tomographic (CT) scan of the chest displaying a convex-shaped filling defect in the right pulmonary artery stump."
+
+## rad1-2612270011c2d-006
+- Image rocov2-train-022156: Dewake N et al. (2020), CC BY, via PubMed Central (PMC7589808) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7589808>. Published caption: "Observation of the carotid artery calcification. Arrow tip indicates the calcification."
+
+## rad1-2612270011c2d-014
+- Image rocov2-train-020418: Antoniak R et al. (2018), CC BY, via PubMed Central (PMC6077597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077597>. Published caption: "Angiographic view of peripancreatic arteries with PAAA before treatment, the same patient as Figures 1 and 2."
+
+## rad1-2612270011c2d-055
+- Image rocov2-train-054218: Gribaa R et al. (2021), CC BY, via PubMed Central (PMC8340373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8340373>. Published caption: "Parasternal short axis view at the level of the aortic valve. Asterisk showing the obstructive mass in the RVOT. pulmonary artery (PA), right pulmonary artery (RPA) and left pulmonary artery (LPA), right ventricle outflow tract (RVOT)"
+
+## rad1-2612270011c2d-056
+- Image rocov2-train-018510: Dickinson J et al. (2018), CC BY, via PubMed Central (PMC5991919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5991919>. Published caption: "Flattened inferior vena cava"
+
+## rad1-2612270011c2d-063
+- Image rocov2-train-028690: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295559>. Published caption: "Altered hemodynamics due to multiple anomalies. Cine and velocity flow images show two turbulent jets, consistent with significant right-to-left shunting: 1) an antegrade flow from the dilated pulmonary artery through the ductus (arrow) towards the descending "
+
+## rad1-2612270011c2d-068
+- Image rocov2-train-026978: Shnayder MM et al. (2021), CC BY, via PubMed Central (PMC7801582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7801582>. Published caption: "Fluoroscopic evidence of CPSS. Contrast injection upon cannulation of fistulous connection between IVC and right PV branch (blue arrowhead) with a 7F sheath. Contrast is seen flowing into the MPV (labeled) and superior portion of the IVC (labeled)"
+
+## rad1-2612270011c2d-079
+- Image rocov2-train-027253: Alvarez JR et al. (2011), CC BY, via PubMed Central (PMC3094377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094377>. Published caption: "Computerized tomography showing bilateral internal mammary artery dilatation."
+
+## rad1-2612270011c2d-081
+- Image rocov2-train-012725: Choh NA et al. (2010), CC BY, via PubMed Central (PMC2994168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994168>. Published caption: "Axial T2-weighted MRI at carinal level shows a grossly enlarged main pulmonary artery, accessory hemiazygous and persistent left superior vena cava."
+
+## rad1-2612270011c2d-086
+- Image rocov2-valid-003259: Waymack J et al. (2022), CC BY, via PubMed Central (PMC8885219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885219>. Published caption: "Axial view of a computed tomography angiogram depicting the central venous line tip seen in the aortic arch (arrow)."
+
+## rad1-2612270011c2d-099
+- Image rocov2-train-020710: Hames R et al. (2021), CC BY, via PubMed Central (PMC8266474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8266474>. Published caption: "Transesophageal echocardiography, midesophageal four-chamber view demonstrating severe tricuspid regurgitation in patient with a leadless pacemaker."

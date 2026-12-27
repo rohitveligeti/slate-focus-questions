@@ -1135,3 +1135,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-078
 - Image rocov2-train-002174: Chan JJ et al. (2016), CC BY, via PubMed Central (PMC4960080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4960080>. Published caption: "The collection in the posterior epidural space and the posterior disc bulge is seen compressing the thecal sac and the cauda equina"
+
+## rad1-2612270011c2d-008
+- Image rocov2-train-049086: Baig MN et al. (2018), CC BY, via PubMed Central (PMC5991933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5991933>. Published caption: "Fish vertebrae sign. Biconcave vertebral body resembling fish vertebrae."
+
+## rad1-2612270011c2d-032
+- Image rocov2-test-005659: Park KB et al. (2022), CC BY, via PubMed Central (PMC9542664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542664>. Published caption: "Spinal magnetic resonance imaging shows a mass in the posterior epidural space from T8/9 to T10 upper body level."
+
+## rad1-2612270011c2d-044
+- Image rocov2-valid-003159: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Parasagittal cervical myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C1-C2 CSF fistula."
+
+## rad1-2612270011c2d-071
+- Image rocov2-train-036379: Di Cesare A et al. (2012), CC BY, via PubMed Central (PMC3398650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3398650>. Published caption: "XR lateral view of the cervical spine with wedge shaped vertebral bodies and hypoplasia of the odontoid process."
+
+## rad1-2612270011c2d-088
+- Image rocov2-test-003129: Loh YL et al. (2022), CC BY, via PubMed Central (PMC9276152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9276152>. Published caption: "Axial T2 sequence image of MRI spine demonstrated increase signal in central cord at T6 level. MRI = magnetic resonance imaging."

@@ -2320,3 +2320,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-068
 - Image rocov2-train-045628: Saxby C et al. (2013), CC BY, via PubMed Central (PMC3741611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741611>. Published caption: "CT scan head and neck, coronal view, well circumscribed mass arising from the left supraglottic larynx extending into the left thyroid lobe."
+
+## rad1-2612270011c2d-009
+- Image rocov2-train-040605: Kmeid M et al. (2016), CC BY, via PubMed Central (PMC4749787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4749787>. Published caption: "Pet CT showing accumulation of 18-FDG in the right parotid gland."
+
+## rad1-2612270011c2d-029
+- Image rocov2-train-021171: Ward BK et al. (2009), CC BY, via PubMed Central (PMC2806868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2806868>. Published caption: "Axial non-contrast computed tomography scan demonstrating mass at posterior septum with extension into hard palate."
+
+## rad1-2612270011c2d-043
+- Image rocov2-valid-000847: Ash J et al. (2021), CC BY, via PubMed Central (PMC8712219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712219>. Published caption: "T2-weighted MRI showing thick-walled and mildly enhancing tract extending from lesion immediately anterior to the lobule of the pinna to the floor of the lateral bony external auditory meatus"
+
+## rad1-2612270011c2d-045
+- Image rocov2-train-028804: Uludag M et al. (2016), CC BY, via PubMed Central (PMC4826690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826690>. Published caption: "Thyroid ultrasound disclosed a hypoechoic nodule of 15.5 × 13.5 × 12 mm in size in the left upper pole, having irregular spiculated margins, and dense millimetric microcalcifications in the central area."
+
+## rad1-2612270011c2d-049
+- Image rocov2-train-021327: Brobst R et al. (2009), CC BY, via PubMed Central (PMC2825660) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2825660>. Published caption: "Axial computed tomographic scan demonstrates bilateral aural polyps with thickened sinonasal mucosa."
+
+## rad1-2612270011c2d-069
+- Image rocov2-train-036708: Samargandy S et al. (2019), CC BY, via PubMed Central (PMC6662433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6662433>. Published caption: "Axial CT scan image of the neck with contrast confirming the diverticulum arising from the midline that is directed towards the left side."
+
+## rad1-2612270011c2d-070
+- Image rocov2-train-022797: Sargar K (2013), CC BY, via PubMed Central (PMC3770022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770022>. Published caption: "On CT scan, neck with contrast reveals a predominantly isodense mass on the left parapharyngeal space showing mild heterogeneous contrast enhancement. Note the insinuation of the mass between internal and external carotid arteries with resultant splaying of in"
+
+## rad1-2612270011c2d-074
+- Image rocov2-train-047181: Alqaseer B et al. (2021), CC BY, via PubMed Central (PMC8051423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051423>. Published caption: "Coronal MRI orbits with gadolinium showing enhancing, thickened right superior and medial rectus muscles with tendon involvement.MRI, magnetic resonance imaging"
+
+## rad1-2612270011c2d-094
+- Image rocov2-valid-000441: Aldilaijan K et al. (2022), CC BY, via PubMed Central (PMC9491683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491683>. Published caption: "Non-contrasted paranasal sinuses CT scan, coronal view for case 1.Nasal findings include a pneumatized right-side inferior turbinate with a large opening into the ipsilateral maxillary sinus (arrow). Note that the inferior turbinate pneumatization pattern is c"

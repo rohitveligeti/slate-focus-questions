@@ -793,3 +793,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-077
 - Image rocov2-train-041275: Murtoniemi K et al. (2009), CC BY, via PubMed Central (PMC2726536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726536>. Published caption: "A hypoechoic, 3.6 × 4.2 cm rounded mass within the placenta on ultrasound examination at 36 weeks' gestation."
+
+## rad1-2612270011c2d-022
+- Image rocov2-train-022299: Yim S et al. (2020), CC BY, via PubMed Central (PMC7783531) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7783531>. Published caption: "Positron emission tomography/computed tomography.An approximately 13-cm intensely hypermetabolic hemorrhagic mass is noted in the pelvic cavity, suggestive of a subserosal uterine mass possibly connected with a cervical lesion. There are regions of hypermetabo"
+
+## rad1-2612270011c2d-097
+- Image rocov2-valid-009156: Gupta S et al. (2022), CC BY, via PubMed Central (PMC9162032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162032>. Published caption: "Non-contrast computed tomography scan showing right inguinal lymphadenopathy of largest size measuring 2.7 x 1.6 cm."

@@ -2782,3 +2782,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-031
 - Image rocov2-train-013191: Salah RB et al. (2017), CC BY, via PubMed Central (PMC5686314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5686314>. Published caption: "Cerebral MRI enclosed multiple T2 hyperintensities of brainstem, cerebellum, corpus collosum and periventricular white matter"
+
+## rad1-2612270011c2d-003
+- Image rocov2-test-001114: Yang TH et al. (2022), CC BY, via PubMed Central (PMC9009014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009014>. Published caption: "Multiple patches of high signal intensities involving bilateral periventricular white matter on T2-weighted and FLAIR image (Red arrow)"
+
+## rad1-2612270011c2d-019
+- Image rocov2-train-047412: Sharma R et al. (2016), CC BY, via PubMed Central (PMC5094824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5094824>. Published caption: "Lateral X-ray of the skull, showing a large, ill-defined, well-demarcated, expansile, multiloculated osteolytic lesion in the occipital bone."
+
+## rad1-2612270011c2d-036
+- Image rocov2-train-021996: Stephan S et al. (2012), CC BY, via PubMed Central (PMC3502818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502818>. Published caption: "Colour duplex sonography: VGAM with mixed venous and arterial flow profiles."
+
+## rad1-2612270011c2d-037
+- Image rocov2-train-060058: Gaitour E et al. (2012), CC BY, via PubMed Central (PMC3459714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3459714>. Published caption: "Magnetic resonance imaging scans: fluid attenuated inversion recovery (FLAIR) sequence, transverse plane. Shown are demyelinating areas involving the periventricular areas of the lateral ventricles, more prominent in the posterior. A similar demyelination proc"
+
+## rad1-2612270011c2d-041
+- Image rocov2-test-009945: Kilbane Myers J et al. (2022), CC BY, via PubMed Central (PMC8958116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958116>. Published caption: "T1 post contrast brain MRI with pituitary protocol (coronal image)Image showing the mass effect on the optic chiasm and optic nerves. Gray arrow: pituitary mass"
+
+## rad1-2612270011c2d-051
+- Image rocov2-train-034956: Karimzadeh P et al. (2014), CC BY, via PubMed Central (PMC4090646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090646>. Published caption: "Coronal T2 weighted MRI shows diffuse increased signal intensity in the white matter, in the supra- and infratentorial regions. Symmetric increased signal intensity is seen in both hemispheres."
+
+## rad1-2612270011c2d-054
+- Image rocov2-train-045330: Imam SF et al. (2017), CC BY, via PubMed Central (PMC5690469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690469>. Published caption: "Sagittal view on contrast CT scan showing extensive sinus blockage. CT: computed tomography"
+
+## rad1-2612270011c2d-075
+- Image rocov2-test-005733: Amorim RP et al. (2022), CC BY, via PubMed Central (PMC9380847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9380847>. Published caption: "Brain T2-weighted MRI showing dilatation of the ventricular system and deviation of the septum pellucidum to the left (arrow showing the septum pellucidum and green line showing midline)"
+
+## rad1-2612270011c2d-080
+- Image rocov2-train-055762: Caixeta L (2007), CC BY, via PubMed Central (PMC5619560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5619560>. Published caption: "Case 4 – RM (T1 axial) showing hy drocephalus and hypointense white matter (periventricular) foci (mainly posterior)."
+
+## rad1-2612270011c2d-083
+- Image rocov2-train-000289: Pascoe A et al. (2012), CC BY, via PubMed Central (PMC3420750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420750>. Published caption: "MRI (T1-weighted with gadolinium) at detection of seeded metastasis September 2009."
+
+## rad1-2612270011c2d-085
+- Image rocov2-train-044131: Davarpasand T et al. (2016), CC BY, via PubMed Central (PMC5424848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5424848>. Published caption: "Lateral view X-ray of the patient’s skull shows J-shaped sella turcica (white arrow)."
+
+## rad1-2612270011c2d-090
+- Image rocov2-valid-004543: Degener T et al. (2021), CC BY, via PubMed Central (PMC8578817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8578817>. Published caption: "MRI brain with 11mm left occipital fluid collection consistent with a subdural empyema"
+
+## rad1-2612270011c2d-095
+- Image rocov2-train-056826: Morishita T et al. (2016), CC BY, via PubMed Central (PMC4838620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4838620>. Published caption: "A T2 weighted MRI image showing thalamic lesion in case 2. An arrow indicates the stroke lesion in the right thalamus."

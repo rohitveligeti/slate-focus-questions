@@ -2161,3 +2161,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-071
 - Image rocov2-train-031195: Arakawa M et al. (2010), CC BY, via PubMed Central (PMC2839984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2839984>. Published caption: "Intravenous pyelography showed contracted bladder."
+
+## rad1-2612270011c2d-004
+- Image rocov2-train-045811: Afzal U et al. (2013), CC BY, via PubMed Central (PMC4927052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4927052>. Published caption: "CT images showing lower moieties of both kidneys and the adjoining isthmus."
+
+## rad1-2612270011c2d-007
+- Image rocov2-valid-008674: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9286320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286320>. Published caption: "Computed tomography pulmonary angiogram showing right-sided renal malperfusion as shown by the pointed arrow"
+
+## rad1-2612270011c2d-021
+- Image rocov2-train-019130: Rowe LS et al. (2021), CC BY, via PubMed Central (PMC7874470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7874470>. Published caption: "57-year-old male with a serum PSA of 3.14 ng/ml after radical prostatectomy and salvage radiation and ADT. 18F-DCFPYL PET/CT shows focal radiotracer uptake within the left iliac chain normal size lymph nodes (arrows)"
+
+## rad1-2612270011c2d-050
+- Image rocov2-train-044145: Moslemi MK et al. (2013), CC BY, via PubMed Central (PMC3600214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600214>. Published caption: "Pelvic X ray: the intravesical wire is evident."
+
+## rad1-2612270011c2d-053
+- Image rocov2-train-041035: Lallemand B et al. (2007), CC BY, via PubMed Central (PMC2721502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721502>. Published caption: "T2 weighted (TR/TE 4830/85) MR sagittal image reveals low signal intensity mass (M) arising from seminal vesicles. B, Bladder"

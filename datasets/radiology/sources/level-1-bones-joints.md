@@ -3166,3 +3166,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700211e5-047
 - Image rocov2-train-002118: Sherwani RK et al. (2008), CC BY, via PubMed Central (PMC2840824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840824>. Published caption: "X-ray shows a lytic lesion with a soap bubble appearance in the acromion of the right scapula, with destruction of the periosteum and a prominent overlying soft tissue shadow"
+
+## rad1-2612270011c2d-002
+- Image rocov2-valid-009378: Solaiman RH et al. (2022), CC BY, via PubMed Central (PMC9375131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375131>. Published caption: "Magnetic resonance imaging displaying a soft-tissue mass with low signal intensity between the second and third metatarsal in a T-1 weighted sequence"
+
+## rad1-2612270011c2d-010
+- Image rocov2-train-059550: Leake PA et al. (2009), CC BY, via PubMed Central (PMC2737756) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737756>. Published caption: "Plain radiograph of the pelvis and proximal femora showing extensive lytic lesions."
+
+## rad1-2612270011c2d-016
+- Image rocov2-train-018789: Papavasiliou K et al. (2020), CC BY, via PubMed Central (PMC7676968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676968>. Published caption: "Preoperative axial CT-scan showing the destruction of the posterior cortex at the proximal part of the tibia (white arrows)."
+
+## rad1-2612270011c2d-026
+- Image rocov2-train-049034: Flores M et al. (2016), CC BY, via PubMed Central (PMC5071172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5071172>. Published caption: "Radiograph of the PelvisA 13-year-old male with an expansile bony lesion centered within the left pubic bone (white arrow) and involving the left superior pubic ramus, pubic body, and inferior pubic ramus. The lesion did not demonstrate gross cortical disrupti"
+
+## rad1-2612270011c2d-052
+- Image rocov2-train-008851: Qin LF et al. (2013), CC BY, via PubMed Central (PMC3585775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3585775>. Published caption: "MRI of the left knee showing marked flakes and nodular long signals on T2-weighted MRI in the distal femur, proximal tibia, and even the osteoephysis."
+
+## rad1-2612270011c2d-058
+- Image rocov2-train-034409: Sam CX et al. (2021), CC BY, via PubMed Central (PMC8043626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043626>. Published caption: "Anterior-posterior view of a shoulder radiograph showing narrowed acromio-humeral interval (arrow), which is superior migration of the humeral head indicating rotator cuff arthropathy. Intra-operatively, the rotator cuff was found irreparably destroyed."
+
+## rad1-2612270011c2d-091
+- Image rocov2-train-048238: Rezaee A et al. (2009), CC BY, via PubMed Central (PMC2803805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803805>. Published caption: "Plain X-ray of the right hip joint showing destruction of the joint cavity and femoral head."
+
+## rad1-2612270011c2d-096
+- Image rocov2-train-031062: Mandragos E et al. (2021), CC BY, via PubMed Central (PMC8396420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396420>. Published caption: "Joint space narrowing of the left hip at the age of 12."
