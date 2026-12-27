@@ -6430,3 +6430,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-093
 - Image rocov2-train-042569: Jafry AH et al. (2021), CC BY, via PubMed Central (PMC8324358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8324358>. Published caption: "TEE-modified transgastric right ventricle inflow view: large hyperechoic lobulated mass across the tricuspid valve and occupying the body of the right ventricle."
+
+## rad1-26122701223d8-020
+- Image rocov2-train-026377: Morgan LG et al. (2015), CC BY, via PubMed Central (PMC4302353) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4302353>. Published caption: "Chest X-ray showing postprocedure implantation of a dual chamber pacemaker, with leads traversing through a persistent left superior vena cava."
+
+## rad1-26122701223d8-083
+- Image rocov2-test-000519: Shah L et al. (2021), CC BY, via PubMed Central (PMC8519187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8519187>. Published caption: "Right ventricular inflow imaging of the tricuspid valve with evidence of an independently mobile mass/vegetation (red arrowhead) on the atrial aspect of the tricuspid valve, which appears smaller in size compared to the previous echocardiogram, now measuring 7"
+
+## rad1-26122701223d8-087
+- Image rocov2-train-051118: Shokr M et al. (2016), CC BY, via PubMed Central (PMC5018319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5018319>. Published caption: "TEE image (apical four-chamber view) showing a serpiginous, elongated echodensity measuring 8.4 cm × 0.5 cm prolapsing into the tricuspid valve orifice deep into right ventricle; the attachment appears to be along the anterolateral right atrium."
+
+## rad1-26122701223d8-092
+- Image rocov2-train-010654: Faircloth EL et al. (2018), CC BY, via PubMed Central (PMC6318142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6318142>. Published caption: "Computed tomography of the chest demonstrating pneumopericardium."
+
+## rad1-26122701223d8-099
+- Image rocov2-train-055791: Chandratilleke D et al. (2017), CC BY, via PubMed Central (PMC5353784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5353784>. Published caption: "Computed tomography of the neck on initial presentation revealing wall thickening of the left distal common carotid artery with hazing of the adjacent fat (red arrow)"

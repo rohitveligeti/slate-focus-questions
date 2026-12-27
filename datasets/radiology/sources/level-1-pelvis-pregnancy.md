@@ -1639,3 +1639,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-099
 - Image rocov2-train-018366: Fasoulakis Z et al. (2017), CC BY, via PubMed Central (PMC5529625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5529625>. Published caption: "Ascites in the peritoneal cavity with the two umbilical arteries encircling the urinary bladder."
+
+## rad1-26122701223d8-097
+- Image rocov2-valid-005563: Kawase R et al. (2021), CC BY, via PubMed Central (PMC8667296) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667296>. Published caption: "Solid, enhancing right ovarian mass revealed on magnetic resonance imaging"
+
+## rad1-26122701223d8-098
+- Image rocov2-train-036935: Popescu DE et al. (2021), CC BY, via PubMed Central (PMC8304331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304331>. Published caption: "Transverse abdominal section revealing ascites and the presence of percutaneous thoracoamniotic shunt."

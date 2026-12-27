@@ -4417,3 +4417,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-098
 - Image rocov2-train-027920: McClement AP et al. (2016), CC BY, via PubMed Central (PMC5149622) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149622>. Published caption: "Postcontrast, T1 weighted coronal MRI of brain, showing extension of right side mass (large arrow) through the squamosal suture (small arrow)."
+
+## rad1-26122701223d8-002
+- Image rocov2-train-013727: Syrmos N et al. (2013), CC BY, via PubMed Central (PMC3556865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556865>. Published caption: "Lateral plain X-ray of the skull demonstrates the trajectory of the metallic rod, which enters approximately 1 cm above the supraorbital rim, involves the frontal sinus, and points through the right temporal lobe for an intracranial length of 14.5 cm."
+
+## rad1-26122701223d8-003
+- Image rocov2-test-004358: Riasat M et al. (2022), CC BY, via PubMed Central (PMC9218949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9218949>. Published caption: "Right sided hyperintense lesion in the cerebellum with left shift in brain magnetic resonance imaging (MRI)Brain magnetic resonance imaging (MRI) performed with axial plane utilizing gradient echo sequence which revealed right sided hyperintense lesion in the "
+
+## rad1-26122701223d8-008
+- Image rocov2-train-024806: Salama H et al. (2017), CC BY, via PubMed Central (PMC5682916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682916>. Published caption: "T1-weighted sagittal MRI of the brain shows uniform cerebellar loss."
+
+## rad1-26122701223d8-021
+- Image rocov2-train-021469: Paiva WS et al. (2010), CC BY, via PubMed Central (PMC2909783) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2909783>. Published caption: "CT scan showing an increasing subdural fluid collection with mild mass effect and some effacement of lateral ventricle."
+
+## rad1-26122701223d8-034
+- Image rocov2-train-023330: DU C et al. (2015), CC BY, via PubMed Central (PMC4301561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4301561>. Published caption: "Midline sagittal T1-weighted image with fat-suppression following administration of contrast agents, captured on January 24, 2011. Image shows heterogeneous thickening of the galea aponeurotica, identified by the star and of the skin on the top of the brain wi"
+
+## rad1-26122701223d8-056
+- Image rocov2-valid-006890: Al Sanei E et al. (2022), CC BY, via PubMed Central (PMC8782631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782631>. Published caption: "Postnatal brain magnetic resonance imaging of a patient with severe brain volume loss and mantel index thinning"
+
+## rad1-26122701223d8-064
+- Image rocov2-train-050452: Loye A et al. (2019), CC BY, via PubMed Central (PMC6624158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6624158>. Published caption: "Post-intubation non-contrast computed tomography of the brain demonstrating loss of gray-white matter differentiation (arrow) with maintenance of perfusion of the thalami and deep gray matter concerning for global ischemic encephalopathy"
+
+## rad1-26122701223d8-073
+- Image rocov2-test-006863: Okwechime RT et al. (2022), CC BY, via PubMed Central (PMC9196963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9196963>. Published caption: "Computed tomography of the head without contrast upon arrival shows left basal ganglia hypodensity with mass effect on the left lateral ventricle (arrow) and 10.5-mm rightward shift of midline structures (midline depicted by dotted line)."
+
+## rad1-26122701223d8-076
+- Image rocov2-valid-002621: Igbokwe KK et al. (2021), CC BY, via PubMed Central (PMC8580127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580127>. Published caption: "Dilated lateral ventricles."
+
+## rad1-26122701223d8-086
+- Image rocov2-test-003465: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "Mid-sagittal axial T1 image of a two-year-old child with developmental delay showing markedly hypoplastic corpus callosum (arrow)."

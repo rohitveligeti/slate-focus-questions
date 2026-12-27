@@ -3253,3 +3253,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-086
 - Image rocov2-valid-006190: Augustin D et al. (2022), CC BY, via PubMed Central (PMC9256011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9256011>. Published caption: "Right intratesticular nodules"
+
+## rad1-26122701223d8-015
+- Image rocov2-train-003557: Matteo J et al. (2018), CC BY, via PubMed Central (PMC6217869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6217869>. Published caption: "Angiography demonstrating areas of vascular supply of the renal mass (yellow arrow)."
+
+## rad1-26122701223d8-039
+- Image rocov2-valid-009176: Kamei J et al. (2021), CC BY, via PubMed Central (PMC8580728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580728>. Published caption: "Ultrasonography showed scrotum with fluid collection."
+
+## rad1-26122701223d8-040
+- Image rocov2-train-007596: Anjum AS et al. (2021), CC BY, via PubMed Central (PMC7938442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7938442>. Published caption: "A similar enhancing soft tissue density lesion was seen on the upper pole of the left kidney"
+
+## rad1-26122701223d8-048
+- Image rocov2-test-005436: Al-Hajjaj M (2022), CC BY, via PubMed Central (PMC9577489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577489>. Published caption: "Upward migration of double j stent."
+
+## rad1-26122701223d8-060
+- Image rocov2-train-000770: Gupta AK et al. (2020), CC BY, via PubMed Central (PMC7431308) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431308>. Published caption: "Dilated cecum with arrow showing reservoir for penile prosthesis"
+
+## rad1-26122701223d8-069
+- Image rocov2-valid-002744: Tow CM et al. (2022), CC BY, via PubMed Central (PMC8935751) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8935751>. Published caption: "Ultrasound image (longitudinal view) of penile nodules. Ultrasound image (longitudinal view) of penile nodules demonstrates three well-circumscribed, hypoechoic nodules adjacent to the dorsal aspect of the corpus cavernosa"
+
+## rad1-26122701223d8-077
+- Image rocov2-train-026774: Heißler O et al. (2018), CC BY, via PubMed Central (PMC6151332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6151332>. Published caption: "CT urogram showing filling defect in the left lower pole calix."
+
+## rad1-26122701223d8-095
+- Image rocov2-train-022518: Iwase F et al. (2011), CC BY, via PubMed Central (PMC3161023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161023>. Published caption: "Abdominal x-ray performed after contrast-enhanced CT on admission shows leakage of contrast material from the ureteropelvic junctions bilaterally."

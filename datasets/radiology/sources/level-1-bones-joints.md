@@ -4738,3 +4738,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-078
 - Image rocov2-train-024443: Appleton ES et al. (2017), CC BY, via PubMed Central (PMC5582312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5582312>. Published caption: "Osteosclerotic lesions seen on CT chest, abdomen, and pelvis."
+
+## rad1-26122701223d8-006
+- Image rocov2-test-009042: Ugwuegbulem E et al. (2022), CC BY, via PubMed Central (PMC9270191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270191>. Published caption: "Pelvic CT (transverse view) revealing right sacral deep-seated mass"
+
+## rad1-26122701223d8-010
+- Image rocov2-train-002955: Conte G et al. (2015), CC BY, via PubMed Central (PMC4435754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4435754>. Published caption: "Pelvic bone lesions on 18F-FDG-PET/CT. 18F-FDG-PET/CT showed ill-defined lesions in the iliac bones (arrow) and a round-shaped lesion in the left iliac crest (arrowhead) with increased 18F-FDG-uptake."
+
+## rad1-26122701223d8-011
+- Image rocov2-test-002417: Yousaf A et al. (2021), CC BY, via PubMed Central (PMC8598692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598692>. Published caption: "X-ray pelvis.It shows diffusely sclerotic right hip bone (yellow arrow)."
+
+## rad1-26122701223d8-024
+- Image rocov2-train-028980: Pan K et al. (2020), CC BY, via PubMed Central (PMC7752475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752475>. Published caption: "CT Abdomen/pelvis demonstrating 7.3 × 8.3 cm soft tissue mass with mass effect"
+
+## rad1-26122701223d8-026
+- Image rocov2-train-058623: Amer RR et al. (2017), CC BY, via PubMed Central (PMC5460377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5460377>. Published caption: "Bilateral tibial coronal T1 MRI showed bilateral asymmetrical hypointense lesions replacing the normal fatty signal intensity of both tibiae as compared to the normally appearing marrow fat signal in the talus. Note also the cortical thickening noted in the ti"
+
+## rad1-26122701223d8-027
+- Image rocov2-train-004569: Tiwari V et al. (2018), CC BY, via PubMed Central (PMC6132596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132596>. Published caption: "Plain radiograph of both foot – anteroposterior view.Bilateral hallux valgus with monophalangism of the great toes."
+
+## rad1-26122701223d8-031
+- Image rocov2-train-013639: Eudy M et al. (2021), CC BY, via PubMed Central (PMC8396406) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396406>. Published caption: "Anterior/Posterior view X-Ray showing retained bullet overlying the groin."
+
+## rad1-26122701223d8-033
+- Image rocov2-train-004244: Omoumi P (2016), CC BY, via PubMed Central (PMC6100670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100670>. Published caption: "Sagittal MPR of CT arthrogram showing a quantification method for the antero-inferior glenoid bone loss in typical bony Bankart lesion (arrows). A best fit circle (red) is projected on the inferior rim of the glenoid. The width of the bone missing anteriorly ("
+
+## rad1-26122701223d8-038
+- Image rocov2-train-025576: Pathak SK et al. (2021), CC BY, via PubMed Central (PMC8103854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8103854>. Published caption: "Radiograph showing a right clavicle mal-union with shortening at 12 months follow-up"
+
+## rad1-26122701223d8-043
+- Image rocov2-train-011182: Ghedira Besbes L et al. (2010), CC BY, via PubMed Central (PMC2952912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2952912>. Published caption: "Anterior-posterior radiograph of the left shoulder showing osteopenia and detachment of the periosteum of the humeri."
+
+## rad1-26122701223d8-044
+- Image rocov2-train-040716: Csotye J et al. (2011), CC BY, via PubMed Central (PMC3095994) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3095994>. Published caption: "A coronal slice of the CT scan performed showing a large soft tissue mass on the anterolateral part of the right thigh."
+
+## rad1-26122701223d8-051
+- Image rocov2-train-051100: Kraniotis P et al. (2011), CC BY, via PubMed Central (PMC3076253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3076253>. Published caption: "Axial spin-echo T1-weighted image with fat suppression with intravenous gadolinium contrast injection; MRI scan taken at the time of antibiotic treatment initiation. The right piriformis muscle enhances avidly after intravenous gadolinium, due to inflammation."
+
+## rad1-26122701223d8-053
+- Image rocov2-train-060061: Abrego MO et al. (2018), CC BY, via PubMed Central (PMC6157136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157136>. Published caption: "X-ray of the hind foot, lateral view, showing a 1.8 cm accessory posterior bone fragment (arrow)."

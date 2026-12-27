@@ -11044,3 +11044,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-100
 - Image rocov2-train-008162: Saran A et al. (2020), CC BY, via PubMed Central (PMC7672942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7672942>. Published caption: "A CT scan of the chest revealed massive, cylindrical and saccular bronchiectases, with some segments of the bronchi filled with fluid content. Furthermore, diffuse areas of ground-glass opacification were also observed"
+
+## rad1-26122701223d8-004
+- Image rocov2-test-003159: Choi SW et al. (2022), CC BY, via PubMed Central (PMC9135562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135562>. Published caption: "Chest radiograph showing progressive and complete opacification of bilateral lung fields."
+
+## rad1-26122701223d8-016
+- Image rocov2-train-044244: Flores M et al. (2016), CC BY, via PubMed Central (PMC4829407) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4829407>. Published caption: "Contrast-enhanced CT chest, axial image in lung window.There is hyperinflation and expansion of the right lung, almost occupying the entire thoracic cavity (yellow arrow). The left chest is asymmetrically smaller when compared to the right (black arrow)."
+
+## rad1-26122701223d8-017
+- Image rocov2-test-008419: Grzybacz D et al. (2021), CC BY, via PubMed Central (PMC8649976) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8649976>. Published caption: "Chest x-ray showing multiple bilateral non-cavitating and cavitating masses (red arrows)"
+
+## rad1-26122701223d8-023
+- Image rocov2-train-003582: Halawa ARR et al. (2020), CC BY, via PubMed Central (PMC7752579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752579>. Published caption: "Hypermetabolic right axillary lymph node, 1 cm size, SUV up to 6.9. (White arrow)"
+
+## rad1-26122701223d8-042
+- Image rocov2-train-027325: Ulusoy H et al. (2020), CC BY, via PubMed Central (PMC7512063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512063>. Published caption: "Chest X-ray shows diffuse opacities in the upper zone of the right lung. Also, it reveals deviation of the trachea to the right side and blunting of the right costophrenic sinus."
+
+## rad1-26122701223d8-049
+- Image rocov2-test-005266: Bhattarai S et al. (2022), CC BY, via PubMed Central (PMC9200001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200001>. Published caption: "Bedside Portable Chest X-Ray Showing Bilateral Diffuse Lung Filed Infiltration."
+
+## rad1-26122701223d8-050
+- Image rocov2-train-036300: Davis W et al. (2021), CC BY, via PubMed Central (PMC8312554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8312554>. Published caption: "Chest X-ray demonstrating mild diffuse hazy opacities (red arrows) throughout both lung fields"
+
+## rad1-26122701223d8-052
+- Image rocov2-test-000245: Kataria S et al. (2022), CC BY, via PubMed Central (PMC9298682) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298682>. Published caption: "Chest X-ray showing bilateral patchy infiltrates and ground-glass opacities"
+
+## rad1-26122701223d8-055
+- Image rocov2-valid-009304: Montano M et al. (2021), CC BY, via PubMed Central (PMC8627357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627357>. Published caption: "Panthoracic subcutaneous emphysema with single chest tube in place s/p resolution of recurrent PTX."
+
+## rad1-26122701223d8-057
+- Image rocov2-valid-002877: Ibekwe SO et al. (2022), CC BY, via PubMed Central (PMC9521511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521511>. Published caption: "Chest radiograph on hospital day two with worsening of bibasilar hazy opacities. L: left"
+
+## rad1-26122701223d8-063
+- Image rocov2-valid-007052: Sanchez A et al. (2022), CC BY, via PubMed Central (PMC8906957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906957>. Published caption: "CXR from the last day of life show coarse, bilateral, parenchymal infiltrates (arrows)CXR - chest x-ray"
+
+## rad1-26122701223d8-068
+- Image rocov2-test-007659: Zhang S et al. (2022), CC BY, via PubMed Central (PMC9361596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9361596>. Published caption: "Chest CT scan showed a grinded glass nodule (white arrow) in the right upper lobe"
+
+## rad1-26122701223d8-071
+- Image rocov2-train-034090: Zhou M et al. (2013), CC BY, via PubMed Central (PMC3834111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3834111>. Published caption: "A coronal thoracic CT image shows a right diaphragmatic defect and loops of the bowel protruding into the thoracic cavity, as indicated by the white arrow. CT, computed tomography."
+
+## rad1-26122701223d8-080
+- Image rocov2-train-049829: Ouadnouni Y et al. (2009), CC BY, via PubMed Central (PMC2740244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740244>. Published caption: "Computed tomography (CT) scan showing pleural pocket."
+
+## rad1-26122701223d8-081
+- Image rocov2-train-024977: Kouerinis IA et al. (2006), CC BY, via PubMed Central (PMC1563467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1563467>. Published caption: "CT scan post contrast media injection reveals a huge low density compressive lesion in the posteromedial mediastinum. Notice the dislodgment of the thoracic vertebral body, the different dimensions of the spinal foramens and the different angles between the ve"
+
+## rad1-26122701223d8-085
+- Image rocov2-test-003947: Tian Y et al. (2022), CC BY, via PubMed Central (PMC8772212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8772212>. Published caption: "The chest CT image indicates uneven high-density shadows of patchy, stippled, stripe, and nodular shapes in the upper and lower lobes of the right lung, thickened adhesions in the adjacent pleura, and enlarged and calcified mediastinal lymph nodes"
+
+## rad1-26122701223d8-091
+- Image rocov2-train-053259: Abushahin A et al. (2018), CC BY, via PubMed Central (PMC5841111) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841111>. Published caption: "Chest X-ray showing hyperinflation on the left side."
+
+## rad1-26122701223d8-096
+- Image rocov2-train-033756: Beretta F et al. (2020), CC BY, via PubMed Central (PMC7533597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533597>. Published caption: "Chest X-ray. Chest X-ray description: small peripheral hazy opacity in medium field and more evident opacities at the medium-lower fields of both lungs, especially on the left side."

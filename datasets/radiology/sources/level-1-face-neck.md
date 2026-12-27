@@ -4747,3 +4747,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-092
 - Image rocov2-train-017225: Parida PK et al. (2013), CC BY, via PubMed Central (PMC3838813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3838813>. Published caption: "CT fistulogram with coronal reconstruction showing the fistula tract (marked as 1) passing through the deeper part the parotid gland. The cutaneous opening is marked as 2."
+
+## rad1-26122701223d8-012
+- Image rocov2-test-001197: Takahashi Y et al. (2022), CC BY, via PubMed Central (PMC9267447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9267447>. Published caption: "A fat-suppressed coronal T2-weighted magnetic resonance image indicating inflammation in multiple extraocular muscles (arrows)."
+
+## rad1-26122701223d8-013
+- Image rocov2-train-037940: Kochanowski NE et al. (2018), CC BY, via PubMed Central (PMC6181250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6181250>. Published caption: "Coronal view showing complete obliteration of the right maxillary sinus by the lesion with superior expansion of the lesion toward the orbit and in lateral direction towards the zygomatic arch, (yellow arrows)."
+
+## rad1-26122701223d8-018
+- Image rocov2-train-025006: Czako L et al. (2020), CC BY, via PubMed Central (PMC7558969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7558969>. Published caption: "Panoramic radiograph of a patient with bilateral elongation of the styloid process."
+
+## rad1-26122701223d8-025
+- Image rocov2-train-010788: Rao A et al. (2015), CC BY, via PubMed Central (PMC6159161) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159161>. Published caption: "CT image (pre-stenting): axial view of the narrowed pyriform aperture measuring 5.4 mm. Note the medially angled maxillary spines (white arrows)."
+
+## rad1-26122701223d8-035
+- Image rocov2-train-016395: Meyyur Aravamudan V et al. (2017), CC BY, via PubMed Central (PMC5516737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516737>. Published caption: "At the end of treatment. Posttreatment PET-CT scan showing a borderline enlarged left supraclavicular lymph node (white arrow) with moderate to intense FDG activity (SUVmax 8.4). In the absence of any significant adenopathy elsewhere in the body, this was deem"
+
+## rad1-26122701223d8-054
+- Image rocov2-train-000386: Ilhan E et al. (2009), CC BY, via PubMed Central (PMC3318882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3318882>. Published caption: "Transverse color Doppler image demonstrates prominent cervical venous collateralisation."
+
+## rad1-26122701223d8-058
+- Image rocov2-valid-002356: Silver E et al. (2022), CC BY, via PubMed Central (PMC9162483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9162483>. Published caption: "Axial view of CT scan on hospital day 5Axial view of CT scan on hospital day 5 showed multiple fluid collections (white arrow) extending from the right submandibular space into the right carotid space, right prevertebral space, and the right retropharyngeal sp"
+
+## rad1-26122701223d8-062
+- Image rocov2-train-031148: Kim JM et al. (2021), CC BY, via PubMed Central (PMC8227506) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8227506>. Published caption: "Brain magnetic resonance imaging at 6 months old demonstrated bilateral anophthalmia."
+
+## rad1-26122701223d8-074
+- Image rocov2-train-034525: Petrovic M et al. (2019), CC BY, via PubMed Central (PMC6442486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6442486>. Published caption: "Stage III, MRONJ in the right mandibular corpus. Radiolucency with sequestrum."
+
+## rad1-26122701223d8-075
+- Image rocov2-train-023029: Kanbour A et al. (2021), CC BY, via PubMed Central (PMC8068474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8068474>. Published caption: "Post-gadolinium T2 MRI TMJs. Coronal view showing marked distension of the superior joint compartment with extensive scalloped lobulated erosion of the left temporal bone (green arrow)."
+
+## rad1-26122701223d8-084
+- Image rocov2-train-038577: Hanisch M et al. (2016), CC BY, via PubMed Central (PMC5141638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141638>. Published caption: "Axial cone beam scan showing the impacted tooth in the right sigmoid notch"
+
+## rad1-26122701223d8-093
+- Image rocov2-train-039278: Song JS et al. (2017), CC BY, via PubMed Central (PMC5333435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333435>. Published caption: "Contrast enhanced computed tomography of head and neck illustrating right thyroid mass"

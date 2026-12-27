@@ -10771,3 +10771,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-097
 - Image rocov2-test-005204: Baykan AH et al. (2022), CC BY, via PubMed Central (PMC8901940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901940>. Published caption: "Transverse CT image without intravenous contrast of a 24-year-old female. Diffuse-symmetric wall thickening of the ileal segment is noted (arrows). Ileal TB"
+
+## rad1-26122701223d8-001
+- Image rocov2-valid-003256: Navab R et al. (2021), CC BY, via PubMed Central (PMC8716131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716131>. Published caption: "Computed tomography axial section reveals free intraperitoneal air in the anterior abdomen, diffuse ascites with air-fluid levels, and a few gas-filled small bowel loops (red arrows)TI: Time per rotation, GT: gantry tilt, A: anterior, R: right, C: center, W: w"
+
+## rad1-26122701223d8-005
+- Image rocov2-train-020912: Haidar A et al. (2020), CC BY, via PubMed Central (PMC7746062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746062>. Published caption: "Image 1: A computer tomography image of the abdomen and pelvis with intravenous contrast showed a significantly fluid distended stomach and SMA angle of 6 degrees (yellow arrow)."
+
+## rad1-26122701223d8-007
+- Image rocov2-train-042869: Kumar C et al. (2017), CC BY, via PubMed Central (PMC5538607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5538607>. Published caption: "CECT abdomen revealed a large relatively well-defined heterogeneously enhancing mass lesion involving the entire left half of abdomen with calcification."
+
+## rad1-26122701223d8-014
+- Image rocov2-train-048841: Sharma M et al. (2020), CC BY, via PubMed Central (PMC7828748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7828748>. Published caption: "Computed tomography abdomen showing pneumoperitoneum (blue arrow)"
+
+## rad1-26122701223d8-019
+- Image rocov2-train-029099: Ho LC et al. (2012), CC BY, via PubMed Central (PMC3954362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954362>. Published caption: "Coronal computed tomography of abdomen and pelvis showing extent of impalement"
+
+## rad1-26122701223d8-022
+- Image rocov2-valid-000732: Simbila AN et al. (2021), CC BY, via PubMed Central (PMC8728799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8728799>. Published caption: "plain abdominal X-rays showing free air-stripes under both hemidiaphragm and in the peripherals"
+
+## rad1-26122701223d8-029
+- Image rocov2-valid-009738: Kasanga TK et al. (2021), CC BY, via PubMed Central (PMC8683483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683483>. Published caption: "esophagogram showing the classic bird´s beak of achalasia (yellow arrow) and dilatated esophagus above"
+
+## rad1-26122701223d8-030
+- Image rocov2-train-051627: Mehdi NF et al. (2008), CC BY, via PubMed Central (PMC2546434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2546434>. Published caption: "Esophagogram showing diffuse dilatation of esophagus with tapering at gastroesophageal junction. Esophagus appears filled with food particles."
+
+## rad1-26122701223d8-032
+- Image rocov2-valid-004051: Abduh MS et al. (2022), CC BY, via PubMed Central (PMC8951099) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951099>. Published caption: "Axial CT with IV and oral contrast showed wall thickening affecting the cecum and ascending colon (black arrow) with lumen narrowing (red arrow)."
+
+## rad1-26122701223d8-037
+- Image rocov2-train-029757: Wen Z et al. (2013), CC BY, via PubMed Central (PMC3637555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637555>. Published caption: "Adrenal imaging of case 1. Nodular mass (diameter approximately 21 mm) on the left adrenal gland, and the right adrenal gland appears normal."
+
+## rad1-26122701223d8-041
+- Image rocov2-train-052389: Shera IA et al. (2014), CC BY, via PubMed Central (PMC4168993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4168993>. Published caption: "Supine abdominal plain film showing air-filled distended gut loops."
+
+## rad1-26122701223d8-046
+- Image rocov2-test-009398: Azzam AZ et al. (2021), CC BY, via PubMed Central (PMC8723720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723720>. Published caption: "Barium meal showing PAD (arrow) in the second part of the duodenum.PAD, periampullary duodenal diverticulum."
+
+## rad1-26122701223d8-047
+- Image rocov2-valid-001229: Mabrouk MY et al. (2021), CC BY, via PubMed Central (PMC8640192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8640192>. Published caption: "Abdominal MRIThe image shows a left-lateralized abdominal juxta-aortic formation, well-limited, with heterogeneous T2 hyperintensity, and measuring 36 x 33 mm (red arrow)MRI: magnetic resonance imaging"
+
+## rad1-26122701223d8-059
+- Image rocov2-train-027280: Ray A et al. (2009), CC BY, via PubMed Central (PMC2930307) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930307>. Published caption: "CT scan showing parietal mass in anterior abdominal wall"
+
+## rad1-26122701223d8-061
+- Image rocov2-train-030363: Jiang G et al. (2017), CC BY, via PubMed Central (PMC5403090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5403090>. Published caption: "Plain film showed a left–right transposition of all viscera and dilated intestine."
+
+## rad1-26122701223d8-066
+- Image rocov2-train-017644: Balzarotti R et al. (2015), CC BY, via PubMed Central (PMC4315022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4315022>. Published caption: "Basal computed tomography examination revealing a small, oval-shaped, omogeneous mass, with a soft tissue density that can be observed on the abdominal wall, on the left edge of the left rectus abdominis muscle. The mass possesses regular edges and is well-dem"
+
+## rad1-26122701223d8-067
+- Image rocov2-train-008384: Kim SW et al. (2016), CC BY, via PubMed Central (PMC5121447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5121447>. Published caption: "Abdominal computed tomography demonstrating a heterogeneously enhanced mass, 14 × 12 cm in diameter, with internal necrotic changes in the left adrenal region."
+
+## rad1-26122701223d8-070
+- Image rocov2-train-015133: Zou X et al. (2021), CC BY, via PubMed Central (PMC8017665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017665>. Published caption: "Wedge-shaped low-density lesion in spleen without enhancement (splenic in-farction)"
+
+## rad1-26122701223d8-072
+- Image rocov2-train-052169: Nanavati SM et al. (2018), CC BY, via PubMed Central (PMC6178186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6178186>. Published caption: "Coronal view with thickening of ileum with distended appendix (yellow arrows)."
+
+## rad1-26122701223d8-079
+- Image rocov2-test-005241: Vest M et al. (2022), CC BY, via PubMed Central (PMC9536476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536476>. Published caption: "EUS of the esophageal lesion (blue dashed lines)EUS: endoscopic ultrasound."
+
+## rad1-26122701223d8-082
+- Image rocov2-train-043533: Son TQ et al. (2021), CC BY, via PubMed Central (PMC8121700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121700>. Published caption: "Computed tomography image of posterior large lymph node (yellow arrow). Upper mesenteric artery (red arrow), right renal artery (pink arrow). The lymph node metastatic close to the S1r position with size of 34 × 60 mm. (For interpretation of the references to "
+
+## rad1-26122701223d8-089
+- Image rocov2-train-011644: Guven H et al. (2014), CC BY, via PubMed Central (PMC3899621) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3899621>. Published caption: "Non-spesific granulomatous: small segment in the terminal ileal wall thickening and inflammation in the adjacent fatty tissue and reactive lymph nodes."
+
+## rad1-26122701223d8-090
+- Image rocov2-train-035575: Tiruneh F et al. (2017), CC BY, via PubMed Central (PMC5580974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5580974>. Published caption: "Retrograde cholangiopancreatography showing a tortuously dilated common bile duct and intrahepatic biliary ducts (yellow arrows) with a biliary stent in place"
+
+## rad1-26122701223d8-094
+- Image rocov2-valid-008665: Yeo AE et al. (2021), CC BY, via PubMed Central (PMC8635688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8635688>. Published caption: "MRI liver revealed two metastases: (A) in segment VII and (B) straddling segments V and VI."
+
+## rad1-26122701223d8-100
+- Image rocov2-train-040595: Huang Z et al. (2020), CC BY, via PubMed Central (PMC7212967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7212967>. Published caption: "CT of abdomen and pelvis shows obstructive mass in sigmoid colon."

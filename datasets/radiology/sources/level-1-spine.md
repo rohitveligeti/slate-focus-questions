@@ -1837,3 +1837,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-096
 - Image rocov2-train-044936: Kulkarni KP et al. (2009), CC BY, via PubMed Central (PMC2846570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2846570>. Published caption: "Skiagram of the spine showing inferior beaking of the lumbar vertebrae"
+
+## rad1-26122701223d8-009
+- Image rocov2-train-053321: Li X et al. (2018), CC BY, via PubMed Central (PMC5882420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882420>. Published caption: "Computed tomography revealed a space-occupying lesion on the right side of centrums 9–11 of the thoracic vertebrae (red arrow)."
+
+## rad1-26122701223d8-028
+- Image rocov2-train-050915: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5349742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349742>. Published caption: "Coronal cervical spine.Coronal T2 sequence again demonstrates hyperintense signal in the right aspect of the cervical spine, causing deviation of the cord to the left and remodeling of multiple right-sided neural foramina."
+
+## rad1-26122701223d8-036
+- Image rocov2-train-037994: Raval M et al. (2010), CC BY, via PubMed Central (PMC3056618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056618>. Published caption: "T2W sagittal magnetic resonance image in flexion shows anterior displacement of the dorsal dura (arrow) compressing the thecal sac, with a prominent dorsal epidural compartment (arrowhead)"
+
+## rad1-26122701223d8-045
+- Image rocov2-train-002244: Marandino F et al. (2010), CC BY, via PubMed Central (PMC2903530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2903530>. Published caption: "Chest CT of lesion. Chest CT showing osteolytic lesion of D11 eroding anterior cortex and superior endplate and involving superior vertebral body."
+
+## rad1-26122701223d8-065
+- Image rocov2-test-009048: Daghri S et al. (2022), CC BY, via PubMed Central (PMC9013240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013240>. Published caption: "Post-contrast T1-weighted MRI image in sagittal plane demonstrating diffuse leptomeningeal enhancement (shown by arrows) at the time of presentation"
+
+## rad1-26122701223d8-078
+- Image rocov2-train-034804: Osipov V et al. (2009), CC BY, via PubMed Central (PMC2688648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2688648>. Published caption: "CT image shows a well-circumscribed, minimally expansile lytic lesion in the right pedicle and adjacent transverse process of L5. Tiny densities (arrow) represented bony fragments from adjacent degenerated facet joint."
+
+## rad1-26122701223d8-088
+- Image rocov2-train-049498: Palama E et al. (2009), CC BY, via PubMed Central (PMC2769394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769394>. Published caption: "CT scan of the thoracic cage-vertebrae showing (arrow) mass of smooth consistency laterally to the left at the level of T2 (thoracic) vertebra accompanied by osteolytic damage (erosions) of the vertebral bodies."
