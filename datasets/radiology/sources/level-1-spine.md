@@ -2056,3 +2056,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-073
 - Image rocov2-train-043072: Nangolo HT et al. (2014), CC BY, via PubMed Central (PMC4407935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4407935>. Published caption: "Thoracic spine x-ray showing Osteolytic Left L1 lesion with missing pedicle (blue arrow)"
+
+## rad1-26122702027e8-036
+- Image rocov2-train-018076: Ofluoglu AE et al. (2013), CC BY, via PubMed Central (PMC3870615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870615>. Published caption: "CT image of the lesion. Lamina bifida of C5 and the expansile sclerotic lesion on it are seen."
+
+## rad1-26122702027e8-059
+- Image rocov2-train-025232: Savelli G et al. (2014), CC BY, via PubMed Central (PMC5649877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649877>. Published caption: "Same patient and acquisition parameters of Fig. 3. 68Ga-DOTANOC transaxial PET/CT at the level of fourth lumbar vertebra showing increased uptake of the radiopharmaceutical in a mixed metastasis."

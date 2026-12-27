@@ -1297,3 +1297,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148bae-019
 - Image rocov2-test-004536: Poudel I (2021), CC BY, via PubMed Central (PMC8747478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747478>. Published caption: "Transabdominal ultrasound revealing pyloric channel thickness measuring 4 mm as represented by yellow dotted line."
+
+## rad1-26122702027e8-073
+- Image rocov2-train-019623: Silva P et al. (2015), CC BY, via PubMed Central (PMC4706883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706883>. Published caption: "Intestinal distension with air fluid levels and stop sign at the jejunoileal transition."
+
+## rad1-26122702027e8-083
+- Image rocov2-train-019423: Ciurea AV et al. (2011), CC BY, via PubMed Central (PMC3227159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3227159>. Published caption: "Skull X-ray in scaphocephaly lateral imaging"

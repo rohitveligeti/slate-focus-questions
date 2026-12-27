@@ -5392,3 +5392,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-083
 - Image rocov2-train-007501: Tijanić M et al. (2020), CC BY, via PubMed Central (PMC7459491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7459491>. Published caption: "Cropped panoramic image showing pathologically elongated styloid process ending at the inner side of angle of mandible. The length of styloid process is 46 mm (conventional manual measurement with straight ruler)."
+
+## rad1-26122702027e8-007
+- Image rocov2-train-031239: Sarna K et al. (2021), CC BY, via PubMed Central (PMC8380088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380088>. Published caption: "Panoramic radiograph illustrating bilateral maxillary molar impactions, missing maxillary canines and mandibular KMs. Radiolucencies can be seen on 17 and 36 mesially"
+
+## rad1-26122702027e8-008
+- Image rocov2-train-057820: Buchholzer S et al. (2021), CC BY, via PubMed Central (PMC8028169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028169>. Published caption: "Case 2: Initial orthopantomogram revealing a round, well-circumscribed radiolucency with a diameter of about 1 cm around the lower part of the crown of the impacted horizontal tooth #48"
+
+## rad1-26122702027e8-012
+- Image rocov2-train-003584: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8019145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019145>. Published caption: "Axial view of contrast-enhanced CT showing a soft tissue density structure causing complete opacification of the left sphenoid sinus and extension into the adjacent ethmoid sinus(as demonstrated by black and blue arrows, respectively. CT: computed tomography"
+
+## rad1-26122702027e8-013
+- Image rocov2-valid-000644: Kolarkodi SH et al. (2021), CC BY, via PubMed Central (PMC8721465) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721465>. Published caption: "CBCT of the sagittal slice showing bilateral symmetrically impacted teeth. CBCT, Cone beam computed tomography."
+
+## rad1-26122702027e8-017
+- Image rocov2-train-031543: Rocha BA et al. (2021), CC BY, via PubMed Central (PMC8020837) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8020837>. Published caption: "Panoramic radiography presenting areas of calcifications in soft tissue at level of vertebrae C3 and C4, bilaterally"
+
+## rad1-26122702027e8-028
+- Image rocov2-test-004027: Jia Y et al. (2022), CC BY, via PubMed Central (PMC8895913) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8895913>. Published caption: "PET scan images showed a hypermetabolic lesion in the bilateral tracheoesophageal groove with an SUVmax of 13.67, which indicated the metastasis of lymph nodes"
+
+## rad1-26122702027e8-031
+- Image rocov2-train-039981: Kameda T et al. (2014), CC BY, via PubMed Central (PMC4105106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4105106>. Published caption: "The transverse view of the tracheal US on admission. The US image showed hypoechoic thickening of the tracheal wall at the level cranially adjacent to the thyroid isthmus (arrows). T indicates the thyroid gland."
+
+## rad1-26122702027e8-039
+- Image rocov2-train-051693: Palluch F et al. (2011), CC BY, via PubMed Central (PMC3086854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3086854>. Published caption: "A coronal T2-weighted MRI of the head and neck region (36th week of pregnancy). The left parotid mass is seen distorting the pharynx. The outline of the heterogeneous lesion is clearly demarcated, and tissue planes preserved."
+
+## rad1-26122702027e8-041
+- Image rocov2-train-046627: Villwock JA et al. (2013), CC BY, via PubMed Central (PMC3874948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874948>. Published caption: "Axial MRI T2 FLAIR image of the nasal lesion with relatively homogeneous, low intensity signal."
+
+## rad1-26122702027e8-052
+- Image rocov2-valid-003288: Ullah A et al. (2022), CC BY, via PubMed Central (PMC8947699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947699>. Published caption: "Heterogeneous soft tissue mass involving lateral wall of right maxilla and alveolar process axial view."
+
+## rad1-26122702027e8-053
+- Image rocov2-test-008579: Paouris D et al. (2022), CC BY, via PubMed Central (PMC9465693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465693>. Published caption: "Axial plane HRCT scan – bilateral SCE evident at the level of C1, between the suboccipital muscles bilateraly"
+
+## rad1-26122702027e8-055
+- Image rocov2-train-029456: Canullo L et al. (2021), CC BY, via PubMed Central (PMC8198454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8198454>. Published caption: "Pre-operative panoramic radiographic exam showing the impacting wisdom teeth."
+
+## rad1-26122702027e8-065
+- Image rocov2-train-019805: Banimostafavi ES et al. (2017), CC BY, via PubMed Central (PMC5754747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5754747>. Published caption: "Chest CT scan.A soft tissue mass in the left supraclavicular region consistent with metastatic lymph node (yellow arrow)."
+
+## rad1-26122702027e8-066
+- Image rocov2-valid-000471: Gund MP et al. (2022), CC BY, via PubMed Central (PMC8951715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8951715>. Published caption: "X-Ray taken in January 2020 by the primary dentist. Apical and interradiuclar osteolysis on tooth 36 and 46. No signs of caries and no fillings are visible"
+
+## rad1-26122702027e8-068
+- Image rocov2-train-050870: Dar-Odeh NS et al. (2010), CC BY, via PubMed Central (PMC2841072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841072>. Published caption: "Oral findings in patient A4. A panoramic radiograph showing multiple periapical lesions related to lower molars (arrows)."
+
+## rad1-26122702027e8-075
+- Image rocov2-train-050633: Cruz MM et al. (2020), CC BY, via PubMed Central (PMC7669388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669388>. Published caption: "PET‐CT demonstrating an FDG‐avid right‐sided thyroid nodule with a standard uptake value of 4.58"
+
+## rad1-26122702027e8-080
+- Image rocov2-train-007850: Vashista K et al. (2015), CC BY, via PubMed Central (PMC4647036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4647036>. Published caption: "Underfilled root canal"
+
+## rad1-26122702027e8-095
+- Image rocov2-test-003430: Tresoldi M et al. (2021), CC BY, via PubMed Central (PMC8660213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8660213>. Published caption: "Temporomandibular joint posterior disc displacement."

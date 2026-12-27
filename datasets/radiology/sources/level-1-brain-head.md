@@ -5020,3 +5020,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-078
 - Image rocov2-train-026503: Darwish A et al. (2021), CC BY, via PubMed Central (PMC8501469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501469>. Published caption: "Sagittal T1 demonstrates engorged dural venous sinuses (arrowhead), flattening of the belly of the pons (dash-dot arrow), and reduced mammilopontine angle = 2 mm. These findings represent sequelae of intracranial hypotension."
+
+## rad1-26122702027e8-001
+- Image rocov2-train-015382: Gonzalez HH et al. (2019), CC BY, via PubMed Central (PMC6516617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6516617>. Published caption: "Magnetic resonance imaging (MRI) of the brain with contrast showing numerous ring enhancing lesions throughout brain parenchyma (yellow arrows) with meningeal enhancement (red arrows)."
+
+## rad1-26122702027e8-002
+- Image rocov2-train-049129: Kishore K et al. (2010), CC BY, via PubMed Central (PMC2884456) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884456>. Published caption: "X-ray skull lateral view showing nail depth"
+
+## rad1-26122702027e8-011
+- Image rocov2-test-006633: Edzie EKM et al. (2021), CC BY, via PubMed Central (PMC8797039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8797039>. Published caption: "an axial non-enhanced CT scan of the brain showing hyperdense collections of acute bleed in both thalami (red arrows) and extension into the lateral ventricles (yellow arrows)"
+
+## rad1-26122702027e8-040
+- Image rocov2-train-034601: Mohtasham N et al. (2009), CC BY, via PubMed Central (PMC2813242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813242>. Published caption: "Posterior-Anterior skull view: note the linear faint calcification of falx cerebri."
+
+## rad1-26122702027e8-064
+- Image rocov2-train-029922: Brender T et al. (2015), CC BY, via PubMed Central (PMC4348602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4348602>. Published caption: "Axial MRI view of the brain at the age of 17 showing bilateral diffuse symmetric increased FLAIR signal in the subcortical and periventricular white matter with diffuse atrophic changes involving the supratentorial brain. Axial FLAIR image performed on a 3T MR"
+
+## rad1-26122702027e8-088
+- Image rocov2-train-051495: Karunarathne S et al. (2012), CC BY, via PubMed Central (PMC3284420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3284420>. Published caption: "Axial magnetic resonance imaging showing hyperintense areas in his cerebellar white matter and ventricular enhancement in a T2-weighted sequence."
+
+## rad1-26122702027e8-091
+- Image rocov2-test-004751: McCullough J et al. (2022), CC BY, via PubMed Central (PMC9187357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9187357>. Published caption: "MRI of the brain without contrast. The white arrows represent interval development of T2/fluid-attenuated inversion recovery (FLAIR) hyperintensities in the parieto-occipital lobes, which represent acute posterior reversible encephalopathy."
+
+## rad1-26122702027e8-096
+- Image rocov2-train-035334: Silva F et al. (2021), CC BY, via PubMed Central (PMC8065947) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065947>. Published caption: "Cerebral magnetic resonance T2-weighted image showing a small recent frontoparietal ischemic lesion"

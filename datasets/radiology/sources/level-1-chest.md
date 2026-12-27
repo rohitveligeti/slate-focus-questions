@@ -12316,3 +12316,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-100
 - Image rocov2-train-019153: Williams AB et al. (2021), CC BY, via PubMed Central (PMC7896838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7896838>. Published caption: "Coronal slice from the CTPA, demonstrating the large, complex PAVM in the left lung’s lower lobe, with some subdiaphragmatic extension (red arrow)."
+
+## rad1-26122702027e8-004
+- Image rocov2-train-053672: Liu WH et al. (2015), CC BY, via PubMed Central (PMC4602997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602997>. Published caption: "A positron emission tomography-computed tomography scan on July 18, 2014, revealed extensive [18F]fluorodeoxyglucose uptake within lymph nodes in the bilateral supraclavicular, mediastinal, pulmonary hilar, retrocardiac, cardiophrenic, gastrohepatic, abdominal"
+
+## rad1-26122702027e8-005
+- Image rocov2-train-006751: Chen B et al. (2013), CC BY, via PubMed Central (PMC3636073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636073>. Published caption: "One mass of approximately 58.2 mm in the left lung with a smooth margin."
+
+## rad1-26122702027e8-009
+- Image rocov2-test-003099: Sugg K et al. (2022), CC BY, via PubMed Central (PMC9386329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386329>. Published caption: "Axial chest CT demonstrating the presence of a right upper lobe spiculated mass (arrow)."
+
+## rad1-26122702027e8-022
+- Image rocov2-train-050867: Muneeb A et al. (2018), CC BY, via PubMed Central (PMC6390888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390888>. Published caption: "T2-weighted MRI of the chest. Heterogeneously hyperintense, well-defined lesion (arrow) within the intermuscular plane, intervening between the left-sided pectoralis major and pectoralis minor muscles.MRI: magnetic resonance imaging"
+
+## rad1-26122702027e8-026
+- Image rocov2-test-008286: Rahman AU et al. (2021), CC BY, via PubMed Central (PMC8627680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8627680>. Published caption: "Filling defect in the left central pulmonary artery."
+
+## rad1-26122702027e8-033
+- Image rocov2-train-048680: Duvnjak S et al. (2018), CC BY, via PubMed Central (PMC6319526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319526>. Published caption: "Non-contrast CT showed a simple PAVM in right upper lobe with feeding artery of 3, 3 mm in diameter"
+
+## rad1-26122702027e8-037
+- Image rocov2-train-014079: Alwani AI et al. (2021), CC BY, via PubMed Central (PMC8171138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171138>. Published caption: "Diagnostic mammogram in the CC projection showing a well-circumscribed mass in the right breast (arrow). CC, craniocaudal."
+
+## rad1-26122702027e8-038
+- Image rocov2-valid-007270: Qiu M et al. (2022), CC BY, via PubMed Central (PMC9273202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273202>. Published caption: "CT imaging of the lungs showing mild ground glass opacities in the right lung."
+
+## rad1-26122702027e8-043
+- Image rocov2-train-056777: Nunn R et al. (2015), CC BY, via PubMed Central (PMC4573614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4573614>. Published caption: "Erect chest radiograph demonstrating gastric air-fluid level."
+
+## rad1-26122702027e8-048
+- Image rocov2-train-051636: Mohajeri G et al. (2014), CC BY, via PubMed Central (PMC3955859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955859>. Published caption: "PA CXR showing a right sided round soft tissue mass lesion probably in the right posterior mediastinum"
+
+## rad1-26122702027e8-049
+- Image rocov2-train-059389: Rassas A et al. (2021), CC BY, via PubMed Central (PMC8017355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017355>. Published caption: "chest X-ray showed normal size heart with bilateral base-predominant alveolar and interstitial infiltrates"
+
+## rad1-26122702027e8-051
+- Image rocov2-train-056292: Makdsi F et al. (2009), CC BY, via PubMed Central (PMC2769401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769401>. Published caption: "Chest X-ray showing subcutaneous emphysema (upper arrow) and pneumomediastinum at the cardiac border (lower arrow)."
+
+## rad1-26122702027e8-058
+- Image rocov2-train-021247: Beg MY et al. (2020), CC BY, via PubMed Central (PMC7439188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7439188>. Published caption: "Chest X-ray showing gas under diaphragm."
+
+## rad1-26122702027e8-069
+- Image rocov2-test-009000: Gurin MI et al. (2021), CC BY, via PubMed Central (PMC8555861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555861>. Published caption: "Chest radiograph. Hazy opacification of the right lower lung field and left lower lobe opacity. Cardiac silhouette is borderline in size"
+
+## rad1-26122702027e8-070
+- Image rocov2-valid-000916: Rhazari M et al. (2022), CC BY, via PubMed Central (PMC9219358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9219358>. Published caption: "Anteroposterior chest x-ray (CXR) evaluating the cause for chronic productive cough showing multiple and disseminated rounded macronodular opacities of different sizes"
+
+## rad1-26122702027e8-084
+- Image rocov2-train-059998: Gupta B et al. (2010), CC BY, via PubMed Central (PMC2945510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2945510>. Published caption: "X-ray chest with bilateral intercostal drains; the arrows depicting areas of subcutaneous emphysema"
+
+## rad1-26122702027e8-085
+- Image rocov2-train-029736: Katsoulis K et al. (2009), CC BY, via PubMed Central (PMC2803842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803842>. Published caption: "Computed tomography demonstrating patchy areas of ground-glass opacity."
+
+## rad1-26122702027e8-087
+- Image rocov2-train-041768: Pal C et al. (2020), CC BY, via PubMed Central (PMC7729390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7729390>. Published caption: "Chest X-ray showing diffuse bilateral infiltrates."
+
+## rad1-26122702027e8-099
+- Image rocov2-train-045566: Fotedar S et al. (2010), CC BY, via PubMed Central (PMC2946724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2946724>. Published caption: "Chest radiograph (PA view) after chest tube removal showing fully expanded lungs with diffuse reticulonodular shadows"

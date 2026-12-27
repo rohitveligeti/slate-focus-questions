@@ -3604,3 +3604,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-096
 - Image rocov2-train-053279: Agunloye AM et al. (2011), CC BY, via PubMed Central (PMC3155893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3155893>. Published caption: "Follow-up scan of left kidney in figure 2 showing worsened calyceal dilatation."
+
+## rad1-26122702027e8-024
+- Image rocov2-test-001348: Hammond EJ et al. (2022), CC BY, via PubMed Central (PMC9566666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9566666>. Published caption: "CT sagittal view revealing hydronephroureter. CT: computed tomography"
+
+## rad1-26122702027e8-027
+- Image rocov2-train-046202: Mitterberger M et al. (2009), CC BY, via PubMed Central (PMC2740059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740059>. Published caption: "X-ray of the pelvis showing the Allen key completely in the anterior urethra."
+
+## rad1-26122702027e8-090
+- Image rocov2-train-060146: Cattaneo F et al. (2016), CC BY, via PubMed Central (PMC5098126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5098126>. Published caption: "Retrograde pyelography reveals a filling defect (arrow) at the level of the ureteropelvic junction (UPJ)."

@@ -5245,3 +5245,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-090
 - Image rocov2-train-008629: Aigner N et al. (2008), CC BY, via PubMed Central (PMC2329633) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2329633>. Published caption: "44-year-old woman with a extensive BME in the medial femoral condyle which is not limited to the subchondral area on the T2-weighted MR investigation (STIR)."
+
+## rad1-26122702027e8-010
+- Image rocov2-train-027248: Ali HM (2018), CC BY, via PubMed Central (PMC6159151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159151>. Published caption: "Plain X-ray pelvis anteroposterior projection revealed a large osteolytic lesion (black arrows) with sclerotic margins involving the right iliac crest and wing. No obvious matrix gross calcifications were seen."
+
+## rad1-26122702027e8-016
+- Image rocov2-train-052583: Gilg MM et al. (2013), CC BY, via PubMed Central (PMC3691094) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3691094>. Published caption: "T1 weighed MR imaging detects a hyperintense, contrast medium enhanced, lesion in the mid of the left femur. Cortical destruction can be seen. The biopsy tract can be seen on the lateral side."
+
+## rad1-26122702027e8-019
+- Image rocov2-train-016134: Kaya A et al. (2016), CC BY, via PubMed Central (PMC4764739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4764739>. Published caption: "Transverse cut view of chest CT shows a bullet in the left shoulder at proximal humerus."
+
+## rad1-26122702027e8-029
+- Image rocov2-train-035474: Artul S et al. (2014), CC BY, via PubMed Central (PMC4244664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4244664>. Published caption: "Ultrasound of the leg after the exercise shows 1 cm mass (white arrows) with fascial defect."
+
+## rad1-26122702027e8-030
+- Image rocov2-train-052475: Takigami I et al. (2010), CC BY, via PubMed Central (PMC2881078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881078>. Published caption: "Anteroposterior radiographic view 6 month after injury shows no sign of bone healing."
+
+## rad1-26122702027e8-044
+- Image rocov2-train-044983: Carius BM et al. (2021), CC BY, via PubMed Central (PMC7948309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948309>. Published caption: "Lateral radiograph demonstrates a 21x9 mm bony fragment (solid arrow) retracted approximately 4.5 cm from the tibial tuberosity (dotted arrow)."
+
+## rad1-26122702027e8-047
+- Image rocov2-train-032899: Binesh F et al. (2016), CC BY, via PubMed Central (PMC4921218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4921218>. Published caption: "Figure 1:MRI revealed a soft tissue lobulated mass measuring 41 cm x 26 mm in the superior aspect of supraspinatus muscle."
+
+## rad1-26122702027e8-054
+- Image rocov2-train-016013: Yadav P et al. (2012), CC BY, via PubMed Central (PMC3518090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518090>. Published caption: "60-year-old female with swelling in upper arm. MRI was done on 1.5 T Siemen's machine. Coronal T1WI showing large lobulated lesion which is hypointense in signal intensity."
+
+## rad1-26122702027e8-057
+- Image rocov2-train-005847: Berumen-Nafarrate E et al. (2013), CC BY, via PubMed Central (PMC3874328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874328>. Published caption: "CT scan with IV contrast of the pelvis showing the swollen left gluteal region and the extravasation of contrast media."
+
+## rad1-26122702027e8-093
+- Image rocov2-train-039599: Daoudi A et al. (2020), CC BY, via PubMed Central (PMC7545983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545983>. Published caption: "CT image showing a reverse Hill-Sachs lesion"

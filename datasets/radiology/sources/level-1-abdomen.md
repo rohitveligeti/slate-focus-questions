@@ -12049,3 +12049,75 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-095
 - Image rocov2-train-054228: Ercolino GR et al. (2019), CC BY, via PubMed Central (PMC6519491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519491>. Published caption: "Abdominal CECT. Mesenteric lymph nodes (arrow) and pelvis ascites (thin arrow). CECT, contrast enhanced CT."
+
+## rad1-26122702027e8-003
+- Image rocov2-train-014535: Ngatchou W et al. (2016), CC BY, via PubMed Central (PMC5267818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5267818>. Published caption: "Plain abdominal X-ray at admission with multiple body packers (arrows)"
+
+## rad1-26122702027e8-006
+- Image rocov2-train-048168: Razok A et al. (2021), CC BY, via PubMed Central (PMC7773681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773681>. Published caption: "CT scan of the abdomen showing Retroperitoneal soft tissue density encasing the abdominal aorta, Inferior vena cava and common iliac arteries. (This figure does not need to be printed in color)."
+
+## rad1-26122702027e8-015
+- Image rocov2-train-011621: Mustansir F et al. (2019), CC BY, via PubMed Central (PMC6682344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682344>. Published caption: "Computed tomography scan of the patient showing the classic “whirlpool” sign (red arrow)."
+
+## rad1-26122702027e8-018
+- Image rocov2-train-047463: Akbulut S et al. (2010), CC BY, via PubMed Central (PMC2827435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827435>. Published caption: "T2-weighted sagittal magnetic resonance imaging shows a huge heterogenous intra-abdominal mass and anterolateral displacement of the left ureter."
+
+## rad1-26122702027e8-020
+- Image rocov2-train-048581: Saini N et al. (2012), CC BY, via PubMed Central (PMC3368227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3368227>. Published caption: "Computed tomography of abdomen showing a big retroperitoneal mass engulfing the vascular structures in the abdomen."
+
+## rad1-26122702027e8-021
+- Image rocov2-train-059364: Aichouni N et al. (2021), CC BY, via PubMed Central (PMC8355828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355828>. Published caption: "Spiral CT of the abdomen before contrast administration reveals a 35mm hypodense lesion with well-defined borders in the pancreas's head (arrow)."
+
+## rad1-26122702027e8-023
+- Image rocov2-train-024561: Tang K et al. (2020), CC BY, via PubMed Central (PMC7220512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220512>. Published caption: "Magnetic resonance imaging scan shows a right huge hepatic mass with portal vein invasion."
+
+## rad1-26122702027e8-032
+- Image rocov2-train-030319: Zafar Y et al. (2019), CC BY, via PubMed Central (PMC6759001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6759001>. Published caption: "Computed tomography of the abdomen showing dilated gallbladder."
+
+## rad1-26122702027e8-034
+- Image rocov2-valid-001299: Kota V et al. (2022), CC BY, via PubMed Central (PMC9483811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483811>. Published caption: "Contrast-enhanced CT abdomen axial section showing a collection and air focus along the right psoas muscle. CT: computed tomography"
+
+## rad1-26122702027e8-035
+- Image rocov2-train-052062: Larentzakis A et al. (2008), CC BY, via PubMed Central (PMC2561010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561010>. Published caption: "CT-scan of the abdomen: This image shows an oval umbilical mass measured 2 cm."
+
+## rad1-26122702027e8-042
+- Image rocov2-train-015449: Oulad Amar A et al. (2021), CC BY, via PubMed Central (PMC8149120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8149120>. Published caption: "Axial contrast-enhanced CT scan. The image shows vesicular bed collection with parietal enhancement (red arrow)CT: computed tomography"
+
+## rad1-26122702027e8-045
+- Image rocov2-train-054323: Harjai MM et al. (2010), CC BY, via PubMed Central (PMC2980931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2980931>. Published caption: "Contrast studies (Barium meal study) showing a dilated gut till the middle part of the small bowel (2½ h film)"
+
+## rad1-26122702027e8-046
+- Image rocov2-train-003999: Pitta X et al. (2010), CC BY, via PubMed Central (PMC2999614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2999614>. Published caption: "CT axial image after the intravenous administration of a contrast medium demonstrating an intra-peritoneal hypodense non-enhancing mass adjacent to the stomach and spleen."
+
+## rad1-26122702027e8-062
+- Image rocov2-train-043353: Elm'hadi C et al. (2017), CC BY, via PubMed Central (PMC5519319) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5519319>. Published caption: "Abdominal computed tomography: 10.5 × 9 cm mass replacing the gallbladder with liver metastases."
+
+## rad1-26122702027e8-071
+- Image rocov2-train-052362: D'Cunha A et al. (2016), CC BY, via PubMed Central (PMC5027059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5027059>. Published caption: "Figure 1:CT scan showing mass lesion in the vicinity of distal CBD and pancreatic head."
+
+## rad1-26122702027e8-076
+- Image rocov2-train-057474: Occhionorelli S et al. (2016), CC BY, via PubMed Central (PMC5159969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5159969>. Published caption: "Preoperative abdominal computed tomography scan. The arrow indicates the intraoperative view of gastric phytobezoar while removing"
+
+## rad1-26122702027e8-078
+- Image rocov2-train-033888: Smith Z et al. (2015), CC BY, via PubMed Central (PMC4307701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307701>. Published caption: "Transverse computed tomography of air passing from duodenum through a fistula into the gallbladder."
+
+## rad1-26122702027e8-081
+- Image rocov2-test-004595: Hashimoto S et al. (2021), CC BY, via PubMed Central (PMC8534965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534965>. Published caption: "EUS image ADM (localized type). EUS shows localized ADM as a sessile polypoid lesion with anechoic areas (arrow) corresponding to RAS proliferation. The surface is relatively smooth."
+
+## rad1-26122702027e8-082
+- Image rocov2-train-055710: Kumar P et al. (2018), CC BY, via PubMed Central (PMC6017131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6017131>. Published caption: "Axial T1-weighted Sequence Obtained after Intravenous Injection of EovistAxial T1-weighted sequence obtained 20 minutes after intravenous injection of the hepatobiliary imaging agent Eovist (gadoxetate disodium). There was variable Eovist uptake in the liver l"
+
+## rad1-26122702027e8-089
+- Image rocov2-valid-004855: Newcomer JB et al. (2021), CC BY, via PubMed Central (PMC8654136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654136>. Published caption: "Innumerable small punctate foci of intraparenchymal contrast enhancement in a traumatic spleen on angiogram"
+
+## rad1-26122702027e8-092
+- Image rocov2-train-003197: Armstrong T et al. (2020), CC BY, via PubMed Central (PMC7709073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709073>. Published caption: "Ultrasound scan of right hepatic lobe gas containing heterogeneous mixed echogenicity lesion centrally within the right lobe. The hyperechoic foci likely represent trapped gas locules."
+
+## rad1-26122702027e8-097
+- Image rocov2-train-024239: Ochiai T et al. (2016), CC BY, via PubMed Central (PMC4850680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4850680>. Published caption: "A small HCC (white arrow) was detected at the caudate lobe of an 80-year-old female patient with serum high alpha-feto-protein level, which was recognized only by arterial phase of dynamic computed tomography"
+
+## rad1-26122702027e8-098
+- Image rocov2-train-009845: Hirotsu A et al. (2019), CC BY, via PubMed Central (PMC6453829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6453829>. Published caption: "Abdominal computed tomography revealed thickening of the posterior wall of the upper part of the stomach with contrast effect (arrow) and no enlarged abdominal lymph nodes or distant metastases."
+
+## rad1-26122702027e8-100
+- Image rocov2-test-009058: Sasaki T et al. (2022), CC BY, via PubMed Central (PMC8983120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8983120>. Published caption: "Abdominal contrast-enhanced computed tomography. The arterial phase of abdominal contrast-enhanced computed tomography revealed a lobulated polyp 10 mm in size in the fundus of the gallbladder as a hyper-enhanced lesion."

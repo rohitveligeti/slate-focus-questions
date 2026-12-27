@@ -7075,3 +7075,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-097
 - Image rocov2-valid-004697: Antala D et al. (2022), CC BY, via PubMed Central (PMC9113610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113610>. Published caption: "Transthoracic echocardiogram with echo dense mass in pericardial space"
+
+## rad1-26122702027e8-014
+- Image rocov2-train-033868: Chu ZG et al. (2010), CC BY, via PubMed Central (PMC2992482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992482>. Published caption: "This image shows many mixed plaques, which manifested as many calcified plaques and non-calcified plaques (arrows) mix together."
+
+## rad1-26122702027e8-050
+- Image rocov2-train-035197: Iqbal AM et al. (2019), CC BY, via PubMed Central (PMC6488346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6488346>. Published caption: "Coronary angiogram showing a severe obstructive lesion (arrowhead) in the mid-left anterior descending (LAD) artery."
+
+## rad1-26122702027e8-056
+- Image rocov2-test-002713: Mittal N et al. (2022), CC BY, via PubMed Central (PMC8933142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933142>. Published caption: "TEE showing the vegetations on tricuspid valve: 3 × 1.5 cm and 1.5 × 1.2 cm. TEE: transesophageal echocardiography"
+
+## rad1-26122702027e8-060
+- Image rocov2-train-036709: Dai N et al. (2015), CC BY, via PubMed Central (PMC4550013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4550013>. Published caption: "Coronary angiogram of the patient on her first admission. The angiogram was achieved on a spider view (left anterior oblique 45°, caudal 20°). The white arrow indicates that there is an intermediate lesion (50–70%) in proximal left anterior descending coronary"
+
+## rad1-26122702027e8-061
+- Image rocov2-train-010101: Ohs Z et al. (2021), CC BY, via PubMed Central (PMC8460490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460490>. Published caption: "Angiogram demonstrates active extravasation from intraperitoneal varices and pooling of contrast in the right upper quadrant."
+
+## rad1-26122702027e8-063
+- Image rocov2-valid-009728: Hoshina Y et al. (2022), CC BY, via PubMed Central (PMC9400458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400458>. Published caption: "Contrast-enhanced computed tomography scan (sagittal view) exhibiting wall thickening in the left subclavian (green arrow) artery and its branches."
+
+## rad1-26122702027e8-072
+- Image rocov2-train-058637: Malyshev Y et al. (2020), CC BY, via PubMed Central (PMC7594667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594667>. Published caption: "CT of the chest showing calcification of the mitral valve and no pulmonary pathology"
+
+## rad1-26122702027e8-074
+- Image rocov2-train-050704: Alonso-Arroyo V et al. (2021), CC BY, via PubMed Central (PMC8354767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8354767>. Published caption: "Magnetic resonance imaging showing a dilated left ovarian vein (white arrow) with a caliber of 8 mm and a grade II reflux, draining into the retroaortic component of the left renal vein."
+
+## rad1-26122702027e8-077
+- Image rocov2-train-049041: Mavrogeni S et al. (2017), CC BY, via PubMed Central (PMC5442666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5442666>. Published caption: "Four chamber LGE in a patient with extensive hypertrophy due to HCM. There are clear fibrotic areas in the interventricular septum, lateral wall of LV and apex, providing diagnostic and prognostic information about future cardiac events"
+
+## rad1-26122702027e8-079
+- Image rocov2-train-000361: Maria SW et al. (2015), CC BY, via PubMed Central (PMC5333671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333671>. Published caption: "CTA showing subclavian artery long segment (60mm) avulsion with contrast extravasation. Minimal collaterals noted with reconstitution of the distal axillary artery."
+
+## rad1-26122702027e8-094
+- Image rocov2-train-026087: Adhikary AB et al. (2021), CC BY, via PubMed Central (PMC8473938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473938>. Published caption: "CASE 12: pneumopericardium on CT image"

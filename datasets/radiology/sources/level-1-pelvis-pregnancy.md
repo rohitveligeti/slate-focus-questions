@@ -1843,3 +1843,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227014814c-098
 - Image rocov2-valid-003663: Browne IL (2022), CC BY, via PubMed Central (PMC9427201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427201>. Published caption: "Pyometra with moderate ascites."
+
+## rad1-26122702027e8-025
+- Image rocov2-train-039620: Abuzeid O et al. (2021), CC BY, via PubMed Central (PMC7863695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863695>. Published caption: "TV 3D US picture of a complete uterine septum with a fibroid embedded at its base in the fundal area of the uterus."
+
+## rad1-26122702027e8-067
+- Image rocov2-test-009849: Basnet T et al. (2021), CC BY, via PubMed Central (PMC9107887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107887>. Published caption: "TVS on 14th day showing eccentrically placed irregular gestation sac (black arrow)."
+
+## rad1-26122702027e8-086
+- Image rocov2-train-011403: Güney C et al. (2019), CC BY, via PubMed Central (PMC6787606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787606>. Published caption: "Magnetic resonance image (MRI) of a patient diagnosed with preoperative isolated fallopian tube torsion. T1A sections show blue arrow torsion, red arrow indicates hydrohematosalpinx."
