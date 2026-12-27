@@ -1087,3 +1087,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-023
 - Image rocov2-train-002212: P R et al. (2014), CC BY, via PubMed Central (PMC4420447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420447>. Published caption: "Figure 1: Abdominal radiograph showing single gastric bubble and calcification in left iliac fossa."
+
+## rad1-26122700592be-057
+- Image rocov2-valid-009696: Salamah MA et al. (2022), CC BY, via PubMed Central (PMC9361084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9361084>. Published caption: "Pre-operative plain chest x-ray showed left lung hyperinflation."
+
+## rad1-26122700592be-092
+- Image rocov2-train-057621: Akhtar T et al. (2012), CC BY, via PubMed Central (PMC4420383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420383>. Published caption: "Figure 2: Contrast enema revealed microcolon with contrast filling the small bowel"
+
+## rad1-26122700592be-095
+- Image rocov2-train-045112: N S et al. (2015), CC BY, via PubMed Central (PMC4524208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4524208>. Published caption: "Figure 1: Bilateral eventration of diaphragm."

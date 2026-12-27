@@ -4132,3 +4132,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-088
 - Image rocov2-train-002908: Bhimani R et al. (2018), CC BY, via PubMed Central (PMC6279998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6279998>. Published caption: "2 months post-operative radiograph of the pelvis showing signs of severe progressive destruction of the right femoral head with joint space narrowing and subchondral bone loss in the femoral head."
+
+## rad1-26122700592be-001
+- Image rocov2-train-010554: Cooke SJ et al. (2009), CC BY, via PubMed Central (PMC2649049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649049>. Published caption: "Plain oblique radiograph of the great toe (case 1). The size of the soft tissue swelling can be appreciated compared to the lesser toes and the distal part of the terminal phalanx has been eroded. There is also some calcification within the soft tissues volar "
+
+## rad1-26122700592be-020
+- Image rocov2-train-046081: Platter M et al. (2021), CC BY, via PubMed Central (PMC7908667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908667>. Published caption: "Coronal CT image of the pelvis from the same examination as Fig. 1 again shows the large area of soft tissue calcification in the right ischiofemoral space (white arrow)"
+
+## rad1-26122700592be-034
+- Image rocov2-train-015274: Baverel L et al. (2017), CC BY, via PubMed Central (PMC5303850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303850>. Published caption: "MRI axial T1 showing tendon retracted medial to the anterior chest wall and absence of any muscle fatty infiltration."
+
+## rad1-26122700592be-046
+- Image rocov2-train-020750: Sangha Brar J et al. (2017), CC BY, via PubMed Central (PMC6159208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159208>. Published caption: "CT scan in the bone window showed sclerotic bony metastases to the ribs and spine."
+
+## rad1-26122700592be-049
+- Image rocov2-train-058017: Casimiro Fde G et al. (2016), CC BY, via PubMed Central (PMC4775494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4775494>. Published caption: "Radiographic alterations grade 4. Articular destruction and loose bodies (arrows)."
+
+## rad1-26122700592be-054
+- Image rocov2-train-002930: Zhang K et al. (2009), CC BY, via PubMed Central (PMC2670817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2670817>. Published caption: "Computed tomography scan shows the scapular lesion expanding into the surrounding muscles."
+
+## rad1-26122700592be-096
+- Image rocov2-train-034435: Chakrabarti N et al. (2010), CC BY, via PubMed Central (PMC2994178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994178>. Published caption: "Photograph shows X-ray of hand AP view with short fourth metacarpal bone."
+
+## rad1-26122700592be-097
+- Image rocov2-test-008950: Sakhuja A et al. (2022), CC BY, via PubMed Central (PMC9188846) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9188846>. Published caption: "X-ray of the right shoulder. The blue arrow shows a 4.9 cm x 8.6-cm lobulated osteolytic lesion in the superior medial right scapula"

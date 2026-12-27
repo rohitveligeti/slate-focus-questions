@@ -5575,3 +5575,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-095
 - Image rocov2-train-005694: Wang XX et al. (2009), CC BY, via PubMed Central (PMC2662788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662788>. Published caption: "Parasternal short-axis view shows double-orifice mitral valve by two-dimensional echocardiography."
+
+## rad1-26122700592be-021
+- Image rocov2-train-040085: Sharma J et al. (2008), CC BY, via PubMed Central (PMC2813120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813120>. Published caption: "Chest CT scan showing cardiac calcification involving left atrium aortic root, proximal coronaries and mitral valve ring"
+
+## rad1-26122700592be-022
+- Image rocov2-test-009104: Zhao H et al. (2022), CC BY, via PubMed Central (PMC9005881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9005881>. Published caption: "Image of the balloon. The balloon was placed into the distal abdominal aorta beneath the opening of the renal arteries."
+
+## rad1-26122700592be-044
+- Image rocov2-train-051966: Chang Y et al. (2015), CC BY, via PubMed Central (PMC4328876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4328876>. Published caption: "A 55 y/o male with Fabry variant shows delayed myocardial enhancement in LV segment 10, 11 and 12 (red arrows). These segments were only 12~13mm in thickness."
+
+## rad1-26122700592be-047
+- Image rocov2-valid-003219: Haider AA et al. (2022), CC BY, via PubMed Central (PMC9275524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9275524>. Published caption: "Representative CTA image of the chest showing a heterogeneous mass in the right atrium of the heart.Blue arrow indicates the location of the mass. CTA: computed tomography angiography."
+
+## rad1-26122700592be-061
+- Image rocov2-train-054087: Elmassry M et al. (2020), CC BY, via PubMed Central (PMC7491686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7491686>. Published caption: "CT of the abdomen showing only five out of the six struts of the inferior vena cava filter with one strut missing."
+
+## rad1-26122700592be-063
+- Image rocov2-train-024131: Germain DP (2010), CC BY, via PubMed Central (PMC3009617) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009617>. Published caption: "Echocardiography: parasternal short axis showing left ventricular hypertrophy. Courtesy: Pr Albert A. HAGEGE, Université René Descartes, Paris, France."
+
+## rad1-26122700592be-075
+- Image rocov2-train-001703: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on 2D transoesophageal echocardiography"
+
+## rad1-26122700592be-079
+- Image rocov2-train-044434: Russell TT et al. (2018), CC BY, via PubMed Central (PMC5814795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5814795>. Published caption: "CT aortogram showing the extravasation of contrast from the aorta just proximal to the stent graft."
+
+## rad1-26122700592be-080
+- Image rocov2-train-014077: Puranik AD et al. (2014), CC BY, via PubMed Central (PMC4331822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331822>. Published caption: "2-D Echo image showing left ventricular myocardial mass (arrow)."
+
+## rad1-26122700592be-081
+- Image rocov2-train-024539: Martinez-de-Alegria A et al. (2012), CC BY, via PubMed Central (PMC3518086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518086>. Published caption: "Echocardiographic apical four-chamber view showing a large oval echolucent mass with echodense rim in the mitral annular region."
+
+## rad1-26122700592be-083
+- Image rocov2-valid-009932: Watase H et al. (2022), CC BY, via PubMed Central (PMC9170377) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9170377>. Published caption: "Cardiac tamponade on the subsequent computed tomography"
+
+## rad1-26122700592be-088
+- Image rocov2-train-029746: Dobranici M et al. (2012), CC BY, via PubMed Central (PMC3307070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3307070>. Published caption: "Chest radiography revealed heart enlargement"
+
+## rad1-26122700592be-093
+- Image rocov2-train-000712: Hsu P et al. (2020), CC BY, via PubMed Central (PMC7444964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7444964>. Published caption: "Bedside transthoracic echocardiogram (apical window) demonstrating a flail posterior mitral leaflet (arrow). LA, left atrium; LV, left ventricle."

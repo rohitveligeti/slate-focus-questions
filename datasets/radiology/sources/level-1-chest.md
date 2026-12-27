@@ -9496,3 +9496,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-099
 - Image rocov2-train-051876: Orsini J et al. (2020), CC BY, via PubMed Central (PMC7571607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7571607>. Published caption: "Chest X-ray demonstrating left lung opacity"
+
+## rad1-26122700592be-004
+- Image rocov2-train-034859: Fukusumi M et al. (2013), CC BY, via PubMed Central (PMC3751366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3751366>. Published caption: "Chest CT in December 2006 showed cavitation of the nodule in the left lung field."
+
+## rad1-26122700592be-006
+- Image rocov2-train-011670: Wani SA et al. (2015), CC BY, via PubMed Central (PMC4529943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4529943>. Published caption: "Computed tomography (CT) of chest revealed a multiloculated mass in the left lower lobe of the lung."
+
+## rad1-26122700592be-012
+- Image rocov2-train-028499: Miyashita Y et al. (2021), CC BY, via PubMed Central (PMC8053279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8053279>. Published caption: "Thoracic computed tomography with contrast enhancement showing mediastinal lymph node swelling which contained low-density areas"
+
+## rad1-26122700592be-015
+- Image rocov2-train-022722: Shaukat U et al. (2021), CC BY, via PubMed Central (PMC8237914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237914>. Published caption: "Maximum-intensity projection image of the FDG PET.Whole-body PET image showed multiple distant metastases.FDG: 18F-fluorodeoxyglucose; PET: positron emission tomography"
+
+## rad1-26122700592be-016
+- Image rocov2-train-051278: Ito Y et al. (2021), CC BY, via PubMed Central (PMC8311150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311150>. Published caption: "Pre-Operative Chest RadiographyAbnormal shadow on the right side of the heart (red arrowheads)."
+
+## rad1-26122700592be-023
+- Image rocov2-train-002606: Gleason JB et al. (2015), CC BY, via PubMed Central (PMC4510120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4510120>. Published caption: "Anteroposterior shoulder X-ray showing left sided pleural-based mass."
+
+## rad1-26122700592be-025
+- Image rocov2-train-025691: Pickell T et al. (2018), CC BY, via PubMed Central (PMC6038654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6038654>. Published caption: "CT-high resolution chest without contrast. Taken 15 months before acute exacerbation. Ground glass opacities with thickening of the interlobular septa, predominantly in the lung bases."
+
+## rad1-26122700592be-026
+- Image rocov2-train-015353: Chen L et al. (2010), CC BY, via PubMed Central (PMC2941505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2941505>. Published caption: "CT image demonstrated internal mammary node forming a mass with a diameter of 3 cm at a level of the second right anterior intercostal space accompany by sternal erosion."
+
+## rad1-26122700592be-027
+- Image rocov2-test-005946: Manickam R et al. (2022), CC BY, via PubMed Central (PMC8826945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8826945>. Published caption: "Chest radiograph of the patient showing a pulmonary nodule.The smooth, non-cavitating, non-calcified features of the nodule can be appreciated."
+
+## rad1-26122700592be-032
+- Image rocov2-train-046785: Horiike M et al. (2020), CC BY, via PubMed Central (PMC7585050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585050>. Published caption: "Chest computed tomography showing parenchymal nodules suspicious for metastases in both lungs."
+
+## rad1-26122700592be-033
+- Image rocov2-valid-000438: Edwards M et al. (2022), CC BY, via PubMed Central (PMC9206849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206849>. Published caption: "Coronal CT image of the chest at the T1 vertebral level. Compression of the tracheal lumen (yellow arrow tip) by the mediastinal mass at its narrowest point can be seen."
+
+## rad1-26122700592be-036
+- Image rocov2-train-033503: Alluhaybi AF et al. (2021), CC BY, via PubMed Central (PMC7905740) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7905740>. Published caption: "Posteroanterior chest radiograph showing bilateral reticulonodular infiltration"
+
+## rad1-26122700592be-037
+- Image rocov2-train-031915: Pawlukiewicz AJ et al. (2020), CC BY, via PubMed Central (PMC7431306) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431306>. Published caption: "Chest x-ray with a widened mediastinum and abnormal aortic contour, indicated by the white arrow."
+
+## rad1-26122700592be-038
+- Image rocov2-train-025330: Main C et al. (2017), CC BY, via PubMed Central (PMC6159287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159287>. Published caption: "Posteroanterior chest radiograph performed acutely demonstrating hyperexpansion, ring and tram line shadows, coarse lung markings and architectural distortion. No new changes were seen compared with previous radiographs."
+
+## rad1-26122700592be-050
+- Image rocov2-train-056001: Nso N et al. (2021), CC BY, via PubMed Central (PMC8483601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483601>. Published caption: "Computerized tomography of the chest with contrast, sagittal view, showed an irregular, pleural-based mass at the right lower lobe with small air foci."
+
+## rad1-26122700592be-059
+- Image rocov2-valid-004246: Patil SM et al. (2022), CC BY, via PubMed Central (PMC9241052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9241052>. Published caption: "CT of the chest with contrast revealed right upper lobe (RUL) heterogeneous enhancing mass (red arrows) and scattered bilateral nodules <6 millimeters (transparent red rings)."
+
+## rad1-26122700592be-060
+- Image rocov2-test-008517: Iftikhar S et al. (2022), CC BY, via PubMed Central (PMC9534341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534341>. Published caption: "The patient's chest x-ray (PA view) showed multiple small reticulonodular nodules are seen throughout all lung lobes bilaterally.PA: Posterioanterior."
+
+## rad1-26122700592be-062
+- Image rocov2-train-056793: Chen Y et al. (2021), CC BY, via PubMed Central (PMC7881654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881654>. Published caption: "Imaging characteristics of peripheral pLCNEC. Chest CT showed a lobulated mass with a clear boundary and obvious short burrs"
+
+## rad1-26122700592be-064
+- Image rocov2-train-033818: Mirza B (2013), CC BY, via PubMed Central (PMC4420343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4420343>. Published caption: "Figure 2: Elevated left hemidiaphragm in the same patient."
+
+## rad1-26122700592be-071
+- Image rocov2-train-032982: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Rim enhancement is seen in the enlarged mediastinal lymph node."
+
+## rad1-26122700592be-076
+- Image rocov2-train-047711: Benaragama HN et al. (2019), CC BY, via PubMed Central (PMC6560332) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6560332>. Published caption: "CECT chest exudative fluid in pleural cavity tracks down making fistula."
+
+## rad1-26122700592be-078
+- Image rocov2-train-017949: Yousaf Z et al. (2020), CC BY, via PubMed Central (PMC7521360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7521360>. Published caption: "Bilateral infiltrates, more prominent in right upper zone with multiple cavitary lesions."
+
+## rad1-26122700592be-084
+- Image rocov2-train-058559: Darbari A et al. (2007), CC BY, via PubMed Central (PMC2732079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732079>. Published caption: "Oblique view of barium study showing normal esophagus and fistulous tract from fundus of stomach to left intercostal tube via pleural space (marked by arrow). In inset, magnified view of fistula with Malecot's catheter shown"
+
+## rad1-26122700592be-086
+- Image rocov2-test-008166: Sandra S et al. (2022), CC BY, via PubMed Central (PMC9034964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9034964>. Published caption: "CT sagittal projection centered along the midline depicted anterior displacement of mediastinal structures secondary to larger left hemithoracic mass, which crosses the midline."
+
+## rad1-26122700592be-087
+- Image rocov2-train-010513: Lu K et al. (2015), CC BY, via PubMed Central (PMC4530905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530905>. Published caption: "Fluoroscopy intraoperatively showing snare (black arrow) next to bullet (white arrow) and transesophageal echocardiogram probe."
+
+## rad1-26122700592be-090
+- Image rocov2-valid-006755: Yang Z et al. (2022), CC BY, via PubMed Central (PMC9120763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9120763>. Published caption: "Axial non-contrast-enhanced CT image from a 26-year-old female patient with COVID-19. Pure ground-glass opacities were observed in the peripheral area in the left lower lobe. The maximum diameter of the lesion was 4.5 cm. The left lower lobe score was 1 becaus"
+
+## rad1-26122700592be-098
+- Image rocov2-train-017662: Ibrahim U et al. (2016), CC BY, via PubMed Central (PMC5106207) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5106207>. Published caption: "CT scan of the chest in May 2016A paramediastinal mass, 6.3 x 2.5 cm, is seen."

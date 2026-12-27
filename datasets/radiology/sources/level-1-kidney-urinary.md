@@ -2905,3 +2905,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-044
 - Image rocov2-test-008160: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Left retrograde study showing a small annular stricture at the site of the injury, and the contrast ascend in the left ureter with no extravasation 11 weeks post traumatic injury (red arrow)"
+
+## rad1-26122700592be-018
+- Image rocov2-train-034885: Ajmera P et al. (2021), CC BY, via PubMed Central (PMC7993288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7993288>. Published caption: "Axial section of CT abdomen revealed the presence of air in the bladder (red arrow) and the distal end of the DJ stent."
+
+## rad1-26122700592be-053
+- Image rocov2-test-002079: Nasrollahi H et al. (2022), CC BY, via PubMed Central (PMC9021009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9021009>. Published caption: "CT scan of the abdomen demonstrates the right renal mass."
+
+## rad1-26122700592be-056
+- Image rocov2-valid-008473: Wang F et al. (2022), CC BY, via PubMed Central (PMC9004477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9004477>. Published caption: "An irregular high-density shadow was present in the left upper ureter."
+
+## rad1-26122700592be-069
+- Image rocov2-train-044851: Zachariou A et al. (2020), CC BY, via PubMed Central (PMC7542762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7542762>. Published caption: "CT confirmed the presence of a solid, well-delineated mass measuring 41 × 24 mm that appeared to arise from the bladder trigone wall"

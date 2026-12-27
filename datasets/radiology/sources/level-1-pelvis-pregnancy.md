@@ -1321,3 +1321,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-089
 - Image rocov2-train-007816: Tannus S et al. (2009), CC BY, via PubMed Central (PMC2804733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804733>. Published caption: "Ct scan of the abdomen reveals a distended urinary bladder (B) and adjacent distended Hematocervix (C)."
+
+## rad1-26122700592be-029
+- Image rocov2-train-050447: Angelova MA et al. (2015), CC BY, via PubMed Central (PMC4877830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877830>. Published caption: "Unicorn uterus with left tube missed scare contrast."
+
+## rad1-26122700592be-055
+- Image rocov2-train-018462: Aydin C et al. (2013), CC BY, via PubMed Central (PMC3867918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867918>. Published caption: "Echogenic cardiac focus in left ventricle."
+
+## rad1-26122700592be-065
+- Image rocov2-valid-008712: Issar R et al. (2022), CC BY, via PubMed Central (PMC9547748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9547748>. Published caption: "Scrotal ultrasound. Arrow depicts calcifications identified on ultrasound"
+
+## rad1-26122700592be-067
+- Image rocov2-train-035639: Salihi R et al. (2014), CC BY, via PubMed Central (PMC3988897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3988897>. Published caption: "On axial fat-suppressed T1-weighted images after gadolinium administration the masses are strongly hypovascular with a peripheral rim-like enhancement."

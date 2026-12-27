@@ -3811,3 +3811,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-079
 - Image rocov2-train-005509: Charles J et al. (2017), CC BY, via PubMed Central (PMC5389109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5389109>. Published caption: "Brain CT scan of Patient III-7 showing generalized cortical atrophy and atrophy of the head of the caudate nucleus"
+
+## rad1-26122700592be-003
+- Image rocov2-train-056472: Chiarugi M et al. (2008), CC BY, via PubMed Central (PMC2636789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2636789>. Published caption: "subependymal calcification as seen at the CT scan."
+
+## rad1-26122700592be-009
+- Image rocov2-train-041580: Jehangir M et al. (2017), CC BY, via PubMed Central (PMC5438236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438236>. Published caption: "Contrast-enhanced axial CT brain. Hydrocephalus and cortical atrophy are evident. Multiple calcified enhancing cortical lesions are also present. CT- computed tomography"
+
+## rad1-26122700592be-028
+- Image rocov2-valid-004185: Gotera N et al. (2022), CC BY, via PubMed Central (PMC9121404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9121404>. Published caption: "Brain MRI axial view during T1 post-contrast showing interval increase in leptomeningeal enhancement (red arrows) during admission.MRI: magnetic resonance imaging"
+
+## rad1-26122700592be-040
+- Image rocov2-train-006416: Saifudheen K et al. (2011), CC BY, via PubMed Central (PMC3420747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420747>. Published caption: "Coronal T1-weighted contrast image shows enhancing lesion in the cavernous sinus bilaterally with sphenoid sinus fullness (black arrow)."
+
+## rad1-26122700592be-045
+- Image rocov2-test-009504: Chu S et al. (2022), CC BY, via PubMed Central (PMC9302454) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302454>. Published caption: "CECT brain axial view (bone window) showing fluid in the right mastoid air cells and middle ear cavity.CECT: contrast-enhanced computed tomography"
+
+## rad1-26122700592be-048
+- Image rocov2-train-027292: Dourado MLBF et al. (2021), CC BY, via PubMed Central (PMC8118631) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118631>. Published caption: "Magnetic resonance of the partial empty sella turcica."
+
+## rad1-26122700592be-051
+- Image rocov2-train-020293: Munakomi S et al. (2016), CC BY, via PubMed Central (PMC5302154) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5302154>. Published caption: "CT bone window showing a minimal osseous gap in the midline but no intracranial extension of the lesion."
+
+## rad1-26122700592be-073
+- Image rocov2-train-055447: Vasudevan B et al. (2010), CC BY, via PubMed Central (PMC2889648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2889648>. Published caption: "X-ray of the skull showing persisting splinter in the frontal area"
+
+## rad1-26122700592be-089
+- Image rocov2-valid-001146: Miller SC et al. (2022), CC BY, via PubMed Central (PMC9375571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375571>. Published caption: "Brain MRI scan. Demonstration of increased intracranial pressure on T1-weighted brain MRI scan, showing optic nerve sheath distension (arrow) and flattening of the posterior globes (arrowhead)"

@@ -9250,3 +9250,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-093
 - Image rocov2-valid-000436: Obeidat AE et al. (2021), CC BY, via PubMed Central (PMC8782628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782628>. Published caption: "Endoscopic ultrasound image (red arrow) shows a 15 mm mass in the head of the pancreas with no vascular invasion or surrounding pathological lymph nodes."
+
+## rad1-26122700592be-002
+- Image rocov2-valid-009873: Alotaibi MA et al. (2022), CC BY, via PubMed Central (PMC9013209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013209>. Published caption: "CT abdomen reveals huge ascitic fluid concentration (red arrows) that led to the push-down of the spleen to the level of the backbone (yellow arrow)CT: computed tomography"
+
+## rad1-26122700592be-005
+- Image rocov2-train-038850: Coskun A et al. (2013), CC BY, via PubMed Central (PMC3601006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3601006>. Published caption: "Rectal ımpulse body spray can on abdominal plain film."
+
+## rad1-26122700592be-011
+- Image rocov2-train-033657: Gálvez-Muñoz E et al. (2009), CC BY, via PubMed Central (PMC2731104) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2731104>. Published caption: "Computed tomography showing multiple solid lesions suggestive of metastases in both lobes of the liver, and a thickening of the medial wall-less curvature of the stomach and lymph node swelling around the gastro-hepatic ligament suspicious of gastric neoplasia"
+
+## rad1-26122700592be-013
+- Image rocov2-train-036040: Chinen K (2020), CC BY, via PubMed Central (PMC7703123) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7703123>. Published caption: "Non-contrast computed tomography of the abdomen. Irregular-shaped cavities containing abundant gas in the right lobe of the liver."
+
+## rad1-26122700592be-014
+- Image rocov2-train-059109: Bird NT et al. (2014), CC BY, via PubMed Central (PMC4046005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4046005>. Published caption: "CT demonstrated Sagittal View of Abdomen and Pelvis demonstrating gas locules in Right Iliopsoas Region."
+
+## rad1-26122700592be-019
+- Image rocov2-train-012264: Cabrita SV et al. (2009), CC BY, via PubMed Central (PMC2769318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769318>. Published caption: "Hyperintense hepatic lesion in T2- weighted images."
+
+## rad1-26122700592be-024
+- Image rocov2-train-055013: Jaha L et al. (2011), CC BY, via PubMed Central (PMC3169494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3169494>. Published caption: "CT scan of our patient with bullets."
+
+## rad1-26122700592be-030
+- Image rocov2-test-007458: Iftikhar S et al. (2022), CC BY, via PubMed Central (PMC9351716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9351716>. Published caption: "CT abdomen and pelvis with contrast (coronal images, soft tissue window) showing multiple loculated pockets of collection in the perineum, anterior and right hemi-pelvis surrounding the pubic bone. There are cortical erosions of bilateral pubic bones."
+
+## rad1-26122700592be-035
+- Image rocov2-train-044731: Lakshmanan S et al. (2020), CC BY, via PubMed Central (PMC7502416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7502416>. Published caption: "CT abdomen without contrast showing peripancreatic fat stranding greatest around the tail (red arrow). Gallbladder appeared normal without wall thickening or surrounding inflammatory changes and the common bile duct is not dilated."
+
+## rad1-26122700592be-039
+- Image rocov2-train-054227: Ercolino GR et al. (2019), CC BY, via PubMed Central (PMC6519491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519491>. Published caption: "Abdominal CECT. Nodules in small bowel (arrows) with early intense enhancement followed by progressive washout. Peritoneal nodules (arrowhead) and mesenteric lymph nodes (thin arrow). CECT, contrast enhanced CT."
+
+## rad1-26122700592be-041
+- Image rocov2-train-016384: Kamran S et al. (2020), CC BY, via PubMed Central (PMC7656275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7656275>. Published caption: "Abdominopelvic CT scan with contrast is primarily nonrevealing for a malignant process.Nonspecific gastric fold thickening in the fundus is observed ( arrow). An incidental finding in the liver was noted by a small focal hypoattenuation in the middle segment o"
+
+## rad1-26122700592be-042
+- Image rocov2-train-011563: Abd Kahar NN et al. (2021), CC BY, via PubMed Central (PMC7816843) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7816843>. Published caption: "CT image of a splenic mass"
+
+## rad1-26122700592be-043
+- Image rocov2-train-054382: Rajput D et al. (2021), CC BY, via PubMed Central (PMC7934605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934605>. Published caption: "CECT abdomen showing an exophytic gallbladder mass infiltrating liver parenchyma (yellow arrow)CECT: contrast-enhanced computed tomography."
+
+## rad1-26122700592be-052
+- Image rocov2-test-009854: Arora E et al. (2021), CC BY, via PubMed Central (PMC8679662) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8679662>. Published caption: "Abdominal computed tomography (CT) scan. Blue arrowhead points to the well-circumscribed mass arising from the posterior gastric wall."
+
+## rad1-26122700592be-066
+- Image rocov2-train-024936: Kyriazi MA et al. (2009), CC BY, via PubMed Central (PMC2803910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803910>. Published caption: "Abdominal CT scan image showing the well circumscribed lesion of the pancreatic head (the common bile duct stent is clearly discerned)."
+
+## rad1-26122700592be-070
+- Image rocov2-valid-000778: Alkhurmudi M et al. (2022), CC BY, via PubMed Central (PMC8905659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8905659>. Published caption: "US gallbladder transverse view with white arrows showing thickened wall"
+
+## rad1-26122700592be-072
+- Image rocov2-train-030936: Sommerhalder C et al. (2015), CC BY, via PubMed Central (PMC4320801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4320801>. Published caption: "Coronal view of contrasted CT demonstrating the hemoperitoneum with contrast blush."
+
+## rad1-26122700592be-074
+- Image rocov2-test-008539: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Axial view of a CT abdomen/pelvis showing capsular retraction (red arrow) as well as the “lollipop sign” (white arrow) CT: Computed Tomography"
+
+## rad1-26122700592be-082
+- Image rocov2-train-016062: Bouquot M et al. (2017), CC BY, via PubMed Central (PMC5700466) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5700466>. Published caption: "CT scan with contrast injection: axial view. The gastric wall is thickened (large arrow) in front of the pancreaticogastrostomy (thin arrow)"
+
+## rad1-26122700592be-100
+- Image rocov2-train-015330: Ahmad H et al. (2020), CC BY, via PubMed Central (PMC7796826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7796826>. Published caption: "Contrast enema with absence of haustrations in the distal segment denoted by “}.” The arrow denotes widening of the presacral space."

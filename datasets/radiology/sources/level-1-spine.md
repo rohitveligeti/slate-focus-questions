@@ -1600,3 +1600,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-077
 - Image rocov2-valid-002608: Lin TY et al. (2022), CC BY, via PubMed Central (PMC8938231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938231>. Published caption: "Magnetic resonance imaging for the spine in the axial plane. Magnetic resonance imaging (T2-weighted axial view) at the level of L5 shows short thickened pedicles (arrows), extremely decreased transverse diameter of the spinal canal (asterisk) and thickened la"
+
+## rad1-26122700592be-010
+- Image rocov2-train-053323: Li X et al. (2018), CC BY, via PubMed Central (PMC5882420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5882420>. Published caption: "Magnetic resonance imaging (T2-weighted) sagittal images revealed lesions that invaded the spinal canal (red arrow)."
+
+## rad1-26122700592be-031
+- Image rocov2-train-045521: Munakomi S et al. (2017), CC BY, via PubMed Central (PMC5701450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5701450>. Published caption: "Image showing screw pull-out in the occipital region."
+
+## rad1-26122700592be-068
+- Image rocov2-train-038868: Kodaira M et al. (2017), CC BY, via PubMed Central (PMC5607547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5607547>. Published caption: "Magnetic resonance imaging of the brachial plexus. Maximum intensity projection imaging of short TI inversion recovery (STIR) (inversion time/repetition time/echo time = 160/2,838/69 ms) indicated enlargement and hyperintensity of bilateral brachial plexuses, "
+
+## rad1-26122700592be-091
+- Image rocov2-train-004119: Rigsby RK et al. (2021), CC BY, via PubMed Central (PMC8498009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8498009>. Published caption: "Stitched sagittal T2-weighted images of the cervical, thoracic, and lumbar spine numbered by level at five years of age show a slit-like syrinx from the conus medullaris and tapering cranially to C6-7, which is most prominent in the lower cord (gray arrow)."

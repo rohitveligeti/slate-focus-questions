@@ -3847,3 +3847,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270055a38-100
 - Image rocov2-train-046024: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "Ocular US in a 25-year-old woman with trisomy 21 and persistent hyperplastic primary vitreous. Axial US image shows a right eye that is smaller than normal, with a linear echogenic tract extending from the posterior surface of the lens to the posterior ocular "
+
+## rad1-26122700592be-007
+- Image rocov2-test-009865: Alsaegh MA et al. (2022), CC BY, via PubMed Central (PMC9310489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310489>. Published caption: "An orthopantomogram (OPG) illustrating the presence of distal caries in both right and left mandibular second molars associated with impacted mandibular third molars"
+
+## rad1-26122700592be-008
+- Image rocov2-train-045143: de Souza Tolentino E et al. (2010), CC BY, via PubMed Central (PMC2933904) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933904>. Published caption: "Initial panoramic radiography showing well-defined radiolucent region, which contained an irregular radiopaque mass measuring 3 cm in diameter. This lesion occupied a zone from the lower left second molar area to the left ramus."
+
+## rad1-26122700592be-017
+- Image rocov2-test-003719: Mavani KJ et al. (2022), CC BY, via PubMed Central (PMC9166613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9166613>. Published caption: "Occlusal radiograph with palatally impacted 23"
+
+## rad1-26122700592be-058
+- Image rocov2-train-003215: Cortell-Ballester I et al. (2014), CC BY, via PubMed Central (PMC4134866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134866>. Published caption: "Orthopantomogram. Severe mandibular atrophy and 2 osseointegrated implants in the intermentonian region."
+
+## rad1-26122700592be-077
+- Image rocov2-train-016382: Capo JA et al. (2016), CC BY, via PubMed Central (PMC4923519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4923519>. Published caption: "CT scan of the maxillofacial region in coronal view showing a destructive lesion of the left hard palate growing into the maxillary sinus."
+
+## rad1-26122700592be-085
+- Image rocov2-valid-001060: Alarfaj AA et al. (2021), CC BY, via PubMed Central (PMC8720604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720604>. Published caption: "Axial cross section of a soft-tissue window CT image of the TGDC."
+
+## rad1-26122700592be-094
+- Image rocov2-train-020048: Gupta S et al. (2012), CC BY, via PubMed Central (PMC4155876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4155876>. Published caption: "Intraoral periapical radiograph revealing inverted impacted supernumerary tooth (case III)"
+
+## rad1-26122700592be-099
+- Image rocov2-train-046157: Al-Almaie S (2013), CC BY, via PubMed Central (PMC3819821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819821>. Published caption: "Baseline orthopantomogram showing that the subantral bone height was limited at the maxillary posterior left quadrant, with severely resorbed alveolar bone height at the site of the first maxillary molar."
