@@ -3382,3 +3382,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-099
 - Image rocov2-train-047342: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 3. Close up of Figure 2. The bladder is marked with an open arrowhead. The largest left diverticulum with a left sided position is marked with an open arrow."
+
+## rad1-2612270148148-010
+- Image rocov2-train-025874: Kamo M et al. (2021), CC BY, via PubMed Central (PMC8096766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096766>. Published caption: "Kinking of the upper ureter in a reconstructed excretory coronal CT image of a 63-year-old male (cited from [12]). In retrograde pyelography or computed tomography (CT) urography, kinking of the upper ureter is not rare, although usually ignored"
+
+## rad1-2612270148148-037
+- Image rocov2-valid-000530: AlHalak R et al. (2022), CC BY, via PubMed Central (PMC9424341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424341>. Published caption: "MRI showing the presence of an oval-shaped mass lesion arising from the base of the urinary bladder. The mass shows as low signal intensity on both T1 and T2 weighted images and enhances avidly following contrast medium administration."
+
+## rad1-2612270148148-056
+- Image rocov2-train-007977: El Madi A et al. (2014), CC BY, via PubMed Central (PMC4239442) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4239442>. Published caption: "Vesicoureteral reflux on a blind ending ureter"
+
+## rad1-2612270148148-070
+- Image rocov2-train-011432: Sultan A et al. (2021), CC BY, via PubMed Central (PMC8022761) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8022761>. Published caption: "MRI T1-weighted post-contrast showing enhancement of left spermatic cord."
+
+## rad1-2612270148148-077
+- Image rocov2-train-015247: Sarfati J et al. (2015), CC BY, via PubMed Central (PMC4469106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4469106>. Published caption: "Renal ultrasound at 28 weeks of gestation in the fetus with the p.R257X KAL1 mutation. The solid white arrow shows the normal right kidney with its pedicle (Doppler US). The dashed white arrow indicates the absence of the left kidney and renal pedicle"
+
+## rad1-2612270148148-079
+- Image rocov2-train-009465: Vaidyanathan S et al. (2010), CC BY, via PubMed Central (PMC2905713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905713>. Published caption: "Follow-up ultrasound of urinary bladder after inserting a 16 French Foley catheter with 20 mL balloon. The balloon of Foley catheter was located within urinary bladder (arrow), thus confirming correct placement of Foley catheter."
+
+## rad1-2612270148148-085
+- Image rocov2-valid-000350: Sharma P et al. (2021), CC BY, via PubMed Central (PMC8684352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684352>. Published caption: "CT scan - transverse section (image 2)Arrow indicates the presence of urachal remnant. CT: computed tomography"
+
+## rad1-2612270148148-099
+- Image rocov2-train-018977: Ramos Pacheco VH et al. (2016), CC BY, via PubMed Central (PMC6180888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180888>. Published caption: "Panoramic image of the abdominal ultrasound showing patent urachus, with presence of gas (arrow)."

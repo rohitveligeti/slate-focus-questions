@@ -11227,3 +11227,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-098
 - Image rocov2-valid-006042: Yamaguchi K et al. (2022), CC BY, via PubMed Central (PMC9068859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068859>. Published caption: "Esophagography after the initial operation. Right anterior oblique view. The residual esophagus is twisted at the height of the aortic arch, blocking the passage of barium"
+
+## rad1-2612270148148-001
+- Image rocov2-train-055938: Savran B et al. (2015), CC BY, via PubMed Central (PMC4648147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4648147>. Published caption: "Figure 1:Multiple foreign bodies in the distal part of esophagus and stomach."
+
+## rad1-2612270148148-003
+- Image rocov2-test-001056: Hundal J et al. (2022), CC BY, via PubMed Central (PMC9279128) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9279128>. Published caption: "Positron emission tomography demonstrating widespread metastasis, including left and right lobe of the liver and multiple bone metastases."
+
+## rad1-2612270148148-008
+- Image rocov2-test-004104: Majdoubi A et al. (2021), CC BY, via PubMed Central (PMC8683450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683450>. Published caption: "CT-scan of the abdomen; this image shows an umbilical mass"
+
+## rad1-2612270148148-009
+- Image rocov2-train-001939: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "I, CECT of the abdomen shows metastasis in Morison’s pouch (blue arrow) and in the anterior peritoneal surface of the liver (g green arrow) and a subcutaneous nodule (red arrow)."
+
+## rad1-2612270148148-011
+- Image rocov2-train-045195: Piao X et al. (2021), CC BY, via PubMed Central (PMC8378312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8378312>. Published caption: "CT abdomen and pelvis with contrast revealing moderate to severely distended stomach (white arrow) with abrupt caliber change in the proximal duodenum. There is also moderate dilatation of the common bile duct (arrowhead) with abrupt caliber change at the ampu"
+
+## rad1-2612270148148-012
+- Image rocov2-train-039808: Yamada R et al. (2017), CC BY, via PubMed Central (PMC5574221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574221>. Published caption: "Endoscopic ultrasound findings. A dumbbell-shaped mass was present in the body of the pancreas."
+
+## rad1-2612270148148-013
+- Image rocov2-train-010541: Calcagno P et al. (2018), CC BY, via PubMed Central (PMC6325026) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6325026>. Published caption: "Abdominal computed tomography (CT) scan.Intraparietal nodule (2 x 3 cm) of the gastric lesser curvature (arrow)."
+
+## rad1-2612270148148-015
+- Image rocov2-valid-009726: Hassan M et al. (2021), CC BY, via PubMed Central (PMC8752412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752412>. Published caption: "Computed tomography axial view at the level of lumber spine, showed marked abdominopelvic ascites."
+
+## rad1-2612270148148-023
+- Image rocov2-train-015466: Widlus DM (2011), CC BY, via PubMed Central (PMC3714051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714051>. Published caption: "Coronal view shows the thick-walled appendix with stranding (short arrows). An appendicolith is clearly seen (long arrow)."
+
+## rad1-2612270148148-029
+- Image rocov2-train-048914: Ogunlesi TA et al. (2016), CC BY, via PubMed Central (PMC5012754) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5012754>. Published caption: "Plain abdominal X-Ray (erect) showing single huge air bubble in the stomach"
+
+## rad1-2612270148148-041
+- Image rocov2-train-037839: Ghanaati H et al. (2012), CC BY, via PubMed Central (PMC3522342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522342>. Published caption: "A 40-year-old man presenting with pain in the flank and abdomen together with flank tenderness. CT scan without contrast shows a soft tissue mass (arrow) which is located in the retroperitoneal area at the level of the fourth and fifth lumbar vertebrae."
+
+## rad1-2612270148148-049
+- Image rocov2-valid-003754: Sharawi S et al. (2022), CC BY, via PubMed Central (PMC9520956) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9520956>. Published caption: "CT abdomen and pelvis with sub-centimeter lymph nodes and surrounding haziness and stranding in the root of the mesentery (red arrow)"
+
+## rad1-2612270148148-055
+- Image rocov2-train-009706: Hefny AF et al. (2018), CC BY, via PubMed Central (PMC6197948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197948>. Published caption: "Axial CT scan of the abdomen showing distended colon (arrow) and compressed stomach (arrow head) by extrinsic compression of the colon."
+
+## rad1-2612270148148-058
+- Image rocov2-train-043717: Beuran M et al. (2010), CC BY, via PubMed Central (PMC3018996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018996>. Published caption: "Abdominal CT. Degree Ⅳ liver laceration. Black arrow – right hepatic vein."
+
+## rad1-2612270148148-063
+- Image rocov2-train-015453: Oulad Amar A et al. (2021), CC BY, via PubMed Central (PMC8149120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8149120>. Published caption: "Non-contrast-enhanced CT scan after endoscopic retrograde cholangiopancreatography. The image shows biliary leakage at the hilar level (blue star) with opacification of an intrahepatic bile duct at segment IV: duct of Luschka (orange arrow)CT: computed tomogra"
+
+## rad1-2612270148148-076
+- Image rocov2-valid-004015: Ansari SA et al. (2022), CC BY, via PubMed Central (PMC8846421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8846421>. Published caption: "CT with angiography showing hemoperitoneum with hemorrhagic varix (black arrow); coronal view."
+
+## rad1-2612270148148-086
+- Image rocov2-train-057362: Mirza B et al. (2012), CC BY, via PubMed Central (PMC3418032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418032>. Published caption: "Figure 2: CT scan showing a hypo-dense intraluminal bowel mass."
+
+## rad1-2612270148148-087
+- Image rocov2-train-031291: Nemeth K et al. (2015), CC BY, via PubMed Central (PMC4380387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4380387>. Published caption: "Coronal view of the caecum with multiple diverticulae, one of which has a dense wall (white arrow)."
+
+## rad1-2612270148148-095
+- Image rocov2-train-006658: Garg N et al. (2017), CC BY, via PubMed Central (PMC5395791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5395791>. Published caption: "A mass at the ascending colon demonstrated on CT scan of abdomen and pelvis. The arrow showed a circumferential thickening of a segment of ascending colon due to colonic mass"
+
+## rad1-2612270148148-097
+- Image rocov2-train-055851: Jandou I et al. (2021), CC BY, via PubMed Central (PMC8175409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8175409>. Published caption: "CT showed multiple hypodense left retroperitoneal lesions taking PDC heterogeneously measuring 45/20 mm, from the adrenal lodge to the lower pole of the kidney."
+
+## rad1-2612270148148-100
+- Image rocov2-train-032045: Cochrane J et al. (2015), CC BY, via PubMed Central (PMC4381724) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4381724>. Published caption: "CT abdomen/pelvis done at outside hospital at time of admission showing fluid collection around the pancreatic tail and splenic flexure 4.7 cm."

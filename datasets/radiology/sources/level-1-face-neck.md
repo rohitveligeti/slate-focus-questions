@@ -4975,3 +4975,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-090
 - Image rocov2-train-020874: Velez I et al. (2011), CC BY, via PubMed Central (PMC3350266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350266>. Published caption: "Case 4. Panoramic radiograph showing lytic area with floating teeth. Maxilla."
+
+## rad1-2612270148148-016
+- Image rocov2-train-049623: Reddy GS et al. (2013), CC BY, via PubMed Central (PMC3576790) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3576790>. Published caption: "Orthopantomograph showing multiple supernumerary impacted teeth."
+
+## rad1-2612270148148-018
+- Image rocov2-train-016369: Veros K et al. (2012), CC BY, via PubMed Central (PMC3395378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3395378>. Published caption: "Contrast-enhanced CT (puffed cheek method) revealed a well-defined, enhanced, round soft-tissue mass of the left cheek over the buccinator muscle (arrow) measuring 13.8 × 9 mm along with a tiny satellite lesion (arrowhead)."
+
+## rad1-2612270148148-027
+- Image rocov2-train-034787: Ruan J et al. (2015), CC BY, via PubMed Central (PMC4432982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4432982>. Published caption: "Computed Tomography Carotid Angiography showing the higher density mass (3.6*5.9 cm) of right neck connected with a branch of the subclavicular artery and compressed the right carotid artery and trachea."
+
+## rad1-2612270148148-033
+- Image rocov2-train-029189: Vasan S et al. (2015), CC BY, via PubMed Central (PMC4709753) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4709753>. Published caption: "Axial image at the level of nasal cavity shows an irregular soft tissue mass in the left (arrow) and right (curved arrow) lateral walls of nasal cavity with complete destruction of the nasal septum"
+
+## rad1-2612270148148-045
+- Image rocov2-train-038902: Hashemi H et al. (2021), CC BY, via PubMed Central (PMC8276348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8276348>. Published caption: "FDG PET/CT showing an increased uptake on the right side of the mouth corresponding to the right side of the tongue and cheek."
+
+## rad1-2612270148148-053
+- Image rocov2-train-003586: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8019145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019145>. Published caption: "Coronal section of CECT demonstrating enlarged left upper posterior and mid jugular lymph nodes. Some of the nodes have central hypo enhancement with peripheral ring enhancement suggesting a necrotic process (marked with white arrows)CECT: contrast-enhanced co"
+
+## rad1-2612270148148-054
+- Image rocov2-train-039427: Abu-Mostafa N et al. (2015), CC BY, via PubMed Central (PMC4554248) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554248>. Published caption: "The left inverted upper third molar."
+
+## rad1-2612270148148-075
+- Image rocov2-test-009220: Kawatsuki A et al. (2022), CC BY, via PubMed Central (PMC9585044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9585044>. Published caption: "CT image of the bilateral neck lymphadenopathy (arrows)"
+
+## rad1-2612270148148-078
+- Image rocov2-train-045622: Zamfir MR (2015), CC BY, via PubMed Central (PMC4397513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4397513>. Published caption: "Maxillary sinus polyp"
+
+## rad1-2612270148148-090
+- Image rocov2-train-002761: Park P et al. (2017), CC BY, via PubMed Central (PMC5758121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5758121>. Published caption: "Assessment of septal deviation with computed tomography (CT). The presence of septal deviation was evaluated using coronal CT scans. The superior insertion of the nasal septum at the crista galli (C), its inferior insertion at the level of the anterior nasal s"
+
+## rad1-2612270148148-094
+- Image rocov2-test-000315: Koc G et al. (2022), CC BY, via PubMed Central (PMC8940946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8940946>. Published caption: "a. The ultrasonography image acquired on the transverse plane reveals cervical extension of the thymus (arrows) located anterior to the cervical trachea (asterisk) in a one-year-old boy. The thymic length was measured on the same plane in mm. Note the typical "
+
+## rad1-2612270148148-098
+- Image rocov2-test-003586: Lee JEH et al. (2021), CC BY, via PubMed Central (PMC8788891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8788891>. Published caption: "Axial T1-weighted (fat suppression) post-contrasted MRI orbit image.MRI orbit image showed the dilated left and right superior ophthalmic veins (white arrows). The bilateral superior ophthalmic veins were opacified by contrast with no filling defect seen withi"

@@ -1714,3 +1714,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-088
 - Image rocov2-train-045155: Jindal G et al. (2009), CC BY, via PubMed Central (PMC2800935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800935>. Published caption: "Transabdominal USG showing right endometrial cavity distended with fluid containing low-level internal echoes and grossly distended right cervix"
+
+## rad1-2612270148148-004
+- Image rocov2-train-013238: Aziz MU et al. (2015), CC BY, via PubMed Central (PMC4641280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641280>. Published caption: "HSG showing bilateral tubal blockage resulting in hydrosalpinx."
+
+## rad1-2612270148148-032
+- Image rocov2-train-029309: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Pelvic angiogram—early arterial phase. Both internal iliac arteries (arrowed) show extensive abnormal arterial supply to the uterus, more evident on the left."
+
+## rad1-2612270148148-059
+- Image rocov2-test-009839: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9527131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9527131>. Published caption: "Computerized tomography of the abdomen and pelvis.Heterogeneously enhancing mass (red arrow)."
+
+## rad1-2612270148148-065
+- Image rocov2-train-009196: Ouyang Y et al. (2015), CC BY, via PubMed Central (PMC4654878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4654878>. Published caption: "Ultrasound findings of a HCSP. Longitudinal section of the uterus showing the coexistance of an intrauterine pregnancy with a live embryo (F2, crown–rump length:11.1 mm) and a gestational sac with a dead embryo (F1, crown–rump length:3 mm) implanted into the l"
+
+## rad1-2612270148148-068
+- Image rocov2-train-060068: Wilde S et al. (2009), CC BY, via PubMed Central (PMC2766886) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766886>. Published caption: "A 59-year-old woman with an abdominal mass and discomfort. Sagittal T2W MRI image shows a 15-cm pedunculated, subserosal fibroid arising from the anterior uterus. There is also a small intramural fibroid lying posteriorly"
+
+## rad1-2612270148148-072
+- Image rocov2-train-012321: Zhu X et al. (2015), CC BY, via PubMed Central (PMC4602529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602529>. Published caption: "A gestational sac implanted in the previous cesarean scar (sagittal view of the magnetic resonance imaging)."
+
+## rad1-2612270148148-082
+- Image rocov2-train-008558: Saka R et al. (2021), CC BY, via PubMed Central (PMC7788117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788117>. Published caption: "Prenatal ultrasonography revealing polyhydramnios and dilated stomach (arrow) (Case 1)"

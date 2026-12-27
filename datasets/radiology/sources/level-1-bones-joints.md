@@ -4936,3 +4936,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-070
 - Image rocov2-train-013351: Eden JK et al. (2020), CC BY, via PubMed Central (PMC7527007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527007>. Published caption: "Plain skull film digital X-ray—demonstrating classic multiple lytic calvarial lesions often termed “rain drop” lesions or “pepper pot” skull."
+
+## rad1-2612270148148-021
+- Image rocov2-valid-005083: Basak B et al. (2021), CC BY, via PubMed Central (PMC8636186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636186>. Published caption: "CT scan axial view.CT showing osteolytic lesion in the left 12th rib with the remodeling of the adjacent bone and a lobulated periosteal pattern with mild compression of the adjacent muscles."
+
+## rad1-2612270148148-034
+- Image rocov2-train-053585: McDonald MD et al. (2018), CC BY, via PubMed Central (PMC6089477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6089477>. Published caption: "Axial fused PET/CT of the right shoulder demonstrating a hypermetabolic bone and soft tissue lesion involving the proximal right humerus.PET/CT: Positron emission tomography/computed tomography."
+
+## rad1-2612270148148-039
+- Image rocov2-valid-003838: Pierro A et al. (2021), CC BY, via PubMed Central (PMC8707516) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8707516>. Published caption: "Coronal CT image of (yellow arrowheads) bilateral femoral focal intra-medullary high CT density lesions in a patient with MM."
+
+## rad1-2612270148148-047
+- Image rocov2-train-058091: Khanduri S et al. (2017), CC BY, via PubMed Central (PMC5435127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435127>. Published caption: "Anteroposterior (AP) view of left upper limb. Radiograph shows complete encasement of radius by thick periosteal new bone with resultant cortical widening (arrow). Relative sparing of epiphysis and metaphysis is noted."
+
+## rad1-2612270148148-057
+- Image rocov2-train-046641: Papathanassiou ZG et al. (2011), CC BY, via PubMed Central (PMC3372282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3372282>. Published caption: "Axial PDWSE exhibits an intermuscular soft tissue mass that is hypointense relative to subcutaneous fat (arrow)."
+
+## rad1-2612270148148-066
+- Image rocov2-train-004566: Tiwari V et al. (2018), CC BY, via PubMed Central (PMC6132596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132596>. Published caption: "Plain radiograph of chest with bilateral arms - anteroposterior view.Heterotopic ossification was seen in the soft tissues around humerus on both sides (white arrows), extending through the axilla to the chest wall."
+
+## rad1-2612270148148-071
+- Image rocov2-train-048615: Ratnaraj F et al. (2016), CC BY, via PubMed Central (PMC5168445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5168445>. Published caption: "X-ray of right hand, severe degenerative changes at the fourth PIP joint with medial subluxation of the middle phalanx, and periosteal reaction."
+
+## rad1-2612270148148-088
+- Image rocov2-train-021235: Teunis A et al. (2017), CC BY, via PubMed Central (PMC5610820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5610820>. Published caption: "Coronal three-dimensional T1-weighted volumetric interpolated breath-hold image shows compression of the infraclavicular part of the brachial plexus (white arrow) by an inferior bone fragment (white arrowhead)."

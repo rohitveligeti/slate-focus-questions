@@ -6646,3 +6646,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-096
 - Image rocov2-train-034521: Rameh C et al. (2009), CC BY, via PubMed Central (PMC2814130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2814130>. Published caption: "Contrast Enhanced computed tomography scan of the neck showing the right carotid stent occluded with no blood flow in the lumen. The carotid is surrounded by the ulcerative mass."
+
+## rad1-2612270148148-020
+- Image rocov2-valid-006915: Campiche DE et al. (2021), CC BY, via PubMed Central (PMC8536415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8536415>. Published caption: "Coronary computed tomography showing the hypoplasic birth of right coronary artery (red arrow) originating close to the left sinus of Valsalva with further high-risk path between the aorta and the pulmonary artery."
+
+## rad1-2612270148148-040
+- Image rocov2-train-031739: Jex N et al. (2021), CC BY, via PubMed Central (PMC8311273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8311273>. Published caption: "Late Gadolinium Enhanced Cardiac Magnetic Resonance Image of the Right Atrial Mass"
+
+## rad1-2612270148148-052
+- Image rocov2-train-003435: Bharati A et al. (2016), CC BY, via PubMed Central (PMC6195934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195934>. Published caption: "Transthoracic echocardiography (four-chamber view). Echocardiography shows a large left paracardiac lesion (star) widely communicating with the LA. LA, left atrium; LV, left ventricle."
+
+## rad1-2612270148148-060
+- Image rocov2-test-005732: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9199580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9199580>. Published caption: "Computed tomography scan of the abdomen and pelvis view showing hypodensities and locules of air (arrows) within the intrahepatic and infra hepatic inferior vena cava."
+
+## rad1-2612270148148-069
+- Image rocov2-train-059348: Murray LW et al. (2021), CC BY, via PubMed Central (PMC8352576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352576>. Published caption: "CT coronal image showing solar powered garden light proximity to diaphragm and cardiac border."
+
+## rad1-2612270148148-073
+- Image rocov2-test-008278: Strom T et al. (2022), CC BY, via PubMed Central (PMC8938081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8938081>. Published caption: "CT angiogram demonstrating AAO (arrow) with hypoperfusion of the left kidney."
+
+## rad1-2612270148148-084
+- Image rocov2-test-000386: Salem M et al. (2022), CC BY, via PubMed Central (PMC8909683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8909683>. Published caption: "Visualization of a left atrial CM in a computed tomography scan with contrast medium."
+
+## rad1-2612270148148-091
+- Image rocov2-train-005902: Tagowski M et al. (2014), CC BY, via PubMed Central (PMC4180205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180205>. Published caption: "Sagittal contrast-enhanced CT scan of AEF."

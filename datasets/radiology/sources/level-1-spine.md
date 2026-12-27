@@ -1909,3 +1909,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-100
 - Image rocov2-train-006937: Kahn DE et al. (2011), CC BY, via PubMed Central (PMC4010061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010061>. Published caption: "Sagittal view of the lumbar spine on CT reveals a calcified L2-L3 disc bulge with narrowing of the intervertebral disc space."
+
+## rad1-2612270148148-046
+- Image rocov2-test-001272: Kurosawa S et al. (2022), CC BY, via PubMed Central (PMC8863998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8863998>. Published caption: "Preoperative sagittal T1-weighted magnetic resonance imaging revealed a mass in the posterior portion of the third thoracic vertebra"
+
+## rad1-2612270148148-064
+- Image rocov2-train-021823: Metoui L et al. (2013), CC BY, via PubMed Central (PMC3870097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870097>. Published caption: "T2 high sign with dural sac compression."
+
+## rad1-2612270148148-080
+- Image rocov2-test-003271: Kotecki M et al. (2021), CC BY, via PubMed Central (PMC8704570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704570>. Published caption: "Lateral radiograph in flexion (indicated by white arrow) in a 13-year-old girl showing subaxial subluxation at C2/C3 level (black arrow)."
+
+## rad1-2612270148148-083
+- Image rocov2-test-009764: Adebolu OI et al. (2022), CC BY, via PubMed Central (PMC9022470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022470>. Published caption: "Sagittal STIR MR image of the lumbar spine showing an abnormal signal within the disc space and subtle signal abnormality along the endplates at L3–L4 as well as an epidural collection posteriorly at L2–L3 (originator: Jennifer Sommer)."

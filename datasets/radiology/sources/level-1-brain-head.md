@@ -4627,3 +4627,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-062
 - Image rocov2-train-029241: Bisinotto HS et al. (2021), CC BY, via PubMed Central (PMC8029941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029941>. Published caption: "A 77-year-old female patient who presented with short-term memory loss and attention deficit. Coronal T1-weighted MRI sequence showing enlargement of the temporal horns and a reduction in the volume of the hippocampi."
+
+## rad1-2612270148148-002
+- Image rocov2-valid-003132: Alnass AJ et al. (2021), CC BY, via PubMed Central (PMC8557859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557859>. Published caption: "Magnetic resonance image of the brain demonstrating revealed an increased signal in the subcortical area posteriorly (arrows)."
+
+## rad1-2612270148148-007
+- Image rocov2-train-030408: Cruz AS et al. (2016), CC BY, via PubMed Central (PMC4859818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4859818>. Published caption: "Axial View - MRIEnhanced T1-weighted axial view illustrating the lesion in the right cerebellum."
+
+## rad1-2612270148148-017
+- Image rocov2-valid-006341: Murai Y et al. (2021), CC BY, via PubMed Central (PMC8589854) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589854>. Published caption: "Anterior posterior view of magnetic resonance angiography findings in patient 7 indicating aplasia of the left internal carotid artery (white arrow)."
+
+## rad1-2612270148148-026
+- Image rocov2-train-053630: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "sagittal T2 W sequence shows a dysplastic cerebellum with an enlarged posterior fossa.(black arrow)."
+
+## rad1-2612270148148-028
+- Image rocov2-test-004995: Cisowska-Adamiak M et al. (2022), CC BY, via PubMed Central (PMC9313183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9313183>. Published caption: "FLAIR MRI sequence of the brain showing hyperintense bands in the parieto-occipital areas on both sides."
+
+## rad1-2612270148148-035
+- Image rocov2-train-008553: Vaswani AK et al. (2014), CC BY, via PubMed Central (PMC4062848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4062848>. Published caption: "Postcontrast T1WI shows only dilated ventricles with no evidence of meningeal enhancement."
+
+## rad1-2612270148148-093
+- Image rocov2-train-023845: Lim JW et al. (2010), CC BY, via PubMed Central (PMC2964789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964789>. Published caption: "T1-weighted gadolinium-enhanced axial magnetic resonance (MR) images (B) showing an inhomogenous enhancing mass in the pineal gland"

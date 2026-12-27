@@ -11458,3 +11458,78 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148932-097
 - Image rocov2-train-033072: Winterton J et al. (2020), CC BY, via PubMed Central (PMC7752392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752392>. Published caption: "CT scan demonstrating pneumopericardium"
+
+## rad1-2612270148148-005
+- Image rocov2-train-011727: Paul M et al. (2021), CC BY, via PubMed Central (PMC8302393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302393>. Published caption: "Chest x-ray showing subcutaneous emphysema (red arrows) and pneumomediastinum (white arrows)"
+
+## rad1-2612270148148-006
+- Image rocov2-train-009890: Emperador F et al. (2020), CC BY, via PubMed Central (PMC7510178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7510178>. Published caption: "Lung ultrasound image showing B-lines (arrows) 24 hours after cardiac surgery"
+
+## rad1-2612270148148-014
+- Image rocov2-train-009057: Qader AQ et al. (2021), CC BY, via PubMed Central (PMC8167805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167805>. Published caption: "The gastric fundus is located posteriorly, while the greater curvature and the lesser curvature are reversed (arrow showing greater curvature) on the right side of the mediastinum. The pylorus lies at the expected location of gastro-oesophageal junction."
+
+## rad1-2612270148148-019
+- Image rocov2-test-004166: Luu T et al. (2022), CC BY, via PubMed Central (PMC9233555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9233555>. Published caption: "White arrows show left lower lobe infiltrate and right lung nodule on chest CT.CT: computed tomography"
+
+## rad1-2612270148148-022
+- Image rocov2-train-054384: Qiu Y et al. (2021), CC BY, via PubMed Central (PMC7968162) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968162>. Published caption: "CT sagittal reconstruction image of the chest. The figure shows that a slender fish bone traverses the esophagus, mediastinum, and left main bronchus"
+
+## rad1-2612270148148-024
+- Image rocov2-train-040873: Zhang P et al. (2021), CC BY, via PubMed Central (PMC7917367) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7917367>. Published caption: "Multiple massive or patchy high-density shadows in the left upper lobe of the lung before any treatment (red circle)."
+
+## rad1-2612270148148-025
+- Image rocov2-train-012267: Bekdache O et al. (2014), CC BY, via PubMed Central (PMC4165736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4165736>. Published caption: "Mass lesion localized in the upper lobe of the left lung and encasing the origin of the left pulmonary artery (white arrow)."
+
+## rad1-2612270148148-030
+- Image rocov2-test-008075: Krishna V et al. (2022), CC BY, via PubMed Central (PMC9315775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9315775>. Published caption: "Multiple small nodules (blue arrows). Few show ‘tree in bud pattern’ in left lung parenchyma."
+
+## rad1-2612270148148-031
+- Image rocov2-train-057160: Hu X et al. (2020), CC BY, via PubMed Central (PMC7685805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7685805>. Published caption: "CT imaging of the chest demonstrated a density soft tissue mass in the lateral segment of the right middle lobe."
+
+## rad1-2612270148148-036
+- Image rocov2-train-018276: de Jesus NP et al. (2008), CC BY, via PubMed Central (PMC2527547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2527547>. Published caption: "CT scan; CT scan confirmed mediastinal abnormality, demonstrating a 6-cm mass in the anterior mediastinum."
+
+## rad1-2612270148148-038
+- Image rocov2-train-052153: Hannan LM et al. (2012), CC BY, via PubMed Central (PMC3572892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3572892>. Published caption: "Representative image from CT pulmonary angiogram February 2009; diffuse infiltrates with interlobular septal thickening."
+
+## rad1-2612270148148-042
+- Image rocov2-test-007855: Liu J et al. (2022), CC BY, via PubMed Central (PMC9331912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9331912>. Published caption: "Normal Lung Ultrasound Manifestation. On B-mode ultrasound, the pleural line and A-line were parallel to each other, which formed a kind of bamboo-like ultrasound image, i.e., the bamboo sign."
+
+## rad1-2612270148148-043
+- Image rocov2-train-058341: Sarin YK et al. (2013), CC BY, via PubMed Central (PMC3754399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754399>. Published caption: "Figure 1: Plain Radiograph of the chest showing a 10 x 10cm opacity in the right lower zone of lung."
+
+## rad1-2612270148148-044
+- Image rocov2-train-052935: Muheremu A et al. (2015), CC BY, via PubMed Central (PMC4315077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4315077>. Published caption: "Case one. Chest computed tomography scan showing several newly developed nodules, the largest being 7 mm in diameter, at the last follow-up examination 33 months after the first surgery."
+
+## rad1-2612270148148-048
+- Image rocov2-train-006202: Alzghoul B et al. (2017), CC BY, via PubMed Central (PMC5467281) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5467281>. Published caption: "Single frontal view CXR showing the tip of the left IJ CVL extending left of the aortic arch towards the left lung field."
+
+## rad1-2612270148148-050
+- Image rocov2-train-029530: Estrada C et al. (2012), CC BY, via PubMed Central (PMC3504275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3504275>. Published caption: "Chest CT scan without intravenous contrast on initial admission showing patchy infiltrates and a “halo sign” surrounding a right lower lobe lesion."
+
+## rad1-2612270148148-051
+- Image rocov2-train-047740: Marruchella A et al. (2010), CC BY, via PubMed Central (PMC2831900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831900>. Published caption: "Chest CT scan at the level of main carina, showing bilateral areas of increased attenuation with a prevalent pattern of ground glass opacities. Scattered micronodules can be observed."
+
+## rad1-2612270148148-061
+- Image rocov2-test-005141: Figueiredo L et al. (2022), CC BY, via PubMed Central (PMC9012560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012560>. Published caption: "CT scan (coronal view) showing a left pulmonary empyema (blue arrow)."
+
+## rad1-2612270148148-062
+- Image rocov2-train-016612: Grover K et al. (2015), CC BY, via PubMed Central (PMC4578829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4578829>. Published caption: "Chest X-ray on admission showing worsening bilateral lung opacities."
+
+## rad1-2612270148148-067
+- Image rocov2-train-004441: Madeira M et al. (2011), CC BY, via PubMed Central (PMC3039618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039618>. Published caption: "Mammographic findings. Noncalcified high density mass of right breast."
+
+## rad1-2612270148148-074
+- Image rocov2-train-059620: Olivera Arencibia Y et al. (2018), CC BY, via PubMed Central (PMC6317091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6317091>. Published caption: "CXR showed diffuse bilateral infiltrates in a “snowstorm” pattern."
+
+## rad1-2612270148148-081
+- Image rocov2-train-046433: Salhan D et al. (2017), CC BY, via PubMed Central (PMC5591935) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5591935>. Published caption: "CXR on admission showing large right-sided infiltrate."
+
+## rad1-2612270148148-089
+- Image rocov2-train-039242: Malur PR et al. (2009), CC BY, via PubMed Central (PMC2876701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876701>. Published caption: "X-ray chest, PA view, showing non-homogenous mass lesion near the left hilum"
+
+## rad1-2612270148148-092
+- Image rocov2-train-000922: Tahiri LL et al. (2013), CC BY, via PubMed Central (PMC3623763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623763>. Published caption: "Computed tomography (CT) scan showing intrathoracal displacement of two-thirds of the liver."
+
+## rad1-2612270148148-096
+- Image rocov2-train-052431: Kudari M et al. (2016), CC BY, via PubMed Central (PMC6195914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195914>. Published caption: "Review of a previous radiograph revealed paravertebral masses."
