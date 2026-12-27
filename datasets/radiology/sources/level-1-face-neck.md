@@ -3976,3 +3976,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-084
 - Image rocov2-train-058857: Rizvi O et al. (2020), CC BY, via PubMed Central (PMC7450344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7450344>. Published caption: "Axial CT neck with contrast demonstrating a right subglottic mass."
+
+## rad1-2612270054d22-008
+- Image rocov2-train-021276: Ishida M et al. (2011), CC BY, via PubMed Central (PMC4412090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4412090>. Published caption: "Cervical CT images of Case 1. Bilateral swelling of the submandibular glands (arrows)."
+
+## rad1-2612270054d22-010
+- Image rocov2-train-053345: Mitsea A et al. (2015), CC BY, via PubMed Central (PMC4663060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4663060>. Published caption: "A distomolar located in the lower right area."
+
+## rad1-2612270054d22-017
+- Image rocov2-train-045665: Cengiz A et al. (2018), CC BY, via PubMed Central (PMC5996607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5996607>. Published caption: "Whole body 18F-FDG PET/CT imaging revealed high FDG accumulation in the larynx, lung parenchyma and milimetric cervical lymph nodes"
+
+## rad1-2612270054d22-018
+- Image rocov2-train-025239: Rajati M et al. (2014), CC BY, via PubMed Central (PMC3989878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3989878>. Published caption: "T2-MRI showing fluid in the ear and sinuses"
+
+## rad1-2612270054d22-020
+- Image rocov2-train-016890: Agustín-Panadero R et al. (2015), CC BY, via PubMed Central (PMC4368009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4368009>. Published caption: "Periapical radiograph show a root canal treatment and periapical lesion."
+
+## rad1-2612270054d22-032
+- Image rocov2-train-007611: Shi W et al. (2015), CC BY, via PubMed Central (PMC4301507) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4301507>. Published caption: "Computed tomography scan of a soft-tissue mass located adjacent to the right submandibular gland."
+
+## rad1-2612270054d22-043
+- Image rocov2-test-000215: Mikušková K et al. (2022), CC BY, via PubMed Central (PMC9013172) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9013172>. Published caption: "A panoramic radiograph taken in July 2020 showing generalized external cervical root resorption"
+
+## rad1-2612270054d22-058
+- Image rocov2-train-052723: Cyril G et al. (2020), CC BY, via PubMed Central (PMC7704157) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704157>. Published caption: "Axial cut of CT showing considerable enlargement of the tonsils (Red arrow)."
+
+## rad1-2612270054d22-064
+- Image rocov2-train-006132: Danapal P et al. (2021), CC BY, via PubMed Central (PMC8310900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8310900>. Published caption: "CECT brain/orbit shows left periorbital soft tissue thickening and enhancement suggestive of inflammatory/infective changes. CECT: contrast-enhanced computed tomography"
+
+## rad1-2612270054d22-066
+- Image rocov2-train-019934: Vijayananthan A et al. (2008), CC BY, via PubMed Central (PMC3097711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097711>. Published caption: "CT of temporal bone - axial image, in bone window showing soft tissue filling up the external auditory canal and the middle ear (long white arrows). The bony fragments are clearly seen in this window. (short black arrows)."
+
+## rad1-2612270054d22-070
+- Image rocov2-valid-007888: Kuo CC et al. (2021), CC BY, via PubMed Central (PMC8570767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570767>. Published caption: "Axial CT scan without contrast at the level of the maxillary sinus in soft tissue window depicting the erosive, right sided nasal mass arising from the cartilaginous septum (arrow)."
+
+## rad1-2612270054d22-095
+- Image rocov2-test-000240: Shah HY et al. (2022), CC BY, via PubMed Central (PMC9234596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234596>. Published caption: "CT showing a foreign object in the frontal sinus.Parasagittal CT of the paranasal sinuses on bone window showing 9.5 mm wide foreign object (air pellet) in the inferior aspect of the frontal sinus."

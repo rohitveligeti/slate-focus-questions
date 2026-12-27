@@ -9763,3 +9763,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-089
 - Image rocov2-train-041825: Herreros B et al. (2018), CC BY, via PubMed Central (PMC6161313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6161313>. Published caption: "Chest X-ray on 7th day: Bilateral interstitial infiltrates."
+
+## rad1-2612270054d22-004
+- Image rocov2-train-039492: Borem LMA et al. (2017), CC BY, via PubMed Central (PMC5656082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5656082>. Published caption: "Posteroanterior chest X-ray showing pneumomediastinum (arrowheads), together with extensive subcutaneous emphysema in the supraclavicular and axillary regions (arrows)."
+
+## rad1-2612270054d22-006
+- Image rocov2-train-046387: Cunha FM et al. (2016), CC BY, via PubMed Central (PMC4815244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4815244>. Published caption: "Neck and thorax computed tomography scan showing the heterogeneous 67 × 46 × 52 mm mass in the anterior mediastinum – axial section"
+
+## rad1-2612270054d22-011
+- Image rocov2-train-030264: Nguyen M et al. (2018), CC BY, via PubMed Central (PMC6199147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6199147>. Published caption: "Computed tomography (CT) scan of the chest showing bilateral patchy opacities"
+
+## rad1-2612270054d22-016
+- Image rocov2-train-019121: Belok SH et al. (2020), CC BY, via PubMed Central (PMC7585559) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585559>. Published caption: "Computed Tomography coronal image through the chest of a patient wih EVALI showing bilateraly patchy ground glass opacities"
+
+## rad1-2612270054d22-021
+- Image rocov2-train-041645: Paul M et al. (2021), CC BY, via PubMed Central (PMC8336297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336297>. Published caption: "CT scan of chest with IV contrast showing bilateral axillary lymphadenopathy with the largest one measuring approximately 3.1 x 2.4 cm lymph node in the right axilla"
+
+## rad1-2612270054d22-025
+- Image rocov2-test-005451: Chowdhury T et al. (2022), CC BY, via PubMed Central (PMC9126421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126421>. Published caption: "CT showing a thin-walled cavitary lesion in the apical segment of the right upper lobe. The red arrow is pointing to the thin walls of the cavitation, and the blue arrow is pointing to the cavitation as a whole."
+
+## rad1-2612270054d22-035
+- Image rocov2-train-007680: Adhikari R et al. (2021), CC BY, via PubMed Central (PMC8007202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007202>. Published caption: "Computed tomography (CT) chest (cross-sectional view) - Bilateral lung infiltrates due to EVALIEVALI: E-cigarette or vaping product use-associated lung injury"
+
+## rad1-2612270054d22-038
+- Image rocov2-valid-001792: Zhou W et al. (2021), CC BY, via PubMed Central (PMC8570766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8570766>. Published caption: "Case 1: A 37-year-old woman with MUMPC presented with a hypoechoic mass (1.7 × 1.5 × 1.4 cm) in the left breast. Subcutaneous and retromammary fat layers were both infiltrated (white and dotted arrow)."
+
+## rad1-2612270054d22-040
+- Image rocov2-train-024841: Mathiselvan N et al. (2019), CC BY, via PubMed Central (PMC8278991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8278991>. Published caption: "The chest radiograph showed a homogeneous mass lesion in the left upper zone, with multiple pleural-based mass lesions."
+
+## rad1-2612270054d22-045
+- Image rocov2-train-031709: Wu L et al. (2014), CC BY, via PubMed Central (PMC4081372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081372>. Published caption: "Initial Computed tomography (CT) scan of the lungs showing increased lung markings, plaques and nodules of varying sizes."
+
+## rad1-2612270054d22-046
+- Image rocov2-train-042625: Ibrahim L et al. (2021), CC BY, via PubMed Central (PMC7957842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7957842>. Published caption: "Chest radiography.Bilateral patchy basal infiltrates "arrows"  on admission CXRCXR, chest X-ray"
+
+## rad1-2612270054d22-067
+- Image rocov2-valid-007487: Allou N et al. (2022), CC BY, via PubMed Central (PMC9444300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9444300>. Published caption: "Chest computed tomography-scan performed on day 40 after onset of symptoms showed excavations in right lower lobe with residual ground glass opacities."
+
+## rad1-2612270054d22-076
+- Image rocov2-train-044285: Rodriguez-Guzman M et al. (2014), CC BY, via PubMed Central (PMC3935525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3935525>. Published caption: "CT angiography showing a loculation in the right upper paramediastinal cervicothoracic region, with active bleeding points dependent on the ascending cervical branch of right subclavian artery."
+
+## rad1-2612270054d22-080
+- Image rocov2-train-043146: Jeon HW et al. (2014), CC BY, via PubMed Central (PMC3936954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3936954>. Published caption: "Coronal view of chest CT showed huge mass in the upper thoracic esophagus."
+
+## rad1-2612270054d22-083
+- Image rocov2-test-007802: Climaco K et al. (2021), CC BY, via PubMed Central (PMC8605939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605939>. Published caption: "Outpatient barium swallow study. Formal read: markedly dilated and tortuous esophagus with severe narrowing of the distal esophagus at the level of the GE junction suggesting severe achalasia. Two focal areas of barium collection in the mid- to distal esophagu"
+
+## rad1-2612270054d22-084
+- Image rocov2-train-033879: Yokomori R et al. (2020), CC BY, via PubMed Central (PMC7733737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733737>. Published caption: "Chest radiography revealed bilateral alveolar shadows."
+
+## rad1-2612270054d22-090
+- Image rocov2-train-000328: Wandling MW et al. (2010), CC BY, via PubMed Central (PMC2917402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2917402>. Published caption: "CTA of chest revealing large residual clot in the right hemi-thorax. This study was performed in an attempt to localize the bleeding source in our patient. The study was negative in terms of identifying an anatomic source of bleeding (most relevant with respec"
+
+## rad1-2612270054d22-091
+- Image rocov2-train-046389: Egressy Kv et al. (2015), CC BY, via PubMed Central (PMC4620272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4620272>. Published caption: "High resolution CT scan of hilar lymphadenopathy with pulmonary vein compression."
+
+## rad1-2612270054d22-098
+- Image rocov2-train-006761: Nagata H et al. (2018), CC BY, via PubMed Central (PMC6277400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6277400>. Published caption: "Chest CT scan 8 months after TAVI. The nodule in the right lower lobe grew larger"

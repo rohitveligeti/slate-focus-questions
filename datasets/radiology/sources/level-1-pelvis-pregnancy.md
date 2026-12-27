@@ -1381,3 +1381,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-083
 - Image rocov2-train-050013: Smith SA et al. (2017), CC BY, via PubMed Central (PMC6159299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159299>. Published caption: "T2 weighted axial section of the pelvis with a small field of view. The well-circumscribed rounded mass in the region of the upper vagina demonstrates heterogeneous T2 signal. Loss of left posterolateral outer vaginal margin and signal change in the left parav"
+
+## rad1-2612270054d22-023
+- Image rocov2-train-049696: Kaushik C et al. (2008), CC BY, via PubMed Central (PMC2766898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766898>. Published caption: "Fat-suppressed axial T1W MRI of the pelvis reveals a well-demarcated, thick-walled mass (black arrow), with the internal contents showing hypointense signal and multiple internal septae (white arrows)"
+
+## rad1-2612270054d22-030
+- Image rocov2-train-043423: Sant CL et al. (2012), CC BY, via PubMed Central (PMC3350117) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350117>. Published caption: "Massive hemoperitoneum and pregnant uterus. The pregnancy looks like a normal intrauterine pregnancy."
+
+## rad1-2612270054d22-039
+- Image rocov2-train-013240: Aziz MU et al. (2015), CC BY, via PubMed Central (PMC4641280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641280>. Published caption: "Unicornuate Uterus."
+
+## rad1-2612270054d22-047
+- Image rocov2-train-035338: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The sagittal cross section from the computed tomography (CT) of the pelvis of the bilateral adnexal masses."
+
+## rad1-2612270054d22-075
+- Image rocov2-train-001884: Džupová O et al. (2020), CC BY, via PubMed Central (PMC7694143) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7694143>. Published caption: "Pelvic CT scan shows ascites, enlarged right ovary (white arrow) and a gas-containing non-homogenous mass adhering to the uterus (black arrow)."
+
+## rad1-2612270054d22-081
+- Image rocov2-train-045005: Begum J et al. (2020), CC BY, via PubMed Central (PMC7727771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727771>. Published caption: "MRI of the pelvis. Pelvic MRI: T2 signal MRI indicated the presence of the right-side functional rudimentary horn with hematometra in a unicornuate uterus. Both ovaries were demonstrated. MRI: magnetic resonance imaging"

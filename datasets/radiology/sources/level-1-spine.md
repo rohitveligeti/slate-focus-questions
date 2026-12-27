@@ -1645,3 +1645,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-067
 - Image rocov2-test-003113: Parra A et al. (2022), CC BY, via PubMed Central (PMC9441313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9441313>. Published caption: "Axial C2-C3 level myelo-CT showing contrast outside the subarachnoid space (red arrow), as evidence of a right-sided C2-C3 CSF fistula."
+
+## rad1-2612270054d22-041
+- Image rocov2-train-035685: Spyropoulou V et al. (2016), CC BY, via PubMed Central (PMC4753335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4753335>. Published caption: "Lateral radiograph of the lumbar spine 4 days after the surgery shows L3-L4 disk space narrowing with erosion of the inferior endplate of L3 and superior endplate of L4."
+
+## rad1-2612270054d22-052
+- Image rocov2-train-004690: Gams Massi D et al. (2017), CC BY, via PubMed Central (PMC5688373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5688373>. Published caption: "Thoracoabdominal CT scan (axial view) showing metastases located in thoracic vertebrae (white arrow). A (anterior), L (left), P (posterior), and R (right)."
+
+## rad1-2612270054d22-056
+- Image rocov2-train-048504: Arunath V et al. (2021), CC BY, via PubMed Central (PMC7812643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7812643>. Published caption: "– Sagittal T2-weighted MRI image showing increased signal intensity (arrows) in posterior columns of the spinal cord extending from cervico-medullary junction to the upper border of the T12 vertebra"
+
+## rad1-2612270054d22-086
+- Image rocov2-train-012254: Raeouf A et al. (2020), CC BY, via PubMed Central (PMC7489782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7489782>. Published caption: "Lumbar CT without contrast. The red arrow points to neuroforaminal narrowing at L5-S1 on the right"
+
+## rad1-2612270054d22-089
+- Image rocov2-train-022913: Cece J et al. (2015), CC BY, via PubMed Central (PMC4329948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4329948>. Published caption: "Sagittal plane, T2-weighted sequence with contrast showing segmentation anomalies of cervical vertebrae."

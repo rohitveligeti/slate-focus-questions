@@ -9490,3 +9490,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-081
 - Image rocov2-train-026713: Schilardi A et al. (2021), CC BY, via PubMed Central (PMC7813097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813097>. Published caption: "Axial CT scan without contrast agent showing an hypodense lesion of the hepatic hilum"
+
+## rad1-2612270054d22-003
+- Image rocov2-train-049924: Mirza B (2011), CC BY, via PubMed Central (PMC3418028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418028>. Published caption: "Figure 1: Abdominal radiograph showing air fluid levels"
+
+## rad1-2612270054d22-024
+- Image rocov2-train-023869: Barghash M et al. (2021), CC BY, via PubMed Central (PMC8405412) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405412>. Published caption: "An axial CT image showing whirling of the small bowel and mesenteric vessels around superior mesenteric vein leading to its congestion"
+
+## rad1-2612270054d22-027
+- Image rocov2-train-028409: Ambe P et al. (2011), CC BY, via PubMed Central (PMC3168409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168409>. Published caption: "Ct scan of the pancreas. (The arrow marks the enlarged pancreatic caput)."
+
+## rad1-2612270054d22-042
+- Image rocov2-test-003332: Zafar I et al. (2021), CC BY, via PubMed Central (PMC8735839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735839>. Published caption: "Measurement of ascitic density in a patient with known ovarian malignancy."
+
+## rad1-2612270054d22-044
+- Image rocov2-train-025323: Latif E et al. (2020), CC BY, via PubMed Central (PMC7458703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458703>. Published caption: "Non-enhanced CT scan of the abdomen, axial view. Left colon loaded with fecal matter and indicated by red arrows. Free fluid in the peritoneal cavity is shown with yellow arrow"
+
+## rad1-2612270054d22-048
+- Image rocov2-train-014121: Butt UI et al. (2019), CC BY, via PubMed Central (PMC6329201) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6329201>. Published caption: "X-ray at 6 hour showing gauze in descedning colon."
+
+## rad1-2612270054d22-053
+- Image rocov2-test-000287: Yum J et al. (2021), CC BY, via PubMed Central (PMC8610489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610489>. Published caption: "Abdominal ultrasound from Case 1 showing free intraperitoneal fluid (thin arrow) as well as free intraperitoneal air (thick arrow) as demonstrated by the enhanced peritoneal stripe sign and reverberation artifact."
+
+## rad1-2612270054d22-055
+- Image rocov2-train-030914: Goh Y et al. (2018), CC BY, via PubMed Central (PMC6063413) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6063413>. Published caption: "False positive category 2 scan–findings indeterminate for possible organic etiology and require further workup.Axial CT scan of a 74 year old male which demonstrates wall thickening of the rectosigmoid junction (arrow). Follow-up colonoscopy demonstrated no su"
+
+## rad1-2612270054d22-060
+- Image rocov2-train-018662: Moustafa F et al. (2014), CC BY, via PubMed Central (PMC4006567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4006567>. Published caption: "Contrast enhanced axial CT of the abdomen in a 45-year-old male with an inguinal trauma. Bowel wall thickening and enhancement."
+
+## rad1-2612270054d22-068
+- Image rocov2-train-014245: Bass LM et al. (2010), CC BY, via PubMed Central (PMC2841578) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2841578>. Published caption: "CT scan of abdomen with pancreatic mass (arrow)."
+
+## rad1-2612270054d22-069
+- Image rocov2-train-023181: Iqbal R et al. (2021), CC BY, via PubMed Central (PMC7837355) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837355>. Published caption: "Pancreatic duct dilatation from malignant invasion."
+
+## rad1-2612270054d22-071
+- Image rocov2-train-015987: Ul-Haq A et al. (2013), CC BY, via PubMed Central (PMC3787642) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3787642>. Published caption: "Abdominal X-ray showing the peritoneal catheter with early large knot formation."
+
+## rad1-2612270054d22-073
+- Image rocov2-train-055709: Kumar P et al. (2018), CC BY, via PubMed Central (PMC6017131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6017131>. Published caption: "Axial T2-weighted SequenceAxial T2-weighted sequence showing a more centrally located liver lesion (indicated by arrow). While this particular lesion was the most conspicuous by MRI, it was inconspicuous by ultrasound."
+
+## rad1-2612270054d22-082
+- Image rocov2-valid-007648: Chan KL et al. (2022), CC BY, via PubMed Central (PMC8989594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8989594>. Published caption: "Enhanced abdominal CT scan five days after initial CT scan and first intervention showing increased amount of free pelvic fluid."
+
+## rad1-2612270054d22-096
+- Image rocov2-train-058698: Wasanwala H et al. (2021), CC BY, via PubMed Central (PMC8486625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486625>. Published caption: "CT abdomen/pelvis with oral contrast (axial cut) showing a large amount pneunoperitoneum and extravasation of contrast in the mid-descending colon (orange arrow)"
+
+## rad1-2612270054d22-097
+- Image rocov2-test-009211: Canakis A et al. (2022), CC BY, via PubMed Central (PMC9479489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9479489>. Published caption: "Upper GI stricture showing a thickened elongated jejunal stricture past the gastrojejunostomy."

@@ -2953,3 +2953,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-080
 - Image rocov2-train-007435: El-Tholoth HS et al. (2018), CC BY, via PubMed Central (PMC5820683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820683>. Published caption: "MIBG scintigraphy—sagittal view showing bladder mass. MIBG, metaiodobenzylguanidine scan."
+
+## rad1-2612270054d22-029
+- Image rocov2-train-011032: Kaulanjan K et al. (2018), CC BY, via PubMed Central (PMC6059067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6059067>. Published caption: "Ultra sonogram of the urinary bladder showing a bladder nodule."
+
+## rad1-2612270054d22-036
+- Image rocov2-train-009464: Vaidyanathan S et al. (2010), CC BY, via PubMed Central (PMC2905713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2905713>. Published caption: "X-ray of pelvis was taken after injecting two mL of contrast through balloon channel of Foley catheter. The Foley balloon was located in scrotum (arrow) and not inside urinary bladder."
+
+## rad1-2612270054d22-037
+- Image rocov2-train-005218: Benamran D et al. (2017), CC BY, via PubMed Central (PMC5366758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5366758>. Published caption: "Admission CT-scan showing complex vascular intraparenchymal renal anomaly."
+
+## rad1-2612270054d22-059
+- Image rocov2-train-056018: Almoghrabi A et al. (2021), CC BY, via PubMed Central (PMC8115999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8115999>. Published caption: "Computed tomography showing bladder wall thickening (red arrow)."
+
+## rad1-2612270054d22-077
+- Image rocov2-train-028917: Di Serafino M et al. (2017), CC BY, via PubMed Central (PMC5292180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5292180>. Published caption: "Ultrasonography of the abdomen with convex probe shows at the level of the middle-upper pole of the right kidney a wedge-shaped hypoechoic area, which appears clearly demarcated (arrows)."
+
+## rad1-2612270054d22-093
+- Image rocov2-train-005533: Ahmad R (2007), CC BY, via PubMed Central (PMC1810518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1810518>. Published caption: "Intravenous Urogram showing crossed fused renal ectopia."

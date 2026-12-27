@@ -3925,3 +3925,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-057
 - Image rocov2-valid-007453: Liu X et al. (2022), CC BY, via PubMed Central (PMC9577604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577604>. Published caption: "Transverse magnetic resonance (MR) images of patient 7. T2-blade shows delayed myelination and enlargement of the lateral ventricles."
+
+## rad1-2612270054d22-001
+- Image rocov2-train-039515: Scranton RA et al. (2021), CC BY, via PubMed Central (PMC7880825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7880825>. Published caption: "Digital subtraction cerebral angiography of posterior circulation showing a double fenestration of the basilar artery (arrows)"
+
+## rad1-2612270054d22-007
+- Image rocov2-train-008136: Arthurs BJ et al. (2009), CC BY, via PubMed Central (PMC2803477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803477>. Published caption: "Post-treatment MRI. Most recent enhanced T1-axial MRI of the brain showing an enhancing lesion of the left cerebellopontine angle with a smaller maximum diameter than prior to gamma knife treatment."
+
+## rad1-2612270054d22-009
+- Image rocov2-train-008024: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8318614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318614>. Published caption: "CT Head (Axial View) Showing Hyperdense Lesion in the Right Posterior Parietal Lobe"
+
+## rad1-2612270054d22-012
+- Image rocov2-train-023580: Xu Z et al. (2021), CC BY, via PubMed Central (PMC8351464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351464>. Published caption: "Images illustrating prominent laterality posterior (PLPCA) and anterior (PLACA) cerebral arteries: M1 segment of right middle cerebral artery occluded, right posterior cerebral artery dilated, and P4 segment visible, with visible P3 segment of left posterior c"
+
+## rad1-2612270054d22-014
+- Image rocov2-test-000742: Calderon C et al. (2021), CC BY, via PubMed Central (PMC8584270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8584270>. Published caption: "CT brain with contrast (axial view) demonstrating space-occupying lesion within the right lateral ventricle."
+
+## rad1-2612270054d22-022
+- Image rocov2-train-013748: Aiyer R et al. (2017), CC BY, via PubMed Central (PMC5682054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682054>. Published caption: "Postcontrast axial FSPGR sequence demonstrating filling defect within the left sigmoid sinus and proximal jugular vein (red arrows). Compare with the normal appearing right jugular vein (blue arrow). Also seen is inflammatory soft tissue in the prevertebral sp"
+
+## rad1-2612270054d22-026
+- Image rocov2-train-026421: Lucas SB et al. (2021), CC BY, via PubMed Central (PMC8047670) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047670>. Published caption: "Case 12: Brain MR imaging (axial T2-weighted image) demonstrating multiple confluent white matter hyperintensities. There are significant hyperintensities bilaterally in the caudate, partly extending into the adjacent anterior putamen but sparing the thalami. "
+
+## rad1-2612270054d22-094
+- Image rocov2-train-029243: Bisinotto HS et al. (2021), CC BY, via PubMed Central (PMC8029941) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8029941>. Published caption: "A 4-year-old female patient with a history of neonatal hyperbilirubinemia. Coronal T2-weighted MRI sequence showing a hyperintense signal in the globus pallidus, as well as, to a lesser extent, in the subthalamic, mesencephalic, and hippocampal regions (with r"
+
+## rad1-2612270054d22-099
+- Image rocov2-train-048492: Zhong P et al. (2021), CC BY, via PubMed Central (PMC7851902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851902>. Published caption: "Hypersignal intensity of left temporal lobe in MRI with T2 flair"

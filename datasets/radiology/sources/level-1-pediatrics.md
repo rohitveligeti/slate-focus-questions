@@ -1102,3 +1102,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700546c0-093
 - Image rocov2-train-049993: Prasad GR et al. (2017), CC BY, via PubMed Central (PMC5224763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224763>. Published caption: "Figure13: Big gas shadow of congenital pouch colon pushing gut loops to left abdomen."
+
+## rad1-2612270054d22-015
+- Image rocov2-train-019720: Muñoz-Murillo KL et al. (2021), CC BY, via PubMed Central (PMC8363819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8363819>. Published caption: "Abdominal X-ray showing signs of pneumoperitoneum."
+
+## rad1-2612270054d22-031
+- Image rocov2-train-050221: Syed MK et al. (2020), CC BY, via PubMed Central (PMC7781882) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781882>. Published caption: "A preoperative plain radiograph demonstrating coiling of the NG tube in the upper pouch of the esophagus (yellow arrow) and gas in the stomach (red arrow), indicating a tracheoesophageal fistula. NG: nasogastric"
+
+## rad1-2612270054d22-054
+- Image rocov2-train-011295: Chariot E et al. (2020), CC BY, via PubMed Central (PMC7413825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7413825>. Published caption: "Dilated stomach and minimal passage of the contrast to the duodenum at 5 weeks of age."
+
+## rad1-2612270054d22-072
+- Image rocov2-train-058041: Thomas J et al. (2007), CC BY, via PubMed Central (PMC2721620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721620>. Published caption: "Antenatal ultrasound at 24 weeks showing bilateral, symmetrically enlarged, echogenic kidneys filling the fetal abdomen. Liver is normal"

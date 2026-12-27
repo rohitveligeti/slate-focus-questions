@@ -4210,3 +4210,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-038
 - Image rocov2-train-038978: Bode G et al. (2017), CC BY, via PubMed Central (PMC5549401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5549401>. Published caption: "Sonographical findings in a player of the U-17 team with acute PTS in the right knee. Structural changes like hypo-echogenic areas; neovascularization and tendon thickening were all detectable"
+
+## rad1-2612270054d22-002
+- Image rocov2-train-059599: Waqar SH et al. (2011), CC BY, via PubMed Central (PMC3418025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418025>. Published caption: "Figure 2: CT scout view showing soft tissue shadow"
+
+## rad1-2612270054d22-005
+- Image rocov2-train-027542: Mackenzie H et al. (2010), CC BY, via PubMed Central (PMC2873448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873448>. Published caption: "Plain radiograph and magnetic resonance imaging scans showing multiple soft tissue calcifications within and outside the joint capsule of the right knee."
+
+## rad1-2612270054d22-019
+- Image rocov2-test-008018: Alzarmah I et al. (2021), CC BY, via PubMed Central (PMC8794378) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794378>. Published caption: "X-rays of the patient’s left hand showing postaxial polydactyly (Stelling and Turek type 2)"
+
+## rad1-2612270054d22-034
+- Image rocov2-train-044014: van den Akker M et al. (2011), CC BY, via PubMed Central (PMC3206865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206865>. Published caption: "Computed tomography scan showing an osteolytic process with periosteal reaction of the right proximal clavicle."
+
+## rad1-2612270054d22-049
+- Image rocov2-train-020409: Zhang S et al. (2014), CC BY, via PubMed Central (PMC4081370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081370>. Published caption: "Magnetic resonance image demonstrating the osteolytic lesion in the femur and diffuse erosion of the cortex, with involvement of the surrounding soft-tissues."
+
+## rad1-2612270054d22-050
+- Image rocov2-train-038038: Kütahya H et al. (2013), CC BY, via PubMed Central (PMC3766574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3766574>. Published caption: "6 mm diameter mass in the palm which has intermediate signal on T1-weighted images and hyperintense signal on T2-fat weighted images was detected."
+
+## rad1-2612270054d22-057
+- Image rocov2-train-046359: Çıçek H et al. (2015), CC BY, via PubMed Central (PMC4452851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4452851>. Published caption: "Computed tomography images demonstrating widening of the left anterior sacroiliac joint."
+
+## rad1-2612270054d22-061
+- Image rocov2-train-051086: Colleti Junior J et al. (2016), CC BY, via PubMed Central (PMC4943059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4943059>. Published caption: "Pelvic X-ray showing osteolytic lesions (arrows)."
+
+## rad1-2612270054d22-065
+- Image rocov2-valid-004820: Mazziotta F et al. (2022), CC BY, via PubMed Central (PMC8955677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8955677>. Published caption: "CT scan: density alteration of the right scapula and infiltrative involvement of subscapularis muscle."
+
+## rad1-2612270054d22-079
+- Image rocov2-valid-000532: Kubo Y et al. (2021), CC BY, via PubMed Central (PMC8620181) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8620181>. Published caption: "Injured rectus femoris muscle with a history of affecting the myofascial junction. The figure shows an example of myofascial junction injury. The axial T1-weighted image shows a low signal in the myofascial junction of the rectus femoris muscle (black arrow)."
+
+## rad1-2612270054d22-085
+- Image rocov2-train-022736: Valk J et al. (2020), CC BY, via PubMed Central (PMC7746131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746131>. Published caption: "Figure 2: Lateral radiograph of the left hand revealing the radiopaque lesion on the dorsal aspect of the third digit, centered at the PIP joint."
+
+## rad1-2612270054d22-088
+- Image rocov2-valid-000831: Dimmick S et al. (2022), CC BY, via PubMed Central (PMC9197888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197888>. Published caption: "A 51-year-old male presented with a 1-week history of severe left shoulder pain after lifting weights at the gym. CT of the left shoulder with coronal reformations demonstrates a gross case of ACP, with capsular/pericapsular calcific deposits and extensive fur"
+
+## rad1-2612270054d22-092
+- Image rocov2-train-025657: Font Segura J et al. (2013), CC BY, via PubMed Central (PMC3603655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603655>. Published caption: "Technetium-99 m bone scan: clearly visible “hot spot” in the distal humerus."

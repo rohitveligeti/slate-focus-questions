@@ -5746,3 +5746,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700571c6-088
 - Image rocov2-train-002157: Knebel F et al. (2009), CC BY, via PubMed Central (PMC2667401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2667401>. Published caption: "TEE image showing an ASD and the color coded Dopper visualizing the left-to-right shunt."
+
+## rad1-2612270054d22-013
+- Image rocov2-train-011543: Singh HR et al. (2013), CC BY, via PubMed Central (PMC3539397) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3539397>. Published caption: "Dual chamber pacemaker lead implantation in a patient with left SVC without a bridging vein."
+
+## rad1-2612270054d22-028
+- Image rocov2-train-030112: Kumar Paswan A et al. (2014), CC BY, via PubMed Central (PMC3961027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3961027>. Published caption: "Chest X-Ray Showing Bulging of Left Heart Border"
+
+## rad1-2612270054d22-033
+- Image rocov2-test-008439: Lofgren DH et al. (2021), CC BY, via PubMed Central (PMC8610766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610766>. Published caption: "Contrasted CT scan of the neck in the coronal plane showing a tubular density in the left internal jugular vein."
+
+## rad1-2612270054d22-051
+- Image rocov2-train-035296: Timpanaro T et al. (2015), CC BY, via PubMed Central (PMC4332460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4332460>. Published caption: "Axial contrast-enhanced CT images. The arrow shows the shunt between the portal vein (PV) and the inferior cava vein (ICV); at the hepatic hilum, the PV appears enlarged with only one intrahepatic portal branch (arrowhead)."
+
+## rad1-2612270054d22-062
+- Image rocov2-test-006521: Liu H et al. (2022), CC BY, via PubMed Central (PMC9424608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9424608>. Published caption: "Transthoracic echocardiography showed the cardiac mass (30 mm x 28 mm) located in the right atrium and the anterior tricuspid valve was partially obstructed by the mass but the flow velocity of tricuspid valve did not accelerate. (RA, right atrium; RV, right v"
+
+## rad1-2612270054d22-063
+- Image rocov2-train-019709: Chaubal NG et al. (2009), CC BY, via PubMed Central (PMC2747399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747399>. Published caption: "Double-outlet right ventricle. Both outflow tracts (OF1 and OF2) are seen arising from the right ventricle (RV)."
+
+## rad1-2612270054d22-074
+- Image rocov2-train-020574: Atik E et al. (2020), CC BY, via PubMed Central (PMC8386958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8386958>. Published caption: "– Chest x-ray highlights the moderate increase in the cardiac area on the account of the right cavities, with normal pulmonary vascular network."
+
+## rad1-2612270054d22-078
+- Image rocov2-train-057818: Sasaki H et al. (2020), CC BY, via PubMed Central (PMC7526138) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526138>. Published caption: "Left innominate vein courses underneath aortic arch and is directed into superior vena cava"
+
+## rad1-2612270054d22-087
+- Image rocov2-train-013924: Alsancak Y et al. (2015), CC BY, via PubMed Central (PMC4475525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4475525>. Published caption: "Right coronary artery from proximal left anterior descending coronary artery (black arrow) and retrograde filling of circumflex coronary artery (white arrow)."
+
+## rad1-2612270054d22-100
+- Image rocov2-train-003387: Ayaz R et al. (2021), CC BY, via PubMed Central (PMC7962158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962158>. Published caption: "The right aortic arch, malalignment ventricular septal defect, overriding aorta in the five-chamber view were shown"
