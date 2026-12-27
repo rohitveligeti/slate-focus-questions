@@ -1903,3 +1903,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-074
 - Image rocov2-train-008276: Deftereos SP et al. (2008), CC BY, via PubMed Central (PMC2629473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2629473>. Published caption: "Axial MR image (T1 with fat saturation) after intravenous administration of paramagnetic media. There is homogeneous intense enhancement producing a "tram track" appearance around the hypointense optic nerve. Surrounding structures remain intact."
+
+## rad1-2612262355772-002
+- Image rocov2-train-041569: Suárez A et al. (2020), CC BY, via PubMed Central (PMC7744208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744208>. Published caption: "Magnetic resonance imaging of the face and neck.Involvement of the mucosa and the superior longitudinal, vertical, and transverse muscles of the lateral dorsum of the left hemilanguage was observed by a mass of well-defined and regular contours with increased "
+
+## rad1-2612262355772-013
+- Image rocov2-train-023742: Khojastepour L et al. (2017), CC BY, via PubMed Central (PMC5543612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5543612>. Published caption: "Maximum vertical and horizontal dimensions of the Haller cells were measured."
+
+## rad1-2612262355772-043
+- Image rocov2-valid-001570: Aziz A et al. (2022), CC BY, via PubMed Central (PMC9427330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9427330>. Published caption: "CT scan (coronal view) showing the tissue mass occupying the sinonasal cavity with the erosion of the sphenoid and clivus (yellow arrow)"
+
+## rad1-2612262355772-048
+- Image rocov2-train-002997: Consolaro A et al. (2019), CC BY, via PubMed Central (PMC6434667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6434667>. Published caption: "Radiographic reconstruction showing region of unerupted canine between maxillary lateral incisor and first premolar, in special position of canine crown, close to canine roots. Radiolucent (hypodense) area around canine crown extending from periodontal space o"
+
+## rad1-2612262355772-081
+- Image rocov2-train-034545: Moradi Majd N et al. (2014), CC BY, via PubMed Central (PMC3970054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970054>. Published caption: "Preoperative radiograph; the pulp space of the right second mandibular premolar has been seriously obliterated and periapical radiolucency is observed at the apex of the tooth."
+
+## rad1-2612262355772-083
+- Image rocov2-test-004958: Jagadeesan S et al. (2022), CC BY, via PubMed Central (PMC9420304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9420304>. Published caption: "CECT of the neck depicting numerous cervical and axillary adenopathy. Multiple discrete non-matted inflamed lymph nodes are evident at the level of the posterior triangle of the neck and anterior axilla (arrow)."
+
+## rad1-2612262355772-086
+- Image rocov2-train-046022: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "A 74-year-old man with a history of ocular trauma 20 years earlier. Axial US image of the right eye shows increased echogenicity of both walls of the lens, with intraocular echoes. There is also a synechia between the iris and the lens, causing the iris to cur"

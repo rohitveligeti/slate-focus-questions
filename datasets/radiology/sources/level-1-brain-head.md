@@ -2545,3 +2545,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-075
 - Image rocov2-train-057964: Aggarwal A et al. (2016), CC BY, via PubMed Central (PMC6243318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243318>. Published caption: "Axial CT soft tissue image showing a contusion injury in right frontal brain parenchyma and midline shift towards the contralateral side."
+
+## rad1-2612262355772-006
+- Image rocov2-train-043814: Harvey JJ et al. (2016), CC BY, via PubMed Central (PMC6180885) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180885>. Published caption: "Unenhanced axial CT brain slice on brain windows demonstrating the “Mount Fuji” sign. There is a large volume of subdural air (long arrows) which is compressing and causing separation (star) of both frontal lobes away from the midline falx cerebri, pathognomic"
+
+## rad1-2612262355772-007
+- Image rocov2-train-006486: Koletsa T et al. (2011), CC BY, via PubMed Central (PMC3108342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108342>. Published caption: "MRI image: a large soft tissue mass (arrows) invades the skull base."
+
+## rad1-2612262355772-008
+- Image rocov2-train-000008: Kim JM et al. (2021), CC BY, via PubMed Central (PMC8408423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8408423>. Published caption: "Computed tomography of the head on Day 0 shows mild to moderate hydrocephalus with the presence of a right posterior parietal VP shunt tube that traverses the right lateral ventricle."
+
+## rad1-2612262355772-009
+- Image rocov2-train-000134: Haider AS et al. (2017), CC BY, via PubMed Central (PMC5665693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5665693>. Published caption: "Frontal view from a left common carotid artery angiogram demonstrates multiple arterial feeders from the left internal carotid artery and external carotid artery to the high flow indirect carotid cavernous fistula (single arrow). There is arterialization of th"
+
+## rad1-2612262355772-018
+- Image rocov2-train-007997: Hoyoux C et al. (2017), CC BY, via PubMed Central (PMC5693871) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5693871>. Published caption: "Skull radiograph—multiple lytic areas."
+
+## rad1-2612262355772-019
+- Image rocov2-train-045789: Ahmed G et al. (2021), CC BY, via PubMed Central (PMC7932826) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7932826>. Published caption: "MRI scan at presentation. Axial T2 image showing a heterogenous T2 hyperintense lesion (red arrow) in the right cerebellopontine angle compressing the right middle cerebral peduncle, cerebellum, and fourth ventricle, with associated parenchymal high T2 signal "
+
+## rad1-2612262355772-025
+- Image rocov2-train-053134: Beatty N et al. (2016), CC BY, via PubMed Central (PMC4781952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781952>. Published caption: "Noncontrast head CT. Red arrow indicating intra-/parasellar mass."
+
+## rad1-2612262355772-034
+- Image rocov2-valid-002617: Alexandri M et al. (2022), CC BY, via PubMed Central (PMC8796183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796183>. Published caption: "FLAIR axial images demonstrating high signal alterations in the dorsal pons"

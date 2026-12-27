@@ -688,3 +688,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-012
 - Image rocov2-valid-003196: Gonzalez-Urquijo M et al. (2022), CC BY, via PubMed Central (PMC9008342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9008342>. Published caption: "Abdominal x-ray. Red circle showing the bullet in the left inguinal region"
+
+## rad1-2612262355772-014
+- Image rocov2-test-009336: Chan A et al. (2022), CC BY, via PubMed Central (PMC8958868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958868>. Published caption: "Coronal, post-contrast CT image showing scaphocephaly and hydrocephalus of the fetal head (vertical arrow), the fetal body located on the left side of peritoneal cavity (horizontal arrow pointing to right), uterine body (curved arrow), hypervascular placental "
+
+## rad1-2612262355772-055
+- Image rocov2-train-014650: Ahmadi F et al. (2018), CC BY, via PubMed Central (PMC5899827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5899827>. Published caption: "Spectral Doppler ultrasound shows high velocity and low-resistance flow with little variation between systolic and diastolic velocities, compatible with a uterine AVM"

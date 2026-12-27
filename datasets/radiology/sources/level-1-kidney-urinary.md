@@ -1978,3 +1978,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-076
 - Image rocov2-train-019606: Tazi F et al. (2012), CC BY, via PubMed Central (PMC3459711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3459711>. Published caption: "Abdominal computed tomography scan with excretory time shows hypogastric collection above the bladder, with the absence of the communication between the collection and the bladder."
+
+## rad1-2612262355772-056
+- Image rocov2-train-056397: Pal DK et al. (2016), CC BY, via PubMed Central (PMC4852054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852054>. Published caption: "Figure 1:CECT of KUB region showing absent left kidney."
+
+## rad1-2612262355772-061
+- Image rocov2-train-012366: Carlson AL et al. (2013), CC BY, via PubMed Central (PMC3562608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3562608>. Published caption: "T2-weighted MRI of the abdomen showing bilateral adrenal masses. The left mass measures 4.3 cm and the right mass measures 2.8 cm in greatest dimension."
+
+## rad1-2612262355772-085
+- Image rocov2-train-022742: Rodriguez RR et al. (2021), CC BY, via PubMed Central (PMC8006354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8006354>. Published caption: "CT scan demonstrating left renal mass"

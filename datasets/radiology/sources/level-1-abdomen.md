@@ -5782,3 +5782,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-077
 - Image rocov2-train-031761: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal-oblique maximum intensity projection (MIP) contrast-enhanced CT (CECT) image demonstrating multiple collaterals in the oesophageal mucosa (solid arrows) and para-oesophageal region (interrupted arrow). Asterisk denotes the gastro-oesophageal junction"
+
+## rad1-2612262355772-001
+- Image rocov2-train-027266: Bhandari TR et al. (2016), CC BY, via PubMed Central (PMC5097802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5097802>. Published caption: "Showing gas under diaphragm."
+
+## rad1-2612262355772-012
+- Image rocov2-train-030482: Wichelmann TA et al. (2020), CC BY, via PubMed Central (PMC7781883) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781883>. Published caption: "CT Abdomen and Pelvis (coronal view) demonstrating significant gastric wall thickening and ascites."
+
+## rad1-2612262355772-022
+- Image rocov2-train-038926: Wanis M et al. (2016), CC BY, via PubMed Central (PMC4840574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4840574>. Published caption: "CT image (coronal slice) showing gas tracking from the right iliac fossa, down the spermatic cord into the scrotum."
+
+## rad1-2612262355772-032
+- Image rocov2-test-002298: Khanduri A et al. (2021), CC BY, via PubMed Central (PMC8689282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8689282>. Published caption: "Contrast-enhanced computed tomography of the abdomen and pelvis showing the heterogenous mass with fat component (white arrow) and non-lipogenic sarcomatous component (black arrow) arising from the small bowel mesentery."
+
+## rad1-2612262355772-033
+- Image rocov2-train-039191: Wiechowska-Kozłowska A et al. (2012), CC BY, via PubMed Central (PMC3206366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3206366>. Published caption: "“Deep” oesophageal varices (red arrows) on endosonographic examination."
+
+## rad1-2612262355772-035
+- Image rocov2-valid-004645: Thomas J et al. (2022), CC BY, via PubMed Central (PMC9100483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9100483>. Published caption: "CT scan showing thickened D3 segment leading to a large irregular mass (red arrow). This is closely associated with the primary caecal mass (yellow arrow)."
+
+## rad1-2612262355772-037
+- Image rocov2-train-058209: Gray S et al. (2021), CC BY, via PubMed Central (PMC7891801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7891801>. Published caption: "Axial CT of the abdomen demonstrating gas in the portal and perigastric veins (arrows).CT, computed tomography"
+
+## rad1-2612262355772-039
+- Image rocov2-test-001581: Alyousef IA et al. (2022), CC BY, via PubMed Central (PMC8849467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849467>. Published caption: "Coronal CT image shows misty mesentery with increased density of the mesentery with fat stranding encasing the mesenteric vessels.CT: computed tomography"
+
+## rad1-2612262355772-040
+- Image rocov2-valid-004067: Ogbue OD et al. (2021), CC BY, via PubMed Central (PMC8599462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599462>. Published caption: "Coronal sectional view of the CT scan of the abdomen showing gas within the wall of the stomach. Arrow demonstrating intra-mural gastric air."
+
+## rad1-2612262355772-044
+- Image rocov2-train-046580: Issa H et al. (2010), CC BY, via PubMed Central (PMC5139873) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139873>. Published caption: "ERCP showing dilated bile ducts without an obstructive cause. Note the nasobiliary tube for drainage."
+
+## rad1-2612262355772-045
+- Image rocov2-train-047506: Song Q et al. (2021), CC BY, via PubMed Central (PMC8059153) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059153>. Published caption: "Computed tomography scan of the abdomen: in the arterial phase, a group of circular nonuniform enhanced shadows (red arrow) can be seen in the antrum cavity. The edges are poorly defined, and the size is approximately 40 × 33 mm2"
+
+## rad1-2612262355772-046
+- Image rocov2-train-044007: Obeidat Y et al. (2021), CC BY, via PubMed Central (PMC8314799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8314799>. Published caption: "A fat-attenuating mass at the gastric antrum protruding through the pylorus and into the first portion of the duodenum."
+
+## rad1-2612262355772-047
+- Image rocov2-train-010122: Vaiopoulos AG et al. (2015), CC BY, via PubMed Central (PMC4553309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4553309>. Published caption: "Computed tomography scan section, depicting diffuse calcifications of the spleen."
+
+## rad1-2612262355772-054
+- Image rocov2-train-035425: Naqvi HA et al. (2020), CC BY, via PubMed Central (PMC7516694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7516694>. Published caption: "CT scan of the abdomen displaying the transmural thickening of the stomach (white blocked arrow) and the perigastric inflammation with reactive adenopathy (white arrow)."
+
+## rad1-2612262355772-059
+- Image rocov2-train-006459: Castro Ruiz C et al. (2017), CC BY, via PubMed Central (PMC5443866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443866>. Published caption: "Endoscopic ultrasound. Presence of a lesion rising from the IV layer of the stomach wall (white arrows)"
+
+## rad1-2612262355772-060
+- Image rocov2-train-013908: Colarossi C et al. (2021), CC BY, via PubMed Central (PMC8476878) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8476878>. Published caption: "A solid, poorly vascularized mass, measuring 83 ×63 ×36 mm, with thin septa, is apparent in the rectus muscle of the abdomen in the suprapubic area (arrow)."
+
+## rad1-2612262355772-063
+- Image rocov2-train-016596: Gedaly R et al. (2008), CC BY, via PubMed Central (PMC2386474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2386474>. Published caption: "CT image showing the metastatic lesion in segments 2, 3 and 4 of the left hepatic lobe."
+
+## rad1-2612262355772-064
+- Image rocov2-valid-008567: Masood S et al. (2021), CC BY, via PubMed Central (PMC8672052) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8672052>. Published caption: "Preoperative CECT abdomen showing enhancing heterogenous transverse colon mass (arrow)CECT: contrast-enhanced computed tomography"
+
+## rad1-2612262355772-067
+- Image rocov2-train-015465: Widlus DM (2011), CC BY, via PubMed Central (PMC3714051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3714051>. Published caption: "Axial CT scan shows an inflamed, thick-walled appendix with peri-appendiceal inflammatory stranding (arrow)."
+
+## rad1-2612262355772-068
+- Image rocov2-test-005670: Nashed B et al. (2022), CC BY, via PubMed Central (PMC9339345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9339345>. Published caption: "Pancreatic head mass. Axial CT scan abdomen and pelvis with IV contrast showing irregular shaped, minimally enhancing solid large pancreatic head lesion measuring 13.2 cm × 10.3 cm"
+
+## rad1-2612262355772-072
+- Image rocov2-train-009315: Altiti M et al. (2021), CC BY, via PubMed Central (PMC8114107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114107>. Published caption: "A stricture just distal to the common hepatic duct confluence and proximal intrahepatic biliary tree dilatation."
+
+## rad1-2612262355772-073
+- Image rocov2-train-052501: Singh T et al. (2009), CC BY, via PubMed Central (PMC2702959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702959>. Published caption: "CT scan of the abdomen shows rectal mass with perirectal infiltration"
+
+## rad1-2612262355772-082
+- Image rocov2-train-004102: Kim JJ et al. (2020), CC BY, via PubMed Central (PMC7704200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7704200>. Published caption: "Barium swallow demonstrating a severe narrowing in the mid and distal esophagus with proximal dilation."
+
+## rad1-2612262355772-084
+- Image rocov2-train-026115: Kassir R et al. (2013), CC BY, via PubMed Central (PMC3860040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3860040>. Published caption: "post-operative oeso-gastro-duodenal transit: appearances showing a mon mesentery with all of the small intestine loops shifted to the right of the midline. The duodenojejunal angle is not evident and is placed on the right."
+
+## rad1-2612262355772-089
+- Image rocov2-test-002875: Chen WJ et al. (2022), CC BY, via PubMed Central (PMC9449331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449331>. Published caption: "Magnetic resonance cholangiopancreatography with maximum intensity projection. There is mild intrahepatic and extrahepatic bile duct dilatation. There is a long segment 2.9 cm stricture of the hilar common hepatic duct (arrows). A linear filling defect within "
+
+## rad1-2612262355772-090
+- Image rocov2-train-010425: Sumner B et al. (2020), CC BY, via PubMed Central (PMC7535866) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535866>. Published caption: "Coronal view CT scan of the abdomen showing marked hepatic venous portal gas"
+
+## rad1-2612262355772-092
+- Image rocov2-train-036103: Angelino V et al. (2017), CC BY, via PubMed Central (PMC5854280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854280>. Published caption: "Contrast-enhanced CT, MPR reformats. Large amounts of intramural gas in the stomach (arrow) with no evidence of free peritoneal air."

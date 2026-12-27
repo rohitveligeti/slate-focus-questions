@@ -3868,3 +3868,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-078
 - Image rocov2-train-056322: Gadre A et al. (2021), CC BY, via PubMed Central (PMC8238022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238022>. Published caption: "Color Doppler mode showing flow across ventricular septal defect"
+
+## rad1-2612262355772-027
+- Image rocov2-valid-002602: Shah SC et al. (2022), CC BY, via PubMed Central (PMC8882344) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8882344>. Published caption: "Showing the dislodged chemo port catheter looped in RA with tips in RV on fluoroscopy.RA: right atrium; RV: right ventricle"
+
+## rad1-2612262355772-038
+- Image rocov2-train-022644: Saleem S et al. (2018), CC BY, via PubMed Central (PMC6231389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6231389>. Published caption: "A parasternal long axis view on transthoracic echocardiography demonstrating an enlarging aortic root at 5.2 cm."
+
+## rad1-2612262355772-041
+- Image rocov2-train-023227: Lotte R et al. (2015), CC BY, via PubMed Central (PMC4477501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4477501>. Published caption: "Transesophageal echocardiogram of infected native mitral valve. Echocardiography visualized a 28.6 mm multilobulated vegetation (black star), attached to the native mitral valve (arrow). Left atrium (LA). Left ventricle (LV). The 3D color Doppler (not shown) r"
+
+## rad1-2612262355772-053
+- Image rocov2-valid-001566: Hooks GJ et al. (2022), CC BY, via PubMed Central (PMC9128147) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128147>. Published caption: "Cardiac-gated CT demonstrating severe mitral annular calcification with annular dimensions of 42.5 mm × 23.2 mm"
+
+## rad1-2612262355772-057
+- Image rocov2-test-000003: Altaha MA et al. (2022), CC BY, via PubMed Central (PMC8802439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8802439>. Published caption: "Digitally subtracted angiogram demonstrates active extravasation of the superior rectal artery into the ileal-conduit (blue arrow)"
+
+## rad1-2612262355772-058
+- Image rocov2-train-047454: Wang MT et al. (2021), CC BY, via PubMed Central (PMC7813902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813902>. Published caption: "Catheter angiogram demonstrating the stenosed left common carotid artery origin (*). The Neuron Max catheter (^) tip is situated near the ostium of the left common carotid artery"
+
+## rad1-2612262355772-079
+- Image rocov2-valid-008112: Valiton V et al. (2022), CC BY, via PubMed Central (PMC8883139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8883139>. Published caption: "TEE midesophageal two-dimensional modified four-chamber (3°) view showing right atrial and ventricular dilatation after cardiac resuscitation. The hyperechoic mass is visible in the right atrium (white arrow). The interatrial septum is shifted toward left atri"
+
+## rad1-2612262355772-080
+- Image rocov2-train-023643: Shi Y et al. (2021), CC BY, via PubMed Central (PMC8163279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8163279>. Published caption: "Antero-posterior oblique projection of left coronary angiogram revealed coronary artery fistulae drained into the left atrium with two terminal orifices."
+
+## rad1-2612262355772-087
+- Image rocov2-train-035952: Nazir T et al. (2021), CC BY, via PubMed Central (PMC8482351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8482351>. Published caption: "Invasive left ventricle (LV) gram shows ballooning of the left ventricle’s apical region."
+
+## rad1-2612262355772-088
+- Image rocov2-valid-003086: Bux A et al. (2022), CC BY, via PubMed Central (PMC9051968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9051968>. Published caption: "Bottom arrow (bigger) showing vegetation on left coronary cusp of the aortic valve. Top arrow (smaller) showing echogenic mobile density on the left pulmonic valve leaflet."
+
+## rad1-2612262355772-091
+- Image rocov2-test-006865: Casey B et al. (2022), CC BY, via PubMed Central (PMC9542002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542002>. Published caption: "Three-month follow-up transesophageal echocardiogram demonstrating a more organized/nodular anterior mitral valve vegetation"

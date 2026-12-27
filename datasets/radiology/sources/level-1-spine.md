@@ -1027,3 +1027,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-041
 - Image rocov2-test-002464: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC9249022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249022>. Published caption: "CT neck axial view demonstrating area of calcification around the odontoid process (red arrow)."
+
+## rad1-2612262355772-017
+- Image rocov2-train-024411: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Sagittal CT of the thoracic spine Sagittal computed tomography (CT) of the thoracic spine demonstrating a lytic bone lesion primarily involving the T7 vertebra with some extension cranially into T6 and mild caudal extension into the superior endplate of T8."
+
+## rad1-2612262355772-024
+- Image rocov2-train-040193: Tuz Zahra F et al. (2021), CC BY, via PubMed Central (PMC8336382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8336382>. Published caption: "MRI of thoracic spine, T1 sagittal view with intravenous contrast and fat suppression.Moderate enhancement on intra-medullary lesion with intravenous contrast."

@@ -715,3 +715,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-045
 - Image rocov2-train-019111: Al Kaissi A et al. (2015), CC BY, via PubMed Central (PMC4359824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4359824>. Published caption: "AP standing radiograph at the age of 7 years showed squaring of the iliac wings, coxa vara, and bilateral and symmetrical lateral bowing of the femora associated with thickening of the cortices. The tibiae and fibulae showed bilateral sabre deformity with post"
+
+## rad1-2612262355772-016
+- Image rocov2-test-006293: Inoue A et al. (2021), CC BY, via PubMed Central (PMC8611688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8611688>. Published caption: "Rickets in the wrist. A 3-year-old boy who was an extremely picky eater and had a cognitive delay. He always stayed at home and rarely played outside. Anteroposterior radiograph of the left wrist showed concave deformity of the growth plate of the ulna (cuppin"
+
+## rad1-2612262355772-065
+- Image rocov2-train-003649: Lemire EG (2007), CC BY, via PubMed Central (PMC1948010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1948010>. Published caption: "Medially directed duplicated hallux."
+
+## rad1-2612262355772-076
+- Image rocov2-train-010588: Kithir Mohamed AS (2016), CC BY, via PubMed Central (PMC6180880) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180880>. Published caption: "Oblique longitudinal sonogram of the right inguinal region of the male 1 week after birth showing a right patent processus vaginalis from the deep inguinal ring to the scrotum (arrows), epididymis (E) and right testis (RT). Echoes of a section of the root of t"
+
+## rad1-2612262355772-078
+- Image rocov2-train-046755: Li X et al. (2017), CC BY, via PubMed Central (PMC5690727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690727>. Published caption: "The sonographic examination of case 1 at 21 weeks’ gestational age. Four-chamber view of the fetal heart showed atrioventricular septal defect (white arrowhead)."

@@ -2926,3 +2926,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262355a03-072
 - Image rocov2-train-033494: Vaishya R et al. (2017), CC BY, via PubMed Central (PMC5679775) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5679775>. Published caption: "Sagittal T2-weighted magnetic resonance image showing fusiform mass (arrow) that is almost homogeneously hyperintense in the anterior cruciate ligament (ACL)."
+
+## rad1-2612262355772-005
+- Image rocov2-train-002069: Onesti JK et al. (2011), CC BY, via PubMed Central (PMC3222610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3222610>. Published caption: "Preoperative CT scan demonstrating large scapular mass."
+
+## rad1-2612262355772-015
+- Image rocov2-train-016521: Vaz A et al. (2018), CC BY, via PubMed Central (PMC6124588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124588>. Published caption: "Anteroposterior X-ray of the left foot showing a triangular ossicle posteromedial to the navicular bone (arrow), with regular margins and apparent articulation with the navicular bone, consistent with a type 2 navicular accessory bone."
+
+## rad1-2612262355772-036
+- Image rocov2-train-026305: Feki J et al. (2012), CC BY, via PubMed Central (PMC3518093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518093>. Published caption: "Bone scintigraphy image showing increasing intensity of tracer uptake localized in the sternoclavicular joint."
+
+## rad1-2612262355772-042
+- Image rocov2-valid-008827: Shafqat A et al. (2022), CC BY, via PubMed Central (PMC9204292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9204292>. Published caption: "Coronal T1 MRI demonstrating an intra-articular lesion exhibiting fat signals posterior to the PCL (arrow)PCL: posterior cruciate ligament"
+
+## rad1-2612262355772-062
+- Image rocov2-train-022246: Vaishya R et al. (2017), CC BY, via PubMed Central (PMC5662166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662166>. Published caption: "Preoperative X-ray of the Left Knee (Anteroposterior View) Showing Loosening of Tibial Component"
+
+## rad1-2612262355772-075
+- Image rocov2-valid-000418: Conte B et al. (2022), CC BY, via PubMed Central (PMC9534530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534530>. Published caption: "T2-weighted, fat-suppressed MRI image of the left humerus with white arrow demonstrating osseous metastases. MRI, magnetic resonance imaging."
