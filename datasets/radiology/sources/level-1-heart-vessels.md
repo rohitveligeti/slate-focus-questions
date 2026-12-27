@@ -4204,3 +4204,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-082
 - Image rocov2-train-041635: Mohamed MA et al. (2018), CC BY, via PubMed Central (PMC6082586) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082586>. Published caption: "Computed tomography with contrast of chest (Transverse view) demonstrating a soft tissue mass in the left atrium."
+
+## rad1-26122700211e5-004
+- Image rocov2-train-021856: Al Sabti H et al. (2008), CC BY, via PubMed Central (PMC2396653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2396653>. Published caption: "X-ray of the abdomen illustrating the migrated pacemaker generator in the pelvis."
+
+## rad1-26122700211e5-011
+- Image rocov2-train-032191: Moynihan H et al. (2021), CC BY, via PubMed Central (PMC8417098) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417098>. Published caption: "CT abdomen and pelvis with contrast demonstrating a large filling defect inferior to the renal arteries which extends to the level of the proximal superficial femoral artery bilaterally (Green Arrow). Image courtesy of Kristian O. Loveridge, D.O."
+
+## rad1-26122700211e5-022
+- Image rocov2-train-004160: Ali A et al. (2016), CC BY, via PubMed Central (PMC6243370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243370>. Published caption: "Coronal image demonstrating the communication between the fistula and the pulmonary trunk (white arrow) just above the pulmonary valve (black arrow) and the communicating vessel (red arrows) extending to the right coronary artery."
+
+## rad1-26122700211e5-023
+- Image rocov2-valid-006823: Harrington B et al. (2021), CC BY, via PubMed Central (PMC8654517) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654517>. Published caption: "Preoperative computed tomography (CT) demonstrating proximal descending aorta dilation (top arrow) and right lower lobe lesion (bottom arrow). It was identified in the preoperative CT that the patient had both a dilated aortic root and postcoarctation dilation"
+
+## rad1-26122700211e5-038
+- Image rocov2-train-034941: Koeth O et al. (2010), CC BY, via PubMed Central (PMC2929624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2929624>. Published caption: "Angiogram showing a left ventricular dysfunction with preserved basal function and moderate-to-severe dysfunction in the midventricle and apical regions."
+
+## rad1-26122700211e5-041
+- Image rocov2-train-049718: Grande AM et al. (2021), CC BY, via PubMed Central (PMC8279867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279867>. Published caption: "Computed tomography of the heart: the yellow arrow indicates the small round mass located on the right coronary cusp, 11 mm in diameter. Note the origin of the right and left coronary arteries."
+
+## rad1-26122700211e5-042
+- Image rocov2-train-041880: Ouarradi AE et al. (2021), CC BY, via PubMed Central (PMC8051227) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051227>. Published caption: "echocardiography - an apical four chamber view showing the presence of a mass on the lateral wall of the right ventricle (arrow)"
+
+## rad1-26122700211e5-043
+- Image rocov2-train-026276: Ditto MC et al. (2010), CC BY, via PubMed Central (PMC3034954) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3034954>. Published caption: "Color doppler evaluation of the aortic valve regurgitation: the arrow points to “vena contracta” of a central severe regurgitant jet."
+
+## rad1-26122700211e5-048
+- Image rocov2-train-048225: Milici C et al. (2013), CC BY, via PubMed Central (PMC3845733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3845733>. Published caption: "Coronary artery angiography (CAG) in right anterior oblique (RAO) 30° view. Blood flow from Right Coronary Artery (arrow) drains into the cavity (arrow heads) of the mass (white arrows)."
+
+## rad1-26122700211e5-053
+- Image rocov2-train-002609: Faucherre M et al. (2010), CC BY, via PubMed Central (PMC2924354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924354>. Published caption: "Contrast CT scan at the emergency department confirming the fistula between AAA and the aberrant left renal vein."
+
+## rad1-26122700211e5-057
+- Image rocov2-train-029035: Gupta ML et al. (2009), CC BY, via PubMed Central (PMC2813113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813113>. Published caption: "Main pulmonary artery (MPA) and left pulmonary artery (LPA) are filled normally but right pulmonary artery did not fill on right ventriculogram"
+
+## rad1-26122700211e5-060
+- Image rocov2-train-001631: Patil S et al. (2018), CC BY, via PubMed Central (PMC5902108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902108>. Published caption: "Axial view of multidetector cardiac CT angiogram shows the origin of the left main coronary artery (LMCA) from the main pulmonary artery (blue arrow)."
+
+## rad1-26122700211e5-074
+- Image rocov2-valid-003850: Ono M (2022), CC BY, via PubMed Central (PMC9579441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9579441>. Published caption: "Four-chamber view at end-systolic phase of transthoracic echocardiography in Case 2. Note that the tricuspid valve does not close at all, and the right atrium is hugely dilated."
+
+## rad1-26122700211e5-079
+- Image rocov2-train-006292: Randhawa MS et al. (2013), CC BY, via PubMed Central (PMC3594905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3594905>. Published caption: "Azygos vein looping around the right hilum (black arrow) to drain into the SVC. The SRO sheath is visible in the loop (white arrow)."
+
+## rad1-26122700211e5-080
+- Image rocov2-valid-007280: Adeniyi A et al. (2022), CC BY, via PubMed Central (PMC8900971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900971>. Published caption: "Transesophageal echocardiogram with Definity® contrast perfusion study showing contrast uptake by the right ventricle (RV) mass. The mass in the right ventricle (RV) has irregular borders and shows significant contrast uptake."

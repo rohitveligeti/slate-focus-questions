@@ -1120,3 +1120,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-037
 - Image rocov2-valid-008780: Barron M et al. (2021), CC BY, via PubMed Central (PMC8715835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8715835>. Published caption: "CT chest: sagittal view with multiple lytic and sclerotic lesions in the thoracic spine (yellow arrows).CT: computed tomography"
+
+## rad1-26122700211e5-032
+- Image rocov2-train-024660: Mehrian P et al. (2013), CC BY, via PubMed Central (PMC3767014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767014>. Published caption: "AP plain X-ray of the thoracic spine. A heterogeneous bony mass is seen in the lower thoracic spine."
+
+## rad1-26122700211e5-033
+- Image rocov2-train-048204: Rajput D et al. (2010), CC BY, via PubMed Central (PMC3087997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087997>. Published caption: "Midsagittal T2W1 image showing hyperintense lesion on posterior aspect of spinal canal of thickness 10 mm extending from D5 to D7 level"
+
+## rad1-26122700211e5-069
+- Image rocov2-valid-005696: Xu L et al. (2022), CC BY, via PubMed Central (PMC9003998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9003998>. Published caption: "Sagittal T1w image after lower back pain deteriorated showed a large area of high-density signal (as is pointed by the arrow) at L5/S1 level, which reflected spinal canal infection due to Streptococcus suis"
+
+## rad1-26122700211e5-073
+- Image rocov2-train-038462: Kim JS et al. (2014), CC BY, via PubMed Central (PMC4937700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4937700>. Published caption: "A subtly enhancing mass-like lesion in the right epidural space without bony destruction, observed on the lumbar spine CT scan"
+
+## rad1-26122700211e5-078
+- Image rocov2-train-002174: Chan JJ et al. (2016), CC BY, via PubMed Central (PMC4960080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4960080>. Published caption: "The collection in the posterior epidural space and the posterior disc bulge is seen compressing the thecal sac and the cauda equina"

@@ -2296,3 +2296,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-075
 - Image rocov2-train-034541: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC7883589) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7883589>. Published caption: "CT neck with contrast (sagittal view) showing filling defect of the left internal jugular vein (red arrow).CT, computed tomography"
+
+## rad1-26122700211e5-019
+- Image rocov2-train-050166: Manne RK et al. (2012), CC BY, via PubMed Central (PMC3399348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3399348>. Published caption: "Lateral occlusal radiograph of right side mandible showing expansion of buccal and lingual cortices."
+
+## rad1-26122700211e5-020
+- Image rocov2-train-024632: Ebisudani S (2020), CC BY, via PubMed Central (PMC7752640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752640>. Published caption: "Plain CT image of the cheek. A mass in contact with the zygomatic bone can be observed in the framed area"
+
+## rad1-26122700211e5-027
+- Image rocov2-train-049860: Volpato LE et al. (2014), CC BY, via PubMed Central (PMC4197856) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4197856>. Published caption: "Panoramic radiography revealed the congenital absence of all deciduous first molars, lateral incisors, and lower central incisors; absence of germs in all first premolars, lateral incisors, and lower central incisors; and morphological alterations in deciduous"
+
+## rad1-26122700211e5-037
+- Image rocov2-train-022808: Birkner L (2017), CC BY, via PubMed Central (PMC5346387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5346387>. Published caption: "MR imaging of the cranium with air-fluid level in both frontal sinuses."
+
+## rad1-26122700211e5-044
+- Image rocov2-train-008814: Kreczi A et al. (2011), CC BY, via PubMed Central (PMC3248361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3248361>. Published caption: "Radiographs of a person with 13 congenital missing teeth: Orthopantomogram."
+
+## rad1-26122700211e5-054
+- Image rocov2-train-001427: Ghabanchi J et al. (2015), CC BY, via PubMed Central (PMC4445855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4445855>. Published caption: "A case of multiple tonsilloliths on the left side"
+
+## rad1-26122700211e5-062
+- Image rocov2-train-020805: Kamburoglu K et al. (2010), CC BY, via PubMed Central (PMC2820007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2820007>. Published caption: "Intraoral film shows the presence of the tooth root in the submandibular region."
+
+## rad1-26122700211e5-068
+- Image rocov2-train-045628: Saxby C et al. (2013), CC BY, via PubMed Central (PMC3741611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741611>. Published caption: "CT scan head and neck, coronal view, well circumscribed mass arising from the left supraglottic larynx extending into the left thyroid lobe."

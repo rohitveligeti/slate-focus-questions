@@ -781,3 +781,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-050
 - Image rocov2-train-057654: Rastogi R (2010), CC BY, via PubMed Central (PMC2963752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963752>. Published caption: "Subserosal fibroid. Sagittal fat-suppressed T2W MRI image shows a pedunculated subserosal fibroid along the anterior wall (white arrow shows the stalk)"
+
+## rad1-26122700211e5-016
+- Image rocov2-train-056333: Huang CC et al. (2011), CC BY, via PubMed Central (PMC3224474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224474>. Published caption: "A large low-density mass lesion was noted in the pelvic cavity and a significant mass effect at rectosigmoid and bladder was also noted (arrow)."
+
+## rad1-26122700211e5-055
+- Image rocov2-train-034612: Garg MK (2009), CC BY, via PubMed Central (PMC2766887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766887>. Published caption: "USG of the fetus in the transverse plane at the level of abdomen shows the small stomach (white arrow)"
+
+## rad1-26122700211e5-065
+- Image rocov2-valid-007844: Disi ES (2022), CC BY, via PubMed Central (PMC9366029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366029>. Published caption: "Axial pelvic MRI showing a large uterine fibroid measuring approximately 120 x 100 mm. Structures (sciatic nerve) in between the fibroid and piriformis muscle on the left side appear compressed compared to the right side."
+
+## rad1-26122700211e5-077
+- Image rocov2-train-041275: Murtoniemi K et al. (2009), CC BY, via PubMed Central (PMC2726536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726536>. Published caption: "A hypoechoic, 3.6 × 4.2 cm rounded mass within the placenta on ultrasound examination at 36 weeks' gestation."

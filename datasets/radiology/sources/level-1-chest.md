@@ -6583,3 +6583,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-081
 - Image rocov2-train-030057: Lima LL et al. (2016), CC BY, via PubMed Central (PMC5073391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073391>. Published caption: "Posteroanterior chest X-ray, acquired during follow-up, showing numerous, dense, bilateral metastatic nodules, of varying sizes."
+
+## rad1-26122700211e5-009
+- Image rocov2-train-045824: Xiang P et al. (2021), CC BY, via PubMed Central (PMC7937706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937706>. Published caption: "CT scan of the chest. Both lungs show scattered and patchy ground-glass opacities (in red box) on 24th January (day 7 of the illness)."
+
+## rad1-26122700211e5-010
+- Image rocov2-train-026291: Kulasinghe A et al. (2017), CC BY, via PubMed Central (PMC5434641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5434641>. Published caption: "Chest CT scan of Patient showing lung lesion indicated by arrow. The lung biopsy was consistent with moderately differentiated SCC"
+
+## rad1-26122700211e5-013
+- Image rocov2-train-050866: Muneeb A et al. (2018), CC BY, via PubMed Central (PMC6390888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390888>. Published caption: "T1-weighted MRI of the chest. Isointense, well-defined lesion (arrow) within the intermuscular plane intervening between the left-sided pectoralis major and pectoralis minor muscles.MRI: magnetic resonance imaging"
+
+## rad1-26122700211e5-021
+- Image rocov2-train-008964: Douedi S et al. (2020), CC BY, via PubMed Central (PMC7220032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7220032>. Published caption: "Chest X-ray showing bilateral infiltrates worsened in the lower lung fields."
+
+## rad1-26122700211e5-025
+- Image rocov2-train-054682: Nosotti M et al. (2012), CC BY, via PubMed Central (PMC3292829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292829>. Published caption: "Axial contrast enhanced CT scan of the chest reveales the presence of a smooth edged 18 mm pulmonary lesion in the left inferior hilum."
+
+## rad1-26122700211e5-036
+- Image rocov2-train-054868: Pata R et al. (2021), CC BY, via PubMed Central (PMC8279906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8279906>. Published caption: "Axial CT scan of the abdomen with contrast demonstrating feeding artery arising from the aorta into intralobar sequestration. There is a subtle appreciation of more than one feeding vessel."
+
+## rad1-26122700211e5-039
+- Image rocov2-train-043033: Alves UD et al. (2016), CC BY, via PubMed Central (PMC5073386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5073386>. Published caption: "Axial chest CT scan showing increased caliber of the peripheral pulmonary vessels (arrows)."
+
+## rad1-26122700211e5-040
+- Image rocov2-train-049063: Bechir A et al. (2016), CC BY, via PubMed Central (PMC5326080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5326080>. Published caption: "Axial CT scan in parenchymal window showing wright apicalpulmonary nodule of 6 mm"
+
+## rad1-26122700211e5-049
+- Image rocov2-test-001425: Iqbal P et al. (2022), CC BY, via PubMed Central (PMC8855675) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8855675>. Published caption: "High-resolution chest computed tomography (HRCT) showing extensive ground-glass opacities at the peripheral and subpleural regions with fibrotic changes (blue arrows)."
+
+## rad1-26122700211e5-051
+- Image rocov2-train-011014: Valecha G et al. (2015), CC BY, via PubMed Central (PMC4725742) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725742>. Published caption: "CT scan of the chest from 2004 demonstrating nodular opacity in the posterior aspect of right upper lobe"
+
+## rad1-26122700211e5-052
+- Image rocov2-train-044893: Karapolat S et al. (2008), CC BY, via PubMed Central (PMC2492841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2492841>. Published caption: "Computed tomographic scan reveals a well-encapsulated mass located at the right posterior mediastinum."
+
+## rad1-26122700211e5-061
+- Image rocov2-train-039929: Kalra N et al. (2010), CC BY, via PubMed Central (PMC2844744) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844744>. Published caption: "Chest radiograph done one month prior to presentation shows multiple bullae in the mid and lower zones (arrow) of the right lung with a blunted right costophrenic angle due to pleural thickening"
+
+## rad1-26122700211e5-072
+- Image rocov2-test-003645: Robinson B et al. (2022), CC BY, via PubMed Central (PMC9385214) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9385214>. Published caption: "CT scan, transverse view, two months later, illustrating extensive left upper lobe bullous emphysematous changes, including new large bullae (red arrow). The right lung is emphysematous with cavitation (blue arrow)."
+
+## rad1-26122700211e5-075
+- Image rocov2-train-045754: Kobayashi J et al. (2012), CC BY, via PubMed Central (PMC3414787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3414787>. Published caption: "CT findings showed multiple metastases to the lungs."

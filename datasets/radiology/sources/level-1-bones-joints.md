@@ -3145,3 +3145,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-076
 - Image rocov2-train-014311: Polyzois I et al. (2009), CC BY, via PubMed Central (PMC2637254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637254>. Published caption: "Anteroposterior (AP) view radiograph of the left femur demonstrating the large lytic metastasis in the subtronchanteric area."
+
+## rad1-26122700211e5-003
+- Image rocov2-valid-007295: Williams C et al. (2022), CC BY, via PubMed Central (PMC9238108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238108>. Published caption: "MRI of the left knee with and without contrast revealing bony involvement"
+
+## rad1-26122700211e5-006
+- Image rocov2-train-056834: Adaletli I et al. (2011), CC BY, via PubMed Central (PMC3505889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3505889>. Published caption: "Following intravenous contrast administration, there is homogeneous enhancement throughout the lesion on a fat-suppressed T1-weighted (450/22) coronal image."
+
+## rad1-26122700211e5-007
+- Image rocov2-train-040349: Cha J et al. (2014), CC BY, via PubMed Central (PMC3919107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3919107>. Published caption: "T2 turbo spin-echo weighted magnetic resonance imaging demonstrating a space-occupying lesion in the radial tunnel. L indicates lesion; R, proximal radius."
+
+## rad1-26122700211e5-008
+- Image rocov2-test-005434: Song J et al. (2021), CC BY, via PubMed Central (PMC8723711) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723711>. Published caption: "Axial CT scan of the sacrum.Axial CT scan of the sacrum showing hyperdensity of the right sacroiliac region (arrow).CT, computed tomography."
+
+## rad1-26122700211e5-034
+- Image rocov2-train-004287: Sebanayagam V et al. (2020), CC BY, via PubMed Central (PMC7661012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7661012>. Published caption: "CT scan of sagittal section showing left trapezius muscle mass (white arrow)"
+
+## rad1-26122700211e5-035
+- Image rocov2-train-016522: Vaz A et al. (2018), CC BY, via PubMed Central (PMC6124588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6124588>. Published caption: "Axial T2-weighted MRI scan of the foot showing the insertion of the posterior tibial tendon and inflammatory changes in the accessory navicular bone (arrow)."
+
+## rad1-26122700211e5-047
+- Image rocov2-train-002118: Sherwani RK et al. (2008), CC BY, via PubMed Central (PMC2840824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840824>. Published caption: "X-ray shows a lytic lesion with a soap bubble appearance in the acromion of the right scapula, with destruction of the periosteum and a prominent overlying soft tissue shadow"

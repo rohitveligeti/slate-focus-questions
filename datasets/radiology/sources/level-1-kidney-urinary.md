@@ -2149,3 +2149,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-073
 - Image rocov2-train-033050: Shirakawa C et al. (2021), CC BY, via PubMed Central (PMC8187509) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187509>. Published caption: "Abdominal computed tomography. A tense bladder is revealed on computed tomography"
+
+## rad1-26122700211e5-005
+- Image rocov2-train-038274: Singh NG et al. (2009), CC BY, via PubMed Central (PMC2881438) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881438>. Published caption: "Contrast-enhanced CT scan showing moderately enhancing lobular intravesical mass lesion (arrow) arising from the base of the urinary bladder, involving the right vesicoureteric junction."
+
+## rad1-26122700211e5-030
+- Image rocov2-train-007283: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Anterior urethral diverticulum in a 5-year-old male child. An oblique VCUG image reveals a large diverticulum arising from the ventral surface of the penile urethra. Note the prominent anterior as well as posterior lips (arrows). The diverticulum caused extern"
+
+## rad1-26122700211e5-058
+- Image rocov2-train-001623: Hızlı F et al. (2014), CC BY, via PubMed Central (PMC4026881) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4026881>. Published caption: "Scrotal sonogram showing a nodular lesion in right testicle (arrows). The lesion is homogeneously hypoechoic, well demarcated, and associated with distal enhancement."
+
+## rad1-26122700211e5-071
+- Image rocov2-train-031195: Arakawa M et al. (2010), CC BY, via PubMed Central (PMC2839984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2839984>. Published caption: "Intravenous pyelography showed contracted bladder."

@@ -2764,3 +2764,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-039
 - Image rocov2-train-011427: Kilaikode S et al. (2013), CC BY, via PubMed Central (PMC5649852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649852>. Published caption: "X-ray of the skull showing lytic lesion in the right parietal region."
+
+## rad1-26122700211e5-001
+- Image rocov2-train-032721: Sethi P et al. (2017), CC BY, via PubMed Central (PMC5573036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573036>. Published caption: "MRI of the brain (coronal view) shows a right cerebellar ring-enhancing lesion.MRI of the brain from a vertical, frontal plan (coronal view) showing a large (25.3 mm diameter) ring-enhancing lesion in the patient's cerebellum, which is indicated by the arrow. "
+
+## rad1-26122700211e5-002
+- Image rocov2-valid-000173: Gil RK et al. (2022), CC BY, via PubMed Central (PMC9356766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356766>. Published caption: "MRI of the brain with 10.5mm lesion in parieto-occipital lobe (FLAIR, sagittal view)"
+
+## rad1-26122700211e5-012
+- Image rocov2-train-049074: Aggarwal V et al. (2020), CC BY, via PubMed Central (PMC7667626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7667626>. Published caption: "Axial T1-weighted MRI-contrast scan showing left frontal, and temporal meningiomata."
+
+## rad1-26122700211e5-018
+- Image rocov2-valid-005028: Jdidia NB et al. (2021), CC BY, via PubMed Central (PMC8817192) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8817192>. Published caption: "bilateral and symmetrical flair hyperintensity on the dorsomedial thalami"
+
+## rad1-26122700211e5-029
+- Image rocov2-train-021997: Stephan S et al. (2012), CC BY, via PubMed Central (PMC3502818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3502818>. Published caption: "MRI (MPRAGE with contrasting agent): greatly expanded Vein of Galen (arrow)."
+
+## rad1-26122700211e5-031
+- Image rocov2-train-013191: Salah RB et al. (2017), CC BY, via PubMed Central (PMC5686314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5686314>. Published caption: "Cerebral MRI enclosed multiple T2 hyperintensities of brainstem, cerebellum, corpus collosum and periventricular white matter"

@@ -6490,3 +6490,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270017c2a-079
 - Image rocov2-train-003926: Hamid A et al. (2021), CC BY, via PubMed Central (PMC8141350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8141350>. Published caption: "Coronal CT scan abdomen of a patient with SITArrow pointed to the liver, located on the left side in a patient with SIT.SIT, Situs inversus totalis."
+
+## rad1-26122700211e5-014
+- Image rocov2-train-034449: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC7939540) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7939540>. Published caption: "Axial-CT scan of abdomen with contrast showing a large, left-sided retroperitoneal mass arising from left renal vein (yellow arrow) with invasion of left kidney (red arrow) and inferior vena cava (blue arrow)CT: Computed Tomography"
+
+## rad1-26122700211e5-015
+- Image rocov2-test-004354: Lyness JR et al. (2022), CC BY, via PubMed Central (PMC9576641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9576641>. Published caption: "Axial image demonstrating multiple high attenuation fragments within the stomach (yellow arrow) in case 18"
+
+## rad1-26122700211e5-017
+- Image rocov2-train-048133: Pierre K et al. (2021), CC BY, via PubMed Central (PMC8269996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269996>. Published caption: "Abdominal CT (November 2018).CT of the abdomen showing a 13.5 cm right lower quadrant (RLQ) paracolic gutter fluid collection."
+
+## rad1-26122700211e5-024
+- Image rocov2-train-045639: Neofytou K et al. (2013), CC BY, via PubMed Central (PMC3600255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3600255>. Published caption: "Abdominal CT scan, with intravenous contrast showing several hypodense lesions on both liver lobes. Arrow shows lesion with calcifications."
+
+## rad1-26122700211e5-026
+- Image rocov2-train-001314: Rankin I et al. (2013), CC BY, via PubMed Central (PMC3816040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3816040>. Published caption: "CT showing gas within the posterior gastric wall, indicative of gastric ischaemia (Case 1)."
+
+## rad1-26122700211e5-028
+- Image rocov2-valid-007298: Alamer MF et al. (2021), CC BY, via PubMed Central (PMC8712218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712218>. Published caption: "Coronal CT image demonstrating a large lipomatous lesion (arrow) extending into the pelvis.CT: computed tomography"
+
+## rad1-26122700211e5-045
+- Image rocov2-train-019360: Noor MT et al. (2011), CC BY, via PubMed Central (PMC3130975) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3130975>. Published caption: "Barium meal examination showing two small web like strictures at the junction of the 1st and 2nd parts of duodenum with proximal dilatation (arrow)."
+
+## rad1-26122700211e5-046
+- Image rocov2-train-054654: Raza M et al. (2013), CC BY, via PubMed Central (PMC3636075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3636075>. Published caption: "Shows both liver and splenic injuries indicated by arrows."
+
+## rad1-26122700211e5-050
+- Image rocov2-test-007505: Alexandre K et al. (2021), CC BY, via PubMed Central (PMC8760032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760032>. Published caption: "MRCP with IV contrast coronal view White arrow pointing to a 4.9 x 3.0 cm mass compressing the common bile duct.MRCP - magnetic resonance cholangiopancreatography"
+
+## rad1-26122700211e5-056
+- Image rocov2-train-043578: Zhang JL et al. (2018), CC BY, via PubMed Central (PMC5901933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5901933>. Published caption: "CT image obtained in a 65-year-old woman. Clustered lymph nodes (>6) can be seen along the lesser curvature of the stomach."
+
+## rad1-26122700211e5-059
+- Image rocov2-train-050214: Ariyaratnam S et al. (2010), CC BY, via PubMed Central (PMC2845142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2845142>. Published caption: "Computed tomography of the abdomen showing a metallic artefact (likely dental amalgam) in appendix region. Scan taken during the initial admission."
+
+## rad1-26122700211e5-063
+- Image rocov2-train-056854: Tamura K et al. (2006), CC BY, via PubMed Central (PMC1481628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1481628>. Published caption: "Computed tomography (CT) shows round-shaped solid mass at the right side of the reconstructed jejunal pouch, and invaded into pancreas (arrow)."
+
+## rad1-26122700211e5-064
+- Image rocov2-train-040022: Khomenko I et al. (2017), CC BY, via PubMed Central (PMC5557719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557719>. Published caption: "Illustration of abdominal CT scan on the 14th day after injury. The zone of the irreversible ischemia of the fifth to sixth segments of the liver is marked by arrow"
+
+## rad1-26122700211e5-066
+- Image rocov2-valid-006228: Khan I et al. (2022), CC BY, via PubMed Central (PMC9208677) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9208677>. Published caption: "Dilated stomach "arrows" on admission computed tomography"
+
+## rad1-26122700211e5-067
+- Image rocov2-train-031692: Masroor M et al. (2021), CC BY, via PubMed Central (PMC8190838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8190838>. Published caption: "An axial section of the CT scan showing a "whirl sign" (pathognomonic for pedicle torsion) of the splenic pedicle"
+
+## rad1-26122700211e5-070
+- Image rocov2-train-012723: Choh NA et al. (2010), CC BY, via PubMed Central (PMC2994168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2994168>. Published caption: "Non-contrast CT of the upper abdomen shows midline liver, stomach on right side of liver and multiple spleens in right hypochondrium."
+
+## rad1-26122700211e5-076
+- Image rocov2-test-000286: Thant PC et al. (2022), CC BY, via PubMed Central (PMC8991100) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8991100>. Published caption: "CT scan of the abdomen showing free fluid in the pelvis and upper abdomen."
