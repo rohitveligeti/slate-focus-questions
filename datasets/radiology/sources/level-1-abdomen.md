@@ -5578,3 +5578,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-060
 - Image rocov2-train-030321: Hubosky SG et al. (2016), CC BY, via PubMed Central (PMC4996584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996584>. Published caption: "MRI of the abdomen demonstrates an enlarged 2.0 cm left para-aortic lymph node with enhancement after gadolinium (red arrow)."
+
+## rad1-2612262354cff-001
+- Image rocov2-train-015590: Annaberdyev S et al. (2009), CC BY, via PubMed Central (PMC2661077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2661077>. Published caption: "Initial CT scan revealing an abdominal mass measuring 21 × 12 cm."
+
+## rad1-2612262354cff-005
+- Image rocov2-train-030245: Neto FA et al. (2012), CC BY, via PubMed Central (PMC3469329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3469329>. Published caption: "A computed tomography image before surgical exploration shows a large homogeneous mass with fat tissue density and central contrast captation with trabecular architecture (white arrow)."
+
+## rad1-2612262354cff-019
+- Image rocov2-train-051103: Chirinos LA et al. (2018), CC BY, via PubMed Central (PMC6384048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6384048>. Published caption: "Sagittal computed tomography angiography (CTA) of the abdomen demonstrates a narrow aortomesenteric angle (18º)."
+
+## rad1-2612262354cff-022
+- Image rocov2-train-010346: Amann CJ et al. (2017), CC BY, via PubMed Central (PMC5965439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965439>. Published caption: "Sagittal CT image demonstrating free air (arrows) and free fluid (asterisk) in abdomen."
+
+## rad1-2612262354cff-025
+- Image rocov2-train-048379: Uemura Y et al. (2021), CC BY, via PubMed Central (PMC8452419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8452419>. Published caption: "Image of plain computed tomography. Massive ascites and increased liver density."
+
+## rad1-2612262354cff-029
+- Image rocov2-train-006918: Katsinelos P et al. (2008), CC BY, via PubMed Central (PMC2584076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2584076>. Published caption: "Radiograph showing air (arrow) in the retroperitoneal space."
+
+## rad1-2612262354cff-035
+- Image rocov2-test-009018: Khazindar AR (2022), CC BY, via PubMed Central (PMC8936510) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8936510>. Published caption: "Sagittal CT image of the abdomen and pelvis without contrast. Sagittal cut of the CT scan shows an appendicolith within the appendiceal residual tissue with subsequent dilatation of the appendix."
+
+## rad1-2612262354cff-045
+- Image rocov2-train-042614: Zee K et al. (2021), CC BY, via PubMed Central (PMC8208173) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208173>. Published caption: "CT scan of the patient. The SMA (right, green arrow) can be visualized anterior to the aorta (middle, blue arrow) with dilated proximal duodenum (left, yellow arrow)CT: computed tomography; SMA: superior mesenteric artery"
+
+## rad1-2612262354cff-046
+- Image rocov2-train-002549: Rho YS et al. (2015), CC BY, via PubMed Central (PMC4725741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725741>. Published caption: "MRI with gadolinium prior to initial surgical exploration. A posterolateral gallbladder mass extending to the abdominal wall muscle and liver."
+
+## rad1-2612262354cff-049
+- Image rocov2-train-007930: Schwartz G et al. (2008), CC BY, via PubMed Central (PMC2542373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542373>. Published caption: "Ultrasound of the abdomen; Ultrasound of the abdomen depicting a 6.3 × 5.3 × 5.0 heterogenous solid mass in the lateral segment of the left lobe of the liver."
+
+## rad1-2612262354cff-060
+- Image rocov2-train-054256: Kumar Gupta S et al. (2012), CC BY, via PubMed Central (PMC3693646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693646>. Published caption: "Trans-Axial T2-Weighted MR Image Shows Heterogeneously Hyperintense Lobulated Mass Lesion in the Head and Uncinate Process of the Pancreas (White Arrow)."
+
+## rad1-2612262354cff-063
+- Image rocov2-train-014288: Katano A et al. (2021), CC BY, via PubMed Central (PMC7943180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7943180>. Published caption: "Positron emission tomography combined with computed tomography. Positron emission tomography combined with computed tomography showing slightly higher fluorodeoxyglucose uptake in the para-aortic lymph nodes"
+
+## rad1-2612262354cff-067
+- Image rocov2-train-020768: Shimada H et al. (2021), CC BY, via PubMed Central (PMC7796780) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7796780>. Published caption: "Abdominal computed tomography image without enhancement. The image shows the interposition of the colon between the anterior thoracic wall and the front edge of the liver (arrows), with no other abnormalities in the abdominal cavity"
+
+## rad1-2612262354cff-069
+- Image rocov2-valid-006377: Zackria R et al. (2022), CC BY, via PubMed Central (PMC9306679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306679>. Published caption: "Endoscopic ultrasound demonstrating a well-circumscribed 2.9 cm x 2.5 cm hypoechogenic mass arising from the uncinate process of the pancreas"
+
+## rad1-2612262354cff-070
+- Image rocov2-train-001490: Dutta U et al. (2009), CC BY, via PubMed Central (PMC5139698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139698>. Published caption: "Barium swallow examination showing evidence of multiple webs in the upper esophagus (arrows)."
+
+## rad1-2612262354cff-071
+- Image rocov2-train-038072: Dala-Ali BM et al. (2010), CC BY, via PubMed Central (PMC2954928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2954928>. Published caption: "A CT scan showing hypertrophy of the psoas muscle on the right side."
+
+## rad1-2612262354cff-074
+- Image rocov2-train-035555: Menasherian-Yaccobe L et al. (2013), CC BY, via PubMed Central (PMC3776550) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776550>. Published caption: "CT demonstrated periportal collateral circulation and gastric varices."
+
+## rad1-2612262354cff-077
+- Image rocov2-train-030626: Fujisaki S et al. (2017), CC BY, via PubMed Central (PMC5569547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5569547>. Published caption: "Abdominal computed tomography scan shows liver metastasis in segment 6 (arrow)"
+
+## rad1-2612262354cff-082
+- Image rocov2-train-052390: Shera IA et al. (2014), CC BY, via PubMed Central (PMC4168993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4168993>. Published caption: "Upright abdominal plain film showing air-fluid level in dilated gut loops."
+
+## rad1-2612262354cff-084
+- Image rocov2-train-000371: Wang XG et al. (2013), CC BY, via PubMed Central (PMC3579726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3579726>. Published caption: "US of the left upper quadrant shows a large lesion located in the body and tail of the pancreas."

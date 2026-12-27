@@ -2458,3 +2458,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-059
 - Image rocov2-train-053388: Handa R et al. (2014), CC BY, via PubMed Central (PMC4180373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4180373>. Published caption: "MRI Brain T2W axial image showing empty sella and flattening of posterior aspect of globe."
+
+## rad1-2612262354cff-004
+- Image rocov2-train-030809: Lodhi U et al. (2016), CC BY, via PubMed Central (PMC4906176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906176>. Published caption: "A 35-year-old male with axial T2-weighted FLAI image showing heterogeneous, predominantly hyperintense signal in the pons (arrow)."
+
+## rad1-2612262354cff-006
+- Image rocov2-train-057390: Moisi M et al. (2016), CC BY, via PubMed Central (PMC4963231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4963231>. Published caption: "Coronal Post-Contrast MRI Sequences Prior to craniotomy, demonstrating marked expansion with suprasellar extension and compression of optic chiasm (arrow) and intracranial invasion into right middle fossa"
+
+## rad1-2612262354cff-020
+- Image rocov2-train-034138: Biswas S et al. (2015), CC BY, via PubMed Central (PMC6180822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180822>. Published caption: "Preoperative MRI. T 2 weighted sagittal image through the midline shows cerebrospinal fluid-filled tract (arrow) communicating between the floor of the sella and the nasopharynx."
+
+## rad1-2612262354cff-024
+- Image rocov2-train-056869: Afshar-Oromieh A et al. (2021), CC BY, via PubMed Central (PMC8087891) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8087891>. Published caption: "Coronal T2-WI MR image in a patient after COVID-19 and hyposmia demonstrates bilateral atrophy of the olfactory bulb (yellow circle)"
+
+## rad1-2612262354cff-040
+- Image rocov2-valid-002366: Pasala M et al. (2022), CC BY, via PubMed Central (PMC9126420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126420>. Published caption: "Gadolinium-enhanced coronal T1-weighted 1.5-Tesla MRI images of the brain showing mandibular nerve enhancement in the left foramen ovale (yellow arrow)."
+
+## rad1-2612262354cff-051
+- Image rocov2-train-036761: Mason A et al. (2016), CC BY, via PubMed Central (PMC5040629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040629>. Published caption: "Brain MRI, Axial View with Contrast EnhancementA large temporal lobe mass bridging the skull base into the left pterygomaxillary region."
+
+## rad1-2612262354cff-052
+- Image rocov2-train-004760: Dastsooz H et al. (2017), CC BY, via PubMed Central (PMC5562981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5562981>. Published caption: "MRI features in patient with PKAN. T2-weighted brain MRI of the 8-year-old patient shows bilateral symmetrical hypointensity in the globus pallidus with central hyperintensity, giving an eye-of-the-tiger sign (arrows)"
+
+## rad1-2612262354cff-058
+- Image rocov2-valid-006041: Sanivarapu R et al. (2022), CC BY, via PubMed Central (PMC9348901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9348901>. Published caption: "MRI showing a small hyperintense lesion in the left frontal cortical region.MRI: magnetic resonance imaging"
+
+## rad1-2612262354cff-062
+- Image rocov2-train-011064: Bhuta BA et al. (2013), CC BY, via PubMed Central (PMC3856155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3856155>. Published caption: "Sagital CT scan showing soft tissue swelling in right high parietal region."
+
+## rad1-2612262354cff-064
+- Image rocov2-train-029147: Maeda A et al. (2021), CC BY, via PubMed Central (PMC8349942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349942>. Published caption: "Axial magnetic resonance imaging with a sequence of constructive interference in steady state showing that the right trigeminal nerve was in contact with multiple vessels (white arrow: right superior cerebellar artery, black arrow; right petrosal vein)"

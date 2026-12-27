@@ -3781,3 +3781,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-063
 - Image rocov2-train-047560: Pinho E et al. (2013), CC BY, via PubMed Central (PMC5358187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358187>. Published caption: "1.9 cm ostium secundum type atrial septal defect in subcostal view."
+
+## rad1-2612262354cff-018
+- Image rocov2-train-022837: Akca F et al. (2017), CC BY, via PubMed Central (PMC5590235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5590235>. Published caption: "Preoperative computed tomography scan displaying a severe circumferentially calcified aortic annulus"
+
+## rad1-2612262354cff-026
+- Image rocov2-test-005113: Motie IK et al. (2022), CC BY, via PubMed Central (PMC9440760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440760>. Published caption: "Angiography via catheterization of the right T8 intercostal artery showing communication with the right pulmonary vein, circled in red"
+
+## rad1-2612262354cff-032
+- Image rocov2-valid-009249: Mao A et al. (2022), CC BY, via PubMed Central (PMC9273176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273176>. Published caption: "CT angiogram of the head and neck showing aberrant right subclavian artery. CT angiogram of the head and neck showed an aberrant right subclavian artery (blue arrow) arising directly from the aortic arch distal to the left subclavian artery and traversing post"
+
+## rad1-2612262354cff-037
+- Image rocov2-train-059128: Kuriakose R et al. (2015), CC BY, via PubMed Central (PMC4352741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4352741>. Published caption: "Angiogram demonstrating perfusion to the mass by a dense network of neovasculature arising from the mid right coronary artery."
+
+## rad1-2612262354cff-042
+- Image rocov2-test-008803: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Axial view CT demonstrating a migrated stent in the right ventricular outflow tract (white arrow). Black arrows indicate pacemaker leads placed for complete heart block."

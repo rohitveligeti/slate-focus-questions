@@ -997,3 +997,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-046
 - Image rocov2-train-054142: Shah GS et al. (2010), CC BY, via PubMed Central (PMC2890619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890619>. Published caption: "Anteroposterior and lateral view of the dorsolumbar spine showing beaking of vertebrae."
+
+## rad1-2612262354cff-021
+- Image rocov2-train-023916: Tripathi R et al. (2018), CC BY, via PubMed Central (PMC5845505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5845505>. Published caption: "Sagittal T2-weighted images of the cervical spine showing abnormal signal cord at C2 and C4-5 level (arrows)."
+
+## rad1-2612262354cff-033
+- Image rocov2-valid-002509: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC9249022) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249022>. Published caption: "CT neck sagittal view showing area of calcification posterior to the odontoid process (red arrow)."
+
+## rad1-2612262354cff-068
+- Image rocov2-train-041301: Kate MP et al. (2014), CC BY, via PubMed Central (PMC3945949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945949>. Published caption: "MR imaging of the spine.T2W sequence shows rim epidural CSF collection in the posterior aspect D11–L3 vertebra suggestive of CSF leak (white solid arrow)."

@@ -1924,3 +1924,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-032
 - Image rocov2-valid-008121: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Axial contrast CT scan showing extravasation of the contrast at the left renal pelvis one week post traumatic injury (red arrow)"
+
+## rad1-2612262354cff-027
+- Image rocov2-train-057848: Goel T et al. (2007), CC BY, via PubMed Central (PMC2721505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721505>. Published caption: "CECT abdomen depicting a well circumscribed, encapsulated non enhancing left adrenal mass lesion"
+
+## rad1-2612262354cff-044
+- Image rocov2-train-046185: McCorgray CA et al. (2021), CC BY, via PubMed Central (PMC8487666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487666>. Published caption: "Retrograde ureteropyelography of right collecting system in theatre. The blue arrows show severed ends of the right inferior collecting system. The red arrow shows the contrast extravasation."
+
+## rad1-2612262354cff-080
+- Image rocov2-train-007232: Ni H et al. (2012), CC BY, via PubMed Central (PMC3493057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3493057>. Published caption: "CT abdomen. Huge right suprarenal mass measuring 16.5 × 6.5 × 8.7 cm."
+
+## rad1-2612262354cff-081
+- Image rocov2-train-059406: Dwivedi S et al. (2008), CC BY, via PubMed Central (PMC2740513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740513>. Published caption: "Preoperative urethrogram showing the site of leak (arrow)"

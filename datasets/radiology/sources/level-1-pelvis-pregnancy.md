@@ -658,3 +658,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-062
 - Image rocov2-train-014558: Page R et al. (2014), CC BY, via PubMed Central (PMC4283398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283398>. Published caption: "Ultrasound image demonstrating intra-abdominal loops of bowel dilatation in fetal gastroschisis at 33 weeks of gestation."
+
+## rad1-2612262354cff-047
+- Image rocov2-valid-005758: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Coronal reformatted CT image shows fluid (white asterisk) in the pelvis superior to the urinary bladder (B).There is mild thickening of the superior bladder surface (white arrow)."
+
+## rad1-2612262354cff-048
+- Image rocov2-valid-006515: Deftereos SP et al. (2021), CC BY, via PubMed Central (PMC8760017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760017>. Published caption: "Unexpected venography.Opacified uterine cavity with normal contour (black filled arrow) and unexpected depiction of myometrial veins (white filled arrow) as well as the pelvic veins (stars), draining to the external iliac vein (outlined arrow). A balloon cathe"
+
+## rad1-2612262354cff-054
+- Image rocov2-train-048271: Kubo T et al. (2017), CC BY, via PubMed Central (PMC5348967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5348967>. Published caption: "T1-weighted magnetic resonance imaging with fat suppression shows a low-signal lesion measuring approximately 4 cm at the uterine cervix (arrowhead)"
+
+## rad1-2612262354cff-065
+- Image rocov2-train-035552: Jameel K et al. (2021), CC BY, via PubMed Central (PMC8118189) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118189>. Published caption: "MRI pelvis T2W FAT-SAT sagittal image showing empty gestational sac located in lower uterine segment partially attached to the previous cesarean (blue arrow) within the endometrium (yellow arrow). The myometrium between the sac and bladder wall appears very th"
+
+## rad1-2612262354cff-072
+- Image rocov2-valid-000857: Prasad I et al. (2022), CC BY, via PubMed Central (PMC9511815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9511815>. Published caption: "Axial T2-weighted image showing a grossly enlarged uterus with multiple T2 heterogenous signal intensity intramural fibroids in the lower uterine segment and extensively thickened myometrium in the fundal region and upper uterine segment (1.5 Tesla MRI)."

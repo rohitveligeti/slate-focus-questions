@@ -2854,3 +2854,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-040
 - Image rocov2-train-037832: Pimentel A et al. (2021), CC BY, via PubMed Central (PMC8146279) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8146279>. Published caption: "Bone scintigraphy: skeletal uptake of 99mTc-labelled diphosphonate in a patient with hyperparathyroidism. There is increased bone turnover shown by increased symmetric tracer uptake throughout the skeleton, including calvaria, mandible, humeral head, accentuat"
+
+## rad1-2612262354cff-002
+- Image rocov2-train-051902: Albano D et al. (2021), CC BY, via PubMed Central (PMC8007494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8007494>. Published caption: "Right shoulder antero-posterior plain radiography of a 35-year-old female patient with painful RCCT showing an opacity without trabeculation over the humeral head (arrows)"
+
+## rad1-2612262354cff-007
+- Image rocov2-train-007441: Dangol GMS et al. (2019), CC BY, via PubMed Central (PMC6341244) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6341244>. Published caption: "X-ray of the right arm showing soft tissue calcifications."
+
+## rad1-2612262354cff-008
+- Image rocov2-valid-001259: De Michele F et al. (2022), CC BY, via PubMed Central (PMC9389924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389924>. Published caption: "Pre-operative MRI shows the mass in the upper third of the trapezius."
+
+## rad1-2612262354cff-013
+- Image rocov2-train-009824: Inori F et al. (2015), CC BY, via PubMed Central (PMC4429200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429200>. Published caption: "Radiographs at the time of admission to our hospital, after the removal of screws. A shortening of the fibula relative to the medial malleolus, widening of the ankle fork, and a valgus tilt of the talus causing an abnormally widened medial clear space (black t"
+
+## rad1-2612262354cff-014
+- Image rocov2-train-047694: Kenan S et al. (2018), CC BY, via PubMed Central (PMC6287168) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6287168>. Published caption: "Fludeoxyglucose-positron emission tomography (FDG-PET), August 2009. Increased activity of FDG within the left knee (SUV max of 17.11), with physiologic distribution of FDG in the remainder of the body."
+
+## rad1-2612262354cff-028
+- Image rocov2-train-036182: Bumbaširević M et al. (2011), CC BY, via PubMed Central (PMC3224762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3224762>. Published caption: "Scaphoid non-union (SNU) in patient number 3, a preoperative radiograph."
+
+## rad1-2612262354cff-076
+- Image rocov2-valid-006110: Pacella S (2022), CC BY, via PubMed Central (PMC9588851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588851>. Published caption: "Multiple hypermetabolic nodular lesions in various skeletal muscle (image 2)"

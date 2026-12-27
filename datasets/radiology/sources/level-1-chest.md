@@ -5593,3 +5593,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-067
 - Image rocov2-train-031427: Keyal NK et al. (2020), CC BY, via PubMed Central (PMC7580305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7580305>. Published caption: "Chest X-ray showing bilateral infiltrates."
+
+## rad1-2612262354cff-003
+- Image rocov2-train-032132: Aung TT et al. (2020), CC BY, via PubMed Central (PMC7568163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7568163>. Published caption: "Follow-up chest CT scan showing an 8 mm left lower lobe pulmonary nodule (red arrow) which appeared to be enlarging."
+
+## rad1-2612262354cff-010
+- Image rocov2-train-044331: Chen Y et al. (2021), CC BY, via PubMed Central (PMC8506035) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8506035>. Published caption: "A chest CT scan revealing a mass measuring 3.7 × 3.0 cm in size in the right lower lung (red arrow)."
+
+## rad1-2612262354cff-012
+- Image rocov2-valid-000467: Suresh K et al. (2021), CC BY, via PubMed Central (PMC8671082) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8671082>. Published caption: "CT chest showing large pneumomediastinum, pneumopericardium, and extensive chest wall and bilateral neck base subcutaneous emphysema"
+
+## rad1-2612262354cff-015
+- Image rocov2-valid-000606: Sousa Martins R et al. (2022), CC BY, via PubMed Central (PMC8844135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844135>. Published caption: "Thoracic CT scan showing ground-glass opacities (black arrow) with interlobular septal thickening (white arrows)."
+
+## rad1-2612262354cff-016
+- Image rocov2-train-048031: Ramaraju K et al. (2008), CC BY, via PubMed Central (PMC2822337) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822337>. Published caption: "Contrast enhanced computed tomography scan of the chest showing the left hilar mass compressing the left main bronchus with enlarged subcarinal lymph nodes."
+
+## rad1-2612262354cff-023
+- Image rocov2-valid-003598: Vulisha AK et al. (2021), CC BY, via PubMed Central (PMC8128152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128152>. Published caption: "CT of the chest showing a 4.0 x 4.6 cm cavitating lesion in the right middle lobe with associated, surrounding ground-glass opacities in the coronal plane."
+
+## rad1-2612262354cff-031
+- Image rocov2-train-048456: Kawabata A et al. (2021), CC BY, via PubMed Central (PMC8287556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8287556>. Published caption: "Chest X-ray revealing indistinct pulmonary vessels, diffuse opacities in the lower lung zones, which were more prominent in the right lung"
+
+## rad1-2612262354cff-034
+- Image rocov2-train-002419: Veerman GDM et al. (2020), CC BY, via PubMed Central (PMC7577895) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7577895>. Published caption: "Chest computed tomography one month after presentation; growing pleural mass in the left lower lobe (arrow 1) and a new pericardial mass left (arrow 2)."
+
+## rad1-2612262354cff-038
+- Image rocov2-train-031584: Tseng ST et al. (2015), CC BY, via PubMed Central (PMC4461945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4461945>. Published caption: "High resolution computed tomography with contrast medium showed patchy inhomogeneous opacities in bilateral lungs, more on the right side than the left side"
+
+## rad1-2612262354cff-041
+- Image rocov2-train-024956: Griffith C et al. (2021), CC BY, via PubMed Central (PMC7881939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7881939>. Published caption: "Advanced destructive emphysema (arrow)"
+
+## rad1-2612262354cff-043
+- Image rocov2-train-004696: Iskanderani O et al. (2017), CC BY, via PubMed Central (PMC5406174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5406174>. Published caption: "Coronal contrast-enhanced computed tomography scan of thorax showing the right anterior mediastinal mass."
+
+## rad1-2612262354cff-053
+- Image rocov2-train-053026: Aljehani Y et al. (2016), CC BY, via PubMed Central (PMC5021855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021855>. Published caption: "Axial CT scan of the chest demonstrating the intrapleural collection with pockets of air consistent with empyema."
+
+## rad1-2612262354cff-055
+- Image rocov2-train-045070: Vinnicombe S (2016), CC BY, via PubMed Central (PMC4960688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4960688>. Published caption: "Clustered ring enhancement in a patient with extensive DCIS"
+
+## rad1-2612262354cff-056
+- Image rocov2-train-046192: Hassani AH et al. (2020), CC BY, via PubMed Central (PMC7682978) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682978>. Published caption: "Chest CT scan of the patient. On the chest CT scan, bilateral infiltrations are evident"
+
+## rad1-2612262354cff-066
+- Image rocov2-train-000540: Obatake M et al. (2011), CC BY, via PubMed Central (PMC3189477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3189477>. Published caption: "Chest computed tomography. Computed tomogram before the operation shows extrinsic compression of the trachea by the innominate artery. (A) Superior vena cava; (B) manubrium; (C) innominate artery; (D) trachea."
+
+## rad1-2612262354cff-075
+- Image rocov2-train-019385: Callens SF et al. (2007), CC BY, via PubMed Central (PMC2082036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2082036>. Published caption: "Case 1: Surinfected dystrophic bullous emphysema with pleurisy on the right side."
+
+## rad1-2612262354cff-079
+- Image rocov2-train-048119: Townsend M et al. (2019), CC BY, via PubMed Central (PMC6519485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519485>. Published caption: "Axial CT image showing a diverticulum arising from the postero medial wall of the stomach (arrow A) which is sited in the mediastinum. The resulting destructive process of the T8 vertebral body can also be seen (arrow B)."
+
+## rad1-2612262354cff-085
+- Image rocov2-train-028991: Tsuji T et al. (2021), CC BY, via PubMed Central (PMC7907421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7907421>. Published caption: "CT findings in lung window (12 months after surgery).Cavitary lesion in the lower lobe of the right lung (arrowheads)."
+
+## rad1-2612262354cff-086
+- Image rocov2-valid-008419: Sharma PC et al. (2022), CC BY, via PubMed Central (PMC9479121) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9479121>. Published caption: "CXR of Case 4 showing bilateral non-homogenous opacities (black arrows)CXR: chest x-ray"
+
+## rad1-2612262354cff-087
+- Image rocov2-train-059270: Hamera L et al. (2020), CC BY, via PubMed Central (PMC7485917) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7485917>. Published caption: "CT chest with arrow indicating right anterior mediastinal mass"
+
+## rad1-2612262354cff-088
+- Image rocov2-test-006775: Mohandes AF et al. (2022), CC BY, via PubMed Central (PMC9115972) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9115972>. Published caption: "Chest CT scan showing a peripheral nodule in the lower lobe of the right lung (white arrow)"
+
+## rad1-2612262354cff-089
+- Image rocov2-train-021269: Nambiar S et al. (2017), CC BY, via PubMed Central (PMC5733867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5733867>. Published caption: "CT of chest showing bilateral infiltrates."

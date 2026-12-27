@@ -1798,3 +1798,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270005409-064
 - Image rocov2-train-033574: Bamgbose BO et al. (2014), CC BY, via PubMed Central (PMC3920671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3920671>. Published caption: "Multiple, well-defined calcifications in the right tonsil (circle) in a 54-year-old male."
+
+## rad1-2612262354cff-009
+- Image rocov2-valid-002388: Pyon RE et al. (2022), CC BY, via PubMed Central (PMC9308857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308857>. Published caption: "MRI brain on admission. The right orbital mass (blue arrow) exerted a local mass effect on the lateral rectus muscle and the posterior lateral globe. The left orbital mass (red arrow) exerted a mild mass effect on the lateral rectus muscle. MRI: magnetic reson"
+
+## rad1-2612262354cff-011
+- Image rocov2-valid-008514: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8520139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520139>. Published caption: "Preoperative CT scan: coronal view shows lesion extension from left ethmoid sinus into left orbital cavity."
+
+## rad1-2612262354cff-017
+- Image rocov2-train-053662: Korsch M et al. (2021), CC BY, via PubMed Central (PMC7915536) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7915536>. Published caption: "Panoramic radiograph of Case Vignette 2: The alveolar ridge is atrophied in both the upper and lower jaw. In the premolar and molar regions of the mandible, the bone height is insufficient. There is sufficient bone height interforaminally."
+
+## rad1-2612262354cff-030
+- Image rocov2-train-040414: Sugimoto K et al. (2017), CC BY, via PubMed Central (PMC5642468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642468>. Published caption: "Radiologic findings in the patient at the age of 9 months. Axial contrast-enhanced computed tomography shows left cervical adenopathy (arrows)."
+
+## rad1-2612262354cff-036
+- Image rocov2-train-055517: Jallu A et al. (2013), CC BY, via PubMed Central (PMC3708429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3708429>. Published caption: "OPG showing osteolytic lesion involving left angle and ramus of mandible."
+
+## rad1-2612262354cff-039
+- Image rocov2-valid-005107: Cargill Z et al. (2021), CC BY, via PubMed Central (PMC8588284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588284>. Published caption: "Coronal CT image of the chest and upper abdominal viscera showing a large left-sided irregular goitre (arrow) with normal appearance of the liver and spleen."
+
+## rad1-2612262354cff-050
+- Image rocov2-train-044627: Malekar-Raikar S et al. (2011), CC BY, via PubMed Central (PMC3420708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420708>. Published caption: "Ultrasound image demonstrates a hypoechoic mass, 1.9 × 0.4 × 1 cm, inferior and posterior to the right lobe of the thyroid, consistent an enlarged right inferior parathyroid gland."
+
+## rad1-2612262354cff-057
+- Image rocov2-train-018821: Yenigun A et al. (2016), CC BY, via PubMed Central (PMC5086371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086371>. Published caption: "Sagittal neck CT image showing cervical subcutaneous gas (white arrow)."
+
+## rad1-2612262354cff-059
+- Image rocov2-train-044992: Khalil HS et al. (2011), CC BY, via PubMed Central (PMC3100233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3100233>. Published caption: "Residual septal deviation. A coronal C.T scan of a patient admitted for revision FESS showing a residual significant septal deviation (arrow)."
+
+## rad1-2612262354cff-061
+- Image rocov2-train-015792: Sawalha K et al. (2021), CC BY, via PubMed Central (PMC8161439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161439>. Published caption: "Axial view of Brain CT scan showing left periorbital soft tissue swelling with hyper dense mass. This appears to be located above the superior rectus muscle (Arrow)."
+
+## rad1-2612262354cff-073
+- Image rocov2-train-028358: Dixit S et al. (2008), CC BY, via PubMed Central (PMC4086543) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086543>. Published caption: "Panoramic radiograph showing over retained teeth impacted teeth, macrodontia of premolars and prominent gonial angle with vertical ramus of the mandible."
+
+## rad1-2612262354cff-078
+- Image rocov2-train-019558: Gosau M et al. (2008), CC BY, via PubMed Central (PMC2644679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2644679>. Published caption: "Coronal MRI scan revealing a bone destroying mass of approximately 7 × 8 × 6 cm3 surrounding the mandible and massively infiltrating the soft tissue of the floor of the mouth and the tongue."
+
+## rad1-2612262354cff-083
+- Image rocov2-train-001103: Kijima Y et al. (2010), CC BY, via PubMed Central (PMC3827588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827588>. Published caption: "Ultrasonographic appearance of type 3 lymph node metastases. This lymph node (arrow) shows clearly defined boundaries but scattered large internal echoes accompanied by notching."
