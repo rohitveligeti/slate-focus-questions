@@ -717,7 +717,7 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 - Image from rad1-2612262156138-099: Image: Zangan SM et al. (2011), CC BY, via PubMed Central (PMC3263573). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3263573>. Published caption: "Characteristic large intravesical filling defect (arrow) on voiding cystourethrogram consistent with ureterocele."
 
 ## step1-26122704341b0340-02
-- Bladder outlet obstruction raises detrusor pressure and leads to detrusor hypertrophy and fibrosis. A novel approach to bladder dysfunction induced by bladder outlet obstruction (PubMed abstract), 2025 <https://pubmed.ncbi.nlm.nih.gov/40505832/>
+- Bladder outlet obstruction remodels the bladder wall in stages, starting with hypertrophy of the detrusor. Progressive bladder remodeling due to bladder outlet obstruction: a systematic review (PubMed abstract), 2018 <https://pubmed.ncbi.nlm.nih.gov/29519236/>
 - Image from rad1-2612261815c73-080: Image: Gaurav K et al. (2009), CC BY, via PubMed Central (PMC2783124). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783124>. Published caption: "Cystogram showing marked trabecular thickening."
 
 ## step1-26122704341b0340-09
