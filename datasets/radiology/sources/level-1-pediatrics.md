@@ -808,3 +808,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-092
 - Image rocov2-train-038331: Al Yaqoubi HN et al. (2018), CC BY, via PubMed Central (PMC6035819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6035819>. Published caption: "Lower limb X-ray showing complete fusion of both femurs."
+
+## rad1-261227001218c-007
+- Image rocov2-train-055907: Bouguenouch L et al. (2017), CC BY, via PubMed Central (PMC6011001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6011001>. Published caption: "Pouce bifide, observation 5"
+
+## rad1-261227001218c-067
+- Image rocov2-train-019569: Kitoh H (2020), CC BY, via PubMed Central (PMC7555688) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7555688>. Published caption: "Anteroposterior radiograph of the left hand of a FOP boy at the age of 11 months demonstrating marked shortening of the first metacarpal bone."
+
+## rad1-261227001218c-068
+- Image rocov2-train-024325: Pereda A et al. (2013), CC BY, via PubMed Central (PMC3848564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3848564>. Published caption: "Hand of a patient with pseudohypopthyroidism type Ia (OMIM#103580). Note the shortening of first metacarpal and proximal phalanx of the thumb and more severe shortening of metacarpals IV and V (courtesy of Dr. Beatriz Garcia-Cuartero)."
+
+## rad1-261227001218c-081
+- Image rocov2-train-007279: Jana M et al. (2011), CC BY, via PubMed Central (PMC3056369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056369>. Published caption: "Hypospadiac type of complete urethral duplication (Effmann type IIA1) in a child presenting with passage of urine through a preanal opening and absence of micturition through the normal urethral meatus. An oblique RGU image performed from both the meati reveal"

@@ -4366,3 +4366,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-095
 - Image rocov2-train-050941: Paik P et al. (2018), CC BY, via PubMed Central (PMC5844666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5844666>. Published caption: "Chest computerized tomography (CT) scan (sagittal view) with contrast performed on a prior admission confirming the presence of a duplicated superior vena cava (SVC) (marked by yellow arrow) draining into the coronary sinus."
+
+## rad1-261227001218c-034
+- Image rocov2-train-015287: Tan VH et al. (2019), CC BY, via PubMed Central (PMC6509920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6509920>. Published caption: "Knotting (measuring 6.7 mm × 4.7 mm) of quadripolar catheter"
+
+## rad1-261227001218c-043
+- Image rocov2-train-028533: Alvarez C et al. (2018), CC BY, via PubMed Central (PMC5902081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5902081>. Published caption: "Short-axis TEE view with 12 mm mobile aortic arch plaque."
+
+## rad1-261227001218c-048
+- Image rocov2-test-002822: Ibekwe SO et al. (2022), CC BY, via PubMed Central (PMC9521511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9521511>. Published caption: "Severely dilated RV suggesting significant RV strain obtained on hospital day three. RV: right ventricle"
+
+## rad1-261227001218c-065
+- Image rocov2-train-024807: Salama H et al. (2017), CC BY, via PubMed Central (PMC5682916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5682916>. Published caption: "Axial contrast-enhanced CT image of the chest shows nodular soft tissue thickening overlying the right atrium posteriorly (arrow) and extending to the atrioventricular groove (arrowhead)."
+
+## rad1-261227001218c-072
+- Image rocov2-train-003404: El-Battrawy I et al. (2016), CC BY, via PubMed Central (PMC4826910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826910>. Published caption: "Echocardiogram shows a huge swelling of the intraventricular septal wall with compression of the right ventricle."

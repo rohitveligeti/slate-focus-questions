@@ -2464,3 +2464,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-045
 - Image rocov2-test-006840: Ching ME et al. (2021), CC BY, via PubMed Central (PMC8589502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589502>. Published caption: "Numerous, short, tortuous, hyperdense threads revealed bilaterally in the maxillofacial region."
+
+## rad1-261227001218c-001
+- Image rocov2-train-032798: Vilallonga R et al. (2012), CC BY, via PubMed Central (PMC3483838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3483838>. Published caption: "CT scan showing the mass pushing the trachea and occluding its lumen."
+
+## rad1-261227001218c-009
+- Image rocov2-train-000353: Pollak N et al. (2013), CC BY, via PubMed Central (PMC3728529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728529>. Published caption: "Axial CT of the neck with IV contrast shows calcifications anterior to the body of C2 (arrow)."
+
+## rad1-261227001218c-021
+- Image rocov2-train-043810: Al Feghali KA et al. (2015), CC BY, via PubMed Central (PMC4726268) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4726268>. Published caption: "Contrast-enhanced computed tomography scan. Axial cut showing the lesion extending into the left sphenoid sinus, involving the cavernous sinus and engulfing the left internal carotid artery."
+
+## rad1-261227001218c-023
+- Image rocov2-train-033230: Lui JT et al. (2014), CC BY, via PubMed Central (PMC4094923) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4094923>. Published caption: "Computer tomography (CT) of the neck revealing a 9 × 12 cm extensively infiltrative mass. * = trachea."
+
+## rad1-261227001218c-024
+- Image rocov2-train-014570: Chahed H et al. (2017), CC BY, via PubMed Central (PMC5516674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516674>. Published caption: "Hyperintense with heterogeneous appearance (pepper and salt) in sequence T2 located in the right carotid space"
+
+## rad1-261227001218c-031
+- Image rocov2-train-047027: Rast F et al. (2018), CC BY, via PubMed Central (PMC6054328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054328>. Published caption: "Computed tomography of cervical soft tissue. Diffusely enlarged lymph nodes; the largest, most superficial, and most amenable to  percutaneous biopsy measuring 2.3 cm in the short axis diameter in the right submandibular region."
+
+## rad1-261227001218c-035
+- Image rocov2-train-025721: Brotfain E et al. (2013), CC BY, via PubMed Central (PMC3638568) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638568>. Published caption: "Patient's CT imaging showing a remarkable inflammatory process on the posterior portion of the neck and upper back. Note the accidental findings of diffusive enlargement of right lobe and isthmus of thyroid gland (see two black arrows) related to unrecognized "
+
+## rad1-261227001218c-049
+- Image rocov2-train-051284: Roos DE et al. (2019), CC BY, via PubMed Central (PMC6399187) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6399187>. Published caption: "Axial planning CT showing diffuse infiltration of the left parotid and subcutaneous soft tissues (anatomical distortion due to rotated head position for electron treatment)."
+
+## rad1-261227001218c-052
+- Image rocov2-train-000122: Glera-Suarez P et al. (2020), CC BY, via PubMed Central (PMC7725588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725588>. Published caption: "Preoperative periapical radiograph showing a radiolucent image around the root of 1.1 and a larger radiolucency around 2.1."
+
+## rad1-261227001218c-073
+- Image rocov2-train-047254: Al Kaissi A et al. (2007), CC BY, via PubMed Central (PMC2194708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2194708>. Published caption: "(patient 2). Sagittal reformatted multiplanar computed tomography showed irregular increased density in the mandibular bone and the increased density of cancellous bone at the inferior borders."
+
+## rad1-261227001218c-074
+- Image rocov2-train-001297: Zarour CC et al. (2020), CC BY, via PubMed Central (PMC7721076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721076>. Published caption: "Coronal maxillofacial computed tomography (CT) (bone window) demonstrates resorption/flattening of the bilateral mandibular condyles and joint space narrowing of the bilateral temporomandibular joints"
+
+## rad1-261227001218c-082
+- Image rocov2-train-038309: Bala S et al. (2012), CC BY, via PubMed Central (PMC4148747) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4148747>. Published caption: "Radiograph showing complete anodontia"

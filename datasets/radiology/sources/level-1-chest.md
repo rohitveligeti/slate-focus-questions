@@ -6886,3 +6886,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-081
 - Image rocov2-test-007995: Benn G et al. (2021), CC BY, via PubMed Central (PMC8712193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712193>. Published caption: "Initial Chest X-ray Revealed Large Mediastinal Adenopathy"
+
+## rad1-261227001218c-013
+- Image rocov2-test-005365: Muhammad A et al. (2022), CC BY, via PubMed Central (PMC9113524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9113524>. Published caption: "A homogeneously enhancing well-circumscribed lobulated vascular lesion in right mid lung zone (white arrow) which is extending up to the periphery of right lung with two arterial feeders identified arising from the upper lobe branch of right pulmonary artery a"
+
+## rad1-261227001218c-022
+- Image rocov2-train-002053: Khan A et al. (2020), CC BY, via PubMed Central (PMC7574819) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574819>. Published caption: "CT of the chest demonstrating the presence of air within the mediastinum, surrounding the pulmonary trunk (upper red arrow) and around the trachea (lower red arrow)"
+
+## rad1-261227001218c-025
+- Image rocov2-test-001892: Hamazaki K et al. (2022), CC BY, via PubMed Central (PMC9308942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9308942>. Published caption: "Computed tomography (day 7).A computed tomography scan showed multiple ground-glass opacities in both lungs."
+
+## rad1-261227001218c-027
+- Image rocov2-train-004172: Singh SK et al. (2015), CC BY, via PubMed Central (PMC4562182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4562182>. Published caption: "Chest X-ray showing far advanced lesion with cavity more than 4 cm in diameter."
+
+## rad1-261227001218c-036
+- Image rocov2-train-059449: Kushwaha S et al. (2020), CC BY, via PubMed Central (PMC7732434) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732434>. Published caption: "Chest radiograph reveals multifocal patchy peripheral areas of air space opacification scattered in right lung field with right upper zone predominance. Similar confluent opacities with ground glass shadows are evident in the left middle and lower zone with re"
+
+## rad1-261227001218c-037
+- Image rocov2-train-016945: Kern I et al. (2010), CC BY, via PubMed Central (PMC2949699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2949699>. Published caption: "Chest radiograph showing an infiltrate with a cavitation in the right lower and middle lobes."
+
+## rad1-261227001218c-077
+- Image rocov2-test-008085: Suzuki Y et al. (2022), CC BY, via PubMed Central (PMC8960515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8960515>. Published caption: "Computed tomography image obtained before surgery showing injury of the tracheal bifurcation, and the right and left main bronchi"

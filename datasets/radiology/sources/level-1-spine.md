@@ -1174,3 +1174,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-089
 - Image rocov2-train-014524: Naidoo NG et al. (2014), CC BY, via PubMed Central (PMC4198782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4198782>. Published caption: "Magnified image showing swab between T12 and L1 vertebral levels (arrow)."
+
+## rad1-261227001218c-050
+- Image rocov2-train-053781: Wu K et al. (2021), CC BY, via PubMed Central (PMC7912515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912515>. Published caption: "An osteolytic lesion (arrow) was observed over the vertebral body of C5"
+
+## rad1-261227001218c-083
+- Image rocov2-train-009130: Harlianto NI et al. (2021), CC BY, via PubMed Central (PMC8339251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8339251>. Published caption: "Anterolateral ossification with bone growth from cervical levels C2-C5."
+
+## rad1-261227001218c-085
+- Image rocov2-train-030456: Ishizuka K et al. (2021), CC BY, via PubMed Central (PMC8090847) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8090847>. Published caption: "Thoracic spine MRI revealed posterior intervertebral disk protrusion in the right paramedian region at the 9th/10th thoracic vertebrae"

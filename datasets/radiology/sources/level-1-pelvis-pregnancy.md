@@ -829,3 +829,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-007
 - Image rocov2-valid-006709: Gordillo C et al. (2022), CC BY, via PubMed Central (PMC9055977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9055977>. Published caption: "Sagittal contrast images show the same mass (red arrow) exerting a mass effect and displacing the urinary bladder superiorly (yellow arrow)"
+
+## rad1-261227001218c-051
+- Image rocov2-train-002948: Naikwadi A et al. (2019), CC BY, via PubMed Central (PMC6519486) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6519486>. Published caption: "USG showing a single ventricular cavity (red arrow) with complete fusion of thalami (yellow arrow)."
+
+## rad1-261227001218c-064
+- Image rocov2-test-003629: Powell CR et al. (2022), CC BY, via PubMed Central (PMC8980193) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980193>. Published caption: "MRI of perianal fistula. Axial, T2-weighted MRI image showing fistulous tract adjacent to the left posterior aspect of the rectum (arrow)."
+
+## rad1-261227001218c-069
+- Image rocov2-train-002794: Rajabally F et al. (2021), CC BY, via PubMed Central (PMC8507428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8507428>. Published caption: "Axial CT scan of pelvis demonstrating an enlarged uterus of 113 mm/ 105 mm/ 135 mm.CT: computed tomography"

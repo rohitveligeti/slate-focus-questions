@@ -2242,3 +2242,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-094
 - Image rocov2-train-039418: Bianchi D et al. (2017), CC BY, via PubMed Central (PMC5585603) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585603>. Published caption: "Preoperative computed tomography (CT) scan showing a right renal mass."
+
+## rad1-261227001218c-004
+- Image rocov2-valid-006834: Koike Y et al. (2021), CC BY, via PubMed Central (PMC8560447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8560447>. Published caption: "Fluoroscopic image of the knotted stent in the right pelvis."
+
+## rad1-261227001218c-008
+- Image rocov2-train-009678: Ehret F et al. (2018), CC BY, via PubMed Central (PMC5837235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5837235>. Published caption: "CT scan. The image shows both adrenal glands distended, probably caused by metastases.CT: computed tomography"
+
+## rad1-261227001218c-020
+- Image rocov2-test-006878: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 39-year-old female COVID-19 patient presenting with cough, fever for five days, and increased creatinine levels. CT scan shows the increased size in the transplanted kidney (white arrow) and increased density consistent with inflammation in the perirenal fat"
+
+## rad1-261227001218c-044
+- Image rocov2-train-028921: Yao X et al. (2021), CC BY, via PubMed Central (PMC8042699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042699>. Published caption: "Both kidneys were enlarged in size and abnormal in shape. Normal renal parenchyma was almost unobservable. The renal cortex was thin, and numerous anechoic, honeycomb-shaped dark areas of varying sizes could be observed (arrow)"
+
+## rad1-261227001218c-062
+- Image rocov2-train-019976: Shenouda M et al. (2016), CC BY, via PubMed Central (PMC4945327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945327>. Published caption: "Preoperative CT of the abdomen and pelvis (axial view) showing multilobulated mass involving the right adrenal gland."
+
+## rad1-261227001218c-078
+- Image rocov2-train-026079: Ozgür BC et al. (2012), CC BY, via PubMed Central (PMC3503276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3503276>. Published caption: "Excretory urography showed dilatation of left ureter."

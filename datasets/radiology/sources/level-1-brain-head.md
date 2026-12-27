@@ -2878,3 +2878,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-090
 - Image rocov2-test-006389: Ambia AR et al. (2022), CC BY, via PubMed Central (PMC8853718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853718>. Published caption: "Axial MRI FLAIR sequence showing a hyperintense signal mainly involving the pons (arrowhead).MRI: magnetic resonance imaging; FLAIR: fluid-attenuated inversion recovery"
+
+## rad1-261227001218c-002
+- Image rocov2-train-020435: Naqvi S et al. (2017), CC BY, via PubMed Central (PMC5413360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5413360>. Published caption: "Bilateral calcification in basal ganglia"
+
+## rad1-261227001218c-005
+- Image rocov2-test-002692: Alkaissi HR et al. (2021), CC BY, via PubMed Central (PMC8712216) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8712216>. Published caption: "Head CT without contrast showing 1 mm calcification (arrow) in the right frontal lobe at the grey-white matter junction."
+
+## rad1-261227001218c-006
+- Image rocov2-train-033654: Raina S et al. (2009), CC BY, via PubMed Central (PMC2811984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811984>. Published caption: "Axial FLAIR image showing white matter lesions in centrum semiovale parallel to interhemispheric fissure with frontoparietal lobe atrophy"
+
+## rad1-261227001218c-010
+- Image rocov2-valid-001815: Ahmad M et al. (2021), CC BY, via PubMed Central (PMC8747981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8747981>. Published caption: "DWI axial view displaying a midbrain intensity. DWI: diffusion-weighted imaging"
+
+## rad1-261227001218c-014
+- Image rocov2-train-008026: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8318614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318614>. Published caption: "MRI (Axial View) Showing the Homogenous Lesion in the Right Parietal Lobe"
+
+## rad1-261227001218c-016
+- Image rocov2-train-053137: Beatty N et al. (2016), CC BY, via PubMed Central (PMC4781952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781952>. Published caption: "T1 AX FLAIR (brain MRI with and without contrast). Red arrow indicating debris layering in the left ventricle."
+
+## rad1-261227001218c-017
+- Image rocov2-train-054477: Kocas O et al. (2014), CC BY, via PubMed Central (PMC3970380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970380>. Published caption: "The preop CT scan showed a right cerebellar hypodens lesion."
+
+## rad1-261227001218c-028
+- Image rocov2-valid-002624: Trent AR et al. (2022), CC BY, via PubMed Central (PMC9054029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054029>. Published caption: "MRI demonstrating increased T2 and FLAIR signal in cortical and subcortical regions of the parietal and occipital lobes."
+
+## rad1-261227001218c-032
+- Image rocov2-train-012980: Chen D et al. (2014), CC BY, via PubMed Central (PMC4081391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081391>. Published caption: "MRI showing an irregular abnormal signal of ~3.7×2.1 cm in size, with marked heterogeneous enhancement on the contrast MRI, which affected the right cavernous sinus and surrounded the right internal carotid artery. The pituitary stalk was compressed to the lef"
+
+## rad1-261227001218c-038
+- Image rocov2-train-021350: Ergül Y et al. (2011), CC BY, via PubMed Central (PMC3101766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3101766>. Published caption: "Cranial MRI shows ventricular dilatation and cortical atrophy"
+
+## rad1-261227001218c-055
+- Image rocov2-train-015125: Chhajed M et al. (2010), CC BY, via PubMed Central (PMC3087993) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087993>. Published caption: "CT of head showing atrophy of brain and calcification of left parietal region."
+
+## rad1-261227001218c-060
+- Image rocov2-train-050276: Niwant P et al. (2015), CC BY, via PubMed Central (PMC4668295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4668295>. Published caption: "Axial view of T1W image showing isointense, well-defined lesion seen in right cerebellopontine angle causing rotation of brain stem and compression of contralateral CP angle."
+
+## rad1-261227001218c-061
+- Image rocov2-train-021168: Alkoht A et al. (2021), CC BY, via PubMed Central (PMC8222758) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8222758>. Published caption: "Brain magnetic resonance imaging showing prominent subarachnoid space around the optic nerves"
+
+## rad1-261227001218c-075
+- Image rocov2-valid-009721: Gurusamy SM et al. (2022), CC BY, via PubMed Central (PMC9528170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9528170>. Published caption: "Enhanced MRI brain (T1) axial post-contrast showing an ill-defined lesion in the fourth ventricle (yellow arrow)"

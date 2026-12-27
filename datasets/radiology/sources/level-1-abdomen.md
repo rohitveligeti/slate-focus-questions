@@ -6811,3 +6811,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-091
 - Image rocov2-train-020247: Nordt SP et al. (2015), CC BY, via PubMed Central (PMC4703166) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4703166>. Published caption: "Coronal view of abdomen. Arrow denoting multiple drug packets in distal stomach."
+
+## rad1-261227001218c-011
+- Image rocov2-train-019790: Carvalho J et al. (2021), CC BY, via PubMed Central (PMC7956018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7956018>. Published caption: "Computed tomography scan. An enlarged spleen is seen (white arrow)."
+
+## rad1-261227001218c-012
+- Image rocov2-test-003505: Okeke RI et al. (2022), CC BY, via PubMed Central (PMC9464108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464108>. Published caption: "Pneumoperitoneum to right upper quadrant (arrow)."
+
+## rad1-261227001218c-015
+- Image rocov2-train-051255: Sen I et al. (2013), CC BY, via PubMed Central (PMC3876551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3876551>. Published caption: "Air in the Gastric Wall and Portal Venous Gas With Disruption of Gastric Mucosa"
+
+## rad1-261227001218c-018
+- Image rocov2-test-002725: Feng J et al. (2022), CC BY, via PubMed Central (PMC9234165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234165>. Published caption: "Computed tomography scan of the abdomen showing liver on the left."
+
+## rad1-261227001218c-026
+- Image rocov2-train-002314: Huang D et al. (2021), CC BY, via PubMed Central (PMC8025799) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025799>. Published caption: "CT scan demonstrating the small bowel extending all the way into the right hemiscrotum through the right inguinal canal.CT, computed tomography"
+
+## rad1-261227001218c-033
+- Image rocov2-train-020913: Haidar A et al. (2020), CC BY, via PubMed Central (PMC7746062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746062>. Published caption: "Image 2: A computer tomography image of the abdomen and pelvis with intravenous contrast showed the duodenum as it passes between the SMA and aorta which demonstrated significant narrowing (red arrow), consistent with SMAS."
+
+## rad1-261227001218c-040
+- Image rocov2-valid-004050: Herrera Ortiz AF et al. (2021), CC BY, via PubMed Central (PMC8765673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8765673>. Published caption: "Non-contrast abdominal CT in coronal view.Multiple emphysema foci spreading from the genital area (white arrow) to the peritoneum (orange arrows). These findings are consistent with an intraperitoneal extension of FG.CT: computed tomography; FG: Fournier’s gan"
+
+## rad1-261227001218c-041
+- Image rocov2-train-031551: Choi SJ et al. (2016), CC BY, via PubMed Central (PMC4971692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971692>. Published caption: "CT shows diffuse low density wall thickening of stomach"
+
+## rad1-261227001218c-042
+- Image rocov2-train-058916: Gao AR et al. (2021), CC BY, via PubMed Central (PMC8418959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418959>. Published caption: "ERCP showing distal CBD compression. ERCP - endoscopic retrograde cholangiopancreatography; CBD - common bile duct"
+
+## rad1-261227001218c-045
+- Image rocov2-train-018101: Dehuri P et al. (2021), CC BY, via PubMed Central (PMC8380040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380040>. Published caption: "Image of axial section of CECT abdomen showing surface deposits over liver parenchyma (blue arrow) and spleen (yellow arrow)CECT - contrast-enhanced computed tomography"
+
+## rad1-261227001218c-047
+- Image rocov2-train-009277: Saha AK et al. (2009), CC BY, via PubMed Central (PMC2726477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726477>. Published caption: "Abdominal computed tomography image showing marked caecal dilatation."
+
+## rad1-261227001218c-053
+- Image rocov2-train-004477: Al Samaraee A et al. (2009), CC BY, via PubMed Central (PMC2640347) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2640347>. Published caption: "Abdominal CT image with contrast taken on the day of admission prior to the open Appendicectomy; showing an inflamed appendix (marked by the red arrow) and the AAA."
+
+## rad1-261227001218c-054
+- Image rocov2-train-000428: Bouassida M et al. (2012), CC BY, via PubMed Central (PMC3283013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3283013>. Published caption: "Scout film of the abdomen: multiple dilated loops of small intestine with air–fluid levels"
+
+## rad1-261227001218c-056
+- Image rocov2-test-008931: Wong YM et al. (2021), CC BY, via PubMed Central (PMC8665916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8665916>. Published caption: "Metastatic ILC of the pancreas in a 53-year-old female presenting with painless jaundice. She was on adjuvant letrozole for Stage 2 ILC of the left breast diagnosed 2 years ago. Coronal contrast-enhanced CT image shows a dilated common bile duct (white arrow) "
+
+## rad1-261227001218c-057
+- Image rocov2-train-053741: Singh C et al. (2021), CC BY, via PubMed Central (PMC8248951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8248951>. Published caption: "Contrast-enhanced computed tomography of the abdomen. Contrast-enhanced computed tomography of the abdomen revealed an 8.6 cm x 7.7 cm heterogeneous soft tissue density mass from the retroperitoneum with calcification within (arrow)."
+
+## rad1-261227001218c-059
+- Image rocov2-test-008204: Ravanini G et al. (2022), CC BY, via PubMed Central (PMC9189992) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9189992>. Published caption: "CT image before neoadjuvant chemotherapy. Nodular lesion (indicated by the yellow arrow) with hypovascular behavior measuring 3.1 × 2.8 cm in the body of the pancreas. (For interpretation of the references to colour in this figure legend, the reader is referre"
+
+## rad1-261227001218c-063
+- Image rocov2-train-029367: George J et al. (2018), CC BY, via PubMed Central (PMC6079490) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6079490>. Published caption: "Axial CT image showing (D) septated free gas, presumed to be located in the mesentery of the colon."
+
+## rad1-261227001218c-066
+- Image rocov2-train-023076: Choksi V et al. (2017), CC BY, via PubMed Central (PMC5438232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438232>. Published caption: "CT scan of the abdomen. CT scan of the abdomen showing heterogenous mass (red arrow) within the tail of the pancreas."
+
+## rad1-261227001218c-071
+- Image rocov2-valid-006920: Piltcher-da-Silva R et al. (2021), CC BY, via PubMed Central (PMC8666198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8666198>. Published caption: "Cholangioresonance showing biliary tract dilatation due to intraductal lesion of the biliary tract, involving the confluence and the right hepatic duct (Bismuth IIIA)."
+
+## rad1-261227001218c-076
+- Image rocov2-train-018316: Zacharia GS et al. (2014), CC BY, via PubMed Central (PMC4020127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4020127>. Published caption: "EUS image showing hypoechoic lobulated mass in relation to the pancreatic head, with anechoic areas and floating echogenic material within."
+
+## rad1-261227001218c-079
+- Image rocov2-train-049819: Hussain T et al. (2012), CC BY, via PubMed Central (PMC3423049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423049>. Published caption: "Gross distension of the stomach extending into the pelvis."
+
+## rad1-261227001218c-086
+- Image rocov2-train-017634: Lynser D et al. (2015), CC BY, via PubMed Central (PMC4656235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4656235>. Published caption: "A 40-year-old female showing calcified shadow indicating calcified worms in the intrahepatic duct of the right lobe of liver (thick white arrow)"
+
+## rad1-261227001218c-087
+- Image rocov2-valid-007819: Buysse T et al. (2022), CC BY, via PubMed Central (PMC8980256) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980256>. Published caption: "Abdominal x-ray demonstrating gastric distension."
+
+## rad1-261227001218c-088
+- Image rocov2-train-052094: Vining CC et al. (2020), CC BY, via PubMed Central (PMC8175251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8175251>. Published caption: "Transabdominal ultrasound demonstrating a well-circumscribed hypoechoic pancreatic lesion without pancreatic ductal dilation. Red arrow denotes the lesion."
+
+## rad1-261227001218c-089
+- Image rocov2-train-001085: Cawich SO et al. (2013), CC BY, via PubMed Central (PMC3825970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3825970>. Published caption: "Axial CT slice of upper abdomen demonstrating a pneumopertioneum (P) that is contained by the diaphragm (D) and liver (L)."
+
+## rad1-261227001218c-090
+- Image rocov2-train-042035: Grewal JS et al. (2021), CC BY, via PubMed Central (PMC8216704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8216704>. Published caption: "Sagittal CT scan. Significant pneumoperitoneum demonstrated by free air in the peritoneal cavity (blue arrow)."

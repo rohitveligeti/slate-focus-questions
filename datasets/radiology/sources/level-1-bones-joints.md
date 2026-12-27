@@ -3256,3 +3256,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270012386-088
 - Image rocov2-train-021010: Gündeş H et al. (2010), CC BY, via PubMed Central (PMC2984580) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2984580>. Published caption: "PA radiograph of the right wrist. There was a radiolucent lesion measuring 11 mm in diameter at the center of the lunate with round margins. There was no scalloping, septae formation or cortical thinning."
+
+## rad1-261227001218c-003
+- Image rocov2-train-020290: Underwood TJ et al. (2008), CC BY, via PubMed Central (PMC2267165) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2267165>. Published caption: "Computed tomography demonstrating gas in the left gluteal muscles and left psoas."
+
+## rad1-261227001218c-019
+- Image rocov2-train-008289: Chida S et al. (2012), CC BY, via PubMed Central (PMC3410295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3410295>. Published caption: "Computed tomography showing an intraosseous osteolytic lesion and soft tissue extension at the anterior part to the patella."
+
+## rad1-261227001218c-029
+- Image rocov2-train-009661: Malghem J et al. (2020), CC BY, via PubMed Central (PMC7497518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7497518>. Published caption: "Axial CT image of a femoral neck OO demonstrates hypertrophic vascular channel (arrow) between the periosteal surface and the nidus area"
+
+## rad1-261227001218c-030
+- Image rocov2-train-020346: Besinger B et al. (2021), CC BY, via PubMed Central (PMC7872597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872597>. Published caption: "Ultrasound demonstrating a thick-walled (plus signs) bursa containing complex fluid (asterisk), which overlies the medial malleolus (arrow)."
+
+## rad1-261227001218c-039
+- Image rocov2-train-030640: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3673403) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673403>. Published caption: "Computed tomography (CT) scan with contrast showing an 8.5 × 10.5 cm, heterogeneous, lobulated, and large mass in the left groin, compressing the left common femoral vein and inseparable from the vein as well as from the adductor muscles ventrally. The mass is"
+
+## rad1-261227001218c-046
+- Image rocov2-train-024819: Genêt F et al. (2011), CC BY, via PubMed Central (PMC3154269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3154269>. Published caption: "Hip Medial Heterotopic Ossification (Brooker Class IV)."
+
+## rad1-261227001218c-058
+- Image rocov2-valid-002175: Masci D et al. (2022), CC BY, via PubMed Central (PMC9519129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9519129>. Published caption: "Frontal radiograph of right leg demonstrates multiple transverse growth recovery lines (solid arrow) and inhomogeneous density of tibial diaphysis (open arrow). These findings were not initially appreciated."
+
+## rad1-261227001218c-070
+- Image rocov2-train-048402: Aldhilan AS (2014), CC BY, via PubMed Central (PMC4086045) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086045>. Published caption: "Axial STIR of the elbow shows lobulated mass (arrow) noted between biceps tendon (star) and radial head (R)"
+
+## rad1-261227001218c-080
+- Image rocov2-train-005117: Li S et al. (2010), CC BY, via PubMed Central (PMC2924529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924529>. Published caption: "Anterioposterior pelvis radiograph of the right superior pubic ramus and acetabulum osteolytic lesion"
+
+## rad1-261227001218c-084
+- Image rocov2-train-043282: Chung YH et al. (2020), CC BY, via PubMed Central (PMC7523776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7523776>. Published caption: "Axial T2-weighted magnetic resonance images of the right shoulder demonstrating fatty atrophy of the infraspinatus muscle (arrows)."
