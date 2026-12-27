@@ -3796,3 +3796,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-042
 - Image rocov2-test-008803: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Axial view CT demonstrating a migrated stent in the right ventricular outflow tract (white arrow). Black arrows indicate pacemaker leads placed for complete heart block."
+
+## rad1-2612262355796-011
+- Image rocov2-train-027785: Giannotta M et al. (2016), CC BY, via PubMed Central (PMC6195924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195924>. Published caption: "Contrast-enhanced study shows two anomalous vessels originating from the distal portion of the descending thoracic aorta: one vessel going from the posterior lateral portion of the aorta to the left lower lobe and another originating in the anterior area and e"
+
+## rad1-2612262355796-022
+- Image rocov2-train-058576: Hashmi AT et al. (2018), CC BY, via PubMed Central (PMC6016002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016002>. Published caption: "Transthoracic echocardiogram showing vegetations on mitral valve."
+
+## rad1-2612262355796-036
+- Image rocov2-train-046302: Herskowitz M et al. (2019), CC BY, via PubMed Central (PMC6644275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6644275>. Published caption: "Left common iliac angiogram. Active extravasation (star) is seen from a left corona mortis (arrow). In this case, the internal and external iliac communication arises from an aberrant pubic branch. This aberrant pubic branch originates from the left external i"
+
+## rad1-2612262355796-056
+- Image rocov2-train-003205: Kumar M et al. (2019), CC BY, via PubMed Central (PMC6623990) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6623990>. Published caption: "Mitral valve vegetation (arrow) on the anterior leaflet prolapsing into the left atrium during systole."
+
+## rad1-2612262355796-058
+- Image rocov2-train-008097: Župan Ž et al. (2017), CC BY, via PubMed Central (PMC5410731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5410731>. Published caption: "Severe mitral regurgitation on the second day after admission."
+
+## rad1-2612262355796-065
+- Image rocov2-valid-001650: Zayour M et al. (2022), CC BY, via PubMed Central (PMC9206713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206713>. Published caption: "CT angiocoronal view showing pericardial fat stranding (blue arrow)."
+
+## rad1-2612262355796-071
+- Image rocov2-test-001986: Ahmad A et al. (2022), CC BY, via PubMed Central (PMC8988853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988853>. Published caption: "TEE showing severe aortic valve regurgitation (red arrow).TEE, transesophageal echocardiography"
+
+## rad1-2612262355796-081
+- Image rocov2-train-043883: Alves M et al. (2018), CC BY, via PubMed Central (PMC5831989) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5831989>. Published caption: "Transthoracic echocardiogram (subcostal window) with mobile vegetation attached to Eustachian valve."

@@ -5638,3 +5638,66 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-084
 - Image rocov2-train-000371: Wang XG et al. (2013), CC BY, via PubMed Central (PMC3579726) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3579726>. Published caption: "US of the left upper quadrant shows a large lesion located in the body and tail of the pancreas."
+
+## rad1-2612262355796-001
+- Image rocov2-train-060065: Siddiqui ZU (2011), CC BY, via PubMed Central (PMC3418016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3418016>. Published caption: "Figure 1: X-ray showing metal objects in the hugely distended stomach."
+
+## rad1-2612262355796-003
+- Image rocov2-train-053472: Kao YK et al. (2020), CC BY, via PubMed Central (PMC7478680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478680>. Published caption: "Axial section of computed tomography demonstrates a bowel-within-bowel configuration (arrowhead), and suspicious jejunal mass (asterisk)."
+
+## rad1-2612262355796-004
+- Image rocov2-valid-008526: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Axial view of a CT abdomen/pelvis showing a hepatic lesion with multiple calcifications present (white arrows)CT: Computed Tomography"
+
+## rad1-2612262355796-007
+- Image rocov2-train-034321: Reznichenko AA (2016), CC BY, via PubMed Central (PMC4993929) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993929>. Published caption: "Abdomen CT scan with IV and PO contrast, axial view. Large multilobular mass (red arrow)."
+
+## rad1-2612262355796-012
+- Image rocov2-train-009223: Laivier C et al. (2019), CC BY, via PubMed Central (PMC6374832) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6374832>. Published caption: "Abdomen X-ray on admission showing diffuse intestinal distension."
+
+## rad1-2612262355796-015
+- Image rocov2-train-020868: Kawamura YJ et al. (2015), CC BY, via PubMed Central (PMC4560142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560142>. Published caption: "CT performed 39 days after the initial surgery demonstrating a mass that had originated from the ascending colon and had invaded the abdominal wall"
+
+## rad1-2612262355796-020
+- Image rocov2-train-013843: Sofić A et al. (2016), CC BY, via PubMed Central (PMC4781946) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4781946>. Published caption: "US of the liver after electric shock. US image of the liver shows the presence of hyperechogenic, homogenous, nonlinearly shaped focal lesion, situated in segments VIII and V, sized 7 cm × 8 cm."
+
+## rad1-2612262355796-031
+- Image rocov2-test-001765: Torabi H et al. (2021), CC BY, via PubMed Central (PMC8735841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735841>. Published caption: "Supine abdominal X-ray. Green arrows show dilated bowel loops"
+
+## rad1-2612262355796-033
+- Image rocov2-train-056973: Benson BC et al. (2013), CC BY, via PubMed Central (PMC3728495) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728495>. Published caption: "Circumferential wall thickening of transverse colon."
+
+## rad1-2612262355796-034
+- Image rocov2-train-030558: Kenchaiah M et al. (2011), CC BY, via PubMed Central (PMC3197538) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3197538>. Published caption: "CT of her abdomen revealing multiple low density opacities in the liver consistent with metastases."
+
+## rad1-2612262355796-037
+- Image rocov2-train-053355: Teraishi F et al. (2008), CC BY, via PubMed Central (PMC2542395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2542395>. Published caption: "Abdominal computed tomography shows massive large bowel dilatation of the entire colon."
+
+## rad1-2612262355796-042
+- Image rocov2-train-050695: Nabi J et al. (2012), CC BY, via PubMed Central (PMC3514267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514267>. Published caption: "Barium meal follow-through showing a smooth filling defect, deformed bulb and partial narrowing of the duodenum (arrowhead)."
+
+## rad1-2612262355796-052
+- Image rocov2-valid-001410: Muraki R et al. (2022), CC BY, via PubMed Central (PMC9240135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9240135>. Published caption: "FDG PET–CT imaging. FDG PET–CT reveals FDG deposition in the pancreatic tail: the maximum standardized uptake value is 16 (white arrow). FDG PET–CT: 2-[18F] fluoro-2-deoxy-d-glucose positron emission tomography computed tomography"
+
+## rad1-2612262355796-062
+- Image rocov2-train-028718: Ariyoshi Y et al. (2020), CC BY, via PubMed Central (PMC7527395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7527395>. Published caption: "CT image before surgery. Findings resemble those at the first visit, showing a luminal structure with liquid retention just below the umbilicus (arrow)"
+
+## rad1-2612262355796-070
+- Image rocov2-train-058558: Darbari A et al. (2007), CC BY, via PubMed Central (PMC2732079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2732079>. Published caption: "Barium study showing a fistulous tract from fundus of stomach to intercostal tube via left pleural space (marked by arrow). In inset, magnified view of fistula with Malecot's catheter shown"
+
+## rad1-2612262355796-074
+- Image rocov2-valid-005338: Joseph JS et al. (2021), CC BY, via PubMed Central (PMC8541745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8541745>. Published caption: "Axial non-contrast CT showing fat in the gallbladder fossa (arrow) with non-visualization of the gallbladder.CT - Computed Tomography."
+
+## rad1-2612262355796-077
+- Image rocov2-train-045289: Ahsanuddin S et al. (2021), CC BY, via PubMed Central (PMC8432430) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8432430>. Published caption: "Computed tomography (CT) abdomen with contrast showing mildly inflamed appendix measuring 7-8 mm."
+
+## rad1-2612262355796-079
+- Image rocov2-train-009146: Takano Y et al. (2017), CC BY, via PubMed Central (PMC5340034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5340034>. Published caption: "A hypoechoic lesion with indistinct boundaries was observed in the right hepatic lobe on abdominal ultrasound, and several hyperechoic findings suggestive of air were observed within this lesion (arrow)"
+
+## rad1-2612262355796-082
+- Image rocov2-train-059031: Samaiya A et al. (2005), CC BY, via PubMed Central (PMC546237) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC546237>. Published caption: "CT scan image showing the hepatic metastasis in segment VII."
+
+## rad1-2612262355796-084
+- Image rocov2-train-001941: Haghighatkhah HR et al. (2012), CC BY, via PubMed Central (PMC3522349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522349>. Published caption: "K, CECT of the pelvis shows left retroperitoneal metastasis (blue arrow)."
+
+## rad1-2612262355796-086
+- Image rocov2-train-058367: Gallego-Plazas J et al. (2008), CC BY, via PubMed Central (PMC2481251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2481251>. Published caption: "Left lobe liver metastatic lesion of size 6 cms. in thoracic-abdominal-pelvic CT performed in February 2007."

@@ -1936,3 +1936,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-081
 - Image rocov2-train-059406: Dwivedi S et al. (2008), CC BY, via PubMed Central (PMC2740513) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740513>. Published caption: "Preoperative urethrogram showing the site of leak (arrow)"
+
+## rad1-2612262355796-038
+- Image rocov2-valid-003425: Keeling AGM et al. (2022), CC BY, via PubMed Central (PMC8906160) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8906160>. Published caption: "Second coronal delayed phase CT (Day 8 of admission), on soft tissue window setting, demonstrating a central thick-walled bladder; to the anatomical right side of the bladder there is a large bladder diverticulum containing a gas–fluid level however the previo"
+
+## rad1-2612262355796-047
+- Image rocov2-test-008112: Jiao S et al. (2022), CC BY, via PubMed Central (PMC9068887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068887>. Published caption: "Typical findings for AFBN from contrast-enhanced CT. Images showing areas of wedge-shaped decreased enhancement in the left kidney and mass-like hypodense in right kidney (arrows)."
+
+## rad1-2612262355796-050
+- Image rocov2-train-036560: Alnadhari I et al. (2019), CC BY, via PubMed Central (PMC6662488) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6662488>. Published caption: "Scrotal ultrasonography showed absent testis blood flow."
+
+## rad1-2612262355796-051
+- Image rocov2-train-010811: Sreejith P et al. (2010), CC BY, via PubMed Central (PMC2878410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878410>. Published caption: "CT scan showing hypodense lesions in the prostate"
+
+## rad1-2612262355796-059
+- Image rocov2-train-023668: Prabhakaran P et al. (2013), CC BY, via PubMed Central (PMC3796445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3796445>. Published caption: "CT scan of the pelvis showing heterogeneously enhancing mass replacing the prostate infiltrating the bladder base and Foley’s bulb and catheter in situ."
+
+## rad1-2612262355796-061
+- Image rocov2-valid-000077: Ehsanullah S et al. (2022), CC BY, via PubMed Central (PMC8825446) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8825446>. Published caption: "Axial MRI T2 showing heterogeneous necrotic mass arising from the left prostate (red arrow), invading the rectal wall"
+
+## rad1-2612262355796-068
+- Image rocov2-train-059948: Masciovecchio S et al. (2014), CC BY, via PubMed Central (PMC3971849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971849>. Published caption: "Stricture of the distal anterior urethra."

@@ -706,3 +706,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262337178-086
 - Image rocov2-valid-005444: Fischer J et al. (2022), CC BY, via PubMed Central (PMC9130017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9130017>. Published caption: "Skeletal survey revealing truncation of the caudal sacrum."
+
+## rad1-2612262355796-063
+- Image rocov2-train-029236: Mansour C et al. (2020), CC BY, via PubMed Central (PMC7594903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594903>. Published caption: "Enlarged thyroid in an infant with dyshormonogenesis due to a thyroid peroxidase gene defect (patient P6 in Table 1). The thyroid lobe is too large to be shown on one image so that its length had to be estimated by extrapolation."

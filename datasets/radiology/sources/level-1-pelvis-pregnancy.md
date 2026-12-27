@@ -673,3 +673,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-072
 - Image rocov2-valid-000857: Prasad I et al. (2022), CC BY, via PubMed Central (PMC9511815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9511815>. Published caption: "Axial T2-weighted image showing a grossly enlarged uterus with multiple T2 heterogenous signal intensity intramural fibroids in the lower uterine segment and extensively thickened myometrium in the fundal region and upper uterine segment (1.5 Tesla MRI)."
+
+## rad1-2612262355796-048
+- Image rocov2-train-009546: Sayasneh A et al. (2015), CC BY, via PubMed Central (PMC4277251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4277251>. Published caption: "Incomplete septum in a hydrosalpinx."
+
+## rad1-2612262355796-054
+- Image rocov2-train-035311: Ahmadi F et al. (2013), CC BY, via PubMed Central (PMC3767017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767017>. Published caption: "Figure 10. A 32-year-old lady with hanging (anchoring) defect resulting from a narrowed region above the cesarean scar at the uterine isthmus"
+
+## rad1-2612262355796-076
+- Image rocov2-train-004429: Montanarella M et al. (2021), CC BY, via PubMed Central (PMC7870132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7870132>. Published caption: "CT scan of the pelvis demonstrating percutaneous biopsy of the right ovarian mass. Axial non-contrast CT obtained at time of biopsy six weeks prior to ablation demonstrates a well-circumscribed right adnexal mass (white arrow) measuring 6.0 cm in greatest dime"

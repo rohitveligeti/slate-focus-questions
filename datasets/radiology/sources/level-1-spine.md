@@ -1006,3 +1006,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-068
 - Image rocov2-train-041301: Kate MP et al. (2014), CC BY, via PubMed Central (PMC3945949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3945949>. Published caption: "MR imaging of the spine.T2W sequence shows rim epidural CSF collection in the posterior aspect D11–L3 vertebra suggestive of CSF leak (white solid arrow)."
+
+## rad1-2612262355796-013
+- Image rocov2-train-034063: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Magnetic resonance imaging showing the 12th thoracic vertebra and the pedicle of the 4th lumbar vertebral arch with an abnormal signal."
+
+## rad1-2612262355796-024
+- Image rocov2-train-021485: Schilling L et al. (2013), CC BY, via PubMed Central (PMC4219587) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4219587>. Published caption: "Anteroposterior X-ray of the spine at follow-up: Cobb angle of 46° (Th7-L2-L5) left-convex, 30° pelvic tilt to the left."
+
+## rad1-2612262355796-055
+- Image rocov2-train-024414: Takayanagi A et al. (2017), CC BY, via PubMed Central (PMC5415380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5415380>. Published caption: "Axial T1 weighted MRI of the thoracic spine with contrast. Axial T1 weighted magnetic resonance imaging (MRI) of the thoracic spine with contrast at the level of T7 vertebral body shows the mass extending into the right pedicle, invading into the spinal canal,"
+
+## rad1-2612262355796-069
+- Image rocov2-train-044871: Qin BG et al. (2016), CC BY, via PubMed Central (PMC5080541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5080541>. Published caption: "A 25-year-old man with a history of motor cycle accident nine months back.Coronal image shows C5 root is continuous but thickening in T2-weighted images."

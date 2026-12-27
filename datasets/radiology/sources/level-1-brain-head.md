@@ -2488,3 +2488,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-064
 - Image rocov2-train-029147: Maeda A et al. (2021), CC BY, via PubMed Central (PMC8349942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8349942>. Published caption: "Axial magnetic resonance imaging with a sequence of constructive interference in steady state showing that the right trigeminal nerve was in contact with multiple vessels (white arrow: right superior cerebellar artery, black arrow; right petrosal vein)"
+
+## rad1-2612262355796-005
+- Image rocov2-train-048348: Smith CD et al. (2016), CC BY, via PubMed Central (PMC4754499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4754499>. Published caption: "Illustration of dWMH versus PVH. PVH are indicated by paired facing arrowheads on the right; dWMH are indicated by arrow."
+
+## rad1-2612262355796-009
+- Image rocov2-train-030808: Lodhi U et al. (2016), CC BY, via PubMed Central (PMC4906176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906176>. Published caption: "A 35-year-old male with contrast-enhanced axial T1 image showing an expansile heterogeneous patchy enhancement within the pons (arrow)."
+
+## rad1-2612262355796-030
+- Image rocov2-train-012340: Furtner J et al. (2021), CC BY, via PubMed Central (PMC8397686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8397686>. Published caption: "Virchow-Robin spaces. Illustration of enlarged Virchow-Robin spaces (circles) in the lower aspect of the basal ganglia on both sides on axial T2-weighted images"

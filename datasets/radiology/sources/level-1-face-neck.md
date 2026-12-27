@@ -1837,3 +1837,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-083
 - Image rocov2-train-001103: Kijima Y et al. (2010), CC BY, via PubMed Central (PMC3827588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3827588>. Published caption: "Ultrasonographic appearance of type 3 lymph node metastases. This lymph node (arrow) shows clearly defined boundaries but scattered large internal echoes accompanied by notching."
+
+## rad1-2612262355796-021
+- Image rocov2-train-037616: Peral-Cagigal B et al. (2014), CC BY, via PubMed Central (PMC4282918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4282918>. Published caption: "CT scan shows an opacification of left maxillary sinus with evidence of bone destruction of the anterolateral wall."
+
+## rad1-2612262355796-029
+- Image rocov2-train-054837: Syed A et al. (2015), CC BY, via PubMed Central (PMC4442003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4442003>. Published caption: "CT scan images shows thickening of mucosa and opacification of the sinuses."
+
+## rad1-2612262355796-040
+- Image rocov2-train-008226: Bathla G et al. (2011), CC BY, via PubMed Central (PMC3056375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056375>. Published caption: "Lateral radiograph of the neck of an elderly patient shows a linear FB within the hypopharynx at the C5-6 level (black arrow). No evidence is seen of any thickening of the prevertebral soft tissues or cervical emphysema"
+
+## rad1-2612262355796-057
+- Image rocov2-train-056589: Ghosh S et al. (2014), CC BY, via PubMed Central (PMC4005064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005064>. Published caption: "CECT neck showing a 5.9 cm × 4.3 cm lesion involving the left lobe of thyroid and isthmus encasing the left common carotid artery and subclavian artery and extending into the left carotid space and anterosuperior mediastinum."
+
+## rad1-2612262355796-073
+- Image rocov2-train-045499: Ahmad S et al. (2014), CC BY, via PubMed Central (PMC4068050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4068050>. Published caption: "CT scan (sagittal image) of the neck with contrast performed after the initial tracheostomy demonstrates an ovoid mass (arrow) obstructing nearly the entire lumen of the airway. The mass measures 22 mm craniocaudally by 11 mm anteroposteriorly."
+
+## rad1-2612262355796-075
+- Image rocov2-train-019265: Nisa L et al. (2011), CC BY, via PubMed Central (PMC3420782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420782>. Published caption: "Magnetic resonance imaging of the head and neck assessing the deep extension of the tongue mass."
+
+## rad1-2612262355796-080
+- Image rocov2-train-003585: Kaur J et al. (2021), CC BY, via PubMed Central (PMC8019145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019145>. Published caption: "CT head and neck axial view thin sections demonstrating nodal metastasis with pathologically enlarged level 3 and 5 lymph nodes, that is, the posterior upper jugular and upper posterior triangle lymph nodes. CT: computed tomography"
+
+## rad1-2612262355796-085
+- Image rocov2-train-016338: Oh J et al. (2021), CC BY, via PubMed Central (PMC8500250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8500250>. Published caption: "Video Fluoroscopy Swallow Study, Lateral View. Collection of contrast within the Killian-Jamieson diverticulum."

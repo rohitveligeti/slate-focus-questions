@@ -2875,3 +2875,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354cff-076
 - Image rocov2-valid-006110: Pacella S (2022), CC BY, via PubMed Central (PMC9588851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588851>. Published caption: "Multiple hypermetabolic nodular lesions in various skeletal muscle (image 2)"
+
+## rad1-2612262355796-006
+- Image rocov2-train-048480: Zdravkovic A et al. (2021), CC BY, via PubMed Central (PMC8236439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8236439>. Published caption: "Plain radiograph of the left calcaneus. Arrow indicates plantar heel spur"
+
+## rad1-2612262355796-014
+- Image rocov2-train-044530: Umer M et al. (2017), CC BY, via PubMed Central (PMC5732632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5732632>. Published caption: "Bone lesion with sclerotic margins."
+
+## rad1-2612262355796-025
+- Image rocov2-train-035100: Noh JH et al. (2021), CC BY, via PubMed Central (PMC7981897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981897>. Published caption: "A skyline axial-projection radiograph shows lateral patellar tilt of 16.8° corresponding to patellar maltracking"
+
+## rad1-2612262355796-028
+- Image rocov2-train-059005: Dhillon M et al. (2009), CC BY, via PubMed Central (PMC2739501) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2739501>. Published caption: "Lateral radiograph of the right knee showing a single calcified body"
+
+## rad1-2612262355796-049
+- Image rocov2-train-036792: Gill E et al. (2017), CC BY, via PubMed Central (PMC5506694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5506694>. Published caption: "Imaging of hand after loss of distal fingers"
+
+## rad1-2612262355796-078
+- Image rocov2-train-023822: Vaishya R et al. (2016), CC BY, via PubMed Central (PMC4969150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969150>. Published caption: "Computed tomography (CT scan)- Sagittal view showing large lesion in distal end of fibula"
