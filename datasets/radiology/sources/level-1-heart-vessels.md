@@ -6724,3 +6724,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-085
 - Image rocov2-test-005024: Koito S et al. (2022), CC BY, via PubMed Central (PMC8900428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8900428>. Published caption: "Transthoracic echocardiography performed on the day after admission. A hyperechoic mobile vegetation (measuring 13 × 5 mm in diameter) is detected on the P3 segment of the mitral valve, which shows annular calcification"
+
+## rad1-261227014804b-012
+- Image rocov2-train-038757: Ibrahim A et al. (2017), CC BY, via PubMed Central (PMC5551473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5551473>. Published caption: "CT of left upper limb showing coarctation of the aorta at the isthmus."
+
+## rad1-261227014804b-038
+- Image rocov2-valid-007324: Brito Monteiro M et al. (2021), CC BY, via PubMed Central (PMC8721965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8721965>. Published caption: "Transthoracic echocardiography (parasternal long-axis view) showing the presence of large vegetation in the aortic valve (arrow)"
+
+## rad1-261227014804b-039
+- Image rocov2-train-033314: Ronellenfitsch U et al. (2021), CC BY, via PubMed Central (PMC8180544) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8180544>. Published caption: "CT image of an anatomic variation of the visceral arteries with aplasia of the origin of the celiac trunk in the aorta (white arrow) and collateralization of the hepatic artery via a network of pancreatoduodenal collaterals (red arrow)."
+
+## rad1-261227014804b-051
+- Image rocov2-test-007666: Chaaban N et al. (2022), CC BY, via PubMed Central (PMC9366027) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9366027>. Published caption: "Chest CT scan with contrast showing PAPVR with the right upper and middle lobes draining into the right-sided SVCArrow: right upper lobe vein draining in SVCPAPVR - partial anomalous pulmonary venous return; SVC - superior vena cava"
+
+## rad1-261227014804b-058
+- Image rocov2-train-000449: Bachouch I et al. (2021), CC BY, via PubMed Central (PMC8238604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238604>. Published caption: "Coronal slide of the chest. Red arrow = right superior vena cava; blue arrow = persistent left superior vena cava."
+
+## rad1-261227014804b-070
+- Image rocov2-train-029036: Gupta ML et al. (2009), CC BY, via PubMed Central (PMC2813113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813113>. Published caption: "Aortogram showing multiple small curved vessels arising from the thoracic aorta (arrow) and passing toward the hilum"
+
+## rad1-261227014804b-076
+- Image rocov2-train-009346: Bin Waqar SH et al. (2021), CC BY, via PubMed Central (PMC8480224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8480224>. Published caption: "Computed tomography of abdomen/pelvis with angiogram showing tapering of celiac terminals (arrowheads) with significant narrowing of bilateral renal arteries (curled arrows)"
+
+## rad1-261227014804b-081
+- Image rocov2-train-009685: Doi T et al. (2021), CC BY, via PubMed Central (PMC8365539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8365539>. Published caption: "Preoperative transthoracic echocardiography image: The apical 4‐chamber view demonstrates residual atrial septal defects (asterisk) with the inferior vena cava directed to the left atrium (arrow). IVC, inferior vena cava; LA, left atrium; LV, left ventricle; R"
+
+## rad1-261227014804b-087
+- Image rocov2-train-051432: Keskin S et al. (2013), CC BY, via PubMed Central (PMC3690739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3690739>. Published caption: "The left azygos vein was developing the left aspect of the thoracal aorta (arrow)."
+
+## rad1-261227014804b-093
+- Image rocov2-train-042786: Liang JJ et al. (2012), CC BY, via PubMed Central (PMC5358302) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358302>. Published caption: "Transesophageal echocardiogram showing a 2 cm mobile mass on the atrial surface of the posterior mitral valve leaflet consistent with a vegetation."

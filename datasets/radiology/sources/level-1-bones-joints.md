@@ -5005,3 +5005,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-079
 - Image rocov2-test-009783: Xiao H et al. (2022), CC BY, via PubMed Central (PMC9392366) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392366>. Published caption: "Plain radiograph on the eighth day after the surgery.Ceramic liner dissociation can be observed on a plain hip radiograph (arrow), which is almost identical with the presentation on the radiograph of the first postoperative day (Fig. 2a)"
+
+## rad1-261227014804b-010
+- Image rocov2-valid-004733: Klietz ML et al. (2022), CC BY, via PubMed Central (PMC8854483) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8854483>. Published caption: "Case Presentation 2: X-ray after circular saw injury"
+
+## rad1-261227014804b-041
+- Image rocov2-train-004598: Belzunegui T et al. (2011), CC BY, via PubMed Central (PMC3044092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3044092>. Published caption: "Simple X-ray of the hand that shows a considerable accumulation of extravascular contrast."
+
+## rad1-261227014804b-043
+- Image rocov2-train-048195: Laohacharoensombat W et al. (2010), CC BY, via PubMed Central (PMC2822428) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2822428>. Published caption: "The radiograph shows dysplastic left clavicle, humerus and the first four ribs"
+
+## rad1-261227014804b-054
+- Image rocov2-train-011187: Daniel C et al. (2017), CC BY, via PubMed Central (PMC5654322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5654322>. Published caption: "CT-scan: osteolytic lesion on the ischium."
+
+## rad1-261227014804b-069
+- Image rocov2-train-038712: Singh GK et al. (2011), CC BY, via PubMed Central (PMC3087233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087233>. Published caption: "X-ray of left arm with shoulder joint anteroposterior view showing diffuse cocoon-like web of heterotopic bone"
+
+## rad1-261227014804b-073
+- Image rocov2-train-018329: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "Lateral radiograph of the knee showed unusual early ossification of the patella."
+
+## rad1-261227014804b-078
+- Image rocov2-test-007524: Peters G et al. (2022), CC BY, via PubMed Central (PMC9001086) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9001086>. Published caption: "Bone scan SPECT/CT.Bone scan SPECT/CT axial image shows intense uptake in the anterior pubic bones.SPECT/CT: single-photon emission computed tomography/computed tomography"
+
+## rad1-261227014804b-085
+- Image rocov2-train-046709: Ghoweba Y et al. (2020), CC BY, via PubMed Central (PMC7847481) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7847481>. Published caption: "X-ray shows osteolytic lesions of the left proximal tibia."
+
+## rad1-261227014804b-099
+- Image rocov2-train-018886: Sakamoto M et al. (2014), CC BY, via PubMed Central (PMC3971571) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3971571>. Published caption: "T2-weighted image showing a high intensity lesion with partial low signal intensity, which extends from the lateral aspect of the greater trochanter to the anterior intermuscle of the thigh."

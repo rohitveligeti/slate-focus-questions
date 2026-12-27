@@ -1942,3 +1942,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-084
 - Image rocov2-train-054953: Panagos A (2021), CC BY, via PubMed Central (PMC8000706) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8000706>. Published caption: "Sagittal T1-weighted fluid-attenuated inversion recovery (FLAIR) MRI with contrast of the lumbosacral junction. Sagittal T1-weighted fluid-attenuated inversion recovery (FLAIR) MRI with contrast of the lumbar spine demonstrating fatty replacement at the L5 ver"
+
+## rad1-261227014804b-016
+- Image rocov2-train-007313: Safadi S et al. (2016), CC BY, via PubMed Central (PMC4959636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4959636>. Published caption: "Sagittal spinal MRI shows an enhancing intramedullary lesion of the thoracic spinal cord at T11-T12."
+
+## rad1-261227014804b-024
+- Image rocov2-train-056903: Diao Z et al. (2010), CC BY, via PubMed Central (PMC2844546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844546>. Published caption: "Spinal magnetic resonance imaging of the spine of the patient, showing a contrast-enhanced nodule in sagittal T1-weighted images after administration of gadolinilum."
+
+## rad1-261227014804b-025
+- Image rocov2-train-031813: Aizawa T et al. (2009), CC BY, via PubMed Central (PMC2729274) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729274>. Published caption: "Postero-anterior view of myelogram. The contrast medium stops completely at C7/T1 disc level."
+
+## rad1-261227014804b-045
+- Image rocov2-train-009172: Bordon G et al. (2014), CC BY, via PubMed Central (PMC4065683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4065683>. Published caption: "Sagital CT scan shows the bullet lodged at the S2 level."

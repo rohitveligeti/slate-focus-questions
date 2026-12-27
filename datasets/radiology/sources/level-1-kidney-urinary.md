@@ -3442,3 +3442,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-082
 - Image rocov2-test-005886: Okamoto A et al. (2022), CC BY, via PubMed Central (PMC8683716) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683716>. Published caption: "The white arrow shows the fistula between the sigmoid colon and bladder."
+
+## rad1-261227014804b-008
+- Image rocov2-train-026134: Khan MS et al. (2013), CC BY, via PubMed Central (PMC3598892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3598892>. Published caption: "Transverse view of CT scan. This view shows the bullet to be lodged postero medially to the left kidney."
+
+## rad1-261227014804b-022
+- Image rocov2-train-051760: Zhou XJ et al. (2016), CC BY, via PubMed Central (PMC4998791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4998791>. Published caption: "Computed tomography scan showing multiple areas with low-signal attenuation in the right and left renal parenchyma with right kidney shrinkage."
+
+## rad1-261227014804b-030
+- Image rocov2-train-004255: Ezaki S et al. (2020), CC BY, via PubMed Central (PMC7703707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7703707>. Published caption: "Initial contrast-enhanced computed tomography images of the chest and abdomen. The computed tomography images showing a wedge-shaped area in the right kidney (white arrow)."
+
+## rad1-261227014804b-060
+- Image rocov2-train-052647: Bobba RK et al. (2004), CC BY, via PubMed Central (PMC524183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC524183>. Published caption: "CT scan of the pelvis revealing gas in the bladder and the bladder wall."
+
+## rad1-261227014804b-062
+- Image rocov2-train-033443: Youssef M et al. (2021), CC BY, via PubMed Central (PMC7947959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7947959>. Published caption: "Computed tomography (CT) sagittal section showing predominant bulk of the mass is extrarenal that posteriorly breaches the fascia to involve the diaphragm and psoas muscle. Medially it reaches the intervertebral foramen."
+
+## rad1-261227014804b-083
+- Image rocov2-train-013985: He M et al. (2021), CC BY, via PubMed Central (PMC8217005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8217005>. Published caption: "11-Year-old boy with intermittent abdominal pain, longitudinal sonogram reveals a mildly echogenic mass at the proximal ureter (arrows)"
+
+## rad1-261227014804b-096
+- Image rocov2-train-000260: Inoue Y et al. (2021), CC BY, via PubMed Central (PMC8413217) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8413217>. Published caption: "Preoperative RP. The right ureter shifted medial (red arrows) compared with the normal position"

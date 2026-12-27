@@ -11665,3 +11665,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-074
 - Image rocov2-train-033803: Guelfguat M et al. (2016), CC BY, via PubMed Central (PMC6180876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180876>. Published caption: "Portable anteroposterior chest radiograph shows pneumomediastinum (arrows) and soft tissue emphysema at the base of the neck (arrowhead). A denture lodged in the oesophagus is obscured by the overlying soft tissues and technique."
+
+## rad1-261227014804b-004
+- Image rocov2-test-003589: Vulisha AK et al. (2021), CC BY, via PubMed Central (PMC8128152) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128152>. Published caption: "CT of the chest showing a 4.0 x 4.6 cm cavitating lesion in the right middle lobe with associated, surrounding ground-glass opacities in the transverse plane."
+
+## rad1-261227014804b-006
+- Image rocov2-train-052904: Zakaria R et al. (2010), CC BY, via PubMed Central (PMC2920271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2920271>. Published caption: "Axial section CT neck/thorax showing subcutaneous emphysema and pneumomediastinum."
+
+## rad1-261227014804b-017
+- Image rocov2-test-002607: Soni R et al. (2022), CC BY, via PubMed Central (PMC9138616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138616>. Published caption: "Axial view of pneumomediastinum"
+
+## rad1-261227014804b-026
+- Image rocov2-train-055584: Chowdhury W et al. (2018), CC BY, via PubMed Central (PMC5953511) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5953511>. Published caption: "Chest computed tomography (CT) scan showing multiple metastatic pulmonary lesions (red circles) on the right side"
+
+## rad1-261227014804b-028
+- Image rocov2-test-005400: Auriemma J (2022), CC BY, via PubMed Central (PMC8983177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8983177>. Published caption: "Volume loss noted in the left lung with large loculated fluid collection in the left pleural space."
+
+## rad1-261227014804b-035
+- Image rocov2-train-009324: He F et al. (2015), CC BY, via PubMed Central (PMC4504594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504594>. Published caption: "Chest x-ray in 1 hour after ROSC showed a hazy opacification spreading from the lung hilar regions (arrows). ROSC = return of spontaneous circulation."
+
+## rad1-261227014804b-037
+- Image rocov2-train-018726: Al Busaidi A et al. (2020), CC BY, via PubMed Central (PMC7417130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417130>. Published caption: "Coronal slice of the computed tomography pulmonary angiography showing segmental and subsegmental filling defects in the left pulmonary artery."
+
+## rad1-261227014804b-042
+- Image rocov2-train-025897: Grond SE et al. (2020), CC BY, via PubMed Central (PMC7744209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744209>. Published caption: "Chest CT showing ground-glass opacities"
+
+## rad1-261227014804b-049
+- Image rocov2-test-007445: Nataprawira HM et al. (2021), CC BY, via PubMed Central (PMC8605226) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8605226>. Published caption: "Chest X-Ray of a 3-months-old boy with Pre-XDR TB. It shows infiltrate at the upper-middle right lung field with an increased of bronchovascular marking."
+
+## rad1-261227014804b-071
+- Image rocov2-train-016597: Leon A et al. (2021), CC BY, via PubMed Central (PMC7910194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7910194>. Published caption: "Bilateral CC diagnostic mammogram. Images (A) and (B) demonstrate retro-areolar, flame-shaped, bilateral densities (yellow arrows), diagnostic of gynecomastia. However, in the outer left breast (B), there is a palpable triangular marker (orange arrow) overlayi"
+
+## rad1-261227014804b-074
+- Image rocov2-train-025269: Singh R et al. (2010), CC BY, via PubMed Central (PMC2911937) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2911937>. Published caption: "Contrast-enhanced computerized tomography of the thorax showing mediastinal lymphadenopathy and multiple small nodules in the right middle zone"
+
+## rad1-261227014804b-075
+- Image rocov2-train-025348: Adulkar N et al. (2013), CC BY, via PubMed Central (PMC3623115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3623115>. Published caption: "CT scan of the lung (transverse section) showing well-defined nodular lesion measuring 4.1∗3.6 cms in the left upper lobe with spiky margins."
+
+## rad1-261227014804b-077
+- Image rocov2-train-044288: Vardhan Reddy Munagala V et al. (2013), CC BY, via PubMed Central (PMC3603665) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603665>. Published caption: "Bilateral hilar and subcarinal lymphadenopathy."
+
+## rad1-261227014804b-089
+- Image rocov2-valid-004178: Prasad RM et al. (2021), CC BY, via PubMed Central (PMC8675614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675614>. Published caption: "Admission chest computed tomography, transverse view of lower lobes, shows new onset diffuse interstitial pulmonary ground-glass airspace opacities."
+
+## rad1-261227014804b-092
+- Image rocov2-test-000409: Badau LM et al. (2022), CC BY, via PubMed Central (PMC8947059) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947059>. Published caption: "(A) Pretreatment CT scan of the lungs showing interlobular septal thickening and multiple bilateral peribronchovascular nodular opacities. (B) CT scan showing resolution of interlobular septal thickening and remission of most of the pulmonary nodules after tre"

@@ -4717,3 +4717,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-049
 - Image rocov2-train-009246: Qasim SS et al. (2021), CC BY, via PubMed Central (PMC7863056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863056>. Published caption: "Axial post-contrast T1-weighted brain MRI showing diffuse leptomeningeal enhancement (yellow arrows)MRI: Magnetic resonance imaging."
+
+## rad1-261227014804b-003
+- Image rocov2-test-006774: Kamath S et al. (2022), CC BY, via PubMed Central (PMC8869280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8869280>. Published caption: "DWI sequence, axial view This image depicts an axial view of a DWI sequence that shows restricted diffusion in the left occipital lobe and in the medial left thalamus (indicated by the green arrow)."
+
+## rad1-261227014804b-009
+- Image rocov2-test-002866: Chhetri S et al. (2022), CC BY, via PubMed Central (PMC9422295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422295>. Published caption: "MRI Brain shows two separate extra-axial lesions in the posterior aspect."
+
+## rad1-261227014804b-011
+- Image rocov2-train-010579: Gillespie M et al. (2020), CC BY, via PubMed Central (PMC7676777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676777>. Published caption: "Intracranial air noted on patient’s computed tomography of the head. The arrows marked with 2 indicate multiple foci of gas within the cavernous sinus, part of the intracranial venous drainage system."
+
+## rad1-261227014804b-014
+- Image rocov2-train-054194: Farooqui AA et al. (2021), CC BY, via PubMed Central (PMC8435063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435063>. Published caption: "CT head showing right ACA and MCA stroke. ACA: Anterior Cerebral Artery, MCA: Middle Cerebral Artery"
+
+## rad1-261227014804b-018
+- Image rocov2-train-013036: Shetty G et al. (2014), CC BY, via PubMed Central (PMC4135283) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4135283>. Published caption: "Axial T2 weighted image showing welldefined lobulated racemose ring lesion (10–14mm in size) in the left occipital lobe"
+
+## rad1-261227014804b-031
+- Image rocov2-valid-002076: Matera E et al. (2022), CC BY, via PubMed Central (PMC9139940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9139940>. Published caption: "MRI brain axial T2-weighted image showing butterfly medulla oblongata."
+
+## rad1-261227014804b-036
+- Image rocov2-train-005542: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Holoprosencephaly: Axial T2W MRI of the brain at the level of the thalami shows a monoventricle and fusion of the thalami (T), basal ganglia (asterisk), and the frontal lobes, with an absent falx cerebri (open arrow)"
+
+## rad1-261227014804b-046
+- Image rocov2-train-007108: Garg R et al. (2017), CC BY, via PubMed Central (PMC5474464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5474464>. Published caption: "Hyperdense basilar artery (HDBA) sign. Axial non-enhanced computed tomography in a 56-year-old man who presented with unresponsiveness. Hyperdensity is visualized in the basilar artery consistent with a HDBA sign."
+
+## rad1-261227014804b-053
+- Image rocov2-train-008684: Styczewska M et al. (2021), CC BY, via PubMed Central (PMC8345623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8345623>. Published caption: "Patient 3: a sagittal T1-weighted MR scan shows large, suboccipital, mainly extracranial pathological solid mass compressing the spinal cord (C1–C3)."
+
+## rad1-261227014804b-055
+- Image rocov2-train-010532: Saado S et al. (2021), CC BY, via PubMed Central (PMC8181190) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8181190>. Published caption: "transverse T2-weighted image showing hypogenesis of the inferior vermis."
+
+## rad1-261227014804b-059
+- Image rocov2-train-034087: Chen SM et al. (2013), CC BY, via PubMed Central (PMC3846101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846101>. Published caption: "Scout film of the petrous bone computed tomography (CT) scan. It showed a dense radiopaque mass in the frontal area."
+
+## rad1-261227014804b-065
+- Image rocov2-train-034599: Dobran M et al. (2018), CC BY, via PubMed Central (PMC5866897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5866897>. Published caption: "Acute obstructive hydrocephalus 24 hours after EVD closure."
+
+## rad1-261227014804b-072
+- Image rocov2-train-045604: Kakkar C et al. (2016), CC BY, via PubMed Central (PMC4956624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956624>. Published caption: "A 15-year-old patient with headache and incidental finding: Susceptibility-weighted image shows “caput medusa” appearance at the pontomedullary junction consistent with a capillary telangiectasia"
+
+## rad1-261227014804b-097
+- Image rocov2-train-042899: Piri Çınar B et al. (2018), CC BY, via PubMed Central (PMC5820443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5820443>. Published caption: "Hyperintensity in splenium of corpus callosum."

@@ -1750,3 +1750,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-081
 - Image rocov2-train-048369: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Vertically fixed tubes secondary to dense peritubal adhesions. Dense connective tissue causes the lack of tubal mobility. The hyperconvulated is seen in right tube and manifests a " cork screw" like appearance [arrows (32)]."
+
+## rad1-261227014804b-047
+- Image rocov2-train-033283: Kinare A (2008), CC BY, via PubMed Central (PMC2747450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "Two-vessel cord. Transverse section through the cord (arrow) shows one vein and one artery"
+
+## rad1-261227014804b-090
+- Image rocov2-valid-006082: Grimm P et al. (2021), CC BY, via PubMed Central (PMC8534180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534180>. Published caption: "Arrow: A 6 mm heterogeneous lymph node with irregular border located at 2 o’clock within the mesorectal fat."
+
+## rad1-261227014804b-100
+- Image rocov2-test-004389: Bentaleb D et al. (2022), CC BY, via PubMed Central (PMC8958459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958459>. Published caption: "Median sagittal view of the suprapubic pelvic ultrasonography done on our patient, showing a cervical mass of heterogenous echopattern (white arrow), with visualization of the feeding artery in Doppler mode (arrowhead)."

@@ -5056,3 +5056,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701488a3-080
 - Image rocov2-test-004763: Nelke K et al. (2022), CC BY, via PubMed Central (PMC9408266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408266>. Published caption: "Severe form of condylar hyperplasia."
+
+## rad1-261227014804b-005
+- Image rocov2-train-042168: Tan SY et al. (2021), CC BY, via PubMed Central (PMC8346266) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346266>. Published caption: "CT orbit showed an orbital mass (red arrow) with lytic destruction of the greater wing of the left sphenoid bone (green arrow)."
+
+## rad1-261227014804b-023
+- Image rocov2-train-030436: Kate A et al. (2009), CC BY, via PubMed Central (PMC2876704) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2876704>. Published caption: "Computed tomogram of mandible showing large expansile lytic lesion in the right hemimandibular region"
+
+## rad1-261227014804b-027
+- Image rocov2-train-027112: Tregubenko P et al. (2021), CC BY, via PubMed Central (PMC8259892) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259892>. Published caption: "Coronal view PET scan showing increased fluorodeoxyglucose (FDG) uptake in the right level 2B (upper jugular) lymph nodes (arrow)."
+
+## rad1-261227014804b-040
+- Image rocov2-train-016678: Sen M et al. (2021), CC BY, via PubMed Central (PMC8116379) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8116379>. Published caption: "PET–CT. Abnormal accumulation is seen in the left thyroid lobe (SUVmax, 23.90), no other abnormalities"
+
+## rad1-261227014804b-052
+- Image rocov2-train-044009: Goswami S et al. (2015), CC BY, via PubMed Central (PMC4427763) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427763>. Published caption: "CT scan passing through the external auditory meatus, showing the handle of the toothbrush (tb) in the retropharyngeal space of the nasopharynx."
+
+## rad1-261227014804b-063
+- Image rocov2-valid-006045: Abesi F et al. (2022), CC BY, via PubMed Central (PMC9498644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498644>. Published caption: "Panoramic-like view of cone-beam computed tomography showing bilateral partial septa."
+
+## rad1-261227014804b-066
+- Image rocov2-train-010842: Moturi K et al. (2018), CC BY, via PubMed Central (PMC6248745) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248745>. Published caption: "Pre-operative orthopantomogram.Preoperative radiograph demonstrating multiple impacted teeth in both maxilla and mandible, extraction sockets in the maxilla bilaterally and in the mandible on left side."
+
+## rad1-261227014804b-080
+- Image rocov2-train-005725: Keogh I et al. (2017), CC BY, via PubMed Central (PMC5303848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5303848>. Published caption: "T1-weighted MRI scan showing homogenous soft tissue mass in the left subglottic region."
+
+## rad1-261227014804b-082
+- Image rocov2-train-006152: Nicosia L et al. (2016), CC BY, via PubMed Central (PMC5215259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5215259>. Published caption: "Axial CT scan after injection of contrast agent: 19 mm subtly hypodense nodule in the right thyroid lobe."
+
+## rad1-261227014804b-086
+- Image rocov2-train-010895: Noroozi N et al. (2012), CC BY, via PubMed Central (PMC3528468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3528468>. Published caption: "Computerized tomography (CT) at the level of the submandibular area demonstrating the mass of the left parotid gland extending into the carotid space."
+
+## rad1-261227014804b-094
+- Image rocov2-train-058818: Rajesh R et al. (2014), CC BY, via PubMed Central (PMC4090560) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090560>. Published caption: "Intraoral periapical radiograph showing permanent mandibular second molar locked beneath first permanent molar."
