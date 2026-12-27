@@ -1798,3 +1798,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-087
 - Image rocov2-train-052290: Xu Z et al. (2015), CC BY, via PubMed Central (PMC4592555) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4592555>. Published caption: "Computed tomography. A mass sized approximately 11.2×9.0cm was detected by computed tomography in the posterior vaginal wall."
+
+## rad1-2612270148b85-001
+- Image rocov2-train-060083: Kumar S et al. (2014), CC BY, via PubMed Central (PMC4127247) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4127247>. Published caption: "Photograph of the X-ray of pelvis showing the K-wire in the pelvis. A previously inserted copper-T in the uterus is also seen."

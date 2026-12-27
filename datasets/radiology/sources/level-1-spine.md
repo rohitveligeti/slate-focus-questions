@@ -2008,3 +2008,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-089
 - Image rocov2-train-002667: Loriaut P et al. (2014), CC BY, via PubMed Central (PMC4140119) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4140119>. Published caption: "Preoperative plain radiograph (lateral view) showing marked narrowing of L2-L3 disc space with some endplate destruction; new bone formation is noted (Case 1)."
+
+## rad1-2612270148b85-028
+- Image rocov2-train-005481: Unlu Z et al. (2008), CC BY, via PubMed Central (PMC3785345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3785345>. Published caption: "Sagittal T2-w MRI demonstrating excessive anterior osteophyte formations and ossificated anterior longitudinal ligament compressing on the esophagus at multiple levels."
+
+## rad1-2612270148b85-029
+- Image rocov2-train-043333: Robert M et al. (2008), CC BY, via PubMed Central (PMC3097703) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097703>. Published caption: "A contrast-enhanced T1 weighted sagittal MRI of the spine demonstrating multiple enhancing lesions in the vertebral bodies in keeping with bony metastases and cord compression at T7 level (arrow)."
+
+## rad1-2612270148b85-058
+- Image rocov2-train-012557: Hawi N et al. (2016), CC BY, via PubMed Central (PMC4826932) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826932>. Published caption: "The initial axial CT scan of C1-C2 demonstrates rotatory displacement, CT-MIP (maximum intensity projection)."

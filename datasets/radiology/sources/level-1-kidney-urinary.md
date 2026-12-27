@@ -3526,3 +3526,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-097
 - Image rocov2-train-045485: Pierce DP et al. (2021), CC BY, via PubMed Central (PMC8202448) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8202448>. Published caption: "Renal CT demonstrating an exophytic soft tissue mass along the posterior border of the mid pole of the right kidney."
+
+## rad1-2612270148b85-020
+- Image rocov2-test-007425: Najdawi F et al. (2021), CC BY, via PubMed Central (PMC8599095) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599095>. Published caption: "Long axis of right testicle showing complex solid mass measuring 8.5 × 4.1 × 4.7 cm (a), extending beyond tunica albuginea (b). Initial CTa on 1/5/21."
+
+## rad1-2612270148b85-038
+- Image rocov2-train-041444: Kassas JM et al. (2021), CC BY, via PubMed Central (PMC8214727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8214727>. Published caption: "Ultrasound FindingsThis sagittal view of the bladder reveals a mass measuring 8.4 × 3.1 × 5.4 cm3 with observance of blood flow."
+
+## rad1-2612270148b85-046
+- Image rocov2-valid-001880: Aslam H et al. (2022), CC BY, via PubMed Central (PMC8918115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918115>. Published caption: "CT abdomen showing wedge-shaped hypodensities in right kidney."
+
+## rad1-2612270148b85-089
+- Image rocov2-valid-009245: Mantica G et al. (2021), CC BY, via PubMed Central (PMC8614939) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614939>. Published caption: "CT Scan image showing right upper pole kidney TB lesions—transversal view."

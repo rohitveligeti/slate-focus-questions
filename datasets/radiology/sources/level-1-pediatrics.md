@@ -1276,3 +1276,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-079
 - Image rocov2-train-049757: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 6-year-old girl with AML presenting with weakness, pallor and tenderness of lower extremities.Radiography reveals metaphyseal hypodensity on both femurs with sclerotic lesions (arrows). There are also lytic lesions in the left femoral neck (arrowhead)."
+
+## rad1-2612270148b85-037
+- Image rocov2-train-039369: Essabar L et al. (2014), CC BY, via PubMed Central (PMC4085888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4085888>. Published caption: "Right femur radiograph. Note metaphyseal modelling defects and characteristic lucent bands (arrow)"
+
+## rad1-2612270148b85-050
+- Image rocov2-train-055236: Bhatti A et al. (2021), CC BY, via PubMed Central (PMC7875322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7875322>. Published caption: "X-ray of a three-year and six-month-old girl with bilateral DDH, Tonnis stage IV; both hips operated simultaneously. DDH: developmental dysplastic hips"
+
+## rad1-2612270148b85-094
+- Image rocov2-valid-000174: Suriapperuma T et al. (2022), CC BY, via PubMed Central (PMC9306061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9306061>. Published caption: "Chest x-ray showing coat-hanger appearance of the rib cage with increased coat-hanger angle (33° on the right side and 31° on the left side). In addition, the ratio between mid-to-widest thoracic diameter is significantly decreased to 68%"

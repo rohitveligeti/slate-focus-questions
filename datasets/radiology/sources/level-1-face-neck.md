@@ -5239,3 +5239,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-086
 - Image rocov2-train-016411: Höck M et al. (2015), CC BY, via PubMed Central (PMC4504351) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4504351>. Published caption: "Ocular sonography of Patient 5 at the age of 10 days - Persistent hyperplastic primary vitreous artery. A thin y-shaped membrane extends from the optic disc to the posterior aspect of the opacified lens representing a remnant of the hyaloid vasculary system"
+
+## rad1-2612270148b85-013
+- Image rocov2-train-000875: Nagata K et al. (2013), CC BY, via PubMed Central (PMC3606752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606752>. Published caption: "Computed tomography view. This shows thinning of peripheral bone was observed, with the bone lacking continuity in some areas."
+
+## rad1-2612270148b85-025
+- Image rocov2-train-007785: Yoon JH et al. (2013), CC BY, via PubMed Central (PMC3591357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3591357>. Published caption: "38-year-old man with multiple thyroid nodules.A 8-mm sized hypoechoic nodule (empty arrows) with suspicious calcifications (arrows), and spiculated margins was seen in right lower isthmus on US. US assessment was suspicious malignant. Initial US-FNA was diagno"
+
+## rad1-2612270148b85-033
+- Image rocov2-train-058389: Jafari-Ashkavandi Z et al. (2015), CC BY, via PubMed Central (PMC4445852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4445852>. Published caption: "Panoramic view showing multiple radiolucent lesions in the mandible and maxilla (arrows)"
+
+## rad1-2612270148b85-042
+- Image rocov2-train-018674: Tolman CJ et al. (2016), CC BY, via PubMed Central (PMC6243326) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243326>. Published caption: "Axial T1 weighted turbo inversion recovery magnitude MRI reveals a homogeneous isointense mass in the nasal cavity (red circle)."
+
+## rad1-2612270148b85-044
+- Image rocov2-train-001392: Al Attar L et al. (2018), CC BY, via PubMed Central (PMC6263492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263492>. Published caption: "Left supraclavicular adenopathy."
+
+## rad1-2612270148b85-045
+- Image rocov2-train-034821: Sayad Z et al. (2021), CC BY, via PubMed Central (PMC8348360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8348360>. Published caption: "computed tomography scan on the axial plane shows a homogeneous contrast enhancement of the mass"
+
+## rad1-2612270148b85-092
+- Image rocov2-train-049449: Patel S et al. (2015), CC BY, via PubMed Central (PMC4754604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4754604>. Published caption: "A gadolinium enhanced magnetic resonance imaging of the head and neck region revealed primary nasopharyngeal mass lesion of size 49 × 62 × 47 mm"
+
+## rad1-2612270148b85-099
+- Image rocov2-train-028154: Komatsu H et al. (2013), CC BY, via PubMed Central (PMC3605125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3605125>. Published caption: "Contrast-enhanced CT. CT shows dilation of the left superior ophthalmic vein (arrow)."

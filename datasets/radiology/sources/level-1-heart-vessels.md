@@ -6898,3 +6898,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-100
 - Image rocov2-test-003474: Seidl-Mlczoch E et al. (2022), CC BY, via PubMed Central (PMC9329514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9329514>. Published caption: "Concordant pattern of broncho-pulmonary branching confirmed by post-mortem MRI in the left atrial isomerism cohort. Arrows: white, bilateral liver; yellow, right-sided stomach. Arrowheads: white, right atrium with insertion of vena cava superior, but without v"
+
+## rad1-2612270148b85-018
+- Image rocov2-train-044670: Martín Talavera M et al. (2021), CC BY, via PubMed Central (PMC8380318) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380318>. Published caption: "Neonatal echocardiography, 4-chamber plane. The arrow points the right atrial dilatation"
+
+## rad1-2612270148b85-019
+- Image rocov2-train-031777: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Left infradiaphragmatic shunt. A transhepatic shunt (interrupted arrow) wherein the collateral vein from the peripheral portal branch of the left lateral segment communicates with the left inferior phrenic vein at (solid arrow) the left triangular ligament"
+
+## rad1-2612270148b85-023
+- Image rocov2-train-026658: Jassal DS et al. (2007), CC BY, via PubMed Central (PMC1885427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1885427>. Published caption: "A transesophageal long axis view of the aorta in the same patient with demonstration of the vegetation on the noncoronary cusp of the aortic valve (arrow). LV, left ventricle; LA, left atrium; Ao; aorta; PA, pulmonary artery."
+
+## rad1-2612270148b85-032
+- Image rocov2-test-001189: Moore CM et al. (2022), CC BY, via PubMed Central (PMC9392423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392423>. Published caption: "Venogram showing circumferential narrowing of the proximal left innominate vein (red arrow)."
+
+## rad1-2612270148b85-059
+- Image rocov2-train-015944: Botto N et al. (2010), CC BY, via PubMed Central (PMC2859370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859370>. Published caption: "Cardiac magnetic resonance of III-10 subject showing a sponge-like appearance and trabeculated fibres in the lateral wall."
+
+## rad1-2612270148b85-062
+- Image rocov2-train-047660: Gursahaney DL et al. (2019), CC BY, via PubMed Central (PMC6726180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726180>. Published caption: "Left ventriculogram in systole reveals apical ballooning due to severe hypokinesis in the apical segments and hyperdynamic basal segments, consistent with Takotsubo cardiomyopathy."
+
+## rad1-2612270148b85-063
+- Image rocov2-train-042713: Pahuja M et al. (2017), CC BY, via PubMed Central (PMC5241470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5241470>. Published caption: "Large mass in the left ventricle (white arrow) extending into the left ventricular outflow tract. AO = aortic root; IVS = interventricular septum; LA = left atrium; LV = left ventricle; RV= right ventricle."
+
+## rad1-2612270148b85-064
+- Image rocov2-train-052731: Desai S et al. (2013), CC BY, via PubMed Central (PMC4008390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008390>. Published caption: "Coronary angiography demonstrating fistula between the proximal circumflex artery and pulmonary artery."
+
+## rad1-2612270148b85-069
+- Image rocov2-train-004841: Laïk J et al. (2021), CC BY, via PubMed Central (PMC8426061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8426061>. Published caption: "Coronary angiogram. Dilated right coronary artery with left-to-right shunt towards the left coronary artery connected to the pulmonary trunk; note the important collateral network."
+
+## rad1-2612270148b85-071
+- Image rocov2-valid-003388: Jiang K et al. (2022), CC BY, via PubMed Central (PMC8994275) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994275>. Published caption: "Chest X-ray of the patient. The yellow arrow represents the widening of the pulmonary artery segment; the red arrow represents the enlargement of the RA; and the green arrow represents the enlargement of the RV"
+
+## rad1-2612270148b85-077
+- Image rocov2-train-023819: Miyata Y et al. (2017), CC BY, via PubMed Central (PMC5804659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804659>. Published caption: "Perioperative transesophageal echocardiography. Abnormal blood flow contrast draining from the descending aorta to the pulmonary trunk with upper esophageal aortic arch short-axis view"
+
+## rad1-2612270148b85-079
+- Image rocov2-train-048421: Moazez C et al. (2017), CC BY, via PubMed Central (PMC5676361) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5676361>. Published caption: "Subcostal view showing the tricuspid valve vegetation."
+
+## rad1-2612270148b85-085
+- Image rocov2-train-055950: Ma H et al. (2021), CC BY, via PubMed Central (PMC8055423) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055423>. Published caption: "Cardiac magnetic resonance showing the walls of the left ventricle were significantly thickened, mainly in the middle and lower segments (T2-weighted image)."
+
+## rad1-2612270148b85-091
+- Image rocov2-valid-006043: D' Abramo M et al. (2022), CC BY, via PubMed Central (PMC9115124) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9115124>. Published caption: "Transthoracic Doppler US showing blood flow across the ventricular septal defect"
+
+## rad1-2612270148b85-096
+- Image rocov2-train-059700: Stoian I et al. (2010), CC BY, via PubMed Central (PMC3019051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3019051>. Published caption: "PA thoracic X– ray. Abnormal cardiothoracic index. Abnormal cardiac silhouette. Enlarged left cardiac border"
+
+## rad1-2612270148b85-097
+- Image rocov2-test-005752: Idris I et al. (2022), CC BY, via PubMed Central (PMC9209342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209342>. Published caption: "Transthoracic echocardiogram long-axis view showing left ventricular outflow tract, aortic valve area (red arrow), and sub-aortic membrane (blue arrow)"
+
+## rad1-2612270148b85-100
+- Image rocov2-train-041738: Johari MI et al. (2021), CC BY, via PubMed Central (PMC8489654) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489654>. Published caption: "Transthoracic echocardiography. The color Doppler five-chamber view shows the finding of aortic valve insufficiency."

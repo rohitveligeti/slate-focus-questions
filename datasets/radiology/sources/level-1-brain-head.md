@@ -4879,3 +4879,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-098
 - Image rocov2-train-002859: Vedes E et al. (2012), CC BY, via PubMed Central (PMC3336236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336236>. Published caption: "T2-weighted image on the coronal plane showing cortico-subcortical bilateral hyperintensity involving the mesiotemporal region, including amygdala and hippocampi with sulci and temporal horns enlargement."
+
+## rad1-2612270148b85-002
+- Image rocov2-train-016072: Sheikh AB et al. (2018), CC BY, via PubMed Central (PMC6075641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075641>. Published caption: "Magnetic resonance imaging of the head showing an enhancing calvarial mass (marked X) invading into the subcutaneous tissue (red arrow). Also visible is the involvement of the inner table of the calvarium, and invasion of the dura mater by the mass at the vert"
+
+## rad1-2612270148b85-003
+- Image rocov2-train-012167: Costa RB et al. (2017), CC BY, via PubMed Central (PMC5671696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671696>. Published caption: "Axial T1-weighted image after administration of gadolinium demonstrating peripheral nodular enhancement of right parietal mass."
+
+## rad1-2612270148b85-005
+- Image rocov2-train-049015: Peddada K et al. (2018), CC BY, via PubMed Central (PMC6304639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304639>. Published caption: "Axial contrast enhanced T1 WI brain MRI demonstrating rim enhancing lesions in the right peritrigonal white matter and left corona radiata."
+
+## rad1-2612270148b85-012
+- Image rocov2-train-010857: AlBatly AA et al. (2014), CC BY, via PubMed Central (PMC4282800) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4282800>. Published caption: "Axial T2WI shows fluid-fluid level within the mass and marked compression over the left cerebral peduncle of midbrain"
+
+## rad1-2612270148b85-016
+- Image rocov2-valid-006249: Sapkota P et al. (2022), CC BY, via PubMed Central (PMC9486433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486433>. Published caption: "MRI scan of cerebellum showing hyper intensity along the medial aspect of the bilateral cerebellar hemisphere."
+
+## rad1-2612270148b85-017
+- Image rocov2-train-040740: Jalalzadeh M et al. (2021), CC BY, via PubMed Central (PMC7936650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7936650>. Published caption: "T2 MRI image of the brain showing areas of restricted diffusion within the deep white matter at the bilateral frontoparietal junctions (arrows). In this setting, the restricted diffusion could relate to active demyelination. Active demyelination is suspected."
+
+## rad1-2612270148b85-048
+- Image rocov2-train-019479: Srivastava P et al. (2021), CC BY, via PubMed Central (PMC8143271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8143271>. Published caption: "Increased extra-axial spaces suggesting cerebral atrophy"
+
+## rad1-2612270148b85-049
+- Image rocov2-train-059823: Kanaparthi S et al. (2018), CC BY, via PubMed Central (PMC6141432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6141432>. Published caption: "MRI brain, T2 Axial FLAIR showing trident shaped hyper-intensity in the central portion of pons."
+
+## rad1-2612270148b85-052
+- Image rocov2-train-009625: Esang M et al. (2019), CC BY, via PubMed Central (PMC6684120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6684120>. Published caption: "T1-weighted MRI scan of the brain (without contrast) also showing an enlarged left lateral ventricle and encephalomalacia in the left middle cerebral artery territory (black arrows)."
+
+## rad1-2612270148b85-061
+- Image rocov2-train-048878: Gaffar Mohammed M et al. (2021), CC BY, via PubMed Central (PMC7894213) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894213>. Published caption: "Sagittal MRI view of the hypothalamopituitary showing partially empty sella (yellow arrow)"
+
+## rad1-2612270148b85-067
+- Image rocov2-train-038747: Otiniano-Sifuentes R et al. (2020), CC BY, via PubMed Central (PMC7843919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7843919>. Published caption: "Brain MRI FLAIR protocol, showing signal hyperintensity, and atrophy at the mesial temporal level and bilateral hippocampi."
+
+## rad1-2612270148b85-082
+- Image rocov2-valid-005732: Wan Y et al. (2021), CC BY, via PubMed Central (PMC8626982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626982>. Published caption: "Brain MRA. MRA showed a total absence of right internal and external carotid arteries as well as left extracranial carotid arteries"

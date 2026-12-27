@@ -5137,3 +5137,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270148fb2-094
 - Image rocov2-train-057027: Verma R et al. (2010), CC BY, via PubMed Central (PMC4955046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4955046>. Published caption: "Hand wrist radiograph showing hypoplastic phalanges"
+
+## rad1-2612270148b85-010
+- Image rocov2-train-057926: Papaioannou I et al. (2020), CC BY, via PubMed Central (PMC7769737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769737>. Published caption: "Coronal computed tomography image of the affected hip joint. The yellow arrow indicates the protrusion of the femoral head through the acetabular shell; the green arrow demonstrates the focal osteolysis in Delee and Charnley zone 1, and the small red arrows in"
+
+## rad1-2612270148b85-015
+- Image rocov2-test-008070: Alzahrani MA et al. (2022), CC BY, via PubMed Central (PMC9587903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587903>. Published caption: "Follow-up x-ray after three years (arrows - heterotopic ossification)"
+
+## rad1-2612270148b85-021
+- Image rocov2-train-053559: Curd ED et al. (2021), CC BY, via PubMed Central (PMC8121693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121693>. Published caption: "Sagittal T3 MRI image (proton density fat saturation) of knee showing large mass filling the notch of the knee and covering the ACL."
+
+## rad1-2612270148b85-030
+- Image rocov2-test-009415: Maisto C et al. (2021), CC BY, via PubMed Central (PMC8514599) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8514599>. Published caption: "A patient with nodal and bone metastasis acquired after about 2 h from injection"
+
+## rad1-2612270148b85-041
+- Image rocov2-train-008152: Liao WH et al. (2009), CC BY, via PubMed Central (PMC2629461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2629461>. Published caption: "Abdominal radiograph showing osteoblastic changes of spine, pelvic and femoral bones (arrows)."
+
+## rad1-2612270148b85-043
+- Image rocov2-train-058248: Dapunt U et al. (2021), CC BY, via PubMed Central (PMC7757137) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7757137>. Published caption: "X-ray of a patient suffering from infectious implant loosening of a total knee replacement. Radiolucent lines can be seen particularly around the tibial implant component, indicative of loosening (white arrows)."
+
+## rad1-2612270148b85-054
+- Image rocov2-train-032844: Shoakazemi A et al. (2016), CC BY, via PubMed Central (PMC4771574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4771574>. Published caption: "Axial CT Scan of Left Lower ExtremityArrowhead demonstrates discrete intramuscular fluid collection with the largest focus centered in the vastus lateralis."
+
+## rad1-2612270148b85-065
+- Image rocov2-train-024513: Marconi GF et al. (2021), CC BY, via PubMed Central (PMC8475171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8475171>. Published caption: "Axial T2-weighted MRI sequence with fat saturation, showing CPN axonotmesis. Note the increased signal intensity, clearly increased dimensions, and poorly defined fascicles in the CPN (arrow)."
+
+## rad1-2612270148b85-076
+- Image rocov2-train-045641: Barlow D et al. (2011), CC BY, via PubMed Central (PMC3170343) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170343>. Published caption: "Computed tomography sagittal image showing the superior pole of the patella impacted in the lateral condyle."
+
+## rad1-2612270148b85-084
+- Image rocov2-train-010657: Ahaneku H et al. (2021), CC BY, via PubMed Central (PMC8409693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8409693>. Published caption: "Coronal CT scan showing lytic lesions in the axial skeleton"
