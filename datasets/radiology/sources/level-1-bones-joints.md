@@ -2974,3 +2974,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-038
 - Image rocov2-train-036880: Galbraith JG et al. (2011), CC BY, via PubMed Central (PMC3064649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3064649>. Published caption: "Coronal MRI view of soft tissue swelling of left lower limb."
+
+## rad1-261227001077c-011
+- Image rocov2-train-006295: Al-Maghraby HQ et al. (2010), CC BY, via PubMed Central (PMC2861822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2861822>. Published caption: "CT imaging of the pelvis with contrast. A contrast enhancing mass was identified in the right intra-gluteal muscle and measured 4.4 × 3.8 cm (arrow)"
+
+## rad1-261227001077c-013
+- Image rocov2-train-059411: Mohammadi A et al. (2012), CC BY, via PubMed Central (PMC3443572) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3443572>. Published caption: "T2 W coronal image showed a well-defined high signal ovoid intramedullary lesion measured 2*1 cm in the distal diaphysis of left ulnar bone that was protruding exophytically from medial surface of ulna bone."
+
+## rad1-261227001077c-030
+- Image rocov2-train-028044: Glover TE et al. (2017), CC BY, via PubMed Central (PMC6159263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159263>. Published caption: "Radiograph showing destructive bony lesion of the medial left clavicle."
+
+## rad1-261227001077c-035
+- Image rocov2-train-012735: Mohd-Ariff MA et al. (2015), CC BY, via PubMed Central (PMC5349348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5349348>. Published caption: "Plain radiograph with a well demarcated lytic lesion over the affected distal phalanx."
+
+## rad1-261227001077c-053
+- Image rocov2-train-028465: Hartline BE et al. (2021), CC BY, via PubMed Central (PMC8457971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8457971>. Published caption: "Patient 2 lateral X-ray showing significant radiographic patellar baja but no significant bony injury."
+
+## rad1-261227001077c-054
+- Image rocov2-test-005128: Basak B et al. (2021), CC BY, via PubMed Central (PMC8636186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636186>. Published caption: "CT scan axial view.CT showing osteolytic lesion in the left 12th rib with the remodeling of the adjacent bone and a lobulated periosteal pattern with mild compression of the adjacent muscles."
+
+## rad1-261227001077c-055
+- Image rocov2-test-001318: Shahabpour M et al. (2021), CC BY, via PubMed Central (PMC8719475) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8719475>. Published caption: "Hamate BME and associated BME of the fourth metacarpal base in an overused pianist hand. Coronal proton-density fat-saturated MR image depicts high signal bone marrow infiltration of the distal half of the hamatum (H) and proximal base of the fourth metacarpal"
+
+## rad1-261227001077c-066
+- Image rocov2-train-002191: Kamath SD et al. (2021), CC BY, via PubMed Central (PMC8346278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346278>. Published caption: "X-ray of the left hip joint showing reduced joint space."

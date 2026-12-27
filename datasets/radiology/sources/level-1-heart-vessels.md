@@ -3949,3 +3949,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-080
 - Image rocov2-valid-003210: So TY et al. (2022), CC BY, via PubMed Central (PMC8877014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877014>. Published caption: "72-year-old male involved in a motor vehicle accident. Axial multidetector CT angiographic image shows a thin linear raised intimal flap in the left common carotid artery."
+
+## rad1-261227001077c-003
+- Image rocov2-valid-004120: Lu X et al. (2022), CC BY, via PubMed Central (PMC8818781) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8818781>. Published caption: "TEE image of the ASD on a two atrial chamber section. LA, left atrium; RA, right atrium; Ao, aorta. The arrow indicates the maximum diameter of the ASD."
+
+## rad1-261227001077c-008
+- Image rocov2-train-054376: Agha AC et al. (2016), CC BY, via PubMed Central (PMC5235653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5235653>. Published caption: "Curviplanar reformatted image of a coronary CT angiogram demonstrating a large, enhancing mass (yellow arrows) encasing most of the right coronary artery (RCA)."
+
+## rad1-261227001077c-010
+- Image rocov2-test-009751: Hoshina Y et al. (2022), CC BY, via PubMed Central (PMC9400458) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9400458>. Published caption: "Contrast-enhanced computed tomography scan (axial view) exhibiting wall thickening in the brachial (red arrow), left common carotid (blue arrow), and left subclavian (green arrow) arteries."
+
+## rad1-261227001077c-012
+- Image rocov2-train-043747: Colak MC et al. (2009), CC BY, via PubMed Central (PMC2740028) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740028>. Published caption: "Axial CT image demonstrates vena cava superior (white small arrow) and enlarged azygos vein (white large arrow). (Ao: Aorta)."
+
+## rad1-261227001077c-018
+- Image rocov2-valid-006420: Patel P et al. (2022), CC BY, via PubMed Central (PMC9095512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095512>. Published caption: "Cardiac Magnetic Resonance Imaging of Patient 1Sort axis post-contrast image depicting pericardial enhancement (red arrows) adjacent to the right ventricle free wall and the lateral left ventricle wall."
+
+## rad1-261227001077c-033
+- Image rocov2-train-059134: Lou YF et al. (2011), CC BY, via PubMed Central (PMC3192729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3192729>. Published caption: "Abdominal computerized tomography revealed a low attenuation-filling continued defect within the inferior vena cava. IVC: inferior vena cava."
+
+## rad1-261227001077c-046
+- Image rocov2-valid-009436: Xu J et al. (2022), CC BY, via PubMed Central (PMC9284983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9284983>. Published caption: "Transesophageal echocardiogram showing severe mitral regurgitation."
+
+## rad1-261227001077c-061
+- Image rocov2-valid-002290: Murali S et al. (2022), CC BY, via PubMed Central (PMC9249055) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249055>. Published caption: "Case 1 transthoracic echocardiogram subcostal view.The arrow indicates dilated right ventricle comparable in size to the left ventricle."
+
+## rad1-261227001077c-064
+- Image rocov2-train-027543: Rozendaal L et al. (2011), CC BY, via PubMed Central (PMC3137971) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3137971>. Published caption: "Parasternal long-axis view of left ventricle (LV) shows severe dilatation of the aortic root at the age of almost 4 years. Diameter of the aortic root is 32.2 mm. LA: left atrium; LV: left ventricle; RV: right ventricle; Ao: aorta."
+
+## rad1-261227001077c-068
+- Image rocov2-train-028680: Nina VJ et al. (2012), CC BY, via PubMed Central (PMC3277469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277469>. Published caption: "A chest X-ray shows right atrial enlargement."

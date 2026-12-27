@@ -2017,3 +2017,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-061
 - Image rocov2-train-051192: Correa AF et al. (2012), CC BY, via PubMed Central (PMC3474240) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474240>. Published caption: "Coronal oblique sonogram shows an oval solid hypoechoic mass (arrow) separate from the right and left testes (T)."
+
+## rad1-261227001077c-021
+- Image rocov2-train-025769: Tomita M et al. (2015), CC BY, via PubMed Central (PMC4649084) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4649084>. Published caption: "Computed tomography showing the isolated right renal mass (arrow)."
+
+## rad1-261227001077c-022
+- Image rocov2-train-047726: Gomes CM et al. (2017), CC BY, via PubMed Central (PMC5678512) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5678512>. Published caption: "Pelvic CT scan shows calcified sling tape (arrow) eroding the bladder wall at the left side 2 years after a retropubic SSS."
+
+## rad1-261227001077c-036
+- Image rocov2-train-022832: Moloney F et al. (2014), CC BY, via PubMed Central (PMC4124848) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124848>. Published caption: "Coronal T2-weighted MRI of kidneys shows a large heterogeneous low T2 signal mass centered in the upper pole of the left kidney."
+
+## rad1-261227001077c-044
+- Image rocov2-valid-007802: Ohta R et al. (2022), CC BY, via PubMed Central (PMC8890593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890593>. Published caption: "Pelvic computed tomography image showing fluid retention in the posterior part of the prostate."

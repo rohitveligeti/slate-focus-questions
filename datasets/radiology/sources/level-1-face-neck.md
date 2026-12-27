@@ -1981,3 +1981,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-066
 - Image rocov2-train-059052: Munakomi S et al. (2017), CC BY, via PubMed Central (PMC5437950) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5437950>. Published caption: "Image showing abnormal hyperostotic changes within the right orbit in the computed tomography scan."
+
+## rad1-261227001077c-025
+- Image rocov2-train-020218: Rahmani G et al. (2017), CC BY, via PubMed Central (PMC5664271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5664271>. Published caption: "Ultrasound scan showing increased colour Doppler flow through enlarged left cervical lymph nodes."
+
+## rad1-261227001077c-032
+- Image rocov2-train-021818: Promsopa C (2016), CC BY, via PubMed Central (PMC4891834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4891834>. Published caption: "Axial view computed tomography soft tissue window demonstrated a 5×3×3 cm lobulated non-enhancing mass in posterior nasal cavity and nasopharynx arising from the left posterior nasal septum. Dense central calcification is noted. Lt left, Rt right"
+
+## rad1-261227001077c-038
+- Image rocov2-train-045318: Krishna KB et al. (2013), CC BY, via PubMed Central (PMC4086594) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086594>. Published caption: "Cropped pretreatment panoramic radiograph shows radiolucent ill-defined lytic lesion with bony spiculations, teeth displacement and missing 45"
+
+## rad1-261227001077c-043
+- Image rocov2-valid-007384: Roulias P et al. (2022), CC BY, via PubMed Central (PMC9222051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222051>. Published caption: "Patient’s orthopantomography presenting Primary Failure of Eruption in all four dental quadrants."
+
+## rad1-261227001077c-047
+- Image rocov2-train-027191: He S et al. (2013), CC BY, via PubMed Central (PMC3789072) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789072>. Published caption: "Computed tomography (CT) scan of the neck showing bilateral supraclavicular lymphadenopathy."
+
+## rad1-261227001077c-051
+- Image rocov2-train-053056: Gupta S et al. (2012), CC BY, via PubMed Central (PMC4093632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4093632>. Published caption: "Intraoral periapical radiograph showing developing supernumerary premolar close to the root of left mandibular first premolar"
+
+## rad1-261227001077c-052
+- Image rocov2-train-033174: Donato G et al. (2013), CC BY, via PubMed Central (PMC3834360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3834360>. Published caption: "Computed tomography (CT) scan showing a nodular mass in the right cervical space (circle)."
+
+## rad1-261227001077c-058
+- Image rocov2-train-001959: Chiesa Estomba CM et al. (2015), CC BY, via PubMed Central (PMC4461849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4461849>. Published caption: "Cervical CT scan with a mass in the right vallecula contacting with the lateral posterior part of the tongue and partially obliterating the lumen of the aero-digestive way"
+
+## rad1-261227001077c-065
+- Image rocov2-test-002220: Michali MC et al. (2022), CC BY, via PubMed Central (PMC9067410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9067410>. Published caption: "Axial computer tomography (CT) shows thickening of the skin, the subcutaneous fat and the cartilages of the nose."

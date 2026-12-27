@@ -6055,3 +6055,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-082
 - Image rocov2-test-002148: Ghorishi AR et al. (2022), CC BY, via PubMed Central (PMC9126478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9126478>. Published caption: "Chest CT demonstrating large infiltrative multicompartmental mediastinal mass with cervical extension on the left and inferior extension to the esophageal hiatus, encasing mediastinal structures."
+
+## rad1-261227001077c-001
+- Image rocov2-train-004367: Lacout A et al. (2012), CC BY, via PubMed Central (PMC3396857) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3396857>. Published caption: "First unenhanced CT scan, with axial reformations, showing a 33-mm spiculated mass of the apical segment of the lower right lobe (large arrow)"
+
+## rad1-261227001077c-002
+- Image rocov2-train-056456: Malik B et al. (2021), CC BY, via PubMed Central (PMC8183309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8183309>. Published caption: "Transverse section of CT scan of the chest demonstrating large pulmonary nodule in the left posterior, upper lung field that was targeted for biopsy (black arrowhead)."
+
+## rad1-261227001077c-005
+- Image rocov2-train-021100: Manjunath KS et al. (2016), CC BY, via PubMed Central (PMC6243325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243325>. Published caption: "Reticular opacities, interlobular interstitial thickening with honeycombing, ground-glass opacity and emphysematous changes in bilateral lower lobes, right middle lobe and lingular segment of the left upper lobe."
+
+## rad1-261227001077c-006
+- Image rocov2-train-018717: García Martínez A et al. (2021), CC BY, via PubMed Central (PMC8212920) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8212920>. Published caption: "Thorax CT scan: pleural plaques, surrounded by blue circles, as signs of asbestos exposure"
+
+## rad1-261227001077c-014
+- Image rocov2-valid-000958: Qazi R et al. (2021), CC BY, via PubMed Central (PMC8786584) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786584>. Published caption: "CT chest showing patchy opacities in both lungs"
+
+## rad1-261227001077c-016
+- Image rocov2-train-037890: Bibi M et al. (2021), CC BY, via PubMed Central (PMC8330387) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330387>. Published caption: "Thorax CT scan.Lung parenchyma hyperdensities in the upper left lobe (arrows)."
+
+## rad1-261227001077c-019
+- Image rocov2-train-048068: Mukthinuthalapati VVPK et al. (2019), CC BY, via PubMed Central (PMC6485526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6485526>. Published caption: "Computed tomography (CT) of the chest with intravenous contrast showing infiltrates in dependent portions of the lung (marked by arrows)"
+
+## rad1-261227001077c-020
+- Image rocov2-train-056129: Cortes J et al. (2018), CC BY, via PubMed Central (PMC6099007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6099007>. Published caption: "Coronal thoracic computed tomography shows the presence of multiple images of radiopaque material in both lung fields"
+
+## rad1-261227001077c-023
+- Image rocov2-train-054057: Wang L et al. (2016), CC BY, via PubMed Central (PMC5059088) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5059088>. Published caption: "Chest computed tomography (CT) indicates a lesion in the right lung."
+
+## rad1-261227001077c-024
+- Image rocov2-train-042066: Attia N et al. (2020), CC BY, via PubMed Central (PMC7721817) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7721817>. Published caption: "A 40-year-old male presenting with headache, low-grade fever, and cough. His PaO2/FiO2 ratio was 350 mmHg. Axial thin-section unenhanced CT image shows bilateral upper lobe vascular enlargement within surrounding dense ground-glass opacities with interstitial "
+
+## rad1-261227001077c-027
+- Image rocov2-valid-008349: Saccone N et al. (2022), CC BY, via PubMed Central (PMC9428420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428420>. Published caption: "Portable chest X-ray on the day of admission showing new patchy infiltrates bilaterally."
+
+## rad1-261227001077c-029
+- Image rocov2-train-050613: Fujiwara K et al. (2016), CC BY, via PubMed Central (PMC4739221) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4739221>. Published caption: "Positron emission tomographic image for Case  2, showing hypermetabolic activity in the bilateral hilar lymph nodes and mediastinal lymph nodes (arrows)."
+
+## rad1-261227001077c-057
+- Image rocov2-test-009031: Ghanayem JF et al. (2022), CC BY, via PubMed Central (PMC8962135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8962135>. Published caption: "Chest X-ray shows bilateral lower zone ground-glass opacities (yellow arrows)."
+
+## rad1-261227001077c-063
+- Image rocov2-test-004874: Abbas M et al. (2022), CC BY, via PubMed Central (PMC9422047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422047>. Published caption: "Chest X ray shows multiple well-defined opacities with cavities in some of them and increased cardiothoracic-ratio."
+
+## rad1-261227001077c-067
+- Image rocov2-train-014096: Sattar Y et al. (2019), CC BY, via PubMed Central (PMC6681500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6681500>. Published caption: "High-resolution computed tomography (HRCT) scan showing a nodular cavity with infiltration in the right upper (red arrow), middle lobe (blue arrow), and left upper lobe infiltrates (green arrow)."
+
+## rad1-261227001077c-069
+- Image rocov2-train-015630: Whiles E et al. (2019), CC BY, via PubMed Central (PMC6728777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6728777>. Published caption: "Chest X-ray Showing large bilateral lung field metastases (black arrows)"
+
+## rad1-261227001077c-070
+- Image rocov2-train-057235: Ekiz E et al. (2013), CC BY, via PubMed Central (PMC3885191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3885191>. Published caption: "Nodular lesion located at the apex of the left lung."

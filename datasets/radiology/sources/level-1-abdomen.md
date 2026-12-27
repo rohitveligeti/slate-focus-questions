@@ -5983,3 +5983,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-071
 - Image rocov2-train-057949: Russell L et al. (2013), CC BY, via PubMed Central (PMC3844346) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3844346>. Published caption: "CT abdomen (patient 1), sagittal view with contrast, again illustrating what is seen as mucous masses filling the abdominal cavity, but which by ultrasonographic examination was revealed as massively thickened peritoneum."
+
+## rad1-261227001077c-004
+- Image rocov2-train-011756: Lakshmi AY et al. (2008), CC BY, via PubMed Central (PMC2813139) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813139>. Published caption: "Contrast-enhanced computed tomography axial section at the level of the lower pole of the kidneys showing evidence of foci of air in the mesentery and air collection around the right kidney"
+
+## rad1-261227001077c-007
+- Image rocov2-train-058618: Sethi S et al. (2017), CC BY, via PubMed Central (PMC5392615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392615>. Published caption: "Magnetic resonance imaging abdomen axial T2-weighted image showing a well-defined altered signal intensity lesion with a thick complete hypointense rim and detached membranes from the distal body and tail of the pancreas (bold white arrow)."
+
+## rad1-261227001077c-017
+- Image rocov2-train-019895: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced abdominal CT shows retroperitoneal lymph nodes (arrows)."
+
+## rad1-261227001077c-026
+- Image rocov2-train-037642: Ismail E et al. (2015), CC BY, via PubMed Central (PMC4641425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641425>. Published caption: "Splenic collection with air bubbles"
+
+## rad1-261227001077c-031
+- Image rocov2-test-009013: Osman M et al. (2022), CC BY, via PubMed Central (PMC9469782) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9469782>. Published caption: "Portal venous gas (arrow)"
+
+## rad1-261227001077c-034
+- Image rocov2-train-020394: Zala A et al. (2015), CC BY, via PubMed Central (PMC6082433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6082433>. Published caption: "Initial abdominal CT 24 h post-injury showing transection of the neck of the pancreas consistent with AAST-OIS Grade IV injury."
+
+## rad1-261227001077c-039
+- Image rocov2-train-002571: McCreery R et al. (2019), CC BY, via PubMed Central (PMC6682255) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6682255>. Published caption: "Computed tomography (sagittal view) demonstrating luminal narrowing of the trachea (black arrow) with marked distention of the esophagus. Significant inspissated material noted throughout the distended esophagus (white star)."
+
+## rad1-261227001077c-040
+- Image rocov2-train-000098: Hampson F et al. (2011), CC BY, via PubMed Central (PMC3107690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3107690>. Published caption: "Upper gastrointestinal contrast study performed several weeks after bypass surgery. The gastric staple line has broken down and contrast enters the defunctioned stomach (arrows). Note the gas filled fundus/gastric pouch (asterix)."
+
+## rad1-261227001077c-041
+- Image rocov2-train-039712: Sakon R et al. (2021), CC BY, via PubMed Central (PMC7850006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7850006>. Published caption: "Coronal view in the abdominal CT scan shows the appendix inside the right femoral canal."
+
+## rad1-261227001077c-045
+- Image rocov2-train-051547: Khor M et al. (2017), CC BY, via PubMed Central (PMC6159171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159171>. Published caption: "A PA erect chest x-ray; confirming the ultrasound findings and the presence of subdiaphragmatic free air (pneumoperitoneum)."
+
+## rad1-261227001077c-049
+- Image rocov2-test-003027: Polintan ETT et al. (2022), CC BY, via PubMed Central (PMC9298959) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298959>. Published caption: "Transverse plain CT scan: arrows point to a concentric obstructive mass measuring 7-8 cm in the sigmoid colon"
+
+## rad1-261227001077c-050
+- Image rocov2-train-009313: Altiti M et al. (2021), CC BY, via PubMed Central (PMC8114107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8114107>. Published caption: "Rounded porta hepatis soft tissue lesion measuring compression of the common hepatic duct with proximal intrahepatic biliary tree dilatation."
+
+## rad1-261227001077c-056
+- Image rocov2-train-009340: Hurreiz H et al. (2020), CC BY, via PubMed Central (PMC7455841) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7455841>. Published caption: "Fluoroscopy during ERCP showing the dilated CBD and contrast reaching the hepatic ducts."
+
+## rad1-261227001077c-059
+- Image rocov2-train-041209: Golabek T et al. (2013), CC BY, via PubMed Central (PMC3857900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857900>. Published caption: "Colovesical fistula: axial image in the delayed phase of CT urogram demonstrates bladder and rectal wall thickening (arrows) with contrast present in both (∗)."

@@ -2587,3 +2587,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-060
 - Image rocov2-train-038105: Kumar P et al. (2006), CC BY, via PubMed Central (PMC2913650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913650>. Published caption: "T2W axial image at the level of the medulla. T2 hyperintense lesions are seen in the cerebellar white matter."
+
+## rad1-261227001077c-009
+- Image rocov2-train-014202: Martinez-Cordero H et al. (2019), CC BY, via PubMed Central (PMC6561613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6561613>. Published caption: "Multiple cranial lytic lesions."
+
+## rad1-261227001077c-015
+- Image rocov2-train-038431: Hussain SA et al. (2021), CC BY, via PubMed Central (PMC8086741) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086741>. Published caption: "Intraparenchymal bleed in the medial right temporal lobe measuring 2.2 cm in diameter without midline shift"
+
+## rad1-261227001077c-028
+- Image rocov2-train-022394: Mandour C et al. (2014), CC BY, via PubMed Central (PMC4232029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4232029>. Published caption: "Magnetic resonance imaging showed an intraventricular lesion with inhomogeneous enhancement and infiltrative borders"

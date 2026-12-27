@@ -709,3 +709,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-081
 - Image rocov2-train-039989: Spanoudaki A et al. (2008), CC BY, via PubMed Central (PMC2588583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2588583>. Published caption: "Contrast-enhanced axial computed tomography scan of the pelvis. Contrast-enhanced axial computed tomography scan of the pelvis demonstrates an enlarged uterus with deformed contour (arrow), consistent with leiomyomatous uterus. The uterus enhances heterogeneou"
+
+## rad1-261227001077c-042
+- Image rocov2-test-002070: Gurung R et al. (2022), CC BY, via PubMed Central (PMC9465489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9465489>. Published caption: "Abdominal radiograph showing a large soft tissue density, which displaced the bowels superiorly, likely to have originated from the pelvis. There is no calcification within the density."
+
+## rad1-261227001077c-048
+- Image rocov2-test-000201: Fuma K et al. (2022), CC BY, via PubMed Central (PMC9506681) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9506681>. Published caption: "The 2D sonographic image of the fetal head (horizontal section)Mild enlarged atrial width (caliper, 11mm) is shown"
+
+## rad1-261227001077c-060
+- Image rocov2-train-016705: Hsieh J et al. (2012), CC BY, via PubMed Central (PMC3374949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3374949>. Published caption: "T2-weighted MRI of the pelvic characterized a 4.6 × 4.2 × 4.0 centimeter mass located within the anterior vaginal wall with mild homogeneous enhancement."
+
+## rad1-261227001077c-062
+- Image rocov2-train-036506: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Sagittal computed tomography scan image demonstrating uterine fundus mass which has poor demarcation with the uterus inferiorly (arrow)"

@@ -1051,3 +1051,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-077
 - Image rocov2-test-005820: Chory RM et al. (2022), CC BY, via PubMed Central (PMC9020588) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9020588>. Published caption: "MRI of the lumbar spine without contrast showing diffuse lytic lesions (red arrow)."
+
+## rad1-261227001077c-037
+- Image rocov2-test-001087: Toda S et al. (2021), CC BY, via PubMed Central (PMC8588671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588671>. Published caption: "CT image showing 90-mm bone metastasis (indicated by arrows) causing spinal cord compression"
