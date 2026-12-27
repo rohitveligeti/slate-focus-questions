@@ -1522,3 +1522,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-072
 - Image rocov2-train-050949: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2621127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2621127>. Published caption: "Lateral spine radiograph showed significant platyspondyly. A central tongue/anterior beaking associated with narrow discs was evident."
+
+## rad1-2612270048fb6-015
+- Image rocov2-train-035332: Ahmed S et al. (2017), CC BY, via PubMed Central (PMC5493835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493835>. Published caption: "MRI Lumbosacral spine (Extradural fat component at 3rd to 5th lumbar vertebra with low lying conus at 4th lumbar vertebra"
+
+## rad1-2612270048fb6-057
+- Image rocov2-train-025165: Mogel DZ et al. (2020), CC BY, via PubMed Central (PMC7709075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709075>. Published caption: "Lateral neck radiograph reveals multilevel mild anterior cervical spine osteophytes. They do not produce mass effect on the esophagus."
+
+## rad1-2612270048fb6-067
+- Image rocov2-train-026650: Speirs E et al. (2014), CC BY, via PubMed Central (PMC4111115) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4111115>. Published caption: "Pre-operative MRI lumbar spine showing a L5/S1 prolapse."

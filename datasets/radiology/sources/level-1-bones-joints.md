@@ -3919,3 +3919,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-055
 - Image rocov2-train-044725: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Soft tissue metastasis (1 cm) in the iliocostal lumborum muscle on the right side."
+
+## rad1-2612270048fb6-002
+- Image rocov2-train-026948: Galust H et al. (2016), CC BY, via PubMed Central (PMC5045325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045325>. Published caption: "Frontal view of CT Pelvis & Lower extremities demonstrating subcutaneous gas tracking along fascial planes of left leg and into hemipelvis Courtesy of"
+
+## rad1-2612270048fb6-012
+- Image rocov2-train-011475: Kunnath F et al. (2020), CC BY, via PubMed Central (PMC7805530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805530>. Published caption: "Pre-operative radiograph showing a lytic lesion in the epiphysio-metaphyseal region of the second metatarsal"
+
+## rad1-2612270048fb6-018
+- Image rocov2-test-006932: Al-Jabri T et al. (2021), CC BY, via PubMed Central (PMC8686357) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8686357>. Published caption: "This AP radiograph demonstrates significant laxity to valgus stress due to malalignment of the tibial component which ultimately required revision"
+
+## rad1-2612270048fb6-043
+- Image rocov2-train-052644: Shirley E et al. (2018), CC BY, via PubMed Central (PMC6128590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6128590>. Published caption: "Oblique view of left foot demonstrating calcaneonavicular coalition."
+
+## rad1-2612270048fb6-056
+- Image rocov2-train-035217: Wieser K et al. (2020), CC BY, via PubMed Central (PMC7474718) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7474718>. Published caption: "Parasagittal T1-weighted MR imaging showing advanced fatty infiltration of the supraspinatus (with atrophy) and infraspinatus muscles. Muscles of the subscapularis and teres minor show no degeneration"
+
+## rad1-2612270048fb6-059
+- Image rocov2-train-037442: Fathinul F et al. (2010), CC BY, via PubMed Central (PMC3097771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3097771>. Published caption: "Lateral view of the right ankle shows a small lucent lesion within the calcaneum (arrow). [Image courtesy of Prince Court Medical Centre, Kuala Lumpur, Malaysia ]."
+
+## rad1-2612270048fb6-060
+- Image rocov2-valid-004411: Khan A et al. (2022), CC BY, via PubMed Central (PMC9138784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9138784>. Published caption: "Lateral X-ray of the knee demonstrating localized lytic lesion in the patella with soft-tissue swelling overlying."
+
+## rad1-2612270048fb6-061
+- Image rocov2-train-006684: Aweid O et al. (2016), CC BY, via PubMed Central (PMC5330231) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5330231>. Published caption: "Ultrasound scan of the right hip showing a hip joint collection with a depth of 18 mm."
+
+## rad1-2612270048fb6-072
+- Image rocov2-train-031637: Lin XJ et al. (2013), CC BY, via PubMed Central (PMC3668258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668258>. Published caption: "Ultrasonography of the right biceps brachii showed a hypo-echoic lesion within the muscle in which blood supply could be detected by color Doppler flow imaging."

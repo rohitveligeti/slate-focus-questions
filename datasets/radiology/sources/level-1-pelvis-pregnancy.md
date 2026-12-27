@@ -1225,3 +1225,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-043
 - Image rocov2-train-025821: Patel KH et al. (2020), CC BY, via PubMed Central (PMC7575203) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7575203>. Published caption: "Pelvic MRI demonstrating intrauterine gestation and a left ovarian complex mass with layering debris approximately 33mm × 32mm in size"
+
+## rad1-2612270048fb6-025
+- Image rocov2-train-049836: Kalagi D et al. (2019), CC BY, via PubMed Central (PMC6675969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6675969>. Published caption: "PET scan showing moderate FDG avidity within well circumscribed rounded mass in the left pelvis measures 6.2 × 5.7 cm axially."
+
+## rad1-2612270048fb6-042
+- Image rocov2-train-022369: Adasonla K et al. (2021), CC BY, via PubMed Central (PMC8257259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257259>. Published caption: "Sagittal CT urinary tract image demonstrating the device lying between uterus and bladder."
+
+## rad1-2612270048fb6-065
+- Image rocov2-valid-001531: Stabile G et al. (2021), CC BY, via PubMed Central (PMC8586200) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8586200>. Published caption: "CT: purulent collection of the pelvis between the vagina and the rectum (arrow). CT, computed tomography."

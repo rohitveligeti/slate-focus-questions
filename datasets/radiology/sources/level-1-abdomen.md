@@ -8665,3 +8665,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-070
 - Image rocov2-train-012361: Derouich H et al. (2015), CC BY, via PubMed Central (PMC4484323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4484323>. Published caption: "CT scan image of a PHNEC patient; CT scan showing a liver mass (segment VI and VII)"
+
+## rad1-2612270048fb6-001
+- Image rocov2-valid-004105: Moshref LH (2021), CC BY, via PubMed Central (PMC8601396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8601396>. Published caption: "CT chest, abdomen, and pelvis for staging: large fat-containing lesion (arrow) seen intra-abdominally extending from the left upper quadrant."
+
+## rad1-2612270048fb6-013
+- Image rocov2-valid-003586: Ibrahimi A et al. (2022), CC BY, via PubMed Central (PMC8971066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971066>. Published caption: "Abdominal CT shows massive pneumoperitoneum in the anterior part of the abdominal cavity"
+
+## rad1-2612270048fb6-016
+- Image rocov2-train-029917: Kelly J et al. (2007), CC BY, via PubMed Central (PMC1868019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1868019>. Published caption: "Plain radiograph of the abdomen demonstrated multiple homogenous radiopacities within the lumen of the bowel demonstrating the typical appearances of Type IV packages."
+
+## rad1-2612270048fb6-019
+- Image rocov2-train-049984: Al-Halawani M et al. (2014), CC BY, via PubMed Central (PMC4157003) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4157003>. Published caption: "Axial CT scan of the abdomen showing the dilated large bowel."
+
+## rad1-2612270048fb6-026
+- Image rocov2-train-035963: Cheung KT et al. (2020), CC BY, via PubMed Central (PMC7749830) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749830>. Published caption: "CT abdomen (coronal): Bilateral vena cava merging into the preaortic trunk."
+
+## rad1-2612270048fb6-027
+- Image rocov2-train-011244: Disibeyaz S et al. (2007), CC BY, via PubMed Central (PMC1933541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1933541>. Published caption: "Pneumobilia. Computarized Tomography appearance of air in the intrahepatic bile ducts."
+
+## rad1-2612270048fb6-032
+- Image rocov2-train-052553: Khan K et al. (2020), CC BY, via PubMed Central (PMC7522051) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522051>. Published caption: "Abdomen CT, axial view, showing grade 3 hepatic laceration from knife stab wound (yellow arrow)"
+
+## rad1-2612270048fb6-044
+- Image rocov2-train-005089: Ali HOE et al. (2021), CC BY, via PubMed Central (PMC8121607) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121607>. Published caption: "Follow-up CT of the abdomen showing liver deposits."
+
+## rad1-2612270048fb6-045
+- Image rocov2-train-025502: Rogers AD et al. (2011), CC BY, via PubMed Central (PMC3195806) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195806>. Published caption: "Barium swallow: the characteristic diagonal impression at the level of the third and fourth vertebrae."
+
+## rad1-2612270048fb6-058
+- Image rocov2-valid-002057: Persaud S et al. (2021), CC BY, via PubMed Central (PMC8518030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8518030>. Published caption: "Persistent enterocutaneous fistula and increased subcutaneous emphysema (delineated by the red circle)."
+
+## rad1-2612270048fb6-066
+- Image rocov2-train-032439: Moghadami M et al. (2008), CC BY, via PubMed Central (PMC2702927) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2702927>. Published caption: "Fasciola caused an obstructive mass in common bile duct"
+
+## rad1-2612270048fb6-071
+- Image rocov2-train-008893: Jayabalan J et al. (2020), CC BY, via PubMed Central (PMC7736685) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7736685>. Published caption: "Barium swallow Antero – posterior (AP) view – Arrow denotes the spindle-shaped tapering of the lower end of the esophagus. Arrowhead denotes the tertiary contractions."
+
+## rad1-2612270048fb6-074
+- Image rocov2-train-030095: Lee JH et al. (2021), CC BY, via PubMed Central (PMC7837973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837973>. Published caption: "Abdominopelvic computed tomography showing a 4 × 4.5-cm-sized solid enhancing lesion in the periampullary region."
+
+## rad1-2612270048fb6-083
+- Image rocov2-train-004917: Maheshkumar GS et al. (2007), CC BY, via PubMed Central (PMC2749186) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2749186>. Published caption: "Barium meal picture showing intrathoracic migration of fundoplication wrap"

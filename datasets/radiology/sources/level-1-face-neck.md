@@ -3532,3 +3532,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-068
 - Image rocov2-train-003891: Shapiro S et al. (2018), CC BY, via PubMed Central (PMC6051265) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6051265>. Published caption: "CT scan of the sinuses without contrast, frontal view. 5 mm defect in the posterior medial orbital floor with inferior displacement of the inferior rectus muscle into the defect. Soft tissue band was present from the defect to the remnant of the uncinate proce"
+
+## rad1-2612270048fb6-004
+- Image rocov2-train-040708: Povlow MR et al. (2021), CC BY, via PubMed Central (PMC8281787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281787>. Published caption: "Axial fat-saturated post-contrast MRI at the level of the parotid glands showing homogeneous enhancement of left parotid space mass (white arrow). The irregular margins show infiltration into the deep parotid space at its medial aspect."
+
+## rad1-2612270048fb6-007
+- Image rocov2-train-046113: Ayaz ÜY et al. (2015), CC BY, via PubMed Central (PMC4345050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4345050>. Published caption: "On transverse sonogram of the thyroid, right lobe (R) displays normal, homogeneous echotexture without any nodule. Left lobe cannot be demonstrated. Strap muscles and vascular structures are displaced to fill the location of the left lobe (L)."
+
+## rad1-2612270048fb6-017
+- Image rocov2-train-011246: Field SM et al. (2014), CC BY, via PubMed Central (PMC4265541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4265541>. Published caption: "Computed tomography showing extensive surgical emphysema in the deep neck tissues."
+
+## rad1-2612270048fb6-022
+- Image rocov2-train-049128: Forde K et al. (2021), CC BY, via PubMed Central (PMC7913425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7913425>. Published caption: "MRI at 4 years demonstrating extensive fatty infiltration and hypertrophy of the right side of the face (patient two)"
+
+## rad1-2612270048fb6-038
+- Image rocov2-train-002517: Kandogan T et al. (2013), CC BY, via PubMed Central (PMC3589771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3589771>. Published caption: "Paranasal Sinus CT, Coronal Section, Indicating Aplasia of the Maxillary Sinus and Minimal Pneumatization in the Ethmoid Cells."
+
+## rad1-2612270048fb6-040
+- Image rocov2-train-023708: John V et al. (2016), CC BY, via PubMed Central (PMC5090081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5090081>. Published caption: "Peri-implant bone loss around the implant in the #30 site."
+
+## rad1-2612270048fb6-041
+- Image rocov2-train-014964: Westafer L et al. (2012), CC BY, via PubMed Central (PMC3542943) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542943>. Published caption: "Left eye ultrasound shows retinal detachment."
+
+## rad1-2612270048fb6-048
+- Image rocov2-train-051892: Spiliopoulos D et al. (2013), CC BY, via PubMed Central (PMC3556415) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556415>. Published caption: "MRI scan of the neck region demonstrating a left palpable neck mass (arrow) with the presence of food remnants in the esophagus and displacement of the trachea to the right (coronal view)."
+
+## rad1-2612270048fb6-049
+- Image rocov2-train-019094: Ahn D et al. (2017), CC BY, via PubMed Central (PMC5600370) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5600370>. Published caption: "A representative example of an accessory parotid gland.A soft-tissue mass that has the same density as the main parotid gland is shown, is located at the anterior part of the main parotid gland, and is completely separate from the main parotid gland on every s"
+
+## rad1-2612270048fb6-077
+- Image rocov2-train-041909: Kietdumrongwong P et al. (2005), CC BY, via PubMed Central (PMC1282576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1282576>. Published caption: "Lateral neck X-Ray showed air in retropharyngeal space."

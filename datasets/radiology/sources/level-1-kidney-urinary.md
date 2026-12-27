@@ -2767,3 +2767,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-064
 - Image rocov2-train-039252: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5556206) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5556206>. Published caption: "Abdominal CT shows a solid mass with relatively low density in comparison to the adjacent muscles in the bladder."
+
+## rad1-2612270048fb6-033
+- Image rocov2-train-034807: Ishikawa K et al. (2021), CC BY, via PubMed Central (PMC8416638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8416638>. Published caption: "Computed tomography scan showed fluid correction with contrast effect in the capsule of right scrotum."
+
+## rad1-2612270048fb6-035
+- Image rocov2-train-039277: Song JS et al. (2017), CC BY, via PubMed Central (PMC5333435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333435>. Published caption: "Contrast enhanced computed tomography of abdomen revealing solid enhancing mass arising laterally from right kidney"
+
+## rad1-2612270048fb6-036
+- Image rocov2-train-046184: McCorgray CA et al. (2021), CC BY, via PubMed Central (PMC8487666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487666>. Published caption: "3D maximum intensity projection image of bilateral duplex kidneys and the contrast extravasation from the inferior moiety."
+
+## rad1-2612270048fb6-064
+- Image rocov2-valid-003016: Haimowitz M et al. (2022), CC BY, via PubMed Central (PMC8885229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885229>. Published caption: "Point-of-care ultrasound of the right kidney seen in the transverse plane with curvilinear probe showing an enlarged and hyperechoic kidney (arrow) with surrounding free fluid (arrowhead)."
+
+## rad1-2612270048fb6-070
+- Image rocov2-test-008162: Fikri J et al. (2021), CC BY, via PubMed Central (PMC8675583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675583>. Published caption: "Retrograde pyelography shows that the left kidney is severely dilated."
+
+## rad1-2612270048fb6-085
+- Image rocov2-test-006492: Smart A et al. (2022), CC BY, via PubMed Central (PMC9232330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9232330>. Published caption: "Computed tomography of renal mass demonstrating exophytic and infiltrative components of a 9 cm left interpole renal mass."
+
+## rad1-2612270048fb6-086
+- Image rocov2-train-057736: Derweesh IH et al. (2010), CC BY, via PubMed Central (PMC2901611) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2901611>. Published caption: "Representative image of a large (7 × 8 cm right upper pole mass) which underwent LESS-RN."

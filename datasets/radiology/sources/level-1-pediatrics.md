@@ -1039,3 +1039,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-036
 - Image rocov2-valid-009611: Cardenas J et al. (2021), CC BY, via PubMed Central (PMC8609979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8609979>. Published caption: "AP view of chest showing an elevated right hemidiaphragm in this infant with respiratory distress. Bilateral lung fields are otherwise clear."
+
+## rad1-2612270048fb6-047
+- Image rocov2-train-049295: Arcus C et al. (2019), CC BY, via PubMed Central (PMC6393701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6393701>. Published caption: "MRI imaging of 39 week fetus showing the bowel non-rotation in a coronal plane. SB = small bowel. LB = large bowel. LT = left side of the fetus. RT = right side of the fetus."
+
+## rad1-2612270048fb6-055
+- Image rocov2-train-018183: Knafl E et al. (2020), CC BY, via PubMed Central (PMC7529141) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7529141>. Published caption: "Fetal magnetic resonance imaging. T2-weighted HASTE (half-Fourier single-shot turbo spin-echo) oblique reconstruction in the sagittal plane of the thoracolumbar and sacral spine shows a decreased number of lumbar vertebrae and a diminutive sacrum (arrow)."
+
+## rad1-2612270048fb6-069
+- Image rocov2-train-014992: Sivakumar K (2008), CC BY, via PubMed Central (PMC2810818) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2810818>. Published caption: "Case 3 - Pneumoperitoneum with central stomach shadow and diaphragmatic defect (crural eventration)"
+
+## rad1-2612270048fb6-082
+- Image rocov2-train-021489: Jutur PS et al. (2010), CC BY, via PubMed Central (PMC2890924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890924>. Published caption: "Transverse USG through the hand shows polydactyly"
+
+## rad1-2612270048fb6-084
+- Image rocov2-train-020459: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Blind end of rectum with faecal residue. The rectum is greatly distended and extending above the level of ischial tuberosities and so suggestive of an intermediate type of ARM. It is also significantly loaded with meconium / faecal residue (arrow marks rectum)"

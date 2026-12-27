@@ -3622,3 +3622,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-056
 - Image rocov2-train-027488: Jani S et al. (2020), CC BY, via PubMed Central (PMC7519979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7519979>. Published caption: "Hyperdense blood in both ventricles (left greater than right). Arrow shows left intraventricular bleeding extending into the surrounding brain parenchyma including the thalamus."
+
+## rad1-2612270048fb6-008
+- Image rocov2-train-017071: Soler Riera C et al. (2009), CC BY, via PubMed Central (PMC2783101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783101>. Published caption: "Brain MRI FLAIR Bilateral parieto-occipital hyperintese lesions."
+
+## rad1-2612270048fb6-009
+- Image rocov2-train-047859: Jones WD et al. (2010), CC BY, via PubMed Central (PMC3018401) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3018401>. Published caption: "T1-weighted magnetic resonance scan of the head. Bilateral thin subdural collections (arrowed)."
+
+## rad1-2612270048fb6-014
+- Image rocov2-train-008738:  (2008), CC BY, via PubMed Central (PMC2766903) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766903>. Published caption: "Axial T2W MRI of the brain shows the typical ‘molar-tooth’ configuration of the superior cerebellar peduncles, with a hypoplastic cerebellar vermis"
+
+## rad1-2612270048fb6-020
+- Image rocov2-train-009479: Jusué-Torres I et al. (2015), CC BY, via PubMed Central (PMC4689562) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4689562>. Published caption: "Preoperative CT scan. Axial computed tomography (CT) scan (bone windows) showing a lesion at the level of the left Meckel´s cave with significant petrous bone remodeling."
+
+## rad1-2612270048fb6-039
+- Image rocov2-train-038104: Kumar P et al. (2006), CC BY, via PubMed Central (PMC2913650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913650>. Published caption: "T2W axial image at the level of the centrum semi-ovale. Confluent and discrete T2 hyperintense lesions are seen in the subcortical white matter with the involvement of ‘u’ fibres bilaterally in an asymmetrical distribution."

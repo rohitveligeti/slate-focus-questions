@@ -5287,3 +5287,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700481b8-073
 - Image rocov2-train-009668: Efthimiadis GK et al. (2007), CC BY, via PubMed Central (PMC1829155) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1829155>. Published caption: "Short-axis view at end diastole showing an asymmetric type hypertrophic cardiomyopathy with extreme hypertrophy of the anterior septum."
+
+## rad1-2612270048fb6-023
+- Image rocov2-train-035956: Marin A et al. (2015), CC BY, via PubMed Central (PMC4509713) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4509713>. Published caption: "Sagittal oblique cine SSFP image of a 55-year-old TS patient showing a high-riding aorta (white arrow), residual coarctation after surgical repair (white arrowhead), and dilatation of ascending aorta (white dashed arrow), with the ASI >2.5."
+
+## rad1-2612270048fb6-028
+- Image rocov2-test-008804: Waack A et al. (2022), CC BY, via PubMed Central (PMC9483646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9483646>. Published caption: "Axial view CT demonstrating the second migrated stent in the right interlobar pulmonary artery (white arrow). Black arrows indicate pacemaker leads placed for complete heart block."
+
+## rad1-2612270048fb6-030
+- Image rocov2-train-057789: Chaudhuri AA et al. (2016), CC BY, via PubMed Central (PMC4786083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4786083>. Published caption: "Transthoracic echocardiogram, 4-chamber view, demonstrates a left atrial mass measuring up to 5 cm in length."
+
+## rad1-2612270048fb6-031
+- Image rocov2-train-007899: Parikh V et al. (2013), CC BY, via PubMed Central (PMC3556635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3556635>. Published caption: "Coronary angiogram showing origin of right coronary artery, RV marginal, and LAD artery from right coronary cusp ostium. LAD indicates left anterior descending; RCA, right coronary artery; RV, right ventricle."
+
+## rad1-2612270048fb6-046
+- Image rocov2-test-005973: Dahlbäck C et al. (2021), CC BY, via PubMed Central (PMC8583737) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8583737>. Published caption: "Lymphangiography shows lymph vessels emptying into multiple cavities in the axilla and the lateral thoracic wall."
+
+## rad1-2612270048fb6-050
+- Image rocov2-train-020729: Khalid Y et al. (2021), CC BY, via PubMed Central (PMC8486556) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486556>. Published caption: "Soft-tissue axial view of CT chest demonstrating dilated aortic root."
+
+## rad1-2612270048fb6-051
+- Image rocov2-train-033391: Goh RYH et al. (2019), CC BY, via PubMed Central (PMC6501262) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6501262>. Published caption: "Computed tomography pulmonary angiogram revealed a broad-based filling defect in the right ventricle (green arrow), with incidental finding of preoperative raised right hemidiaphragm."
+
+## rad1-2612270048fb6-073
+- Image rocov2-train-019447: Tzikas S et al. (2016), CC BY, via PubMed Central (PMC5227134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5227134>. Published caption: "Echocardiography (four-chamber view) of the heart depicting a mass compressing the left atrium."
+
+## rad1-2612270048fb6-076
+- Image rocov2-train-012677: Dafnios N et al. (2009), CC BY, via PubMed Central (PMC2712474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2712474>. Published caption: "Filling of the pericardial sac after orally administered water-soluble contrast medium (Gastrographin®)."
+
+## rad1-2612270048fb6-080
+- Image rocov2-test-004611: Iwai K et al. (2022), CC BY, via PubMed Central (PMC8849505) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849505>. Published caption: "Contrast-enhanced CTInternal jugular veins are distended due to the compression of the superior vena cava."
