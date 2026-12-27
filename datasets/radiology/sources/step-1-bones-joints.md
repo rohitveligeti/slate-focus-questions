@@ -293,3 +293,215 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227024981412e-12
 - The abductor hallucis inserts on the base of the proximal phalanx of the great toe and abducts the toe. StatPearls, Anatomy, Bony Pelvis and Lower Limb, Foot Muscles <https://www.ncbi.nlm.nih.gov/books/NBK539705/>
 - Image from rad1-2612270110f8b-034: Image: Bajuri MY et al. (2021), CC BY, via PubMed Central (PMC8516324). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8516324>. Published caption: "Preoperative X-ray of the left foot showing medial deviation of proximal phalanx of the great toe at the metatarsophalangeal (MTP) joint with an accessory bone over the medial cuneiform."
+
+## step1-26122703163f3b66-05
+- Gas gangrene is marked by gas under the skin that is produced by the infecting bacteria. Limb salvage after gas gangrene: a case report and review of the literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC3182882/>
+- Image from rad1-2612270025f03-017: Image: Cooney DR et al. (2011), CC BY, via PubMed Central (PMC3084168). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3084168>. Published caption: "X-ray reveals soft-tissue gas consistent with gangrene."
+
+## step1-26122703163f3b66-11
+- Heterotopic ossification of a tendon can develop after surgical repair and is described as endochondral: cartilage forms first and is then replaced by bone. O'Brien, Heterotopic mineralization (ossification or calcification) in tendinopathy or following surgical tendon trauma <https://pubmed.ncbi.nlm.nih.gov/22974213/>
+- Image from rad1-261226212896b-001: Image: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Ossification of the calcaneal tendon. Lateral X-ray of the ankle showing ossification of the calcaneal tendon after surgery to repair a tear, with an organization typical of mature bone (cortical and medullary spaces)."
+
+## step1-26122703163f3b66-17
+- Classic fibrodysplasia ossificans progressiva is caused by an activating mutation in ACVR1 (ALK2), a BMP type I receptor. Pignolo, Fibrodysplasia ossificans progressiva: clinical and genetic aspects <https://pubmed.ncbi.nlm.nih.gov/22133093/>
+- Image from rad1-2612262224c4e-022: Image: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Muscle calcifications in fibrodysplasia ossificans progressiva. Frontal X-ray of the pelvis showing heterotopic ossification between the pelvis and the femur in a patient with fibrodysplasia ossificans progressiva evolving to restriction of lower limb mobility."
+
+## step1-26122703163f3b66-13
+- A massive rotator cuff tear lets the humeral head move upward, which wears the acromion. Neer, Cuff-tear arthropathy <https://pubmed.ncbi.nlm.nih.gov/6654936/>
+- Image from rad1-2612270011c2d-058: Image: Sam CX et al. (2021), CC BY, via PubMed Central (PMC8043626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043626>. Published caption: "Anterior-posterior view of a shoulder radiograph showing narrowed acromio-humeral interval (arrow), which is superior migration of the humeral head indicating rotator cuff arthropathy. Intra-operatively, the rotator cuff was found irreparably destroyed."
+
+## step1-26122703163f3b66-10
+- The hamstring muscles attach at the ischial tuberosity, and an avulsion injury there in an adolescent pulls off a piece of bone. Bond, Endoscopic Repair of Ischial Tuberosity Avulsion Fracture <https://pubmed.ncbi.nlm.nih.gov/40308978/>
+- Image from rad1-2612262224c4e-038: Image: Jorgensen JE et al. (2018), CC BY, via PubMed Central (PMC6260376). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6260376>. Published caption: "X-ray taken 6 months after symptom debut. Arrow show fracture line at the right ischial tubercle. Displacement was less than 10 mm."
+
+## step1-26122703163f3b66-12
+- Sprengel deformity is commonly linked to Klippel-Feil syndrome, scoliosis and rib anomalies. Harvey, Sprengel deformity: pathogenesis and management <https://pubmed.ncbi.nlm.nih.gov/22382290/>
+- Image from rad1-26122700545a0-092: Image: Kariminasab MH et al. (2012), CC BY, via PubMed Central (PMC3299302). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3299302>. Published caption: "Anteroposterior radiography. This radiography shows right Sprengel's deformity associated with costal anomalies. Scapulovertebral bone is not seen."
+
+## step1-26122703163f3b66-15
+- Venous obstruction in the bone has been suggested as the likely cause of simple bone cysts. Chigira, The aetiology and treatment of simple bone cysts <https://pubmed.ncbi.nlm.nih.gov/6643570/>
+- Image from rad1-2612262319dac-058: Image: Hagmann S et al. (2011), CC BY, via PubMed Central (PMC3258224). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3258224>. Published caption: "Radiographic evaluation of UBC morphology. The radiographs were evaluated according to the following parameters: length (L), width (Q), width of the growth plate (EF), distance from the adjacent growth plate (d) and distance from the growth plate to the joint (GH)."
+
+## step1-26122703167dcf4f-05
+- Osteochondromas are thought to arise from aberrant growth of normal epiphyseal growth plate cartilage. Lu, Subacromial osteochondroma <https://pubmed.ncbi.nlm.nih.gov/21902162/>
+- Image from rad1-261226202563a-001: Image: Rao A et al. (2021), CC BY, via PubMed Central (PMC8710169). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710169>. Published caption: "An anterior posterior radiograph of the patient's right knee with limited view of the femur showing the hook-shaped osteochondroma (red arrow)."
+
+## step1-26122703167dcf4f-19
+- The triceps brachii tendon inserts on the olecranon. Madsen, Surgical anatomy of the triceps brachii tendon: anatomical study and clinical correlation <https://pubmed.ncbi.nlm.nih.gov/16735585/>
+- Image from rad1-2612262045e18-045: Image: Thomas RA et al. (2022), CC BY, via PubMed Central (PMC9033634). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033634>. Published caption: "Lateral radiograph of the right elbow shows a displaced olecranon metaphyseal fracture (arrow)."
+
+## step1-26122703167dcf4f-16
+- The inferior pole of the patella transmits quadriceps force to the tibial tuberosity through the attached patellar ligament. Zhu, Design and Validation of a Smile-Necklace Plate for Treating Inferior Patellar Pole Avulsion Fractures <https://pubmed.ncbi.nlm.nih.gov/36125193/>
+- Image from rad1-26122617209fb-075: Image: Neill SC et al. (2012), CC BY, via PubMed Central (PMC3438063). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3438063>. Published caption: "Lateral view of the right knee showing an avulsion fracture of the lower pole of the patella."
+
+## step1-26122703167dcf4f-18
+- Myeloma cells raise RANKL and lower osteoprotegerin in the bone marrow, which stimulates osteoclast formation and activation. Sezer, Myeloma bone disease <https://pubmed.ncbi.nlm.nih.gov/16188625/>
+- Image from rad1-2612262157df4-077: Image: Benndorf M et al. (2022), CC BY, via PubMed Central (PMC8854272). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8854272>. Published caption: "Grade II. A 54-year-old woman. One larger ill-defined lytic bone tumor is observed (solid arrow). Distal to this lesion are several round/oval smaller lytic lesions of varying size (dashed arrows). This is a moth-eaten pattern of bone destruction, i.e., Lodwick growth grade II is assigned. Note that if the larger lesion is considered the dominant (geographic) lesion, the overall resulting growth grade is still II—due to the width of the moth-eaten margin distally. This patient had multiple myeloma"
+
+## step1-26122703167dcf4f-01
+- Loss-of-function mutations in LEMD3, which encodes an inner nuclear membrane protein, cause osteopoikilosis. Zhang, Identification of a novel LEMD3 Y871X mutation in a family with osteopoikilosis <https://pubmed.ncbi.nlm.nih.gov/26694706/>
+- Image from rad1-2612270202110-059: Image: Mahbouba J et al. (2015), CC BY, via PubMed Central (PMC4650796). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4650796>. Published caption: "Osteopoikilotic lesions on the hand"
+
+## step1-261227031603f28e-15
+- Osteonecrosis is death of bone marrow and trabecular bone caused by disruption of the blood supply to the bone. Abu-Shakra, Osteonecrosis in patients with SLE <https://pubmed.ncbi.nlm.nih.gov/12794257/>
+- Image from rad1-2612262045e18-012: Image: Sulewski A et al. (2021), CC BY, via PubMed Central (PMC8709043). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8709043>. Published caption: "Changes found in the knee joint on T1-weighted sequence in a 43-year-old woman: geographical demarcation of bone infarction in the femur and tibia (orange arrows)."
+
+## step1-261227031603f28e-16
+- With repetitive loading, a stress fracture can result when bone removal outpaces replacement and microdamage builds up. Bennell, Models for the pathogenesis of stress fractures in athletes, Br J Sports Med 1996 <https://pubmed.ncbi.nlm.nih.gov/8889110/>
+- Image from rad1-261226161402e-039: Image: Okudan B et al. (2018), CC BY, via PubMed Central (PMC5790970). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5790970>. Published caption: "Magnetic resonance image confirming the stress fracture line in the proximal tibia."
+
+## step1-261227031603f28e-09
+- Traumatic proximal tibiofibular dislocation is associated with a high rate of peroneal (common fibular) nerve palsy, 36% in one series. Herzog, Traumatic Proximal Tibiofibular Dislocation: A Marker of Severely Traumatized Extremities <https://pubmed.ncbi.nlm.nih.gov/26397776/>
+- Image from rad1-2612270004f09-032: Image: Martin B et al. (2016), CC BY, via PubMed Central (PMC6243343). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243343>. Published caption: "Coronal proton density fat saturation MRI [repetition time (TR) = 4500/echo time (TE) = 32.18] of the left knee showing high signal around the tibiofibular ligament complex (thin arrow) and lateral translation of the fibular head (thick arrow)."
+
+## step1-261227031603f28e-08
+- Articular cartilage has very limited capacity to heal itself after damage because it is avascular. Tee, Perspective in Achieving Stratified Articular Cartilage Repair Using Zonal Chondrocytes <https://pubmed.ncbi.nlm.nih.gov/36416231/>
+- Image from rad1-2612262135cc8-026: Image: von Engelhardt LV et al. (2010), CC BY, via PubMed Central (PMC2873463). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2873463>. Published caption: "Sagittal PD-weighted TSE MRI of a 41-year-old male. A defect of more than 50% of the cartilage thickness at the medial femoral condyle is visible (white arrow). This finding is defined as grade 3 disease. A grade 2 disorder as a superficial fibrillation or erosion composing less than 50% of the cartilage was noticed at the tibial medial plateau (black arrow)."
+
+## step1-261227031603f28e-00
+- Pectoralis major injuries cause weakness of shoulder adduction and internal rotation. Haley, Pectoralis major injuries: evaluation and treatment <https://pubmed.ncbi.nlm.nih.gov/25280620/>
+- Image from rad1-26122621269c7-037: Image: Guzman AJ et al. (2022), CC BY, via PubMed Central (PMC9309739). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9309739>. Published caption: "Preoperative T1 coronal imaging of the chest without contrast. A Large high‐grade chronic appearing, likely full‐thickness tear of the sternal head of the left pectoralis major near the distal myotendinous junction is identified by the green arrow"
+
+## step1-261227031603f28e-06
+- The iliacus, which joins the psoas major to insert on the lesser trochanter, is innervated by the femoral nerve. StatPearls, Anatomy, Bony Pelvis and Lower Limb: Iliopsoas Muscle <https://www.ncbi.nlm.nih.gov/sites/books/NBK531508/>
+- Image from rad1-2612262242a77-036: Image: Khemka A et al. (2014), CC BY, via PubMed Central (PMC4765264). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765264>. Published caption: "MRI scan showing an avulsion of the right lesser trochanter."
+
+## step1-261227031603f28e-07
+- Branches of the posterior interosseous nerve, the deep branch of the radial nerve, supply the extensor digitorum communis and the other finger and thumb extensors. Elgafy, Posterior interosseous nerve terminal branches <https://pubmed.ncbi.nlm.nih.gov/10906882/>
+- Image from rad1-26122621262b3-007: Image: Danssaert Z et al. (2020), CC BY, via PubMed Central (PMC7486113). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7486113>. Published caption: "MRI of the right hand with contrast, axial view. Inflammatory edematous changes surrounding the extensor tendons of the second, third, and fourth compartments (white arrows), and to a lesser extent the fifth and sixth extensor compartments. The second, third, and fourth extensor compartments with mild synovial enhancement involving the tendon sheaths."
+
+## step1-2612270316d2aa9b-15
+- A lateral blow to the greater trochanter can cause a central fracture-dislocation of the acetabulum. Liebergall et al., The floating hip injury: patterns of injury, 2002 <https://pubmed.ncbi.nlm.nih.gov/12213424/>
+- Image from rad1-2612262340ee7-008: Image: Ebeling PA et al. (2019), CC BY, via PubMed Central (PMC6609309). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609309>. Published caption: "Axial plane CT imaging in the bone window setting showing the right femoral head (white arrow) penetrating the right acetabulum and right lateral wall of the rectum. CT: Computed tomography."
+
+## step1-2612270316d2aa9b-05
+- Mixed infection with aerobic and anaerobic bacteria can lead to gas in the subcutaneous tissue. Necrotizing fasciitis: A comprehensive review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8828282/>
+- Image from rad1-26122621264f7-012: Image: Mautone M et al. (2014), CC BY, via PubMed Central (PMC4070323). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070323>. Published caption: "Computed tomography demonstrates soft tissue abscess formations anterior to the distal tibia with fluid (short arrow) and air-fluid levels (long arrow). Gas locules in the midfoot bones and extensive subcutaneous gas involving predominantly the dorsum of the foot (dashed arrow) and anterior aspect of the ankle are evident."
+
+## step1-2612270316d2aa9b-11
+- The composition of gas sampled from muscle in clostridial gas gangrene supports its production by glucose fermentation. Chi et al., Gas composition in Clostridium septicum gas gangrene, 1995 <https://pubmed.ncbi.nlm.nih.gov/8541740/>
+- Image from rad1-2612262135cc8-014: Image: Tran HA et al. (2007), CC BY, via PubMed Central (PMC2173901). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2173901>. Published caption: "CT scan of the pelvis confirming the extensive gaseous formation tracking along the fascial planes characteristic of myonecrosis (black arrows). The formed gas also extends into the acetabular gap, giving the crescentic appearance (red arrow). Note the marked adiposity in the form of anterior fat-apron with a ventral wall hernia (large arrow)."
+
+## step1-2612270316d2aa9b-06
+- In osteonecrosis, dead osteocytes leave empty lacunae, and the percentage of empty lacunae on histology is used to measure severity in the femoral head. Applying deep learning to quantify empty lacunae in histologic sections of osteonecrosis of the femoral head (PubMed) <https://pubmed.ncbi.nlm.nih.gov/34676596/>
+- Image from rad1-261226212896b-006: Image: Ochi J et al. (2022), CC BY, via PubMed Central (PMC9068663). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9068663>. Published caption: "A 60-year-old female patient with sarcoidosis who had been treated with steroids for years. A reformatted CT coronal image shows multiple lesions with a serpiginous sclerotic border (arrows), which corresponds to lesions of AVN/bone infarction"
+
+## step1-2612270316d2aa9b-07
+- The posterior part of the capsule is the strongest ligamentous stabilizer of the sternoclavicular joint. Emergent Management of Traumatic Posterior Sternoclavicular Joint Dislocation: A Case Report and Literature Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8608401/>
+- Image from rad1-2612261815c73-027: Image: Ngom G et al. (2014), CC BY, via PubMed Central (PMC4430041). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4430041>. Published caption: "Chest CT scan showing right posterior sternoclavicular joint dislocation"
+
+## step1-2612270316d2aa9b-19
+- In osteoarthritis, matrix metalloproteinases and ADAMTS enzymes break down type II collagen and aggrecan in cartilage. Liu et al., Ghrelin prevents articular cartilage matrix destruction in human chondrocytes, 2018 <https://pubmed.ncbi.nlm.nih.gov/29291551/>
+- MMP-13 is a pivotal enzyme in the cartilage breakdown of osteoarthritis. <https://pubmed.ncbi.nlm.nih.gov/21324370/>
+- Image from rad1-2612270116d5a-025: Image: Lee HJ et al. (2021), CC BY, via PubMed Central (PMC8615424). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615424>. Published caption: "Computerized tomography scan demonstrating humeral head flattening with large osteophytes and glenoid wear from center-to-posterior."
+
+## step1-2612270316d2aa9b-03
+- Non-ossifying fibroma consists of spindle-cell fibrous tissue in a storiform pattern with a variable number of multinucleated giant cells. The Non-ossifying Fibroma: A Case Report and Review of the Literature <https://pmc.ncbi.nlm.nih.gov/articles/PMC3642261/>
+- Image from rad1-26122700136a0-083: Image: Cherix S et al. (2014), CC BY, via PubMed Central (PMC4088300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4088300>. Published caption: "Coronal-reformatted CT image demonstrating multiple bilateral NOFs of both the distal femurs and proximal tibias."
+
+## step1-2612270316d2aa9b-09
+- The pubic symphysis is a joint in which a fibrocartilage disc sits between the two pubic bones. Becker et al., The adult human pubic symphysis, J Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/20840351/>
+- Image from rad1-2612270012e3a-039: Image: Arase S et al. (2022), CC BY, via PubMed Central (PMC8720710). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720710>. Published caption: "Computed tomography showing degenerative changes accompanied by erosion of the pubic symphysis (red arrow) and pubic osteophytes (blue arrows)."
+
+## step1-2612270316d2aa9b-16
+- Sternal fractures can result from direct impact to the anterior chest wall or from a flexion-compression injury of the trunk. Schulz-Drost et al., Surgical fixation of sternal fractures, 2015 <https://pubmed.ncbi.nlm.nih.gov/25590989/>
+- Image from rad1-2612261513248-090: Image: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan of a patient who suffered a fall from height, showing a linear fracture in the manubrium."
+
+## step1-2612270316d2aa9b-04
+- The membrane from areas of osteolysis around loose hip implants holds wear particles with many macrophages and multinucleated giant cells. Vascularity study on periprosthetic tissues around aseptic loosening after total hip arthroplasty (PubMed) <https://pubmed.ncbi.nlm.nih.gov/27062844/>
+- Image from rad1-2612270148b85-010: Image: Papaioannou I et al. (2020), CC BY, via PubMed Central (PMC7769737). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769737>. Published caption: "Coronal computed tomography image of the affected hip joint. The yellow arrow indicates the protrusion of the femoral head through the acetabular shell; the green arrow demonstrates the focal osteolysis in Delee and Charnley zone 1, and the small red arrows indicate the radiolucent line around the acetabular component."
+
+## step1-2612270316d2aa9b-00
+- Coalition of foot bones is attributed to failure of the primitive mesenchyme to segment and differentiate. Kulik et al., Tarsal coalition, 1996 <https://pubmed.ncbi.nlm.nih.gov/8734800/>
+- Coalition typically results from failure of mesenchymal segmentation and differentiation. <https://pubmed.ncbi.nlm.nih.gov/38784884/>
+- Image from rad1-2612270021d9c-083: Image: Bashir A et al. (2022), CC BY, via PubMed Central (PMC8934519). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934519>. Published caption: "As described in the anthropology literature, the coalition appears to be more complete along the plantar aspect of the joints involved, with opposing bone surfaces curving toward each other (seen here: fifth metatarsal-cuboid coalition)."
+
+## step1-26122703167fa723-13
+- In tibial tubercle avulsion, a strong quadriceps contraction makes the bone fail at the insertion of the patellar tendon. Flevas et al., Type IIIB Tibial Tubercle Avulsion Fracture: A Case Report, 2020 <https://pubmed.ncbi.nlm.nih.gov/33426850/>
+- Image from rad1-2612262124a08-022: Image: Agarwalla A et al. (2018), CC BY, via PubMed Central (PMC6098914). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6098914>. Published caption: "Preoperative lateral X-ray with knee at 30° flexion demonstrated tibial tubercle avulsion fracture extending into the joint space with two primary fragments: (i) anterior tibial plateau and (ii) tibial tubercle."
+
+## step1-26122703167fa723-19
+- A medial clear space of more than 4 mm is accepted as a sign of deep deltoid ligament rupture. The diagnosis and treatment of deltoid ligament lesions in supination-external rotation ankle fractures: a review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3535131/>
+- Image from rad1-26122700216cd-026: Image: Tomar L et al. (2022), CC BY, via PubMed Central (PMC8884455). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8884455>. Published caption: "Antero-posterior view radiograph of the left ankle shows an increased medial clear space (white arrow) of the ankle joint."
+
+## step1-26122703167fa723-05
+- The axillary nerve is the nerve most often injured in proximal humerus fractures; its injury causes numbness over the lateral shoulder. StatPearls: Proximal Humerus Fracture <https://www.statpearls.com/point-of-care/27907>
+- Axillary nerve injury causes numbness over the lateral shoulder and weakness of the deltoid and teres minor. <https://statpearls.com/point-of-care/18059>
+- Image from rad1-2612261621f7b-060: Image: Seagger RM et al. (2009), CC BY, via PubMed Central (PMC2907005). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2907005>. Published caption: "Plain lateral scapula radiograph of right shoulder. A ‘Neer’ 2-part fracture is seen"
+
+## step1-26122703167fa723-07
+- Rupture of the dorsal carpometacarpal ligament was found at surgery for carpometacarpal dislocation, and it was treated by repair of the ligament. Kono et al., Chronic dislocations of the fourth and fifth carpometacarpal joints, 2024 <https://pubmed.ncbi.nlm.nih.gov/39189581/>
+- Image from rad1-2612262224c4e-033: Image: Pundkare GT et al. (2018), CC BY, via PubMed Central (PMC6092543). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6092543>. Published caption: "Lateral radiograph view showing Classification Type A. Dorsal dislocation of multiple metacarpals without any associated fractures."
+
+## step1-26122703167fa723-03
+- Heterotopic ossification is the formation of ectopic bone in soft tissue; it passes through inflammation, cartilage formation and then osteoblast differentiation. Liu F et al. Cell Commun Signal 2024 <https://pubmed.ncbi.nlm.nih.gov/38439078/>
+- Image from rad1-2612270116d5a-021: Image: Carmont MR et al. (2008), CC BY, via PubMed Central (PMC2438309). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2438309>. Published caption: "Lateral radiograph of the knee demonstrating ossification in the peritendinous tissues."
+
+## step1-26122703167fa723-11
+- Mallet finger is typically caused by disruption of the terminal extensor tendon at its insertion on the distal phalanx. Khera et al., An overview of mallet finger injuries, 2021 <https://pubmed.ncbi.nlm.nih.gov/34738569/>
+- Image from rad1-2612262157ca5-059: Image: Crawford SB (2018), CC BY, via PubMed Central (PMC5965146). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965146>. Published caption: "Pre-repair radiograph demonstrating a fracture (short arrow) to the fourth digit and mallet injury (long arrow) to the third digit."
+
+## step1-26122703167fa723-04
+- Breech presentation raises the odds of developmental dysplasia of the hip about fourfold. Tirta et al., Risk Factors for Developmental Dysplasia of the Hip Before 3 Months of Age: A Meta-Analysis, 2025 <https://pubmed.ncbi.nlm.nih.gov/39853978/>
+- Breech delivery is a risk factor for developmental dysplasia of the hip (odds ratio 4.14). <https://pubmed.ncbi.nlm.nih.gov/38355007/>
+- Image from rad1-2612270148bae-048: Image: Popat R et al. (2020), CC BY, via PubMed Central (PMC7686009). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7686009>. Published caption: "Right hip (blue dotted line) demonstrates preserved Shenton’s line. The left hip (red dotted line) represents ‘breaking’ of Shenton’s line resulting from superior and lateral subluxation of the dysplastic hip joint"
+
+## step1-26122703167fa723-01
+- The pubic symphysis links the two pubic bones by a fibrocartilage disc. Becker et al., The adult human pubic symphysis, J Anat 2010 <https://pubmed.ncbi.nlm.nih.gov/20840351/>
+- Image from rad1-2612261620373-004: Image: Mencia MM et al. (2021), CC BY, via PubMed Central (PMC8289400). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289400>. Published caption: "Radiograph of the pelvis with the external fixator applied. The blue arrow shows the transverse acetabular fracture extending into the sacroiliac joint, and the red arrow shows the widening of the pubic symphysis)."
+
+## step1-2612270316c594b2-09
+- Elevation of the fat pads around the elbow joint is a recognized radiological sign of a joint effusion. Miles et al., Ultrasonic demonstration of the elbow fat pads, 1989 <https://pubmed.ncbi.nlm.nih.gov/2689055/>
+- Image from rad1-26122621274b9-066: Image: Tadych AS et al. (2021), CC BY, via PubMed Central (PMC8610458). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8610458>. Published caption: "Lateral radiograph of right arm. Arrows identify displacement of the anterior and posterior fat pads consistent with a joint effusion."
+
+## step1-2612270316c594b2-15
+- In a subtrochanteric fracture, the gluteus medius and minimus abduct the proximal fragment and the iliopsoas flexes it. Subtrochanteric femur fractures: current review of management <https://pmc.ncbi.nlm.nih.gov/articles/PMC8022017/>
+- Image from rad1-2612262120163-042: Image: Zhang W et al. (2016), CC BY, via PubMed Central (PMC6011843). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6011843>. Published caption: "AP radiographic reveal a ipsilateral left femoral neck and sub-trochanteric fracture."
+
+## step1-2612270316c594b2-02
+- Stress fractures arise when repetitive loading causes microdamage and bone removal and replacement fall out of balance. Bennell et al., Models for the pathogenesis of stress fractures in athletes, 1996 <https://pubmed.ncbi.nlm.nih.gov/8889110/>
+- Repetitive loading can lead to a cycle of microdamage and repair that ends in fracture. <https://pubmed.ncbi.nlm.nih.gov/33641442/>
+- Image from rad1-2612262027b41-029: Image: Aspenberg P et al. (2010), CC BY, via PubMed Central (PMC2917569). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2917569>. Published caption: "Right femur. Arrow indicates undisplaced fatigue fracture."
+
+## step1-2612270316c594b2-14
+- The main tendon of the abductor pollicis longus inserts on the base of the first metacarpal. El-Beshbishy et al., Variations of the abductor pollicis longus tendon: an anatomic study, 2013 <https://pubmed.ncbi.nlm.nih.gov/23740505/>
+- The abductor pollicis longus is classically described as inserting on the base of the first metacarpal. <https://pubmed.ncbi.nlm.nih.gov/33789520/>
+- Image from rad1-261227004211d-074: Image: Azzopardi EA et al. (2009), CC BY, via PubMed Central (PMC2649054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649054>. Published caption: "Plain x-ray appearance of the degenerative changes in the first carpometacarpal joint."
+
+## step1-2612270316c594b2-03
+- When the deltoid ligament is incompetent, a shortened fibula causes lateral talar shift and widening of the ankle mortise. Ye et al., Screw distraction technique for gaining fibular length, 2018 <https://pubmed.ncbi.nlm.nih.gov/30262207/>
+- Image from rad1-2612262354cff-013: Image: Inori F et al. (2015), CC BY, via PubMed Central (PMC4429200). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4429200>. Published caption: "Radiographs at the time of admission to our hospital, after the removal of screws. A shortening of the fibula relative to the medial malleolus, widening of the ankle fork, and a valgus tilt of the talus causing an abnormally widened medial clear space (black triangle)."
+
+## step1-2612270316c594b2-07
+- The gluteus medius tendon inserts on the lateral and superoposterior facets of the greater trochanter. Anatomy and dimensions of the gluteus medius tendon insertion <https://pubmed.ncbi.nlm.nih.gov/18237695/>
+- Image from rad1-261226212503b-053: Image: Kataoka M et al. (2021), CC BY, via PubMed Central (PMC7877116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7877116>. Published caption: "A case of type F. Fracture was occurred at the greater trochanter at 3 months postoperatively"
+
+## step1-2612270316c594b2-16
+- All three heads of the triceps insert on the olecranon, and the radial nerve supplies the muscle. StatPearls, Anatomy, Shoulder and Upper Limb, Triceps Muscle <https://www.ncbi.nlm.nih.gov/books/NBK536996/>
+- Image from rad1-2612261621f7b-058: Image: Karuppiah SV et al. (2014), CC BY, via PubMed Central (PMC4021683). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4021683>. Published caption: "Fracture dislocation of the elbow with avulsed fragment of olecranon within the joint."
+
+## step1-2612270316c594b2-11
+- A bone tumor mass that elevates the periosteum can produce a Codman triangle. Shapeero et al., Periosteal Ewing sarcoma, 1994 <https://pubmed.ncbi.nlm.nih.gov/8184073/>
+- Image from rad1-26122621582d0-057: Image: Butt H et al. (2021), CC BY, via PubMed Central (PMC8448272). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8448272>. Published caption: "Anterior-Posterior (AP) radiograph depicts the classic periosteal elevation resulting in the Codman triangle. It also highlights the periosteal reaction resulting in cloud-like bone formation.The tumor seen involves the metaphyseal region of the humerus with extension into the diaphysis. There is also a wide zone of transition which has been shown to be a feature of aggressive lesions."
+
+## step1-2612270316c594b2-05
+- In periprosthetic joint infection, microorganisms persist on the implant surface in the form of a biofilm. Izakovicova et al., Periprosthetic joint infection: current concepts and outlook, 2019 <https://pubmed.ncbi.nlm.nih.gov/31423332/>
+- Image from rad1-2612270148b85-043: Image: Dapunt U et al. (2021), CC BY, via PubMed Central (PMC7757137). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7757137>. Published caption: "X-ray of a patient suffering from infectious implant loosening of a total knee replacement. Radiolucent lines can be seen particularly around the tibial implant component, indicative of loosening (white arrows)."
+
+## step1-2612270316c594b2-06
+- In ulnocarpal impaction, the ulnar head abuts the lunotriquetral complex, and X-rays often show positive ulnar variance and lunate cysts. Leibig et al., Ulnocarpal Impaction, 2021 <https://pubmed.ncbi.nlm.nih.gov/34602135/>
+- Image from rad1-26122621588e7-041: Image: Davis DL (2019), CC BY, via PubMed Central (PMC6472867). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6472867>. Published caption: "Positive ulnar variance. The ulnar head is distal to the articular surface of the radius (line). Prominent subchondral cystic changes (arrow) are associated with the ulnocarpal joint surface of the lunate in this patient."
+
+## step1-2612270316c594b2-12
+- In osteoarthritis, matrix metalloproteinases and ADAMTS enzymes break down type II collagen and aggrecan in cartilage. Liu et al., Ghrelin prevents articular cartilage matrix destruction in human chondrocytes, 2018 <https://pubmed.ncbi.nlm.nih.gov/29291551/>
+- MMP-13 is a pivotal enzyme in the cartilage breakdown of osteoarthritis. <https://pubmed.ncbi.nlm.nih.gov/21324370/>
+- Image from rad1-2612261525fd4-039: Image: Schlickewei C et al. (2022), CC BY, via PubMed Central (PMC9224582). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9224582>. Published caption: "A 57-year-old male patient presenting end-stage varus tibiotalar osteoarthritis."
+
+## step1-2612270316c594b2-19
+- The abductor hallucis inserts on the base of the proximal phalanx of the great toe and abducts the toe. StatPearls, Anatomy, Bony Pelvis and Lower Limb, Foot Muscles <https://www.ncbi.nlm.nih.gov/books/NBK539705/>
+- Image from rad1-26122700274d4-044: Image: Segal D et al. (2020), CC BY, via PubMed Central (PMC7539506). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7539506>. Published caption: "A standing X ray radiograph of a patient with bilateral hallux rigidus that was considered as severe"
+
+## step1-2612270316c594b2-18
+- Eumycetoma is a subcutaneous infection by true fungi that form grains, which are aggregates of hyphae, and it may involve bone. Joshi et al., Oral eumycetoma of infancy: a rare presentation and a brief review, 2014 <https://pubmed.ncbi.nlm.nih.gov/23522832/>
+- In eumycetoma the causative agents are found in grains inside the infected tissue. <https://pubmed.ncbi.nlm.nih.gov/33537781/>
+- Image from rad1-2612262021965-057: Image: Omer RF et al. (2016), CC BY, via PubMed Central (PMC4970814). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970814>. Published caption: "X-ray of right hand showing massive soft tissue mass, periosteal reaction and bone cavities in line with eumycetoma appearance."

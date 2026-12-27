@@ -1,67 +1,77 @@
 {
  "run": "26122703168abd5d",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262126cee-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-049": {
-   "status": "claimed"
-  },
   "rad1-26122700274d4-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-028": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "endplate destruction, no cause in the caption"
   },
   "rad1-2612270021d9c-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "erosion of the atlas, no cause in the caption"
   },
   "rad1-26122700484c0-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "vertebral erosion, no cause in the caption"
   },
-  "rad1-261227014824b-082": {
-   "status": "claimed"
+  "rad1-2612270110fdf-066": {
+   "status": "failed",
+   "note": "confidence 58; The arrowed bone could be an osteophyte, an avulsed fragment or an accessory ossicle; one sagittal slice does not settle it"
+  },
+  "rad1-2612262126cee-073": {
+   "status": "failed",
+   "note": "confidence 35; also defensible: Bacteria settle beside an endplate; also defensible: Nitrogen gas collects in a cleft; finding not visible; No convincing abnormality on this coronal slice; the apparent vertebral clefts can be the spinal canal entering the plane of a kyphotic spine."
   },
   "rad1-2612262009a3c-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cartilage of an arch fails to form"
+  },
+  "rad1-26122621239dc-087": {
+   "status": "failed",
+   "note": "The caption reports an 'associated sac' with the hematoma on CT angiography, which suggests a vascular sac such as an aneurysm or pseudoaneurysm as the bleeding source, but the key and explanation attribute the bleed to rupture of thin epidural veins and never mention the sac, so the stated cause go"
+  },
+  "rad1-2612262246b51-013": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262125fd6-017": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-03",
+   "fact": "cleft-of-the-posterior-arch-of-c1-c26bd0"
+  },
+  "rad1-2612270034e74-008": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-06",
+   "fact": "burst-fracture-284c25"
+  },
+  "rad1-2612270035d77-013": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-09",
+   "fact": "vacuum-disc-d92d2c"
+  },
+  "rad1-2612270148932-028": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-12",
+   "fact": "c5-c6-subluxation-bced53"
+  },
+  "rad1-2612270043fbd-074": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-08",
+   "fact": "paget-disease-of-bone-caa162"
+  },
+  "rad1-2612262021965-049": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-04",
+   "fact": "t9-vertebral-fracture-15b18c"
+  },
+  "rad1-26122700286f3-067": {
+   "status": "used",
+   "question": "step1-26122703168abd5d-07",
+   "fact": "l5-s1-foraminal-narrowing-37df30"
   }
  }
 }

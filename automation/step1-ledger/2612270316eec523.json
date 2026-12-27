@@ -1,67 +1,99 @@
 {
  "run": "2612270316eec523",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-261226215690a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-043": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright basal ganglia with no cause in the caption"
   },
   "rad1-2612270148b85-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide fluid spaces, only 'suggesting' atrophy"
   },
   "rad1-2612262233d3e-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption leaves meningioma or schwannoma open"
   },
-  "rad1-2612262132f08-046": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-038": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-032": {
-   "status": "claimed"
+  "rad1-2612270029119-025": {
+   "status": "failed",
+   "note": "also defensible: Too few axons link the hemispheres"
   },
   "rad1-26122621150eb-047": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-064": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-052": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
   },
   "rad1-2612270122ba6-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Loss of part of the visual field; finding not visible"
+  },
+  "rad1-26122622286c6-052": {
+   "status": "used",
+   "question": "step1-2612270316eec523-17",
+   "fact": "hallervorden-spatz-syndrome-2a5e6b"
+  },
+  "rad1-26122621239dc-064": {
+   "status": "used",
+   "question": "step1-2612270316eec523-16",
+   "fact": "intrasellar-aneurysm-55e115"
+  },
+  "rad1-2612270045296-032": {
+   "status": "used",
+   "question": "step1-2612270316eec523-13",
+   "fact": "small-cerebellum-with-vermis-hypoplasia-f312aa"
+  },
+  "rad1-2612261621f7b-069": {
+   "status": "used",
+   "question": "step1-2612270316eec523-12",
+   "fact": "alzheimer-disease-2132bc"
+  },
+  "rad1-2612270129fbf-054": {
+   "status": "used",
+   "question": "step1-2612270316eec523-01",
+   "fact": "basal-ganglia-infarcts-on-both-sides-ab8c14"
+  },
+  "rad1-261226215690a-060": {
+   "status": "used",
+   "question": "step1-2612270316eec523-00",
+   "fact": "radiation-change-in-both-temporal-lobes-e5a53a"
+  },
+  "rad1-26122621254a9-034": {
+   "status": "used",
+   "question": "step1-2612270316eec523-07",
+   "fact": "frontal-sinusitis-ee0335"
+  },
+  "rad1-2612270128a91-043": {
+   "status": "used",
+   "question": "step1-2612270316eec523-02",
+   "fact": "thin-corpus-callosum-8154c3"
+  },
+  "rad1-261227014824b-047": {
+   "status": "used",
+   "question": "step1-2612270316eec523-15",
+   "fact": "schizencephaly-482ede"
+  },
+  "rad1-26122616178d9-038": {
+   "status": "used",
+   "question": "step1-2612270316eec523-10",
+   "fact": "ischemic-infarct-c772e3"
+  },
+  "rad1-2612262132f08-046": {
+   "status": "used",
+   "question": "step1-2612270316eec523-09",
+   "fact": "multifocal-ischemic-stroke-2746a8"
+  },
+  "rad1-26122621254a9-079": {
+   "status": "used",
+   "question": "step1-2612270316eec523-18",
+   "fact": "cerebral-aneurysm-3bb309"
+  },
+  "rad1-26122621274b9-065": {
+   "status": "used",
+   "question": "step1-2612270316eec523-04",
+   "fact": "meningioma-29d8e5"
   }
  }
 }

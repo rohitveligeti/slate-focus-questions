@@ -1,67 +1,90 @@
 {
  "run": "261227031603f28e",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-26122621269c7-037": {
-   "status": "claimed"
-  },
   "rad1-2612262125fd6-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-098": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no tumor type"
   },
   "rad1-26122700546c0-053": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-031": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-012": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "synovial thickening with no cause in the caption"
   },
   "rad1-261226201373d-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says coronal, image is axial"
   },
   "rad1-2612262126cee-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no tumor type"
+  },
+  "rad1-26122621239dc-053": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Malignant cells making osteoid; finding not visible; Diagnosis cannot be settled from this image; an anterior soft tissue process eroding the tibia could be infection, tumor or synovial disease"
+  },
+  "rad1-2612262125fd6-031": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-26122621588e7-077": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 35% and 38%"
+  },
+  "rad1-2612262125a3b-007": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262009a3c-016": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-26122622286c6-070": {
+   "status": "failed",
+   "note": "also defensible: Dead bone trabeculae and marrow"
+  },
+  "rad1-26122621262b3-098": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Joint fluid is pushed into a bursa; also defensible: Cartilage without vessels heals poorly; finding not visible; The image shows a medial bursal collection and a tibial lesion that are not specific; tuberculosis, simple bursitis and a parameniscal cyst from a meniscal tear are all defensible without more history."
+  },
+  "rad1-2612262045e18-012": {
+   "status": "used",
+   "question": "step1-261227031603f28e-15",
+   "fact": "bone-infarcts-f24aab"
+  },
+  "rad1-261226161402e-039": {
+   "status": "used",
+   "question": "step1-261227031603f28e-16",
+   "fact": "stress-fracture-43527b"
+  },
+  "rad1-2612270004f09-032": {
+   "status": "used",
+   "question": "step1-261227031603f28e-09",
+   "fact": "injury-of-the-proximal-tibiofibular-join-9bba58"
+  },
+  "rad1-2612262135cc8-026": {
+   "status": "used",
+   "question": "step1-261227031603f28e-08",
+   "fact": "cartilage-defect-of-the-medial-femoral-c-814bbd"
+  },
+  "rad1-26122621269c7-037": {
+   "status": "used",
+   "question": "step1-261227031603f28e-00",
+   "fact": "pectoralis-major-tear-3b19d2"
+  },
+  "rad1-2612262242a77-036": {
+   "status": "used",
+   "question": "step1-261227031603f28e-06",
+   "fact": "avulsion-of-the-lesser-trochanter-d4b4a5"
+  },
+  "rad1-26122621262b3-007": {
+   "status": "used",
+   "question": "step1-261227031603f28e-07",
+   "fact": "extensor-tendon-sheath-inflammation-dc85fd"
   }
  }
 }

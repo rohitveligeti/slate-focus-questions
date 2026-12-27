@@ -1,67 +1,74 @@
 {
  "run": "26122703168e7439",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262120163-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-053": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-029": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-089": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-067": {
-   "status": "claimed"
-  },
   "rad1-2612262233d3e-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; finding not visible; Image shows only a pericardial effusion with a faint strand; caseating granulomas cannot be inferred from it without clinical clues"
   },
   "rad1-26122701104e8-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-080": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-100": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-071": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Holosystolic murmur at the apex"
   },
   "rad1-26122701223de-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 50; also defensible: Bands of platelets and red cells; Echo cannot separate fungal vegetations from thrombus; two options defensible without history"
   },
-  "rad1-2612270049eeb-029": {
-   "status": "claimed"
+  "rad1-2612262120163-050": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 25% and 32%"
+  },
+  "rad1-26122616190a6-029": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612270148bae-054": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fungal forms in an infected mass; text alone: right at 30% and 33%"
+  },
+  "rad1-2612262041548-008": {
+   "status": "failed",
+   "note": "The caption describes swirling flow in an 'aneurysmal sac' and never says pseudoaneurysm; the yin-yang sign occurs in both true aneurysms and pseudoaneurysms (PMID 38241966), so the diagnosis and the torn-wall key go beyond the caption."
+  },
+  "rad1-2612270054d22-100": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Endocardial cushions do not fuse; finding not visible"
+  },
+  "rad1-2612270122ba6-060": {
+   "status": "used",
+   "question": "step1-26122703168e7439-03",
+   "fact": "compressed-left-renal-vein-nutcracker-8a2fc9"
+  },
+  "rad1-26122700429ad-067": {
+   "status": "used",
+   "question": "step1-26122703168e7439-08",
+   "fact": "blood-clot-crossing-a-patent-foramen-ova-d2f534"
+  },
+  "rad1-261227000374e-089": {
+   "status": "used",
+   "question": "step1-26122703168e7439-06",
+   "fact": "severe-mitral-regurgitation-d669b4"
+  },
+  "rad1-26122701105c1-063": {
+   "status": "used",
+   "question": "step1-26122703168e7439-01",
+   "fact": "severe-left-ventricular-hypertrophy-8eb53f"
+  },
+  "rad1-2612261925fa9-062": {
+   "status": "used",
+   "question": "step1-26122703168e7439-16",
+   "fact": "atrial-septal-aneurysm-bcd469"
+  },
+  "rad1-261227012805a-089": {
+   "status": "used",
+   "question": "step1-26122703168e7439-12",
+   "fact": "atrioventricular-septal-defect-a2f774"
+  },
+  "rad1-2612270043fbd-053": {
+   "status": "used",
+   "question": "step1-26122703168e7439-04",
+   "fact": "vegetation-on-the-tricuspid-valve-8b6eff"
   }
  }
 }

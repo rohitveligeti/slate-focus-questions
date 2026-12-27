@@ -1,67 +1,85 @@
 {
  "run": "2612270316df613d",
- "state": "working",
- "started": "2026-12-27T03:16:11+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612270129bb7-068": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-038": {
-   "status": "claimed"
-  },
   "rad1-2612270027dcf-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue in the sacrum, tumor type not given"
   },
   "rad1-26122701104e8-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "C6 destruction, no cause in the caption"
   },
   "rad1-261226232471b-024": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone erosion, no cause in the caption"
   },
   "rad1-261226232956d-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone erosion, no cause in the caption"
   },
-  "rad1-2612262003b9f-073": {
-   "status": "claimed"
+  "rad1-2612270012e3a-085": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Tumor signals switch on osteoclasts; The dens is not seen and appears destroyed or replaced behind a thin shell, so a lytic tumor can be defended as well as crystal deposition"
+  },
+  "rad1-2612262155a7d-003": {
+   "status": "failed",
+   "note": "The key and explanation diagnose a burst fracture with front and middle column failure and a piece bulging toward the canal, but the caption says only 'displaced vertebral body fracture' with 'bulging into box 1' and never states a burst pattern or that box 1 is the canal."
+  },
+  "rad1-26122701223de-009": {
+   "status": "used",
+   "question": "step1-2612270316df613d-03",
+   "fact": "scoliosis-from-vertebral-segmentation-de-a63192"
+  },
+  "rad1-2612270148b85-058": {
+   "status": "used",
+   "question": "step1-2612270316df613d-16",
+   "fact": "atlantoaxial-rotatory-displacement-f97be1"
+  },
+  "rad1-26122620291d5-064": {
+   "status": "used",
+   "question": "step1-2612270316df613d-01",
+   "fact": "abscess-in-the-back-muscles-fe8902"
+  },
+  "rad1-2612262041548-082": {
+   "status": "used",
+   "question": "step1-2612270316df613d-13",
+   "fact": "type-ii-odontoid-fracture-701c84"
   },
   "rad1-2612262024b44-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316df613d-19",
+   "fact": "missing-posterior-arch-of-c1-fcf830"
+  },
+  "rad1-261227002808b-007": {
+   "status": "used",
+   "question": "step1-2612270316df613d-10",
+   "fact": "metal-streaks-from-a-bullet-148b05"
+  },
+  "rad1-2612262125a3b-027": {
+   "status": "used",
+   "question": "step1-2612270316df613d-07",
+   "fact": "diffuse-idiopathic-skeletal-hyperostosis-1c2088"
+  },
+  "rad1-2612262143ed4-085": {
+   "status": "used",
+   "question": "step1-2612270316df613d-12",
+   "fact": "multiple-vertebral-compression-fractures-f1d1dc"
+  },
+  "rad1-2612262155a7d-079": {
+   "status": "used",
+   "question": "step1-2612270316df613d-04",
+   "fact": "type-ii-dens-fracture-748a00"
+  },
+  "rad1-2612270129bb7-068": {
+   "status": "used",
+   "question": "step1-2612270316df613d-00",
+   "fact": "anterior-cervical-bone-overgrowth-1d2bba"
   }
  }
 }

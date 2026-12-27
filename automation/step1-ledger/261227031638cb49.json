@@ -1,67 +1,82 @@
 {
  "run": "261227031638cb49",
- "state": "working",
- "started": "2026-12-27T03:16:11+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122621577a8-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-072": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-060": {
-   "status": "claimed"
-  },
   "rad1-2612270021c89-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone destruction, no cause in the caption"
   },
   "rad1-2612270012386-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-022": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-001": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-043": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sclerotic spot, no cause in the caption"
   },
   "rad1-26122700571c6-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122621254a9-076": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Axial load cracks the ring of C1; The fragment can be read as an occipital condyle avulsion or a C1 lateral mass fracture on this single slice, so two options are defensible."
+  },
+  "rad1-26122621577a8-092": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-2612262224c4e-067": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Tumor spread through valveless veins; Vertebral destruction with sclerosis, low-density retroperitoneal masses and a renal lesion could equally be metastatic disease (option 1); the stem gives no fever, exposure or cancer history to separate them."
+  },
+  "rad1-2612270013f13-038": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Crystals collect in a ligament"
+  },
+  "rad1-26122616158d9-014": {
+   "status": "used",
+   "question": "step1-261227031638cb49-07",
+   "fact": "thoracic-fracture-dislocation-8d5de6"
+  },
+  "rad1-2612270035d77-035": {
+   "status": "used",
+   "question": "step1-261227031638cb49-05",
+   "fact": "calcified-transverse-ligament-of-the-atl-6f5f3c"
+  },
+  "rad1-2612270013fb3-022": {
+   "status": "used",
+   "question": "step1-261227031638cb49-15",
+   "fact": "congenital-block-vertebra-b58ca6"
+  },
+  "rad1-2612262157df4-010": {
+   "status": "used",
+   "question": "step1-261227031638cb49-03",
+   "fact": "bilateral-cervical-facet-dislocation-41853e"
+  },
+  "rad1-26122617209fb-023": {
+   "status": "used",
+   "question": "step1-261227031638cb49-14",
+   "fact": "c1-anterior-arch-fracture-834c00"
+  },
+  "rad1-2612270003ea2-031": {
+   "status": "used",
+   "question": "step1-261227031638cb49-04",
+   "fact": "csf-venous-fistula-5113dd"
+  },
+  "rad1-2612270110fdf-060": {
+   "status": "used",
+   "question": "step1-261227031638cb49-10",
+   "fact": "fused-cervical-vertebrae-with-wasp-waist-4e5d92"
+  },
+  "rad1-261227002243c-001": {
+   "status": "used",
+   "question": "step1-261227031638cb49-16",
+   "fact": "rib-head-protrusion-into-the-spinal-cana-7bf12a"
+  },
+  "rad1-26122615209e0-083": {
+   "status": "used",
+   "question": "step1-261227031638cb49-18",
+   "fact": "sternal-metastasis-560a16"
   }
  }
 }

@@ -1,67 +1,88 @@
 {
  "run": "26122703163f3b66",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
   "rad1-2612270045296-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "postoperative screw position"
   },
   "rad1-2612270055545-055": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "postoperative screw breakage"
   },
   "rad1-2612270148433-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name the injected material"
   },
   "rad1-2612270122af5-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-038": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no cause of the short phalanges"
   },
   "rad1-2612270034181-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no diagnosis for the nodules"
   },
-  "rad1-2612262224c4e-022": {
-   "status": "claimed"
+  "rad1-2612262125fd6-093": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no cause for the repeated fractures"
   },
   "rad1-2612262024b44-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
-  "rad1-2612262246b51-055": {
-   "status": "claimed"
+  "rad1-2612261620373-087": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612270013fb3-074": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262333cd6-054": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612270025f03-017": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-05",
+   "fact": "gas-gangrene-of-the-foot-c76367"
+  },
+  "rad1-261226212896b-001": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-11",
+   "fact": "achilles-tendon-ossification-67c934"
+  },
+  "rad1-2612262224c4e-022": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-17",
+   "fact": "fibrodysplasia-ossificans-progressiva-f546a5"
+  },
+  "rad1-2612270011c2d-058": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-13",
+   "fact": "rotator-cuff-arthropathy-a9205e"
+  },
+  "rad1-2612262224c4e-038": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-10",
+   "fact": "avulsion-fracture-of-the-ischial-tuberos-e9d806"
+  },
+  "rad1-26122700545a0-092": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-12",
+   "fact": "sprengel-deformity-d22a90"
+  },
+  "rad1-2612262319dac-058": {
+   "status": "used",
+   "question": "step1-26122703163f3b66-15",
+   "fact": "simple-bone-cyst-21484c"
   }
  }
 }

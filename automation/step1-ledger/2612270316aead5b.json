@@ -1,67 +1,86 @@
 {
  "run": "2612270316aead5b",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612261920338-028": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid-filled pockets with no cause in the caption"
   },
   "rad1-261227011001a-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright spots with no cause in the caption"
   },
   "rad1-261226215690a-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic lesion with no cause in the caption"
   },
   "rad1-2612270148fb2-030": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The printed word 'Spleen' on the image names the organ asked about"
   },
   "rad1-2612262135cc8-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-2612270012860-061": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-060": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
+  "rad1-2612262233d3e-046": {
+   "status": "failed",
+   "note": "The stem gives a 44-year-old woman, but the published caption describes a 51-year-old man with esophageal cancer and a jejunostomy tube."
   },
   "rad1-2612270110f7f-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Branch of the ileocolic artery; finding not visible; The image is nonspecific: an inflamed appendix and a small-bowel intussusception both fit, so both the ileocolic branch and the jejunal/ileal arteries can be defended."
+  },
+  "rad1-2612262120163-040": {
+   "status": "failed",
+   "note": "Printed caliper label 'Liver L 18.27 cm' names the organ the question asks the student to identify"
   },
   "rad1-26122700546c0-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; The nodes are small and only recognizable from the printed N labels; malignant spread is not shown by the image."
   },
-  "rad1-2612270116d5a-076": {
-   "status": "claimed"
+  "rad1-2612261625c75-087": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-09",
+   "fact": "gallstone-696383"
+  },
+  "rad1-2612261920338-028": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-00",
+   "fact": "lumbar-artery-pseudoaneurysm-99ab9c"
+  },
+  "rad1-2612261925fa9-067": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-06",
+   "fact": "swollen-gallbladder-with-gallstones-a872b1"
+  },
+  "rad1-2612270012860-061": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-12",
+   "fact": "appendicitis-with-an-appendicolith-d919ca"
   },
   "rad1-2612270148474-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316aead5b-19",
+   "fact": "cavernous-transformation-of-the-portal-v-6601ea"
+  },
+  "rad1-2612270116d5a-076": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-18",
+   "fact": "cholesterol-polyps-of-the-gallbladder-d40fd2"
+  },
+  "rad1-26122701102e7-087": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-03",
+   "fact": "severe-fatty-liver-db1161"
+  },
+  "rad1-2612262139bb0-022": {
+   "status": "used",
+   "question": "step1-2612270316aead5b-02",
+   "fact": "metallic-object-in-the-appendix-ff3792"
   }
  }
 }

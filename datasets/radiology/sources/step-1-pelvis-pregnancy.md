@@ -62,3 +62,55 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270242734985-10
 - The superficial and deep inguinal lymph nodes drain into the external iliac nodes. StatPearls, Anatomy, Abdomen and Pelvis: Inguinal Lymph Node <https://www.ncbi.nlm.nih.gov/books/NBK557639/>
 - Image from rad1-2612270049eeb-074: Image: Chhabra A et al. (2014), CC BY, via PubMed Central (PMC4220572). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4220572>. Published caption: "Initial staging PET-CT revealed SUV uptake at the base of the penis (not shown) as well as SUV uptake in a left inguinal lymph node (shown above)."
+
+## step1-261227031604af00-03
+- Mature cystic teratomas of the ovary contain skin and other ectodermal tissue in almost all cases and are typically filled with sebaceous material, keratin and hair. Mature Cystic Teratoma: An Integrated Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC10093990/>
+- Image from rad1-2612262143ed4-044: Image: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Coronal T2-weighted MR image of a 42-year-old female with mature cystic teratoma shows chemical shift artefact both inside the tumour and in the borders. A low signal intensity band (arrow) is seen on the cranial border of the cyst with a high intensity band on the opposite side"
+
+## step1-261227031604af00-12
+- In a cesarean scar ectopic pregnancy, the pregnancy implants into a myometrial defect caused by a cesarean scar. Nijjar et al., Definition and diagnosis of cesarean scar ectopic pregnancies <https://pubmed.ncbi.nlm.nih.gov/37356119/>
+- Image from rad1-2612270148148-072: Image: Zhu X et al. (2015), CC BY, via PubMed Central (PMC4602529). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4602529>. Published caption: "A gestational sac implanted in the previous cesarean scar (sagittal view of the magnetic resonance imaging)."
+
+## step1-261227031604af00-13
+- In placenta percreta, the placental villi penetrate the full thickness of the myometrium and may invade nearby organs such as the bladder. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- Image from rad1-2612270003ea2-075: Image: Concatto NH et al. (2022), CC BY, via PubMed Central (PMC9254701). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254701>. Published caption: "A 36-year-old patient with placenta percreta. Axial T2-weighted HASTE sequence showing abnormal uterine bulging, with a lumpy external uterine contour anteriorly (full arrow), together with myometrial thinning (dashed arrow)."
+
+## step1-261227031604af00-00
+- Almost all cervical cancers are linked to HPV, whose E6 and E7 oncoproteins lead to degradation of p53 and pRb. Szymonowicz and Chen, Biological and clinical aspects of HPV-related cancers <https://pubmed.ncbi.nlm.nih.gov/33299640/>
+- Image from rad1-26122621239dc-065: Image: Tanaka Y et al. (2020), CC BY, via PubMed Central (PMC7744177). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744177>. Published caption: "Magnetic resonance imaging (MRI) findings of primary disease. T2-weighted MRI showing locally advanced cervical cancer that extended into the endometrium."
+
+## step1-261227031604af00-19
+- Adenomyosis is endometrial glands and stroma lying within the myometrium. Ferenczy A, Pathophysiology of adenomyosis. Hum Reprod Update 1998 <https://pubmed.ncbi.nlm.nih.gov/9825847/>
+- Image from rad1-2612261621f7b-061: Image: Agostinho L et al. (2017), CC BY, via PubMed Central (PMC5707223). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5707223>. Published caption: "Adenomyoma: Sagittal T2-weighted image; circumscribed intra-myometrial hypointense mass with ill-defined margins and minimal mass effect with high-signal foci (white arrow)"
+
+## step1-26122703160fc3e4-16
+- Duodenal atresia is thought to occur when the embryonic duodenum does not change from a solid structure into a tube; X-ray shows the double bubble sign. MedlinePlus Medical Encyclopedia, Duodenal atresia <https://medlineplus.gov/ency/article/001131.htm>
+- Image from rad1-2612270042188-069: Image: Wu X et al. (2022), CC BY, via PubMed Central (PMC9245709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9245709>. Published caption: "The presence of the “double-bubble” sign."
+
+## step1-26122703160fc3e4-05
+- Placenta previa follows implantation in the lower uterine segment, so that the placenta covers the internal cervical os. StatPearls, Placenta Previa <https://www.ncbi.nlm.nih.gov/sites/books/NBK539818/>
+- Image from rad1-2612270021d9c-019: Image: Yu H et al. (2016), CC BY, via PubMed Central (PMC5126867). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126867>. Published caption: "Heterotopic complete placenta previa and placenta accreta at ultrasonography at 16+3 weeks’ gestation"
+
+## step1-26122703160fc3e4-08
+- In an anembryonic pregnancy, a gestational sac forms and grows while an embryo fails to develop. StatPearls, Anembryonic Pregnancy <https://www.statpearls.com/point-of-care/38725>
+- Image from rad1-2612270012e3a-058: Image: Galani A et al. (2021), CC BY, via PubMed Central (PMC7807208). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7807208>. Published caption: "No detectable fetal pole into the gestational sac, 3 weeks after discharge."
+
+## step1-26122703160fc3e4-06
+- In placenta accreta, no decidua lies between the placenta and the myometrium; normally a decidual layer separates the villi from the muscle. Placenta Percreta and the Urologist <https://pmc.ncbi.nlm.nih.gov/articles/PMC2777065/>
+- Image from rad1-2612270122988-034: Image: Armstrong-Kempter S et al. (2018), CC BY, via PubMed Central (PMC5874981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5874981>. Published caption: "Ongoing evidence of adherent placenta (P) with likely bladder (B) invasion (arrowed) and dilated vesical and uterine vessels."
+
+## step1-26122703160fc3e4-17
+- Most complete hydatidiform moles are diploid with only paternal chromosomes, as if one sperm had fertilized an empty oocyte. Sunde et al., Mosaics and moles <https://pubmed.ncbi.nlm.nih.gov/21654731/>
+- Image from rad1-2612262125fd6-062: Image: Reddy R (2021), CC BY, via PubMed Central (PMC8730798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8730798>. Published caption: "Transverse ultrasonography image demonstrating a heterogeneous intrauterine mass containing multiple cystic spaces. Note the absent fetal parts with an associated snow-storm appearance consistent with features of complete molar pregnancy."
+
+## step1-26122703160fc3e4-09
+- In tubal pregnancy, trophoblast invasion may penetrate the tubal wall, which ultimately leads to rupture of the fallopian tube. von Rango et al., Apoptosis of extravillous trophoblast cells <https://pubmed.ncbi.nlm.nih.gov/14580375/>
+- Image from rad1-26122621264f7-021: Image: Hassani KI et al. (2010), CC BY, via PubMed Central (PMC2938513). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938513>. Published caption: "Ultrasonography demonstrating free fluid adjacent to the kidney, consistent with a large amount of hemoperitoneum in a patient with ruptured ectopic pregnancy"
+
+## step1-26122703160fc3e4-04
+- Cystic hygroma arises when the jugular lymph sacs fail to join and drain into the jugular veins, so lymph accumulates. Embryological Basis of Cystic Hygroma: A Case Report <https://pmc.ncbi.nlm.nih.gov/articles/PMC9973091/>
+- Image from rad1-2612262020e1a-049: Image: Recker F et al. (2021), CC BY, via PubMed Central (PMC7985120). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985120>. Published caption: "Fetus with cystic hygroma and measurement of the crown–rump length in the first trimester (TA view)"
+
+## step1-26122703160fc3e4-01
+- Uterine leiomyomas are the most common benign smooth muscle cell tumors, dependent on steroid hormones. Szucio W et al., Progesterone signaling in uterine leiomyoma biology. 2024 <https://pubmed.ncbi.nlm.nih.gov/38278085/>
+- Image from rad1-26122700481b8-039: Image: Almusalam MM et al. (2022), CC BY, via PubMed Central (PMC9167637). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167637>. Published caption: "An abdominal ultrasound showing: A. The fetus’s head. B. The obstructing fibroid."

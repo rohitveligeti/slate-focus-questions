@@ -1,67 +1,99 @@
 {
  "run": "2612270316d87953",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122621239dc-083": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-048": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-011": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cortical ribboning with no cause in the caption"
   },
   "rad1-26122700484c0-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-063": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one-sided atrophy with no cause; date printed"
   },
   "rad1-2612270035faf-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter changes with no cause in the caption"
   },
   "rad1-2612270122d52-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "the caption does not name the disease"
   },
   "rad1-26122700216cd-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-048": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second defensible option: cranial nerves III and IV also run in the cavernous sinus, so a metastasis there can cause trouble looking up and down, and the explanation wrongly ties that problem only to midbrain damage."
   },
   "rad1-26122701049c3-064": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; A black line drawn over the cerebellum/tentorium area points away from the bright basal ganglia and makes the 'abnormal area' unclear; Second right option: 'Oligodendrocytes insulate its axons' is also true of the globus pallidus, which is crossed by many myelinated fibers (the reason it looks pale), so the explanation is wrong to reserve this for the periventricular white mat"
   },
-  "rad1-26122616190a6-069": {
-   "status": "claimed"
+  "rad1-26122700274d4-048": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122617295da-011": {
+   "status": "used",
+   "question": "step1-2612270316d87953-04",
+   "fact": "agenesis-of-the-corpus-callosum-494d0a"
+  },
+  "rad1-26122621582d0-094": {
+   "status": "used",
+   "question": "step1-2612270316d87953-05",
+   "fact": "inflammation-of-the-cerebellum-cerebelli-4a28f5"
   },
   "rad1-261226212896b-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316d87953-19",
+   "fact": "subependymal-giant-cell-astrocytoma-2555de"
+  },
+  "rad1-2612262355796-005": {
+   "status": "used",
+   "question": "step1-2612270316d87953-09",
+   "fact": "white-matter-hyperintensities-cc9c29"
+  },
+  "rad1-26122700592be-048": {
+   "status": "used",
+   "question": "step1-2612270316d87953-16",
+   "fact": "partially-empty-sella-b2a459"
+  },
+  "rad1-2612270128a91-052": {
+   "status": "used",
+   "question": "step1-2612270316d87953-14",
+   "fact": "small-underdeveloped-pituitary-gland-9355bb"
+  },
+  "rad1-26122620291d5-011": {
+   "status": "used",
+   "question": "step1-2612270316d87953-08",
+   "fact": "facet-joint-septic-arthritis-with-epidur-b73283"
+  },
+  "rad1-26122621239dc-083": {
+   "status": "used",
+   "question": "step1-2612270316d87953-00",
+   "fact": "ischemic-stroke-of-the-left-posterior-pa-df299e"
+  },
+  "rad1-26122621577a8-011": {
+   "status": "used",
+   "question": "step1-2612270316d87953-11",
+   "fact": "brain-tissue-loss-with-scarring-encephal-481bc3"
+  },
+  "rad1-2612262220634-015": {
+   "status": "used",
+   "question": "step1-2612270316d87953-13",
+   "fact": "basilar-artery-aneurysm-e866e6"
+  },
+  "rad1-2612270025f03-063": {
+   "status": "used",
+   "question": "step1-2612270316d87953-07",
+   "fact": "thickened-enhancing-dura-872c4e"
+  },
+  "rad1-2612262126cee-059": {
+   "status": "used",
+   "question": "step1-2612270316d87953-02",
+   "fact": "meningioma-1f9b37"
   }
  }
 }

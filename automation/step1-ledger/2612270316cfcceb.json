@@ -1,67 +1,76 @@
 {
  "run": "2612270316cfcceb",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122621262b3-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-048": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-055": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Lost arterial flow starves the tissue; text alone: right at 22% and 27%"
   },
   "rad1-261227002243c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Fetal abdominal veins persist"
   },
   "rad1-2612262125a3b-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 36%"
   },
-  "rad1-2612270025f03-014": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-031": {
-   "status": "claimed"
+  "rad1-2612270116d5a-050": {
+   "status": "failed",
+   "note": "tester chose Sheets of large lymphoid cells"
   },
   "rad1-2612261613755-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Malignant cells from renal tubules"
+  },
+  "rad1-26122621588e7-060": {
+   "status": "failed",
+   "note": "also defensible: cAMP drives fluid into many cysts; Both kidneys look massively enlarged and low density, so polycystic kidney disease (cAMP-driven cysts) can be defended beside the stone"
+  },
+  "rad1-2612261620821-003": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-10",
+   "fact": "polycystic-kidney-disease-9c6cd9"
+  },
+  "rad1-26122700571c6-043": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-06",
+   "fact": "emphysematous-cystitis-5c54f5"
+  },
+  "rad1-26122621262b3-008": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-00",
+   "fact": "splenic-and-renal-infarcts-5fab67"
   },
   "rad1-2612262139bb0-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316cfcceb-18",
+   "fact": "pelvic-kidney-fa3866"
+  },
+  "rad1-2612262355530-019": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-14",
+   "fact": "renal-arteriovenous-fistula-cff640"
+  },
+  "rad1-2612270005409-032": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-07",
+   "fact": "kidney-injury-with-urine-leak-0a2c56"
+  },
+  "rad1-26122616190a6-073": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-09",
+   "fact": "simple-renal-cyst-e23720"
+  },
+  "rad1-2612262224c4e-031": {
+   "status": "used",
+   "question": "step1-2612270316cfcceb-16",
+   "fact": "inferior-vena-cava-thrombus-b38bb7"
   },
   "rad1-26122621150eb-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316cfcceb-19",
+   "fact": "renal-and-splenic-infarcts-d8f8a4"
   }
  }
 }

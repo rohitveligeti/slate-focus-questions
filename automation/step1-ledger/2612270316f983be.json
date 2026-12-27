@@ -1,67 +1,69 @@
 {
  "run": "2612270316f983be",
- "state": "working",
- "started": "2026-12-27T03:16:11+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-261226161402e-021": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-048": {
-   "status": "claimed"
+  "rad1-26122621588e7-036": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Large chest cyst, type not given"
   },
   "rad1-261227000371d-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose A segment of ureter lacks peristalsis; finding not visible; Two options are defensible: dilated distal ureters on one ultrasound fit both primary megaureter and vesicoureteral reflux"
   },
-  "rad1-261226202563a-093": {
-   "status": "claimed"
+  "rad1-2612262220634-056": {
+   "status": "failed",
+   "note": "confidence 66; Failed recanalization is only one disputed theory for enteric duplication cysts, and it is the standard mechanism of duodenal atresia instead; text alone: right at 30% and 30%"
+  },
+  "rad1-2612262220634-092": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible; Fetal anatomy is hard to orient; the finding is not clearly identifiable"
+  },
+  "rad1-2612262233d3e-077": {
+   "status": "failed",
+   "note": "tester chose Mesentery is stretched and compressed; finding not visible; The ultrasound shows a nonspecific 4 x 3 cm solid-looking mass without a convincing target sign; hepatoblastoma is also defensible."
   },
   "rad1-2612262215b45-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-26122621588e7-036": {
-   "status": "claimed"
+  "rad1-26122621264f7-056": {
+   "status": "failed",
+   "note": "also defensible: A segment of ureter lacks peristalsis"
   },
-  "rad1-2612262354373-051": {
-   "status": "claimed"
+  "rad1-261226202563a-093": {
+   "status": "failed",
+   "note": "tester chose Low nitric oxide signal in a sphincter"
+  },
+  "rad1-2612270021c89-051": {
+   "status": "failed",
+   "note": "also defensible: Ureteric bud joins the kidney abnormally"
+  },
+  "rad1-2612262139bb0-048": {
+   "status": "used",
+   "question": "step1-2612270316f983be-14",
+   "fact": "fetal-ovarian-cyst-223e15"
+  },
+  "rad1-2612262355772-078": {
+   "status": "used",
+   "question": "step1-2612270316f983be-04",
+   "fact": "atrioventricular-septal-defect-a2f774"
+  },
+  "rad1-2612262355772-076": {
+   "status": "used",
+   "question": "step1-2612270316f983be-13",
+   "fact": "patent-processus-vaginalis-75ebde"
+  },
+  "rad1-2612270048fb6-082": {
+   "status": "used",
+   "question": "step1-2612270316f983be-05",
+   "fact": "polydactyly-628b75"
+  },
+  "rad1-26122700484c0-025": {
+   "status": "used",
+   "question": "step1-2612270316f983be-10",
+   "fact": "hypertrophic-pyloric-stenosis-2034ba"
   }
  }
 }

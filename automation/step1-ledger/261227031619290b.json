@@ -1,67 +1,82 @@
 {
  "run": "261227031619290b",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612261826e3b-019": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-058": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-034": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving with no cause in the caption"
   },
   "rad1-2612262143ed4-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says hemithorax and does not name a hematoma"
   },
   "rad1-2612262354373-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "solitary nodule with no cause"
   },
   "rad1-2612262355796-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause in the caption"
+  },
+  "rad1-261227000374e-058": {
+   "status": "failed",
+   "note": "also defensible: Dense elastic fibers and collagen"
+  },
+  "rad1-2612262233d3e-083": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-2612262237589-057": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Fourth pharyngeal arch artery; finding not visible; The arrow points at a catheter tip lying outside any clear vessel; the affected structure cannot be identified with confidence, and right subclavian artery (fourth arch) is defensible"
+  },
+  "rad1-2612261826e3b-019": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
   "rad1-26122621264f7-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Sixth pharyngeal arch artery"
+  },
+  "rad1-26122616126cf-008": {
+   "status": "used",
+   "question": "step1-261227031619290b-03",
+   "fact": "tension-pneumomediastinum-b05dbd"
+  },
+  "rad1-2612262215b45-032": {
+   "status": "used",
+   "question": "step1-261227031619290b-15",
+   "fact": "lung-cavity-ce1bd2"
+  },
+  "rad1-26122700211e5-036": {
+   "status": "used",
+   "question": "step1-261227031619290b-16",
+   "fact": "pulmonary-sequestration-aec537"
   },
   "rad1-2612262125a3b-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227031619290b-19",
+   "fact": "pleuroparenchymal-fibroelastosis-abbff8"
+  },
+  "rad1-2612270055a38-073": {
+   "status": "used",
+   "question": "step1-261227031619290b-08",
+   "fact": "narrowed-lower-trachea-and-main-bronchi-6da7d6"
+  },
+  "rad1-2612270034181-054": {
+   "status": "used",
+   "question": "step1-261227031619290b-09",
+   "fact": "finger-in-glove-pattern-suggesting-aller-038f1b"
+  },
+  "rad1-26122621565ef-046": {
+   "status": "used",
+   "question": "step1-261227031619290b-05",
+   "fact": "lung-contusion-with-pleural-effusions-9189e0"
   }
  }
 }

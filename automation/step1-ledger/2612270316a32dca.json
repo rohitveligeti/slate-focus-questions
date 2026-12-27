@@ -1,67 +1,96 @@
 {
  "run": "2612270316a32dca",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
+  "rad1-2612270129fbf-008": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "single small bright spot, no cause in the caption"
+  },
   "rad1-26122701104e8-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-027": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-002": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "rare midline variant without a testable link"
   },
   "rad1-2612270207a5d-021": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; finding not visible; No clear abnormality is visible on this single midline slice; a student cannot identify the lesion the question depends on."
   },
-  "rad1-2612270129fbf-008": {
-   "status": "claimed"
+  "rad1-261226182996d-039": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-2612262124fa1-027": {
+   "status": "failed",
+   "note": "also defensible: Growth of arachnoid cap cells"
+  },
+  "rad1-26122701102e7-032": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612261621f7b-030": {
+   "status": "failed",
+   "note": "also defensible: Leftover primitive meninges"
+  },
+  "rad1-2612262030e14-001": {
+   "status": "failed",
+   "note": "also defensible: Plaques and tau tangles"
+  },
+  "rad1-2612270122988-004": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-08",
+   "fact": "molar-tooth-sign-daaea7"
+  },
+  "rad1-2612262340ee7-004": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-06",
+   "fact": "bright-left-hippocampus-0df12d"
+  },
+  "rad1-2612262125fd6-015": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-01",
+   "fact": "pituitary-macroadenoma-with-optic-chiasm-77706a"
+  },
+  "rad1-2612261826e3b-020": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-12",
+   "fact": "hemorrhage-in-both-occipital-lobes-ff3e68"
+  },
+  "rad1-2612270148932-062": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-13",
+   "fact": "shrunken-hippocampi-fbea3f"
+  },
+  "rad1-2612261616ac3-038": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-05",
+   "fact": "intracerebral-hemorrhage-8204fa"
+  },
+  "rad1-2612270003e25-002": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-10",
+   "fact": "bright-signal-in-the-basal-ganglia-on-bo-bd51b5"
+  },
+  "rad1-261226161402e-007": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-11",
+   "fact": "brain-infarct-e3fdb3"
   },
   "rad1-2612262045e18-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316a32dca-19",
+   "fact": "intracranial-lipoma-33a01d"
+  },
+  "rad1-2612262125fd6-071": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-15",
+   "fact": "alzheimer-disease-2132bc"
+  },
+  "rad1-2612261530834-075": {
+   "status": "used",
+   "question": "step1-2612270316a32dca-07",
+   "fact": "chiari-i-malformation-9dc710"
   }
  }
 }

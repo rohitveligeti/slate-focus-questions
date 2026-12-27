@@ -126,3 +126,24 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270249f764bc-08
 - Sacral agenesis (caudal regression) is attributed to abnormal development of the caudal mesoderm. Porsch RM et al., Sacral agenesis: a pilot whole exome sequencing and copy number study. 2016 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5178083/>
 - Image from rad1-2612270021d9c-033: Image: Al Qahtani HM et al. (2016), CC BY, via PubMed Central (PMC4997085). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4997085>. Published caption: "Abdominal radiograph for abdominal distention evaluation. It shows significantly dilated air and fecal filled bowel loops with fecaliths. There is a sickle-shaped sacral defect (arrow), not reported initially."
+
+## step1-2612270316f983be-14
+- Fetal ovarian cysts are widely thought to come from stimulation of the fetal ovary by fetal gonadotropins, maternal estrogens and placental hCG. Diagnosis, Management, and Therapy of Fetal Ovarian Cysts Detected by Prenatal Ultrasonography <https://pmc.ncbi.nlm.nih.gov/articles/PMC8700714>
+- Image from rad1-2612262139bb0-048: Image: Sheth R et al. (2012), CC BY, via PubMed Central (PMC3403118). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3403118>. Published caption: "A sagittal gray scale image of the left ovary shows a 4.5 × 5.6 × 4.5 cm cystic mass with low-level-dependent echoes, consistent with internal hemorrhage. A smaller cyst is seen internally, measuring 1.0 cm in diameter. The findings were identical when compared to the prenatal ultrasound. Similar findings were seen on the parental ultrasound."
+
+## step1-2612270316f983be-04
+- Atrioventricular septal defect results from abnormal development of the endocardial cushions. Morphogenetic alterations during endocardial cushion development in the trisomy 16 (Down syndrome) mouse <https://pubmed.ncbi.nlm.nih.gov/8778697/>
+- Malaligned endocardial cushions contribute to atrioventricular septal defect. <https://pubmed.ncbi.nlm.nih.gov/10222336/>
+- Image from rad1-2612262355772-078: Image: Li X et al. (2017), CC BY, via PubMed Central (PMC5690727). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5690727>. Published caption: "The sonographic examination of case 1 at 21 weeks’ gestational age. Four-chamber view of the fetal heart showed atrioventricular septal defect (white arrowhead)."
+
+## step1-2612270316f983be-13
+- The processus vaginalis is normally obliterated and involuted but may instead remain patent. Contralateral patent processus vaginalis repair in boys: a single-center retrospective study <https://pubmed.ncbi.nlm.nih.gov/35840606/>
+- Image from rad1-2612262355772-076: Image: Kithir Mohamed AS (2016), CC BY, via PubMed Central (PMC6180880). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180880>. Published caption: "Oblique longitudinal sonogram of the right inguinal region of the male 1 week after birth showing a right patent processus vaginalis from the deep inguinal ring to the scrotum (arrows), epididymis (E) and right testis (RT). Echoes of a section of the root of the penis (P) and left testis (LT) are also seen on this plane. The asterisks indicate small hydroceles on both sides."
+
+## step1-2612270316f983be-05
+- Sonic hedgehog from the posterior limb bud patterns the digits, and its appearance at the anterior margin of the limb bud causes extra digits in mouse mutants and, by inference, in human preaxial polydactyly. Hill et al., Sonic hedgehog: restricted expression and limb dysmorphologies <https://pubmed.ncbi.nlm.nih.gov/12587915/>
+- Image from rad1-2612270048fb6-082: Image: Jutur PS et al. (2010), CC BY, via PubMed Central (PMC2890924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890924>. Published caption: "Transverse USG through the hand shows polydactyly"
+
+## step1-2612270316f983be-10
+- Transmission from nitric oxide synthase neurons to the pyloric sphincter is deficient in hypertrophic pyloric stenosis. Rivera LR et al., The involvement of nitric oxide synthase neurons in enteric neuropathies. 2011 <https://pubmed.ncbi.nlm.nih.gov/21895878/>
+- Image from rad1-26122700484c0-025: Image: Alehossein M et al. (2013), CC BY, via PubMed Central (PMC3767021). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3767021>. Published caption: "Figure 5. The classic findings of HPS demonstrated by ultrasound as abnormal muscle thickness and an elongated pyloric channel (cervix sign)."

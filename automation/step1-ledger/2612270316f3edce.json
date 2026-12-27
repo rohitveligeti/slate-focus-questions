@@ -1,67 +1,78 @@
 {
  "run": "2612270316f3edce",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612262156138-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-081": {
-   "status": "claimed"
+  "rad1-26122701223de-094": {
+   "status": "failed",
+   "note": "tester chose Inflamed wall with no epithelium; Could be read as bladder with a colovesical fistula or invading sigmoid cancer; histology not determined by the image; text alone: right at 30% and 32%"
   },
   "rad1-26122621262b3-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Malignant glands invading the wall"
   },
-  "rad1-2612270049603-016": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-084": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-039": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-087": {
-   "status": "claimed"
+  "rad1-2612262156138-072": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Malignant glands invading the wall; A necrotic pancreatic or duodenal tumor cannot be excluded from this image, and the stem gives no history of pancreatitis"
   },
   "rad1-2612261614554-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Second right option: a very large hepatic hydatid cyst can itself compress the right atrium (reported in PubMed 31475251, 11857519 and 17618474), so 'It can limit filling of the right atrium' is also true of this finding, and the explanation wrongly rejects it by saying it fits 'a large liver cyst',"
+  },
+  "rad1-2612261525fd4-087": {
+   "status": "failed",
+   "note": "also defensible: Its eggs are shed in dog feces; The reason given against the hydatid option fails: it says a hydatid cyst 'would show large round cysts within the liver', which is just what this scan shows (multiple massive hepatic cysts), so the option is not excluded."
+  },
+  "rad1-261227004912c-037": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Opioid drugs make it more likely; Image shows extraluminal pelvic gas but no clear anastomosis, and the stem mentions no surgery, so a leak cannot be told from another rectal perforation; 'Opioid drugs make it more likely' is a second defensible answer, because preoperative opioid use is associated with anastomotic leak in a dose-dependent way (45,515 colectomies, P"
+  },
+  "rad1-2612270013fb3-081": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Poor blood flow at a join can cause it; finding not visible; Single slice does not clearly separate a fistula from a narrowed bowel segment or a surgical join; stem gives no history to choose between Crohn fistula and anastomotic problem"
+  },
+  "rad1-2612262124fa1-032": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Vomiting from it can raise bicarbonate"
+  },
+  "rad1-2612261630c29-014": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Malignant glands invading the wall; Imaging cannot separate a neurofibroma or other mesenchymal tumor from a polypoid carcinoma, and a second thick-walled segment makes 'main abnormality' unclear; options 0 and 2 are both defensible."
+  },
+  "rad1-2612261920338-084": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-08",
+   "fact": "rectal-perforation-7a7646"
+  },
+  "rad1-2612270013f13-037": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-12",
+   "fact": "metallic-object-in-the-appendix-ff3792"
+  },
+  "rad1-2612270043fbd-037": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-01",
+   "fact": "rectus-sheath-hematoma-81bdb7"
+  },
+  "rad1-26122617256b0-073": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-05",
+   "fact": "upper-gastrointestinal-obstruction-762759"
+  },
+  "rad1-2612262315cd8-029": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-11",
+   "fact": "nodule-in-the-stomach-wall-0e3c82"
+  },
+  "rad1-2612270049603-016": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-04",
+   "fact": "fecaloma-64708c"
+  },
+  "rad1-2612262124a08-081": {
+   "status": "used",
+   "question": "step1-2612270316f3edce-06",
+   "fact": "acute-appendicitis-70b567"
   }
  }
 }

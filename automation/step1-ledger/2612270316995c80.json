@@ -1,67 +1,92 @@
 {
  "run": "2612270316995c80",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262024b44-026": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-074": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-074": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-032": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-037": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-090": {
-   "status": "claimed"
-  },
   "rad1-26122700355ad-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; The arrowed vessel is a radial artery loop, fed directly by the brachial artery, which is not an option; axillary artery is not directly upstream of it"
   },
   "rad1-2612270054d22-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption also reports retrograde filling of the circumflex, which can mean collateral filling beyond an occluded circumflex, so 'Foam cells pile up beneath endothelium' (atherosclerosis) is a defensible second answer in a 57-year-old with chest pain, and the explanation never addresses this findi"
   },
   "rad1-26122621588e7-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose All three wall layers stretch outward; finding not visible; Two options defensible: the left iliac arteries look ectatic (true aneurysm) but the right common iliac artery does not fill (atherosclerotic occlusion); nothing marks which finding is meant"
+  },
+  "rad1-2612262024b44-026": {
+   "status": "failed",
+   "note": "also defensible: All three wall layers stretch outward"
+  },
+  "rad1-2612270202110-032": {
+   "status": "failed",
+   "note": "also defensible: Third aortic arch; finding not visible; Stem asks about one abnormal vessel, but the arrows mark both sides and thin normal-position vertebral arteries, so the vessel in question is unclear"
+  },
+  "rad1-26122621565ef-090": {
+   "status": "used",
+   "question": "step1-2612270316995c80-07",
+   "fact": "pulmonary-embolism-16abb6"
   },
   "rad1-26122616178d9-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316995c80-17",
+   "fact": "coronary-artery-disease-7c4f2d"
+  },
+  "rad1-26122701102e7-074": {
+   "status": "used",
+   "question": "step1-2612270316995c80-02",
+   "fact": "bleeding-from-the-bulbourethral-artery-e2a1a8"
+  },
+  "rad1-2612262124fa1-067": {
+   "status": "used",
+   "question": "step1-2612270316995c80-09",
+   "fact": "celiac-artery-stenosis-5f554e"
+  },
+  "rad1-2612262355a03-019": {
+   "status": "used",
+   "question": "step1-2612270316995c80-12",
+   "fact": "coronary-sinus-diverticulum-5ec59e"
+  },
+  "rad1-2612270021d9c-029": {
+   "status": "used",
+   "question": "step1-2612270316995c80-11",
+   "fact": "pelvic-varicose-veins-9e7179"
+  },
+  "rad1-2612262354cff-026": {
+   "status": "used",
+   "question": "step1-2612270316995c80-10",
+   "fact": "link-between-a-chest-wall-artery-and-a-l-e12fdf"
   },
   "rad1-2612262045e18-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316995c80-18",
+   "fact": "popliteal-artery-aneurysm-708e41"
+  },
+  "rad1-2612262337178-060": {
+   "status": "used",
+   "question": "step1-2612270316995c80-15",
+   "fact": "persistent-primitive-hypoglossal-artery-ec6caf"
+  },
+  "rad1-26122621150eb-024": {
+   "status": "used",
+   "question": "step1-2612270316995c80-13",
+   "fact": "internal-carotid-artery-pseudoaneurysm-54814d"
+  },
+  "rad1-26122617256b0-046": {
+   "status": "used",
+   "question": "step1-2612270316995c80-03",
+   "fact": "left-ventricular-aneurysm-361838"
+  },
+  "rad1-26122617209fb-028": {
+   "status": "used",
+   "question": "step1-2612270316995c80-05",
+   "fact": "pelvic-arteriovenous-malformation-014f73"
   },
   "rad1-26122615209e0-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316995c80-19",
+   "fact": "pseudoaneurysm-of-a-leg-artery-6db3a2"
   }
  }
 }

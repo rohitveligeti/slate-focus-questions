@@ -1,67 +1,77 @@
 {
  "run": "26122703165e76f3",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612261620373-011": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-054": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-024": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-025": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bulging heart border with no cause in the caption"
   },
   "rad1-2612270110410-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-048": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-092": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lower lobe opacity with no cause"
   },
   "rad1-2612270148bae-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause"
+  },
+  "rad1-2612262120163-048": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: TGF-beta drives scarring after radiation"
+  },
+  "rad1-26122621150eb-020": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Trapped air slows venous return; also defensible: A virus enters cells through ACE2; Radiograph shows air and fluid but cannot show the fluid is blood; the stem gives no trauma, and right lung opacities support other options"
+  },
+  "rad1-2612270013fb3-007": {
+   "status": "failed",
+   "note": "The vagus nerve distractor sentence ('the target of a stimulator with a battery in the chest wall') is left over from another question: this scan shows a feeding tube, and the sentence gives no reason why the option is wrong here."
+  },
+  "rad1-2612262355530-045": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Hyperresonance, quiet breath sounds; Two defensible answers: a pneumothorax with chest drain is also visible and the left lung is hyperlucent, so hyperresonance with quiet breath sounds also fits"
+  },
+  "rad1-2612270035faf-065": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Air is absorbed past a blocked bronchus; Two defensible answers: right upper lobe volume loss fits both radiation fibrosis and lobar collapse, and the stem gives no radiation history"
+  },
+  "rad1-26122616178d9-024": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-06",
+   "fact": "tension-pneumothorax-c6e3a2"
+  },
+  "rad1-2612261620373-011": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-00",
+   "fact": "foreign-body-in-the-esophagus-b38607"
+  },
+  "rad1-2612270116d5a-054": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-05",
+   "fact": "vagus-nerve-stimulator-56dd57"
+  },
+  "rad1-2612261815c73-092": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-13",
+   "fact": "pneumothorax-702b36"
+  },
+  "rad1-261226215690a-020": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-01",
+   "fact": "consolidation-in-both-lower-lobes-515d9d"
+  },
+  "rad1-26122616126cf-042": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-12",
+   "fact": "feeding-tube-misplaced-into-the-left-low-2ed068"
+  },
+  "rad1-2612262037211-062": {
+   "status": "used",
+   "question": "step1-26122703165e76f3-16",
+   "fact": "obstructed-bronchus-with-lung-collapse-007a22"
   }
  }
 }

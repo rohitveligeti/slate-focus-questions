@@ -113,3 +113,111 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227024933c04f-13
 - Spinal infection usually spreads through arterial blood; one segmental artery supplies a disc and the adjoining parts of the vertebrae above and below it, so two neighboring vertebrae are typically involved. Review of spondylodiscitis, PMC3282872 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3282872>
 - Image from rad1-2612262024b44-055: Image: Tufanoğlu FH et al. (2022), CC BY, via PubMed Central (PMC9009876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009876>. Published caption: "Contrast-enhanced T1-weighted fat saturated magnetic resonance imaging shows L3-4 and S1 spondylodiscitis with epidural enhancement."
+
+## step1-26122703168abd5d-03
+- Congenital defects of the posterior arch of the atlas, from partial clefts to complete absence, are a developmental failure of chondrogenesis. Sabuncuoglu et al., Congenital hypoplasia of the posterior arch of the atlas <https://pubmed.ncbi.nlm.nih.gov/21294100/>
+- Image from rad1-2612262125fd6-017: Image: Offiah CE et al. (2017), CC BY, via PubMed Central (PMC5265194). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265194>. Published caption: "Posterior rachischisis: axial CT image through the atlas (C1 vertebra) of the craniocervical junction of a road traffic accident victim (pedestrian versus car with “bullseye” impact of the victim’s head against the windscreen of the car) demonstrating a developmental posterior rachischisis (arrow) which should not be confused with an acute fracture. The well-corticated margin of the cleft should alert one to the developmental nature of the anomaly in addition to the typical location and unity of the defect compared to a traumatic aetiology"
+
+## step1-26122703168abd5d-06
+- In a burst fracture, a fast axial impact breaks the vertebral body and pushes a wedge-shaped fragment into the spinal canal. Wilcox et al., A dynamic investigation of the burst fracture process <https://pmc.ncbi.nlm.nih.gov/articles/PMC3476605/>
+- Image from rad1-2612270034e74-008: Image: Zhang Z et al. (2015), CC BY, via PubMed Central (PMC4458344). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4458344>. Published caption: "CT scan shows obvious retropulsion of bony fragments into the spinal canal"
+
+## step1-26122703168abd5d-09
+- The vacuum phenomenon is a collection of gas, mainly nitrogen, in crevices within a disc or vertebra. Resnick et al., Spinal vacuum phenomena: anatomical study and review <https://pubmed.ncbi.nlm.nih.gov/7220878/>
+- Image from rad1-2612270035d77-013: Image: Theodorou DJ et al. (2022), CC BY, via PubMed Central (PMC9262421). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9262421>. Published caption: "Vacuum disc.A reformatted sagittal CT image reveals a radiolucent area consistent with a vacuum phenomenon in the disc (arrow). Note the calcification of the upper disc (arrowhead)."
+
+## step1-26122703168abd5d-12
+- The C6 dermatome is tested on the back of the thumb. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Nerves C1 to C7 leave the spine above their matching vertebrae, so the C6 root leaves between C5 and C6. <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-2612270148932-028: Image: Omar HR et al. (2010), CC BY, via PubMed Central (PMC2923125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2923125>. Published caption: "CT scan of cervical spine revealing partial anterior sublaxation (C5 over C6 cervical vertebrae)."
+
+## step1-26122703168abd5d-08
+- In Paget disease the osteoclast is the main cell affected, and rapid bone formation then lays down poor-quality, disorganized bone. Paget disease of bone (review, PMC546434) <https://pmc.ncbi.nlm.nih.gov/articles/PMC546434/>
+- Image from rad1-2612270043fbd-074: Image: McKean D et al. (2016), CC BY, via PubMed Central (PMC6180874). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180874>. Published caption: "Pagetic expansion of the T10 vertebral body with extension across the fused costovertebral joints. Bony expansion results in marked reduction in the calibre of the vertebral canal."
+
+## step1-26122703168abd5d-04
+- The T9 dermatome lies midway between T8 and T10, and T10 is at the umbilicus. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Image from rad1-2612262021965-049: Image: Ravago MA et al. (2021), CC BY, via PubMed Central (PMC8412849). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412849>. Published caption: "Coronal reformatted view shows fracture through T9 vertebral body (arrowhead) with small air bubbles (arrow) in the left paraspinal region."
+
+## step1-26122703168abd5d-07
+- The L5 dermatome is tested on the top of the foot at the third metatarsophalangeal joint. Rupp et al., International Standards for Neurological Classification of SCI, revised 2019 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/>
+- Lumbar foraminal stenosis is most common at the lumbosacral junction, and the L5 root is the one most often involved. <https://pubmed.ncbi.nlm.nih.gov/11300129/>
+- Image from rad1-26122700286f3-067: Image: Cordova Sanchez A et al. (2021), CC BY, via PubMed Central (PMC8494596). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494596>. Published caption: "CT of the lumbar spine showing erosive degenerative changes of the right L5-S1 facet joint (arrow), with mild soft tissue prominence surrounding this region. Narrowing of the right L5-S1 neural foramina is also appreciated."
+
+## step1-261227031638cb49-07
+- In spinal fracture-dislocations, all three columns of the spine fail. Denis, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-26122616158d9-014: Image: Zhang S et al. (2017), CC BY, via PubMed Central (PMC5217254). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5217254>. Published caption: "Preoperative sagittal view of computed tomographic scans of the thoracic spine revealed the burst fractures of T7 vertebrae and complete dislocation of T6 vertebrae"
+
+## step1-261227031638cb49-05
+- CT can show calcium deposits around the dens, including in the transverse ligament, in the crowned dens syndrome of crystal deposition disease. Scutellari et al., The crowned dens syndrome: evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
+- Image from rad1-2612270035d77-035: Image: Zimmer V (2020), CC BY, via PubMed Central (PMC7562894). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562894>. Published caption: "Axial CT of the cervical spine indicating linear calcifications of the transverse ligament of the atlas"
+
+## step1-261227031638cb49-15
+- Congenital fusion of cervical vertebrae involves failure of cervical somite segmentation during embryogenesis. Litrenta et al., Klippel-Feil Syndrome: Pathogenesis, Diagnosis, and Management <https://pubmed.ncbi.nlm.nih.gov/34288888/>
+- Image from rad1-2612270013fb3-022: Image: Jung C et al. (2021), CC BY, via PubMed Central (PMC8774787). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774787>. Published caption: "Sagittal CT reconstruction; 28 y/o female; congenital block vertebra C3/4 with degenerative changes in segments C4/5 and C5/6 representing a combination of ASDI and natural degenerative changes."
+
+## step1-261227031638cb49-03
+- Bilateral cervical facet dislocation is a flexion-distraction injury with damage to the posterior ligaments; nearly complete slip gives a floating vertebra. Radiological Signs in Traumatic Cervical Facet Joint Dislocations <https://pmc.ncbi.nlm.nih.gov/articles/PMC7894363/>
+- Image from rad1-2612262157df4-010: Image: Leong N et al. (2021), CC BY, via PubMed Central (PMC7894363). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7894363>. Published caption: "Floating vertebra sign and teardrop sign.Sagittal CT cervical spine of a 77-year-old man following a high energy motor vehicle accident shows 100% translation of the C6 on C7 vertebral bodies, which is consistent with a grade IV anterolisthesis. The appearance of a “floating vertebra” (upward pointing arrow) is associated with bilateral facet joint dislocation and injury to the posterior ligamentous complex. In addition, there are fractures involving the C5 and C6 spinous processes (double head arrow). The mechanism of injury is secondary to forceful muscle contraction, transmitted through the supraspinous ligaments. The tremendous contraction force produces the avulsion fractures of the spinous process known as clay-shoveler fracture. Note the presence of a tiny anterior “teardrop” fracture at the anterior and inferior aspect of the C6 vertebral body (arrow head)."
+
+## step1-261227031638cb49-14
+- Fractures of the atlas are usually caused by a traumatic axial load. C1 fractures: a review of diagnoses, management options, and outcomes <https://pmc.ncbi.nlm.nih.gov/articles/PMC4958388/>
+- Image from rad1-26122617209fb-023: Image: Avci I et al. (2021), CC BY, via PubMed Central (PMC7948315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948315>. Published caption: "cervical CT axial view: increased angulation of the right C1 anterior arch fracture (blue arrow)"
+
+## step1-261227031638cb49-04
+- In a CSF-venous fistula, cerebrospinal fluid enters venous channels directly, without a dural tear or an epidural collection. Spontaneous Intracranial Hypotension: A Review of Neuroimaging and Current Concepts <https://pmc.ncbi.nlm.nih.gov/articles/PMC10723964/>
+- Image from rad1-2612270003ea2-031: Image: Rotter J et al. (2021), CC BY, via PubMed Central (PMC7924968). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924968>. Published caption: "CT myelogram. Axial CT thoracic myelogram showing hyperdense paraspinal vein consistent with CSF-venous fistula arising from left T10-T11 nerve root. CSF: cerebrospinal fluid."
+
+## step1-261227031638cb49-10
+- The wasp-waist sign is a narrowing at the midpoint of a congenital cervical fusion, which results from incomplete segmentation in the embryo. The prevalence of Klippel-Feil syndrome in pediatric patients: analysis of 831 CT scans <https://pmc.ncbi.nlm.nih.gov/articles/PMC6465471/>
+- Image from rad1-2612270110fdf-060: Image: Mahajan UV et al. (2021), CC BY, via PubMed Central (PMC8019583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8019583>. Published caption: "CT of Cervical Spine. A mid-sagittal reformatted CT scan of the cervical spine again showing fusion of multiple vertebral bodies, with associated kyphotic deformity of the cervical spine. Characteristic narrowing of the vertebral bodies, known as the Wasp-Waist sign (red curves) is also seen here."
+
+## step1-261227031638cb49-16
+- Neurofibromin is a Ras GTPase-activating protein, so loss of NF1 leaves Ras active. A RASopathy gene commonly mutated in cancer: the neurofibromatosis type 1 tumour suppressor <https://pmc.ncbi.nlm.nih.gov/articles/PMC4822336/>
+- Rib heads can dislocate into the spinal canal in the dystrophic scoliosis of neurofibromatosis type 1. <https://pubmed.ncbi.nlm.nih.gov/18978582/>
+- Image from rad1-261227002243c-001: Image: Mladenov KV et al. (2020), CC BY, via PubMed Central (PMC8346390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346390>. Published caption: "(Case 5) Rib head protrusion into the spinal canal (arrow)"
+
+## step1-261227031638cb49-18
+- Tumor cells in bone raise RANK ligand, which increases osteoclast formation and activity and so enhances bone resorption. Zhang et al., The RANK/RANKL/OPG system and tumor bone metastasis, Front Endocrinol 2022 <https://pubmed.ncbi.nlm.nih.gov/36589815/>
+- Factors from tumor cells raise RANK ligand and lead to more osteoclast formation. <https://pubmed.ncbi.nlm.nih.gov/27338367/>
+- Image from rad1-26122615209e0-083: Image: Kaloostian PE et al. (2012), CC BY, via PubMed Central (PMC3474216). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3474216>. Published caption: "CT of the neck demonstrating erosive metastatic tumor of the C4 vertebral body."
+
+## step1-2612270316df613d-03
+- Congenital scoliosis can result from failed segmentation of the spine, and disrupted somitogenesis produces such vertebral defects. Congenital scoliosis (review, PMC2856388) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2856388/>
+- Image from rad1-26122701223de-009: Image: Southam BR et al. (2018), CC BY, via PubMed Central (PMC5885401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5885401>. Published caption: "Coronal computed tomography (CT) scan of the chest and abdomen taken at 28 years of age illustrating the vertebral segmentation defects and a stable scoliotic curve. What appeared to be disc spacing has mostly undergone segmental fusions."
+
+## step1-2612270316df613d-16
+- Atlantoaxial rotatory subluxation causes a cock-robin posture, with the head turned to one side and tilted to the other. Atlantoaxial Rotatory Subluxation in Children <https://pmc.ncbi.nlm.nih.gov/articles/PMC5301465/>
+- Image from rad1-2612270148b85-058: Image: Hawi N et al. (2016), CC BY, via PubMed Central (PMC4826932). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4826932>. Published caption: "The initial axial CT scan of C1-C2 demonstrates rotatory displacement, CT-MIP (maximum intensity projection)."
+
+## step1-2612270316df613d-01
+- Neutrophils kill bacteria but also damage host tissue, and so help to form an abscess. Kobayashi et al., Pathogenesis of Staphylococcus aureus abscesses <https://pubmed.ncbi.nlm.nih.gov/25749135/>
+- Image from rad1-26122620291d5-064: Image: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Cross view of the abscess at T5 level (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## step1-2612270316df613d-13
+- Odontoid fractures have a relatively high nonunion rate, and type II fractures are at higher risk than type III. Leister et al., A Predictive Model to Identify Treatment-related Risk Factors for Odontoid Fracture Nonunion <https://pubmed.ncbi.nlm.nih.gov/36607627/>
+- Image from rad1-2612262041548-082: Image: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "Coronal CT of the cervical spine with type II odontoid fracture. Coronal non-contrast CT bone window of type II odontoid fracture."
+
+## step1-2612270316df613d-19
+- Congenital defects of the posterior arch of the atlas, from partial clefts to complete absence, are a developmental failure of chondrogenesis. Sabuncuoglu et al., Congenital hypoplasia of the posterior arch of the atlas <https://pubmed.ncbi.nlm.nih.gov/21294100/>
+- Image from rad1-2612262024b44-021: Image: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "Parasagittal CBCT view depict posterior arch agenesis of C1 (yellow arrow) and cochlear implant associated with the left ear. There is a thinning of cortices in the mandibular anterior region."
+
+## step1-2612270316df613d-10
+- Metal absorbs far more X-ray photons than tissue, and the resulting photon starvation and beam hardening produce streaks on CT. Methods to address metal artifacts in post-processed CT images <https://pmc.ncbi.nlm.nih.gov/articles/PMC8267498/>
+- Image from rad1-261227002808b-007: Image: Islam S et al. (2021), CC BY, via PubMed Central (PMC8405173). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405173>. Published caption: "The bullet lodge in the soft tissue of the back at the level of the right first lumbar vertebra"
+
+## step1-2612270316df613d-07
+- DISH is characterized by ossification of the anterior longitudinal ligament of the spine. Sarzi-Puttini and Atzeni, New developments in our understanding of DISH <https://pubmed.ncbi.nlm.nih.gov/15103260/>
+- Image from rad1-2612262125a3b-027: Image: Goico-Alburquerque A et al. (2017), CC BY, via PubMed Central (PMC5618740). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618740>. Published caption: "CT scan of the cervical spine reveals continuous and irregular hyperostosis alongside the anterior aspect of the cervical spine consistent with DISH."
+
+## step1-2612270316df613d-12
+- The number of anterior wedge fractures in the thoracic spine correlates with the degree of kyphosis. De Smet et al., Spinal compression fractures in osteoporotic women <https://pubmed.ncbi.nlm.nih.gov/3336728/>
+- Image from rad1-2612262143ed4-085: Image: Jaber TM et al. (2021), CC BY, via PubMed Central (PMC8136454). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136454>. Published caption: "Repeat CT scan of the spine without contrast. The image shows severe kyphosis of the thoracic spine. There is a compression fracture of the T2 vertebral body with sclerosis and this is mild compression deformity. There are also severe compression deformities of the T10 and T12 levels with extensive endplate changes in the region. CT: computed tomography"
+
+## step1-2612270316df613d-04
+- The base of the dens is its weakest region because it has less, poorly connected trabecular bone and a thinner cortex. Amling et al., Structural heterogeneity within the axis <https://pubmed.ncbi.nlm.nih.gov/7616280/>
+- Image from rad1-2612262155a7d-079: Image: Shatsky JB et al. (2016), CC BY, via PubMed Central (PMC4913000). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4913000>. Published caption: "Midaxial sagittal cervical spine CT showing a slightly distracted Type II dens fracture without additional cervical spine fracture."
+
+## step1-2612270316df613d-00
+- Bone growth from the front of the cervical vertebrae can press on the pharynx and esophagus and cause dysphagia. Klaassen et al., Vertebral spinal osteophytes <https://pubmed.ncbi.nlm.nih.gov/20383671/>
+- Image from rad1-2612270129bb7-068: Image: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating flattened anterior osteophytes which cause invasive phenomena and compress the upper airway. The arrow pointing to the osteophytes at the C3-C4 vertebral level."

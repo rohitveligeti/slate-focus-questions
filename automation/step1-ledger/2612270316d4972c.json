@@ -1,67 +1,75 @@
 {
  "run": "2612270316d4972c",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262354373-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-072": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-001": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-044": {
-   "status": "claimed"
+  "rad1-261227001077c-020": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "foreign material not identified in caption"
   },
   "rad1-2612270148433-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; One solitary nodule does not establish metastasis; a primary cancer, granuloma or benign tumor is as likely"
   },
-  "rad1-261227001077c-020": {
-   "status": "claimed"
+  "rad1-2612270021e10-072": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
   },
   "rad1-2612261613755-092": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: TGF-beta activates lung fibroblasts; Image also shows an unexplained air-fluid level in the heart and scattered mediastinal gas (gas embolism, trauma or postmortem CT), which the stem and options ignore"
   },
-  "rad1-26122620151fe-034": {
-   "status": "claimed"
+  "rad1-2612262124a08-097": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262215b45-047": {
+   "status": "failed",
+   "note": "also defensible: Right upper lobe bronchus"
+  },
+  "rad1-2612270003ea2-044": {
+   "status": "failed",
+   "note": "The caption says only 'partially obstructed airway', but the explanation places it in the upper airway and the key (inspiratory stridor over the neck) depends on that level, so the explanation goes beyond the caption."
+  },
+  "rad1-2612270021d9c-005": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-26122621264f7-033": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-04",
+   "fact": "lung-contusion-in-the-right-lower-lung-e93acf"
+  },
+  "rad1-2612270028b94-007": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-03",
+   "fact": "pneumomediastinum-075101"
+  },
+  "rad1-2612262126cee-005": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-05",
+   "fact": "pleural-effusion-ce892f"
+  },
+  "rad1-2612262237589-011": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-01",
+   "fact": "pleural-effusion-with-pneumothorax-5c7ca4"
+  },
+  "rad1-261226182224c-076": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-10",
+   "fact": "interstitial-lung-disease-2d8fd5"
+  },
+  "rad1-26122621565ef-093": {
+   "status": "used",
+   "question": "step1-2612270316d4972c-07",
+   "fact": "thymoma-23281b"
   },
   "rad1-2612270110fdf-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-065": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-012": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316d4972c-17",
+   "fact": "tree-in-bud-pattern-3eb736"
   }
  }
 }

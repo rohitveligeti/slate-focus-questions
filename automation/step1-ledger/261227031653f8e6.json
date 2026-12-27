@@ -1,67 +1,84 @@
 {
  "run": "261227031653f8e6",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612261925fa9-020": {
-   "status": "claimed"
+  "rad1-2612270012e3a-038": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air near the pancreas with no cause in the caption"
   },
   "rad1-2612262355796-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-058": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-058": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-088": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon wall thickening with no cause in the caption"
   },
   "rad1-2612270054d22-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
-  "rad1-261226215690a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-084": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-048": {
-   "status": "claimed"
+  "rad1-2612270013f13-094": {
+   "status": "failed",
+   "note": "also defensible: Reabsorbs water from stool"
   },
   "rad1-261227014804b-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Blood in the urine"
+  },
+  "rad1-2612261614554-012": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-17",
+   "fact": "splenic-infarction-28a924"
+  },
+  "rad1-2612261925fa9-020": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-00",
+   "fact": "hip-synovitis-with-iliopsoas-inflammatio-d8cd6c"
+  },
+  "rad1-261227011001a-088": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-07",
+   "fact": "superior-mesenteric-artery-syndrome-6465f2"
+  },
+  "rad1-2612270021e10-084": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-16",
+   "fact": "autoimmune-pancreatitis-bdf744"
+  },
+  "rad1-26122621582d0-050": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-08",
+   "fact": "splenomegaly-b75f8d"
+  },
+  "rad1-26122621582d0-058": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-06",
+   "fact": "duodenal-obstruction-06a8af"
+  },
+  "rad1-26122700355ad-033": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-15",
+   "fact": "inflamed-descending-colon-23341f"
+  },
+  "rad1-261226215690a-036": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-13",
+   "fact": "caroli-disease-531e2e"
+  },
+  "rad1-2612262024b44-071": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-04",
+   "fact": "inguinal-hernia-with-the-appendix-inside-1efca2"
+  },
+  "rad1-2612262030e14-048": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-18",
+   "fact": "cholecystoduodenal-fistula-with-gallston-731bda"
+  },
+  "rad1-2612262017f26-042": {
+   "status": "used",
+   "question": "step1-261227031653f8e6-14",
+   "fact": "splenic-hydatid-cyst-22de9d"
   }
  }
 }

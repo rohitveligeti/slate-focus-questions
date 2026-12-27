@@ -1,67 +1,70 @@
 {
  "run": "2612270316e9bd2f",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612261630c29-069": {
-   "status": "claimed"
-  },
   "rad1-2612270122d52-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "inflammation with no cause given"
   },
   "rad1-26122701049c3-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-021": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-096": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-090": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-097": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tissue thickening with no cause given"
   },
   "rad1-2612270012e3a-071": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Movement of the vocal cords"
   },
-  "rad1-2612270148bae-027": {
-   "status": "claimed"
+  "rad1-2612261630c29-069": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Mucus in a sac lined by epithelium; A T2-bright cystic parapharyngeal mass does not separate cystic schwannoma from an epithelium-lined mucous cyst on one image; two options defensible"
+  },
+  "rad1-26122621262b3-090": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Sheets of small clonal lymphocytes; Enhancing oral mass on one image cannot exclude other tumors such as lymphoma or nerve sheath tumor; histology is inferred; text alone: right at 22% and 30%"
+  },
+  "rad1-2612270013f13-061": {
+   "status": "failed",
+   "note": "The explanation calls the eye muscles 'inflamed', but the caption reports only marked enhancement of the extraocular muscles, which is nonspecific (it also occurs with tumor infiltration or congestion), so inflammation goes beyond the caption."
+  },
+  "rad1-2612262143ed4-071": {
+   "status": "failed",
+   "note": "The stem says the man has 'discomfort in the head and neck', but the caption says the lymphoma presented as painless orbital swelling."
+  },
+  "rad1-261226212503b-068": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Neural ectoderm of the forebrain; also defensible: Mesoderm of the head; finding not visible; Affected part is ambiguous: sclera (neural crest, partly mesoderm) versus optic nerve or its sheath, so more than one answer can be defended"
+  },
+  "rad1-26122701223d8-062": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Surface ectoderm of the face; also defensible: Mesoderm of the head; finding not visible; Unmarked, subtle image: absent globes versus eyelid soft-tissue or muscle disease cannot be told apart reliably on one slice, and different readings give different embryonic origins"
+  },
+  "rad1-2612262333cd6-094": {
+   "status": "used",
+   "question": "step1-2612270316e9bd2f-13",
+   "fact": "calcified-thyroid-lobe-pushing-the-trach-23a969"
+  },
+  "rad1-26122617209fb-015": {
+   "status": "used",
+   "question": "step1-2612270316e9bd2f-09",
+   "fact": "olfactory-neuroblastoma-2a3e0f"
+  },
+  "rad1-2612270055a38-097": {
+   "status": "used",
+   "question": "step1-2612270316e9bd2f-14",
+   "fact": "tumor-spread-along-the-facial-nerve-625ea0"
+  },
+  "rad1-2612261625c75-008": {
+   "status": "used",
+   "question": "step1-2612270316e9bd2f-03",
+   "fact": "mucocele-of-the-frontal-sinus-181ece"
+  },
+  "rad1-2612262155a7d-096": {
+   "status": "used",
+   "question": "step1-2612270316e9bd2f-10",
+   "fact": "avascular-necrosis-of-the-metatarsal-hea-830689"
   }
  }
 }

@@ -1,67 +1,94 @@
 {
  "run": "2612270316d2aa9b",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612270021d9c-083": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-033": {
-   "status": "claimed"
-  },
   "rad1-2612261826e3b-093": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-012": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bone cyst with no type or cause in the caption"
   },
   "rad1-2612270033928-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-039": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-073": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the thigh with no cause in the caption"
   },
   "rad1-26122701228ad-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas beside the iliac bone with no cause in the caption"
   },
   "rad1-2612262125fd6-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the arm with no cause in the caption"
+  },
+  "rad1-26122701228ad-057": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612262156138-024": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 35%"
+  },
+  "rad1-26122701487e4-073": {
+   "status": "failed",
+   "note": "confidence 55; finding not visible; Finding is subtle and unmarked on a single slice; no clear subluxation, so the answer is reached mainly by excluding other options"
+  },
+  "rad1-2612262340ee7-008": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-15",
+   "fact": "central-acetabular-fracture-dislocation-854e4e"
+  },
+  "rad1-26122621264f7-012": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-05",
+   "fact": "gas-forming-soft-tissue-infection-046e8f"
+  },
+  "rad1-2612262135cc8-014": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-11",
+   "fact": "gas-gangrene-c506fb"
+  },
+  "rad1-261226212896b-006": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-06",
+   "fact": "avascular-necrosis-of-the-metatarsal-hea-830689"
+  },
+  "rad1-2612261815c73-027": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-07",
+   "fact": "posterior-sternoclavicular-dislocation-271ff6"
   },
   "rad1-2612270116d5a-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-19",
+   "fact": "shoulder-osteoarthritis-419afa"
+  },
+  "rad1-26122700136a0-083": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-03",
+   "fact": "non-ossifying-fibroma-e638e2"
+  },
+  "rad1-2612270012e3a-039": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-09",
+   "fact": "pubic-symphysis-diastasis-8b1069"
+  },
+  "rad1-2612261513248-090": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-16",
+   "fact": "sternum-fracture-5589fe"
+  },
+  "rad1-2612270148b85-010": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-04",
+   "fact": "periprosthetic-osteolysis-7ac613"
+  },
+  "rad1-2612270021d9c-083": {
+   "status": "used",
+   "question": "step1-2612270316d2aa9b-00",
+   "fact": "coalition-of-the-foot-bones-17af83"
   }
  }
 }

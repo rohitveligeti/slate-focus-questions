@@ -1,67 +1,57 @@
 {
  "run": "2612270316362edd",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-261226212503b-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-031": {
-   "status": "claimed"
-  },
   "rad1-2612270128a91-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "inflammation with no cause in the caption"
   },
-  "rad1-2612270034f1f-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-077": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-057": {
-   "status": "claimed"
+  "rad1-261226212503b-065": {
+   "status": "failed",
+   "note": "tester chose Gallstone wearing into the gut; finding not visible"
   },
   "rad1-2612262215b45-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The key gives factor V Leiden as the cause, which the caption never mentions; the caption attributes the recurrent clot to withdrawal of anticoagulation, so the key goes beyond and conflicts with the published cause."
+  },
+  "rad1-2612270122205-077": {
+   "status": "failed",
+   "note": "The key and explanation name a gallstone eroding into the duodenum (Bouveret syndrome) as the cause, but the caption reports only gas in the gallbladder in keeping with a fistula and gastric distension, and never mentions a stone, so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122700286f3-039": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Earlier spread of tuberculosis; Both long-term peritoneal dialysis (option 0) and prior tuberculosis (option 4) are established causes of encapsulating peritoneal sclerosis, and the stem does not favor either: two right answers.; 'Earlier spread of tuberculosis' is a second defensible option, because tuberculosis (including peritoneal infection) is a recognized caus"
+  },
+  "rad1-26122700355ad-026": {
+   "status": "failed",
+   "note": "tester chose Factor V that resists protein C; finding not visible; Arterial-phase image: the round low-density liver foci can be read as metastases with malignant ascites, so options 0 and 3 are both defensible."
+  },
+  "rad1-2612262355a03-077": {
+   "status": "used",
+   "question": "step1-2612270316362edd-17",
+   "fact": "varices-from-cirrhosis-e8d0d4"
+  },
+  "rad1-26122700481b8-001": {
+   "status": "used",
+   "question": "step1-2612270316362edd-13",
+   "fact": "calcified-adrenal-glands-ba1453"
+  },
+  "rad1-2612261525fd4-047": {
+   "status": "used",
+   "question": "step1-2612270316362edd-06",
+   "fact": "parastomal-hernia-containing-stomach-aebea8"
+  },
+  "rad1-2612262237589-067": {
+   "status": "used",
+   "question": "step1-2612270316362edd-07",
+   "fact": "splanchnic-vein-thrombosis-70956e"
+  },
+  "rad1-2612262220634-031": {
+   "status": "used",
+   "question": "step1-2612270316362edd-10",
+   "fact": "pneumatosis-cystoides-intestinalis-in-sc-741568"
   }
  }
 }

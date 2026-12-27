@@ -1,67 +1,77 @@
 {
  "run": "26122703160c9e9a",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
   "rad1-26122702027e8-090": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect with no cause in the caption"
   },
   "rad1-26122700552ed-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defects in both ureters with no cause in the caption"
   },
-  "rad1-2612262020e1a-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-071": {
-   "status": "claimed"
+  "rad1-2612262030e14-065": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Bladder tears below the peritoneum; Spiky contrast on one side could also be read as an extraperitoneal leak; text alone: right at 28% and 35%"
   },
   "rad1-26122621577a8-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The stem says 18 years old, but the image looks like a voiding cystogram of an infant or small child."
   },
   "rad1-2612262337178-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-015": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
   },
   "rad1-2612262021965-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Pain from a stretched kidney capsule; also defensible: Urethral opening under the penis; finding not visible; Left ureteral reflux is also visible, so flank pain from a stretched renal capsule can be defended, and the posterior urethral finding is nonspecific"
   },
   "rad1-261226232956d-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Scar replaces the corpus spongiosum; finding not visible; The image can be read as a urethral stricture with a dilated posterior urethra (option 4) as well as a utricle cyst (option 2); with trouble passing urine as the only history, two answers are defensible."
+  },
+  "rad1-26122617256b0-071": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-01",
+   "fact": "bladder-diverticulum-e7dcb1"
+  },
+  "rad1-2612262020e1a-028": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-11",
+   "fact": "abdominal-wall-hernia-with-stomach-and-b-2a94de"
+  },
+  "rad1-2612261513248-040": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-13",
+   "fact": "extraperitoneal-bladder-rupture-e0c39c"
+  },
+  "rad1-2612262356905-042": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-06",
+   "fact": "ureteral-stricture-a9fea1"
+  },
+  "rad1-2612262139bb0-068": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-03",
+   "fact": "intraperitoneal-bladder-rupture-38323e"
+  },
+  "rad1-2612261826e3b-071": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-14",
+   "fact": "rectourethral-fistula-dacbb1"
+  },
+  "rad1-2612262041548-097": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-05",
+   "fact": "ureteral-obstruction-88e606"
+  },
+  "rad1-2612261621f7b-077": {
+   "status": "used",
+   "question": "step1-26122703160c9e9a-09",
+   "fact": "prostatic-utricle-cyst-1e212f"
   }
  }
 }

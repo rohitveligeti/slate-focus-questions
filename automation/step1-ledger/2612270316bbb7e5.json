@@ -1,67 +1,81 @@
 {
  "run": "2612270316bbb7e5",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612270021d9c-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-029": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-017": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-059": {
-   "status": "claimed"
-  },
   "rad1-261227004912c-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "skin lump, no diagnosis"
   },
   "rad1-2612270054d22-045": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules and patches, no cause"
   },
   "rad1-26122701223d8-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pleural pocket, contents not given"
   },
   "rad1-26122700211e5-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule, no diagnosis"
+  },
+  "rad1-2612270022437-037": {
+   "status": "failed",
+   "note": "Tobacco smoking is a defensible second answer: the caption gives no cause, over half of acquired adult tracheoesophageal fistulas come from esophageal or lung cancer (PMC12145205), and the explanation limits its claim to the nonmalignant type and dismisses smoking only as a lung cancer risk."
+  },
+  "rad1-2612261620373-089": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-26122700286f3-003": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612262156138-079": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Malignant epithelial cells; Second defensible option: the caption also reports a 7 cm paravertebral mass suspected to be a neoplasm, so 'Malignant epithelial cells' could fit 'the abnormal area'; the stem does not specify the pleural fluid and the explanation ignores the mass."
+  },
+  "rad1-2612261826e3b-029": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 40%"
+  },
+  "rad1-26122617256b0-059": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Tobacco smoking; A single cavitary nodule fits squamous cell cancer from smoking as well as a septic embolus from injection drug use; two right answers"
+  },
+  "rad1-261227014814c-017": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-03",
+   "fact": "pleural-plaques-ad820e"
+  },
+  "rad1-261227004912c-006": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-11",
+   "fact": "dilated-esophagus-54801e"
+  },
+  "rad1-2612262224c4e-010": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-16",
+   "fact": "diaphragmatic-hernia-5c80b2"
+  },
+  "rad1-2612270110f8b-029": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-12",
+   "fact": "empyema-7a3896"
+  },
+  "rad1-2612262157df4-062": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-06",
+   "fact": "thymoma-507d53"
+  },
+  "rad1-2612262155a7d-023": {
+   "status": "used",
+   "question": "step1-2612270316bbb7e5-07",
+   "fact": "pleural-effusion-with-pneumothorax-5c7ca4"
   }
  }
 }

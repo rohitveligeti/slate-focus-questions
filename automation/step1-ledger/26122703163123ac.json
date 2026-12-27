@@ -1,67 +1,79 @@
 {
  "run": "26122703163123ac",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-26122621262b3-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-089": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-042": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-064": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-091": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-053": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "anatomic variant"
   },
   "rad1-26122700484c0-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in hepatic vessels with no cause in the caption"
   },
   "rad1-261226215676c-070": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-075": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-051": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Free fluid pools at a low point; The fluid contains diffuse internal echoes, so pus (purulent peritonitis or abscess) is as defensible as simple free fluid; the stem gives nothing to separate them.; text alone: right at 25% and 27%"
   },
   "rad1-2612262233d3e-063": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose One bowel segment slides into the next; finding not visible; The single cropped ultrasound does not show which organ is imaged; branching bright-walled channels could be read as schistosomal periportal fibrosis as well as intussusception"
+  },
+  "rad1-26122615209e0-051": {
+   "status": "failed",
+   "note": "also defensible: Breath catches on deep palpation"
+  },
+  "rad1-2612270042188-009": {
+   "status": "used",
+   "question": "step1-26122703163123ac-10",
+   "fact": "ascites-7d5716"
+  },
+  "rad1-26122621262b3-002": {
+   "status": "used",
+   "question": "step1-26122703163123ac-00",
+   "fact": "gallstones-b57461"
+  },
+  "rad1-2612261614554-089": {
+   "status": "used",
+   "question": "step1-26122703163123ac-16",
+   "fact": "ileocolic-intussusception-3354b7"
+  },
+  "rad1-26122621150eb-070": {
+   "status": "used",
+   "question": "step1-26122703163123ac-08",
+   "fact": "gallstone-with-a-thick-gallbladder-wall-f062dc"
+  },
+  "rad1-2612270013fb3-075": {
+   "status": "used",
+   "question": "step1-26122703163123ac-14",
+   "fact": "swollen-gallbladder-with-gallstones-a872b1"
+  },
+  "rad1-2612262125a3b-085": {
+   "status": "used",
+   "question": "step1-26122703163123ac-06",
+   "fact": "liver-metastases-3845ed"
+  },
+  "rad1-2612270148932-080": {
+   "status": "used",
+   "question": "step1-26122703163123ac-09",
+   "fact": "thickened-appendix-53e7fe"
+  },
+  "rad1-261226182224c-042": {
+   "status": "used",
+   "question": "step1-26122703163123ac-02",
+   "fact": "small-bowel-obstruction-in-a-hernia-28b751"
+  },
+  "rad1-2612270054d22-053": {
+   "status": "used",
+   "question": "step1-26122703163123ac-17",
+   "fact": "free-air-under-the-diaphragm-4c0d30"
+  },
+  "rad1-26122617150d7-064": {
+   "status": "used",
+   "question": "step1-26122703163123ac-03",
+   "fact": "acute-appendicitis-c2700b"
   }
  }
 }

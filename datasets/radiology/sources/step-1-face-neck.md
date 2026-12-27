@@ -398,3 +398,172 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270306ab276a-10
 - In Eagle syndrome, an elongated styloid process or calcified stylohyoid ligament can press on the glossopharyngeal nerve. Battling the Eagle's sharp beak, Eagle syndrome; a case report <https://pubmed.ncbi.nlm.nih.gov/37132010/>
 - Image from rad1-261226212896b-044: Image: Loroch A et al. (2022), CC BY, via PubMed Central (PMC8881992). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8881992>. Published caption: "CT of the neck with contrast (axial plane) revealing a long, thick right styloid process (red arrow) consistent with a clinical diagnosis of Eagle's syndrome."
+
+## step1-2612270316b0e254-05
+- Neck abscesses can contain gas made by bacteria other than Clostridium, such as Klebsiella pneumoniae. Sookdee J et al., report of a parapharyngeal abscess with gas gangrene due to Klebsiella pneumoniae, 2023 <https://pubmed.ncbi.nlm.nih.gov/37353924/>
+- Image from rad1-2612262009a3c-004: Image: Yenigun A et al. (2016), CC BY, via PubMed Central (PMC5086371). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086371>. Published caption: "Coronal neck CT image showing cervical subcutaneous gas (white arrow) and right inflamed submandibular gland region with ductal stones (black arrow)."
+
+## step1-2612270316b0e254-19
+- Concha bullosa, an air-filled middle turbinate, is a variant in the development of the ethmoid air cells. Cantone E et al., Concha bullosa related headache disability, 2015 <https://pubmed.ncbi.nlm.nih.gov/26214765/>
+- Image from rad1-2612270049603-035: Image: Smith KD et al. (2010), CC BY, via PubMed Central (PMC2938434). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2938434>. Published caption: "Coronal CT scan demonstrating right middle concha bullosa (left arrow) and left nasal septal deviation (right arrow). No sinus inflammation is present. Also note the differences in shape of the concha: the right middle concha is larger than the left middle; the left inferior concha is larger than the right inferior concha."
+
+## step1-2612270316b0e254-15
+- The infraorbital nerve, a branch of the maxillary nerve, carries feeling from the lower eyelid, side of the nose, upper lip and upper teeth. Infraorbital Nerve Block (StatPearls) <https://www.statpearls.com/point-of-care/25724>
+- The infraorbital nerve runs in the roof of the maxillary sinus. <https://pmc.ncbi.nlm.nih.gov/articles/PMC6951102/>
+- Image from rad1-2612262139bb0-004: Image: Cellina M et al. (2022), CC BY, via PubMed Central (PMC8755868). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755868>. Published caption: "Coronal reconstruction with the bone algorithm of a left lateral orbito-zygomatic fracture. Coexistence of fracture of the orbital floor and the lateral wall (white arrows), fracture of the lateral wall of the left maxillary sinus (empty arrow), and fracture of the zygomatic arch, with medial intraorbital displacement. Presence of intraorbital emphysema (arrowhead) and hemosinus (asterisk)"
+
+## step1-2612270316b0e254-12
+- A rhinolith has a central nidus that calcifies, producing a calcium-rich stone in the nasal cavity. Chatziavramidis A et al., Longstanding rhinolith leading to anatomical alterations of the ipsilateral inferior nasal meatus and turbinate, 2010 <https://pubmed.ncbi.nlm.nih.gov/22798515/>
+- Image from rad1-2612270022437-020: Image: Al Mastour AS et al. (2012), CC BY, via PubMed Central (PMC3532909). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3532909>. Published caption: "CT showing rhinolith."
+
+## step1-2612270316b0e254-01
+- An oroantral communication is an abnormal opening between the mouth and the maxillary sinus, seen as a break in the sinus floor. Shahrour R et al., Oroantral communication, its causes, complications, treatments and radiographic features: A pictorial review, 2021 <https://pubmed.ncbi.nlm.nih.gov/34621658/>
+- Image from rad1-2612270021e10-079: Image: Chebbi K et al. (2022), CC BY, via PubMed Central (PMC8789470). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8789470>. Published caption: "Cone-beam computed tomography (coronal cut) showing the maxillary defect, connecting the oral cavity to the left maxillary sinus and the nasal fossae."
+
+## step1-2612270316b0e254-04
+- A cystic hygroma generally results when lymph sacs do not connect with the jugular lymph channels or the veins they drain into. Torres-Palomino G et al., Airway obstruction due to cystic hygroma in a newborn, 2014 <https://pubmed.ncbi.nlm.nih.gov/29421256/>
+- Image from rad1-26122616158d9-083: Image: Figaro N et al. (2020), CC BY, via PubMed Central (PMC7512093). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512093>. Published caption: "Axial computed tomography showing left cervical cystic hygroma."
+
+## step1-2612270316b0e254-18
+- A pharyngeal pouch forms when the lining pushes out through a weak area in the back wall of the throat. Daza Castro EM et al., Multimodal endoscopic management of esophageal perforations as a complication of peroral endoscopic myotomy for a Zenker's diverticulum, 2023 <https://pubmed.ncbi.nlm.nih.gov/37312755/>
+- Image from rad1-2612270011c2d-069: Image: Samargandy S et al. (2019), CC BY, via PubMed Central (PMC6662433). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6662433>. Published caption: "Axial CT scan image of the neck with contrast confirming the diverticulum arising from the midline that is directed towards the left side."
+
+## step1-2612270316b0e254-17
+- The auriculotemporal nerve supplies the temporomandibular joint, the temple, the auricle and the external acoustic meatus. Komarnitki I et al., Clinical anatomy of the auriculotemporal nerve in the area of the infratemporal fossa, 2012 <https://pubmed.ncbi.nlm.nih.gov/22936556/>
+- Image from rad1-2612262124a08-080: Image: Ferrazzo KL et al. (2013), CC BY, via PubMed Central (PMC3870132). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870132>. Published caption: "Subchondral cysts called Ely's cysts (arrows)."
+
+## step1-2612270316b0e254-14
+- The recurrent laryngeal nerve climbs in the groove between the trachea and esophagus and supplies nearly all the muscles that move the vocal cords. StatPearls chapter on the recurrent laryngeal nerve <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-2612262156138-096: Image: Merante-Boschin I et al. (2009), CC BY, via PubMed Central (PMC2726549). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726549>. Published caption: "Computed tomography scan on admission (at thoracic inlet level) showing signs of cervical-mediastinal hematoma (black arrows) in the right prevertebral and paratracheal space. A marked midline shifting and compression of the trachea is evident."
+
+## step1-2612270316b0e254-13
+- In mucormycosis, broad aseptate hyphae invade blood vessels, and the clots that follow cause ischemia and necrosis. Rhinocerebral Mucormycosis (StatPearls) <https://www.statpearls.com/point-of-care/28521>
+- Image from rad1-2612262124a08-069: Image: Eubank TA et al. (2021), CC BY, via PubMed Central (PMC8668347). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8668347>. Published caption: "Patient 3 MRI image mucromycosis growth in sinuses."
+
+## step1-26122703167d61bf-01
+- Primary hyperparathyroidism comes from uncontrolled release of PTH, usually by a solitary parathyroid adenoma. Iglesias P et al., Current treatments in the management of patients with primary hyperparathyroidism, 2009 <https://pubmed.ncbi.nlm.nih.gov/19240283/>
+- Image from rad1-26122622286c6-028: Image: Kumar Gupta S et al. (2012), CC BY, via PubMed Central (PMC3693646). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3693646>. Published caption: "Planar Image of 99mTc MIBI Scan Demonstrate Abnormal Activity in Parathyroid Adenoma (Black Arrow)."
+
+## step1-26122703167d61bf-18
+- Pus in an abscess is a buildup of fluid, living and dead white blood cells, dead tissue, and bacteria or other foreign material. MedlinePlus Medical Encyclopedia, Abscess <https://medlineplus.gov/ency/article/001353.htm>
+- Image from rad1-26122616158d9-017: Image: Dá Mesquita Faustino F et al. (2021), CC BY, via PubMed Central (PMC8681889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8681889>. Published caption: "Sagittal view of the abscess (arrows)From: Ana Sofia Costa, Department of Radiology, Hospital Prof. Doutor Fernando Fonseca"
+
+## step1-26122703167d61bf-19
+- Silent sinus syndrome shows a small, opacified sinus, a displaced uncinate process and a lowered orbital floor, and causes the eye to sink back. Pula JH et al., Silent sinus syndrome, 2014 <https://pubmed.ncbi.nlm.nih.gov/25237931/>
+- Image from rad1-2612270025f03-019: Image: Guillen DE et al. (2013), CC BY, via PubMed Central (PMC3895836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3895836>. Published caption: "Examination reveals an asymmetrically smaller and completely opacified left maxillary sinus with left-sided periosteal thickening, as well as lateral bowing/bone remodeling of the uncinate process."
+
+## step1-26122703167d61bf-07
+- Air forced into the tissue during a dental procedure can travel along the fascial planes and cause subcutaneous emphysema of the neck. Brzycki RM et al., Case Report: Subcutaneous Emphysema and Pneumomediastinum Following Dental Extraction, 2021 <https://pubmed.ncbi.nlm.nih.gov/33560953/>
+- Image from rad1-2612270122d52-041: Image: Soares DS et al. (2015), CC BY, via PubMed Central (PMC4568067). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4568067>. Published caption: "Axial computed tomography showing subcutaneous emphysema in the neck"
+
+## step1-26122703167d61bf-17
+- The thyroid descends through the thyroglossal duct, which normally closes; a duct that fails to close can form a cyst. Manzano JA et al., Total persistence of thyroglossal duct with direct communication between cyst and foramen caecum, 2005 <https://pubmed.ncbi.nlm.nih.gov/16273414/>
+- Image from rad1-26122700592be-085: Image: Alarfaj AA et al. (2021), CC BY, via PubMed Central (PMC8720604). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720604>. Published caption: "Axial cross section of a soft-tissue window CT image of the TGDC."
+
+## step1-26122703167d61bf-00
+- Antibodies that stimulate the TSH receptor are a specific marker of Graves disease. Kahaly GJ et al., Management of Graves Thyroidal and Extrathyroidal Disease: An Update, 2020 <https://pubmed.ncbi.nlm.nih.gov/32929476/>
+- Image from rad1-2612262143ed4-062: Image: Wong M et al. (2018), CC BY, via PubMed Central (PMC6132101). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132101>. Published caption: "Radionuclide (Technetium‐Labeled) Thyroid Scan Consistent with Graves’ Disease"
+
+## step1-26122703167d61bf-09
+- Pneumoparotid is air blown backward into the Stensen duct and the parotid gland, for example by puffing out the cheeks. Yoshida K et al., Etiology of Pneumoparotid: A Systematic Review, 2022 <https://pubmed.ncbi.nlm.nih.gov/36614949/>
+- Image from rad1-26122700570b5-073: Image: Gray SC et al. (2020), CC BY, via PubMed Central (PMC7433264). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7433264>. Published caption: "Magnified axial non-contrasted computed tomography with soft tissue window again demonstrates the gas-filled branching parotid ductal pattern (white arrow). The left parotid gland appears otherwise morphologically normal, with no features of inflammation."
+
+## step1-2612270316e9bd2f-13
+- The recurrent laryngeal nerve passes behind the thyroid lobe in the tracheoesophageal groove and supplies nearly all the intrinsic muscles of the larynx. StatPearls chapter on the recurrent laryngeal nerve <https://www.statpearls.com/point-of-care/21480>
+- Image from rad1-2612262333cd6-094: Image: Patten DK et al. (2017), CC BY, via PubMed Central (PMC5397626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5397626>. Published caption: "T1 MRI of neck showing invasion of trachea."
+
+## step1-2612270316e9bd2f-09
+- Olfactory neuroblastoma arises from the olfactory epithelium and is found in the upper nasal cavity. Cohen ZR et al., Misdiagnosis of olfactory neuroblastoma, 2002 <https://pubmed.ncbi.nlm.nih.gov/16119901/>
+- Image from rad1-26122617209fb-015: Image: Kunimatsu A et al. (2017), CC BY, via PubMed Central (PMC5540006). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5540006>. Published caption: "Olfactory neuroblastoma in a 38-year-old man. Coronal post-contrast, fat-suppressed, T1-weighted image shows homogenously enhancing tumor in the right nasal cavity with intracranial extension (arrow)."
+
+## step1-2612270316e9bd2f-14
+- The facial nerve supplies the orbicularis oculi, the muscle that closes the eyelids. StatPearls, Anatomy, Head and Neck: Orbicularis Oculi Muscle <https://www.statpearls.com/point-of-care/26287>
+- Image from rad1-2612270055a38-097: Image: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "T1 weighted contrast-enhanced axial MR image with fat saturation shows the lesion involving the region of the left stylomastoid foramen (arrow), indicating perineural spread via the facial nerve."
+
+## step1-2612270316e9bd2f-03
+- A mucocele is a mucus-filled cystic lesion caused by a blocked sinus opening, with an epithelial lining on histology. Alawadhi R et al., Endoscopic Management of a Right Maxillary Sinus Mucocele With Palatal and Medial Wall Erosion, 2026 <https://pubmed.ncbi.nlm.nih.gov/41773160/>
+- Image from rad1-2612261625c75-008: Image: Aydin E et al. (2006), CC BY, via PubMed Central (PMC1458354). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1458354>. Published caption: "Coronal magnetic resonance imaging demonstrating a frontal mucocele and an orbital cystic mass."
+
+## step1-2612270316e9bd2f-10
+- In osteonecrosis, dead osteocytes leave empty lacunae, and the percentage of empty lacunae on histology is used to measure severity in the femoral head. Applying deep learning to quantify empty lacunae in histologic sections of osteonecrosis of the femoral head (PubMed) <https://pubmed.ncbi.nlm.nih.gov/34676596/>
+- Image from rad1-2612262155a7d-096: Image: Emeršič N et al. (2021), CC BY, via PubMed Central (PMC8710718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8710718>. Published caption: "Magnetic resonance imaging of the girl's mandible (T1 TSE fat sat contrast medium sequence) showed areas of bone necrosis (star) with peripheral reactive bone contrast enhancement (arrows) and enhancement of the soft tissue edema (arrowheads)."
+
+## step1-26122703160768bd-19
+- The inferior alveolar nerve runs through the mandible and carries sensation from the teeth, gums, lower lip and chin. StatPearls: Anatomy, Head and Neck: Alveolar Nerve <https://www.ncbi.nlm.nih.gov/books/NBK546712/>
+- Image from rad1-26122701049c3-055: Image: Tecco S et al. (2014), CC BY, via PubMed Central (PMC4206860). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4206860>. Published caption: "First orthopantomograph, before the patient came to our attention: a general dentist had suggested the extraction of the impacted left lower first molar (in the blue circle), after viewing this orthopantomograph."
+
+## step1-26122703160768bd-10
+- Supernumerary teeth are attributed to an overactive dental lamina that forms additional tooth germs. Consolaro A et al., Supernumerary teeth in patients with cleft lip and palate, Dental Press J Orthod 2021, doi:10.1590/2177-6709.26.4.e21ins4 <https://pubmed.ncbi.nlm.nih.gov/34524382/>
+- Image from rad1-2612270054d22-010: Image: Mitsea A et al. (2015), CC BY, via PubMed Central (PMC4663060). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4663060>. Published caption: "A distomolar located in the lower right area."
+
+## step1-26122703160768bd-15
+- Airway resistance rises as the cross-sectional area of the subglottic airway falls. Lin EL et al., Relationship between degree of obstruction and airflow limitation in subglottic stenosis, Laryngoscope 2018, doi:10.1002/lary.27006 <https://pubmed.ncbi.nlm.nih.gov/29171660/>
+- Image from rad1-2612262024b44-060: Image: Patel JJ et al. (2017), CC BY, via PubMed Central (PMC5259656). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5259656>. Published caption: "Hospital day 0 posterior-anterior chest radiograph demonstrating subglottic stenosis, known as Steeple sign (between red arrows)."
+
+## step1-26122703160768bd-17
+- Gardner syndrome, with colonic polyps and multiple osteomas, is caused by variants in the APC gene. StatPearls, Gardner Syndrome <https://www.ncbi.nlm.nih.gov/books/NBK482342/>
+- Image from rad1-2612261614554-011: Image: Tarsitano A et al. (2021), CC BY, via PubMed Central (PMC8658100). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8658100>. Published caption: "Plain radiography showing a peripheral osteoma involving the mandibular body."
+
+## step1-26122703160768bd-09
+- The retropharyngeal space is bounded in front by the buccopharyngeal fascia. MRI of acute neck infections: evidence summary and pictorial review <https://pmc.ncbi.nlm.nih.gov/articles/PMC9826778/>
+- Image from rad1-261226161402e-076: Image: Sharma SB et al. (2012), CC BY, via PubMed Central (PMC3542898). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542898>. Published caption: "Lateral neck radiographic image (barium swallow study) of a patient who developed retropharyngeal abscess secondary to fish bone ingestion trauma."
+
+## step1-26122703160768bd-03
+- The osteoclast, which forms from monocyte-macrophage precursors under M-CSF and RANK ligand, is the main cell that resorbs alveolar bone in periodontitis. Mechanisms of Bone Resorption in Periodontitis <https://pubmed.ncbi.nlm.nih.gov/26065002/>
+- Image from rad1-2612270148fb2-077: Image: Joshi S et al. (2013), CC BY, via PubMed Central (PMC3758839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3758839>. Published caption: "Orthopantomography revealed generalized bone loss."
+
+## step1-26122703160768bd-08
+- The cricopharyngeus is the main part of the upper esophageal sphincter and relaxes to let a bolus enter the esophagus. StatPearls, Anatomy, Head and Neck, Swallowing <https://www.ncbi.nlm.nih.gov/books/NBK554405/>
+- Image from rad1-2612270021d9c-020: Image: Kunieda K et al. (2021), CC BY, via PubMed Central (PMC7981674). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981674>. Published caption: "Videofluoroscopic examination of swallowing 14 mo after onset. Presence of a severe bolus residue in the pyriform sinus owing to weak pharyngeal contraction and an impaired UES relaxation (arrowhead)"
+
+## step1-2612270316e7a139-04
+- In apical periodontitis, RANKL activates the osteoclasts that resorb bone around the root tip. Pathogenesis of Apical Periodontitis: a Literature Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC3886078/>
+- Image from rad1-2612270012e3a-070: Image: Arruda JA et al. (2016), CC BY, via PubMed Central (PMC5141330). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5141330>. Published caption: "Periapical radiograph showing radiopaque image of the roots of teeth 21 and 22, which are compatible with root canal filling material, obtained from a radiolucent image of the blurred boundaries in the region of the upper incisors."
+
+## step1-2612270316e7a139-07
+- The inferior alveolar nerve runs through the mandible and carries sensation from the teeth, gums, lower lip and chin. StatPearls: Anatomy, Head and Neck: Alveolar Nerve <https://www.ncbi.nlm.nih.gov/books/NBK546712/>
+- Image from rad1-2612261621f7b-091: Image: Shi S et al. (2014), CC BY, via PubMed Central (PMC4114718). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4114718>. Published caption: "Initial panoramic radiograph showing a radiolucent lesion with a moth-eaten margin in the right mandible. The lesion resulted in the fracture of the mandible. The involved teeth appear to be floating on the lesion."
+
+## step1-2612270316e7a139-19
+- Phleboliths are calcified thrombi that can form where venous blood flow stagnates. Uzun, Venous malformation with multiple phleboliths: A case report, 2017 <https://pubmed.ncbi.nlm.nih.gov/27822573/>
+- Image from rad1-2612270049603-020: Image: Opoko U et al. (2021), CC BY, via PubMed Central (PMC8260862). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8260862>. Published caption: "X-ray showing radiopaque images (phleboliths) in the right mandible."
+
+## step1-2612270316e7a139-08
+- A bone island (enostosis) is a focus of mature compact bone within cancellous bone. Bone island (enostosis): current concept, a review <https://pubmed.ncbi.nlm.nih.gov/7747175/>
+- Image from rad1-2612270021e10-064: Image: Alfahad S et al. (2021), CC BY, via PubMed Central (PMC8302511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302511>. Published caption: "Dental panoramic tomographs showing DBIs (see arrows) on the mandibular right quadrants, apical to LR6 (case 11)"
+
+## step1-2612270316e7a139-14
+- In spontaneous pneumomediastinum, gas can track between fascial planes into the neck and reach the retropharyngeal space. A Rare Complication of Asthma: Retropharyngeal Emphysema, Subcutaneous Emphysema, and Pneumomediastinum <https://pubmed.ncbi.nlm.nih.gov/33094065/>
+- Image from rad1-2612270148474-089: Image: Cho TJ et al. (2010), CC BY, via PubMed Central (PMC2988177). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2988177>. Published caption: "Lateral neck X-ray of case 2 reveals emphysema in the prevertebral space"
+
+## step1-2612270316e7a139-05
+- Tooth agenesis, which includes hypodontia, oligodontia and anodontia, is caused by disturbances and gene mutations that occur during odontogenesis. A review on non-syndromic tooth agenesis associated with PAX9 mutations <https://pubmed.ncbi.nlm.nih.gov/29628999/>
+- Image from rad1-26122700429ad-046: Image: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2276222). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2276222>. Published caption: "Radiographic pantogram showed total anodontia, in addition there was inverted V shaped dysplastic mental protuberance (arrow)."
+
+## step1-26122703164356f8-06
+- The mandibular processes, which meet in the midline, arise from the first pharyngeal arch. Rinkoff and Adlard, Embryology, Craniofacial Growth, And Development (StatPearls) <https://www.ncbi.nlm.nih.gov/sites/books/NBK572156/>
+- Image from rad1-2612262034a81-005: Image: Bhat SV et al. (2022), CC BY, via PubMed Central (PMC9440992). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440992>. Published caption: "OPG image obtained at presentation. Orthopantomogram (OPG) revealing a right parasymphysis and left subcondylar fracture (arrows)"
+
+## step1-26122703164356f8-09
+- Root fractures are defined as fractures involving the dentin, cementum and pulp. A review of root fractures: diagnosis, treatment and prognosis <https://pubmed.ncbi.nlm.nih.gov/22238994/>
+- Image from rad1-2612262124a08-025: Image: Taori P et al. (2022), CC BY, via PubMed Central (PMC9482384). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9482384>. Published caption: "Preoperative radiograph showing horizontal root fracture at the junction of apical and middle third of maxillary left central incisor"
+
+## step1-26122703164356f8-04
+- Piriform sinus fistulae arise from disturbed development of the fetal third and fourth branchial pouches and are mostly on the left. Right-sided pyriform sinus fistula: a case report and review of the literature <https://pubmed.ncbi.nlm.nih.gov/22953130/>
+- Image from rad1-261227002808b-032: Image: Kotwica AO et al. (2020), CC BY, via PubMed Central (PMC7733250). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7733250>. Published caption: "Barium swallow with rapid sequencing images showing a 4 cm. blind-ended sinus from the apex of the left piriform fossa extending inferiorly in relation to the deep aspect of the lobe of the thyroid. Additional imaging was undertaken with ultrasound"
+
+## step1-26122703164356f8-19
+- Mutations of PAX9 and MSX1 have been identified as main causes of hypodontia and oligodontia. A review on non-syndromic tooth agenesis associated with PAX9 mutations <https://pubmed.ncbi.nlm.nih.gov/29628999/>
+- Image from rad1-26122701481a3-057: Image: Sankar AS et al. (2010), CC BY, via PubMed Central (PMC4993831). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4993831>. Published caption: "Orthopantamograph showing, missing permanent mandibular right and left lateral incisors and permanent maxillary left lateral incisor crypts"
+
+## step1-26122703164356f8-10
+- The nasopalatine nerve innervates the upper incisor region and leaves its canal at the front of the palate. Bilateral endoscopic endonasal marsupialization of nasopalatine duct cyst <https://pubmed.ncbi.nlm.nih.gov/25918636/>
+- Image from rad1-261227000371d-070: Image: Alarcón J et al. (2022), CC BY, via PubMed Central (PMC9406540). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406540>. Published caption: "Panoramic X-ray. Bimaxillary partial edentulousness. Presence of multiple root remnants. The presence of supernumerary tooth located between teeth 1.1 and 2.1 is observed. Yellow arrows—location of mesiodens."
+
+## step1-26122703164356f8-03
+- Primary failure of eruption, a failure of teeth to erupt fully despite a clear path, is associated with variants of the PTH1R gene. Primary failure of eruption (PFE): a systematic review <https://pubmed.ncbi.nlm.nih.gov/29544499/>
+- Image from rad1-261227001077c-043: Image: Roulias P et al. (2022), CC BY, via PubMed Central (PMC9222051). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222051>. Published caption: "Patient’s orthopantomography presenting Primary Failure of Eruption in all four dental quadrants."
+
+## step1-26122703164356f8-12
+- A posterior superior alveolar nerve block is used to numb the upper third molar region for extraction. Posterior superior alveolar nerve block alone in the extraction of upper third molars: a prospective clinical study <https://pubmed.ncbi.nlm.nih.gov/37559667/>
+- Image from rad1-2612270021e10-090: Image: Abu-Mostafa N et al. (2015), CC BY, via PubMed Central (PMC4554248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4554248>. Published caption: "The right inverted upper third molar."

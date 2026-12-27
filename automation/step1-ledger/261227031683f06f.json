@@ -1,67 +1,88 @@
 {
  "run": "261227031683f06f",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612262126cee-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-013": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-008": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-009": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-019": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel swelling with no cause in the caption"
   },
   "rad1-261227004912c-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel wall thickening with no cause in the caption"
   },
   "rad1-26122700211e5-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fragments of unknown nature"
+  },
+  "rad1-2612262030e14-050": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 32%"
+  },
+  "rad1-26122616158d9-025": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 28%"
+  },
+  "rad1-2612262319dac-002": {
+   "status": "failed",
+   "note": "tester chose Infection of the peritoneal cavity; Two defensible answers: the tip lies in or against the liver, so liver abscess is as defensible as peritonitis"
+  },
+  "rad1-2612270021d9c-008": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 37%"
+  },
+  "rad1-2612262354cff-019": {
+   "status": "used",
+   "question": "step1-261227031683f06f-13",
+   "fact": "superior-mesenteric-artery-syndrome-95f8d2"
+  },
+  "rad1-2612262126cee-049": {
+   "status": "used",
+   "question": "step1-261227031683f06f-00",
+   "fact": "indirect-inguinal-hernia-a927c0"
+  },
+  "rad1-2612262045e18-013": {
+   "status": "used",
+   "question": "step1-261227031683f06f-03",
+   "fact": "diaphragmatic-hernia-8b41e4"
+  },
+  "rad1-2612262157ca5-026": {
+   "status": "used",
+   "question": "step1-261227031683f06f-17",
+   "fact": "colonic-varices-d5b672"
+  },
+  "rad1-2612261530834-074": {
+   "status": "used",
+   "question": "step1-261227031683f06f-10",
+   "fact": "gallstone-in-the-duodenum-41209d"
+  },
+  "rad1-2612262143ed4-039": {
+   "status": "used",
+   "question": "step1-261227031683f06f-12",
+   "fact": "hepatocellular-carcinoma-in-the-inferior-c4e115"
+  },
+  "rad1-2612270028b94-044": {
+   "status": "used",
+   "question": "step1-261227031683f06f-01",
+   "fact": "misplaced-gastrostomy-tube-71b1c6"
+  },
+  "rad1-26122700570b5-046": {
+   "status": "used",
+   "question": "step1-261227031683f06f-18",
+   "fact": "adrenal-adenoma-05ee9f"
+  },
+  "rad1-26122700592be-041": {
+   "status": "used",
+   "question": "step1-261227031683f06f-07",
+   "fact": "stomach-greatly-stretched-by-food-1f8511"
+  },
+  "rad1-2612270148148-009": {
+   "status": "used",
+   "question": "step1-261227031683f06f-09",
+   "fact": "peritoneal-metastases-0316e5"
   }
  }
 }

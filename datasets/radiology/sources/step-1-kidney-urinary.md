@@ -254,3 +254,93 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122702428bcff2-05
 - The perirenal space is shaped like an inverted cone, contains the kidney and adrenal gland, and is bounded by the anterior and posterior renal fasciae. Coffin et al., Radioanatomy of the retroperitoneal space, Diagn Interv Imaging 2015 <https://pubmed.ncbi.nlm.nih.gov/25547251/>
 - Image from rad1-2612270128199-089: Image: Li Q et al. (2015), CC BY, via PubMed Central (PMC4627350). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4627350>. Published caption: "Abnormal perinephric gas shadowing (arrow)"
+
+## step1-2612270316cfcceb-10
+- In polycystic kidney disease, cAMP promotes cyst enlargement by stimulating epithelial proliferation and chloride-driven fluid secretion. Cyclic AMP-mediated cyst expansion, Biochim Biophys Acta <https://pubmed.ncbi.nlm.nih.gov/21118718/>
+- Image from rad1-2612261620821-003: Image: Shiza ST et al. (2021), CC BY, via PubMed Central (PMC8046683). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046683>. Published caption: "CT abdomen showing multiple varying-sized cysts replacing parenchyma in both kidneys and liver (blue arrows).CT; computed tomography."
+
+## step1-2612270316cfcceb-06
+- Organisms infecting the bladder can ferment glucose and release gases such as carbon dioxide, which collect in the bladder wall and lumen. Emphysematous Cystitis, Cureus 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7772176>
+- Image from rad1-26122700571c6-043: Image: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5734085). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734085>. Published caption: "Gas surround the bladder wall on computed tomography."
+
+## step1-2612270316cfcceb-00
+- Acute renal and splenic infarctions can result from obstruction or decrease of renal and splenic arterial flow. Case Report: Acute Renal and Splenic Infarctions Secondary to Atrial Fibrillation, 2022 <https://pubmed.ncbi.nlm.nih.gov/35686039/>
+- Image from rad1-26122621262b3-008: Image: Aoki R et al. (2021), CC BY, via PubMed Central (PMC8639547). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8639547>. Published caption: "Abdominal contrast-enhancement computed tomography with partial resuscitative endovascular balloon occlusion of the aorta in Zone I in a patient with multiple traumas showing no enhancement in the left kidney (arrow). The left renal artery was irregular and occluded (vascular injury) (arrowhead)"
+
+## step1-2612270316cfcceb-18
+- A pelvic kidney results when the developing kidney fails to ascend from the pelvis. Eid et al., Pelvic Kidney: A Review of the Literature, Cureus 2018 <https://pubmed.ncbi.nlm.nih.gov/30109168/>
+- Image from rad1-2612262139bb0-001: Image: Ahmadi A et al. (2022), CC BY, via PubMed Central (PMC9379214). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9379214>. Published caption: "Coronal view CT abdomen showing left pelvic kidney with staghorn stone (red arrow) and normally located right kidney (green arrow)"
+
+## step1-2612270316cfcceb-14
+- Renal arteriovenous shunts are abnormal communications between renal arteries and veins that bypass the capillaries. Imaging and endovascular interventions in renal arteriovenous shunts, 2025 <https://pubmed.ncbi.nlm.nih.gov/40658468/>
+- Image from rad1-2612262355530-019: Image: Lee KYG et al. (2019), CC BY, via PubMed Central (PMC6726184). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6726184>. Published caption: "Contrast CT Urogram (arterial phase-coronal). At least two direct fistula sites seen from left renal artery leading to dilated left renal vein (arrows)."
+
+## step1-2612270316cfcceb-07
+- A grade IV kidney injury is a laceration that reaches the collecting system, which lets urine leak out. Conservative management of grade IV renal injury with complete transection: a case report <https://pmc.ncbi.nlm.nih.gov/articles/PMC2531172>
+- Image from rad1-2612270005409-032: Image: Sayedin H et al. (2021), CC BY, via PubMed Central (PMC8654142). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654142>. Published caption: "Axial contrast CT scan showing extravasation of the contrast at the left renal pelvis one week post traumatic injury (red arrow)"
+
+## step1-2612270316cfcceb-09
+- A simple renal cyst has a smooth wall lined by a single layer of epithelial cells. How simple are 'simple renal cysts'? (PMC4158337) <https://pmc.ncbi.nlm.nih.gov/articles/PMC4158337/>
+- Image from rad1-26122616190a6-073: Image: Kobayashi K et al. (2022), CC BY, via PubMed Central (PMC8889350). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8889350>. Published caption: "CT showed the recurrence of the renal cyst, measuring 148 mm in diameter."
+
+## step1-2612270316cfcceb-16
+- The inferior vena cava forms by fusion and regression of the posterior cardinal, subcardinal, supracardinal and vitelline veins, and its renal segment comes from subcardinal and supracardinal connections. The inferior vena cava: anatomical variants and acquired pathologies, Insights into Imaging 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8405820/>
+- Image from rad1-2612262224c4e-031: Image: Hussain A et al. (2021), CC BY, via PubMed Central (PMC8592782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592782>. Published caption: "Sagittal contrast-enhanced CT with intravenous and oral contrast demonstrates the split of the IVC at the level of the L1 vertebral body with a pre-isthmic IVC (white arrow) and a posterior IVC (red arrow) which closely approximates the horseshoe kidney before rejoining at the level of the L5 vertebral body.IVC: inferior vena cava"
+
+## step1-2612270316cfcceb-19
+- Ischemia in most organs except the brain causes coagulative necrosis, in which the cell architecture is preserved. StatPearls, Necrosis Pathology <https://www.statpearls.com/point-of-care/81546>
+- Image from rad1-26122621150eb-042: Image: Al-Mondhiry J et al. (2020), CC BY, via PubMed Central (PMC7683143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683143>. Published caption: "CT angiogram of the abdomen (arterial phase) showing left superior renal infarction and splenic infarction."
+
+## step1-26122703160c9e9a-01
+- A bladder diverticulum is a herniation of the bladder mucosa through the muscular layer. Large bladder diverticulum causing direct extrinsic compression of the left ureter, 2024 <https://pubmed.ncbi.nlm.nih.gov/39026532/>
+- Image from rad1-26122617256b0-071: Image: Chandhoke RA et al. (2015), CC BY, via PubMed Central (PMC4996560). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996560>. Published caption: "Preoperative voiding cystourethrogram (VCUG) showing ballooning of large left bladder diverticulum measuring 400 mL based on post void residual urine volume."
+
+## step1-26122703160c9e9a-11
+- Abdominal wall hernias are associated with altered collagen metabolism, shown by a decreased ratio of type I to type III collagen. Henriksen et al., Connective tissue alteration in abdominal wall hernia. Br J Surg 2011 <https://pubmed.ncbi.nlm.nih.gov/21104706/>
+- Image from rad1-2612262020e1a-028: Image: Caserta NMG et al. (2021), CC BY, via PubMed Central (PMC7863710). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7863710>. Published caption: "Cystourethrography showing a right inguinal hernia containing part of the bladder visible only in the post-micturition phase. Image courtesy of Dr. Paulo Wiermann."
+
+## step1-26122703160c9e9a-13
+- Extraperitoneal bladder rupture is associated with pelvic fractures and stays confined to the extraperitoneal space. Traumatic extraperitoneal bladder rupture in the absence of pelvic fracture, 2022 <https://pubmed.ncbi.nlm.nih.gov/35653943/>
+- Image from rad1-2612261513248-040: Image: Lumen N et al. (2018), CC BY, via PubMed Central (PMC6312620). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6312620>. Published caption: "Conventional cystography: massive extraperitoneal extravasation at the bladder neck."
+
+## step1-26122703160c9e9a-06
+- Ureteral stricture is characterized by fibrotic remodeling of the ureteral wall. Attenuated crosstalk between urothelium and fibroblasts promotes ureteral stricture development, 2026 <https://pubmed.ncbi.nlm.nih.gov/41924262/>
+- After ureteral injury in rats, fibroblast proliferation and collagen deposition lead to a scar stricture. <https://pubmed.ncbi.nlm.nih.gov/42154419/>
+- Image from rad1-2612262356905-042: Image: Gite VA et al. (2016), CC BY, via PubMed Central (PMC4920567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4920567>. Published caption: "RGP showing left upper ureteric stricture."
+
+## step1-26122703160c9e9a-03
+- A full bladder is more prone to rupture, and the dome is the most affected place. Bladder Injuries in Pediatric Age: A 12-Year Experience in a Tertiary Center, 2025 <https://pubmed.ncbi.nlm.nih.gov/41116927/>
+- Image from rad1-2612262139bb0-068: Image: Pal BC et al. (2007), CC BY, via PubMed Central (PMC2721581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721581>. Published caption: "Cystogram showing contrast in the peritoneal cavity suggesting intraperitoneal rupture of the bladder"
+
+## step1-26122703160c9e9a-14
+- A rectourethral fistula often causes pneumaturia, fecaluria and urinary tract infections. A systematic review on the surgical management of acquired rectourethral fistula, 2026 <https://pubmed.ncbi.nlm.nih.gov/40579441/>
+- Image from rad1-2612261826e3b-071: Image: Ventura FL et al. (2021), CC BY, via PubMed Central (PMC8381446). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381446>. Published caption: "VCUG demonstrating evidence of fistulous communication of the urethra and rectum.VCUG: voiding cystourethrogram"
+
+## step1-26122703160c9e9a-05
+- Ureteral obstruction raises pressure in the renal pelvis and stretches the renal capsule, which stimulates pain and stretch receptors. StatPearls, Ureterolithiasis <https://statpearls.com/point-of-care/30818>
+- Image from rad1-2612262041548-097: Image: Joshi P et al. (2021), CC BY, via PubMed Central (PMC8321762). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8321762>. Published caption: "Retrograde pyelogram showed a complete occlusion (~2 centimeters in length) of the proximal ureter. Contrast examination showed a tortuous proximal ureter with kinking."
+
+## step1-26122703160c9e9a-09
+- Prostatic utricle cysts occur most often in males with perineal or penoscrotal hypospadias. Robotic-assisted excision of a prostatic utricle cyst in a 12-month boy with proximal hypospadias, 2020 <https://pubmed.ncbi.nlm.nih.gov/32893163/>
+- Image from rad1-2612261621f7b-077: Image: Priyadarshi V et al. (2013), CC BY, via PubMed Central (PMC3754401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3754401>. Published caption: "Figure 2: Voiding Cysturethrogram showing utricle cyst posterior to bladder and communicating with prostatic urethra"
+
+## step1-2612270316a55732-19
+- Pyelonephritis generally results from an ascending infection that spreads from the bladder up to the kidney. StatPearls, Acute Pyelonephritis <https://pubmed.ncbi.nlm.nih.gov/30137822/>
+- Image from rad1-2612270048b26-029: Image: Anfigeno L et al. (2021), CC BY, via PubMed Central (PMC8196731). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8196731>. Published caption: "Patient with fUTI: signs of acute parenchymal involvement (multiple focal renal lesions) detected by DWI (b-value diffusion = 1000)."
+
+## step1-2612270316a55732-06
+- The prostate arises from the urogenital sinus under the influence of testicular androgens. The role of Sox9 in prostate development, 2008 <https://pubmed.ncbi.nlm.nih.gov/18557758/>
+- Prostatic buds arise from the urogenital sinus epithelium at about 10 weeks of gestation. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7768987>
+- Image from rad1-2612262156138-025: Image: Ghafoori M et al. (2013), CC BY, via PubMed Central (PMC3955518). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3955518>. Published caption: "Axial T2w. image of prostate gland: A hyposignal tumoral mass is noted at the right side of prostate. The capsule of prostate is disrupted with invasion of tumor to periprostatic fat, neurovascular bundle and Denonvillier’s fascia."
+
+## step1-2612270316a55732-07
+- The left testicular vein drains into the left renal vein, while the right one drains directly into the inferior vena cava. StatPearls, Varicocele <https://www.ncbi.nlm.nih.gov/books/NBK448113/>
+- Image from rad1-261226201373d-034: Image: Tripathi S et al. (2021), CC BY, via PubMed Central (PMC8297498). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297498>. Published caption: "MRI of the abdomen and pelvis showing left renal mass, renal vein, and IVC thrombus."
+
+## step1-2612270316a55732-16
+- An inguinoscrotal bladder hernia can cause a groin or scrotal swelling that decreases after voiding. Missed inguinoscrotal bladder hernia following herniorrhaphy: Diagnostic pitfalls and lessons, 2025 <https://pubmed.ncbi.nlm.nih.gov/41142192/>
+- Image from rad1-2612262120163-080: Image: Mohan A et al. (2017), CC BY, via PubMed Central (PMC5663783). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5663783>. Published caption: "Magnetic resonance imaging (parasagittal section) showing left inguinoscrotal bladder herniation"
+
+## step1-2612270316a55732-05
+- Zinner syndrome combines renal agenesis, a seminal vesicle cyst and ejaculatory duct obstruction on the same side, and can cause painful ejaculation. Patient-reported Outcome-based Recovery Following Robotic Seminal Vesiculectomy for Zinner Syndrome, 2026 <https://pubmed.ncbi.nlm.nih.gov/43242172/>
+- Image from rad1-2612261815c73-030: Image: Ahallal Y et al. (2011), CC BY, via PubMed Central (PMC3350101). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350101>. Published caption: "MRI showing a tube-like structure meandering along the rear wall of the bladder corresponding to the distal ureter, a cyst in the seminal vesicle area and renal agenesis."

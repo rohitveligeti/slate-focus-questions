@@ -1,67 +1,86 @@
 {
  "run": "2612270316a39f09",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-261227001218c-063": {
-   "status": "claimed"
+  "rad1-2612270011c2d-062": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection with no cause in the caption"
   },
-  "rad1-2612270017c2a-052": {
-   "status": "claimed"
+  "rad1-261227001218c-063": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "presumed mesenteric gas with no cause in the caption"
   },
   "rad1-2612270148bae-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-050": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-027": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The abnormal structures are metastases, whose cells come from the primary tumor and not from the adrenal gland, so asking which embryonic tissue 'formed the abnormal structure' makes the keyed answer (neural crest and mesoderm) wrong as worded; ask instead for the origin of the organ that is invaded"
   },
   "rad1-2612262021965-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Primary sclerosing cholangitis"
+  },
+  "rad1-2612270122af5-010": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 48%"
+  },
+  "rad1-2612261620821-012": {
+   "status": "failed",
+   "note": "'Clears old red blood cells' is a second right option, because Kupffer cells of the normal liver also clear senescent red cells (PMID 11729749, 27428900), so the explanation is wrong to treat this as a job of the spleen only."
+  },
+  "rad1-2612262233d3e-057": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Aflatoxin from moldy grain; One arterial-phase slice cannot reliably separate cholangiocarcinoma (option 0) from hepatocellular carcinoma (option 4); both risk factors are defensible."
+  },
+  "rad1-2612270017c2a-052": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Turns ammonia into urea; finding not visible; Largest mass abuts the liver and there is a separate liver lesion, so 'the abnormal organ' could be read as the liver (option 2).; text alone: right at 25% and 34%"
+  },
+  "rad1-261227004912c-027": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-16",
+   "fact": "dense-material-in-the-gallbladder-77146f"
+  },
+  "rad1-2612270012386-038": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-11",
+   "fact": "fecal-impaction-98d2e2"
   },
   "rad1-2612262139bb0-065": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316a39f09-19",
+   "fact": "splenic-hydatid-cyst-f36e4a"
+  },
+  "rad1-2612262126cee-027": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-07",
+   "fact": "gastric-adenocarcinoma-cb07d8"
+  },
+  "rad1-2612262024b44-043": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-03",
+   "fact": "splenic-artery-pseudoaneurysm-5740a7"
+  },
+  "rad1-2612262158f09-087": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-09",
+   "fact": "nodule-in-the-stomach-wall-8ec505"
+  },
+  "rad1-2612261630c29-062": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-04",
+   "fact": "meckel-diverticulitis-f8bd32"
+  },
+  "rad1-26122700353e0-039": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-17",
+   "fact": "umbilical-metastasis-cc4a37"
+  },
+  "rad1-2612262030e14-061": {
+   "status": "used",
+   "question": "step1-2612270316a39f09-06",
+   "fact": "transverse-colon-volvulus-0bf503"
   }
  }
 }

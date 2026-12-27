@@ -1,67 +1,92 @@
 {
  "run": "2612270316d2ecbc",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-261227014814c-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-015": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-020": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "septal thickening, no cause in caption"
   },
   "rad1-261227000371d-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticular lines, no cause in caption"
   },
   "rad1-26122701487e4-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tracer and nature of nodule not stated"
   },
-  "rad1-2612262037211-024": {
-   "status": "claimed"
+  "rad1-2612270029119-028": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes, no cause in caption"
   },
-  "rad1-26122701224d4-012": {
-   "status": "claimed"
+  "rad1-2612270002330-055": {
+   "status": "failed",
+   "note": "tester chose Fibroblasts and dense collagen; also defensible: Noncaseating granulomas; finding not visible; The appearance is nonspecific: fibrosis, a central carcinoma and sarcoidosis are all defensible, and one lung-window slice cannot separate them."
+  },
+  "rad1-2612270042f42-032": {
+   "status": "failed",
+   "note": "also defensible: Right upper lobe bronchus"
+  },
+  "rad1-2612262355772-051": {
+   "status": "failed",
+   "note": "also defensible: Right middle lobe bronchus"
+  },
+  "rad1-261226182173b-081": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Bowel sounds over the chest; Two answers can be defended: the mottled gas looks like stool in herniated colon (bowel sounds) as well as consolidated, partly aerated lung (E to A change)"
+  },
+  "rad1-2612262215b45-092": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-261227014814c-038": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-00",
+   "fact": "pulmonary-fibrosis-080040"
+  },
+  "rad1-2612270042f42-015": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-03",
+   "fact": "fibrosis-of-both-lungs-b3de1f"
   },
   "rad1-26122702027e8-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-19",
+   "fact": "pulmonary-arteriovenous-malformation-3bf74c"
+  },
+  "rad1-26122621264f7-077": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-08",
+   "fact": "eosinophilic-pneumonia-in-the-left-upper-016dbe"
+  },
+  "rad1-2612262024b44-077": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-06",
+   "fact": "hiatal-hernia-5fde9d"
+  },
+  "rad1-2612262037211-024": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-17",
+   "fact": "pneumomediastinum-from-esophageal-ruptur-d3677b"
+  },
+  "rad1-2612262355a03-020": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-10",
+   "fact": "ground-glass-patch-in-the-left-lower-lob-6aecfd"
+  },
+  "rad1-26122621577a8-093": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-01",
+   "fact": "sarcoidosis-a13b30"
+  },
+  "rad1-2612270042b20-059": {
+   "status": "used",
+   "question": "step1-2612270316d2ecbc-05",
+   "fact": "bulla-of-the-lung-e0b026"
   }
  }
 }

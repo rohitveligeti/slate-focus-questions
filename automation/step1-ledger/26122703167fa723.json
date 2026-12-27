@@ -1,67 +1,84 @@
 {
  "run": "26122703167fa723",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-261226232956d-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-060": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-033": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-022": {
-   "status": "claimed"
+  "rad1-2612262157df4-047": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption describes missing clavicle ends but names no cause"
   },
   "rad1-26122616158d9-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 34%"
   },
-  "rad1-2612262157df4-047": {
-   "status": "claimed"
+  "rad1-26122616190a6-078": {
+   "status": "failed",
+   "note": "also defensible: Excess parathyroid hormone; Hyperparathyroid bone disease is a recognized cause of bilateral femoral neck fractures, so 'closely linked' could also fit excess parathyroid hormone; text alone: right at 35% and 50%; 'Excess parathyroid hormone' is a defensible second answer: bilateral femoral neck fractures with little or no trauma are a reported presentation of hyperparathyroidism "
   },
-  "rad1-261226163458a-033": {
-   "status": "claimed"
+  "rad1-261226232956d-081": {
+   "status": "failed",
+   "note": "The explanation states that the ulnar styloid is broken off, but the caption reports only that the styloid lies abnormally next to the ulnar notch of the radius, which could equally be a rotated or dislocated distal ulna; no fracture is stated."
+  },
+  "rad1-2612262158f09-063": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Chondrocyte enzymes digest cartilage; text alone: right at 28% and 45%"
+  },
+  "rad1-261227002808b-072": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122701104e8-094": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
   },
   "rad1-2612261620373-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Axillary nerve; text alone: right at 40% and 38%"
   },
-  "rad1-2612262340ee7-042": {
-   "status": "claimed"
+  "rad1-2612262126cee-035": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612262124a08-022": {
+   "status": "used",
+   "question": "step1-26122703167fa723-13",
+   "fact": "tibial-tubercle-avulsion-fracture-9bbf1a"
   },
   "rad1-26122700216cd-026": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703167fa723-19",
+   "fact": "widened-medial-clear-space-b87dd3"
+  },
+  "rad1-2612261621f7b-060": {
+   "status": "used",
+   "question": "step1-26122703167fa723-05",
+   "fact": "proximal-humerus-fracture-0fabb9"
+  },
+  "rad1-2612262224c4e-033": {
+   "status": "used",
+   "question": "step1-26122703167fa723-07",
+   "fact": "dorsal-carpometacarpal-dislocation-3f5e29"
+  },
+  "rad1-2612270116d5a-021": {
+   "status": "used",
+   "question": "step1-26122703167fa723-03",
+   "fact": "heterotopic-ossification-of-the-hip-4b010e"
+  },
+  "rad1-2612262157ca5-059": {
+   "status": "used",
+   "question": "step1-26122703167fa723-11",
+   "fact": "mallet-finger-08c5e8"
+  },
+  "rad1-2612270148bae-048": {
+   "status": "used",
+   "question": "step1-26122703167fa723-04",
+   "fact": "developmental-dysplasia-of-the-hip-fa42e9"
+  },
+  "rad1-2612261620373-004": {
+   "status": "used",
+   "question": "step1-26122703167fa723-01",
+   "fact": "pubic-symphysis-and-sacroiliac-joint-dis-f51907"
   }
  }
 }

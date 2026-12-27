@@ -1,67 +1,79 @@
 {
  "run": "2612270316a55732",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122621269c7-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-031": {
-   "status": "claimed"
-  },
   "rad1-2612262220634-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-025": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not given in the caption"
   },
   "rad1-2612270021e10-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-077": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thickened cord with no cause in the caption"
   },
   "rad1-2612270148148-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enhancing cord with no cause in the caption"
+  },
+  "rad1-2612261625c75-077": {
+   "status": "failed",
+   "note": "The stem calls the scan an MRI, but the source paper (PMC8093061) used contrast-enhanced CT with iopamidol in cortical, medullary and excretory phases, and the caption's excretory phase image comes from that series."
+  },
+  "rad1-2612261915812-031": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612261525fd4-092": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-26122621269c7-092": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Germs climb up from the bladder; finding not visible"
+  },
+  "rad1-2612262315cd8-019": {
+   "status": "failed",
+   "note": "also defensible: Painful ejaculation"
+  },
+  "rad1-2612261826e3b-008": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 28%"
+  },
+  "rad1-2612270042b20-019": {
+   "status": "failed",
+   "note": "also defensible: Urogenital sinus; The utricle is taught as a paramesonephric remnant, but many embryology sources derive it wholly or partly from the urogenital sinus, so two options are defensible"
+  },
+  "rad1-2612262337178-052": {
+   "status": "failed",
+   "note": "The caption reports only absence of renal tissue, but the explanation calls it renal agenesis and says both sides are empty; bilateral agenesis is normally fatal around birth without dialysis or transplant, so it does not fit an unqualified 21-year-old, and prior kidney removal is not excluded."
   },
   "rad1-2612270048b26-029": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316a55732-19",
+   "fact": "acute-pyelonephritis-f336c6"
+  },
+  "rad1-2612262156138-025": {
+   "status": "used",
+   "question": "step1-2612270316a55732-06",
+   "fact": "prostate-cancer-5a1de2"
+  },
+  "rad1-261226201373d-034": {
+   "status": "used",
+   "question": "step1-2612270316a55732-07",
+   "fact": "kidney-tumor-invading-the-renal-vein-35be76"
+  },
+  "rad1-2612262120163-080": {
+   "status": "used",
+   "question": "step1-2612270316a55732-16",
+   "fact": "bladder-hernia-into-the-groin-cef568"
+  },
+  "rad1-2612261815c73-030": {
+   "status": "used",
+   "question": "step1-2612270316a55732-05",
+   "fact": "seminal-vesicle-cyst-with-renal-agenesis-31b3f4"
   }
  }
 }

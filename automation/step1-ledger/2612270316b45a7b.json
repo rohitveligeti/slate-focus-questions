@@ -1,67 +1,87 @@
 {
  "run": "2612270316b45a7b",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122700546c0-073": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-040": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-062": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-006": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-002": {
-   "status": "claimed"
-  },
   "rad1-2612270021d9c-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a density in the right upper lobe"
   },
   "rad1-26122620151fe-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Sheets of small, dark blue cells"
   },
-  "rad1-26122701481a3-034": {
-   "status": "claimed"
+  "rad1-2612261630c29-008": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Splash when the body is shaken; Air collections could be pneumothorax rather than pneumopericardium; the intended sign is not certain from this slice"
   },
-  "rad1-2612262125a3b-032": {
-   "status": "claimed"
+  "rad1-2612270027dcf-082": {
+   "status": "failed",
+   "note": "also defensible: Germs lodge in the pulmonary arteries"
+  },
+  "rad1-2612262037211-028": {
+   "status": "failed",
+   "note": "tester chose Dead tissue drained out via a bronchus; also defensible: Contents leaked from a serosa-free tube; Origin cannot be told from the image; lung abscess and loculated pyopneumothorax (e.g. esophageal rupture) both fit"
+  },
+  "rad1-261227004912c-031": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Flow carried it through the right heart; Two right answers: multiple cavities fit septic emboli carried through the right heart, and any lung cavity forms when necrotic tissue drains through a bronchus."
   },
   "rad1-2612262024b44-006": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316b45a7b-17",
+   "fact": "pleural-effusion-b1a950"
   },
-  "rad1-26122621588e7-021": {
-   "status": "claimed"
+  "rad1-26122616158d9-006": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-07",
+   "fact": "subpleural-lipoma-0f2261"
   },
   "rad1-2612262030e14-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316b45a7b-19",
+   "fact": "hydropneumothorax-9a250b"
+  },
+  "rad1-2612262354cff-041": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-12",
+   "fact": "panlobular-emphysema-655cd2"
+  },
+  "rad1-26122621565ef-002": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-10",
+   "fact": "broken-catheter-piece-in-the-pulmonary-a-a70a34"
+  },
+  "rad1-26122701481a3-034": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-15",
+   "fact": "gynecomastia-94c238"
+  },
+  "rad1-26122700136a0-012": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-09",
+   "fact": "emphysema-at-the-outer-edges-of-the-lung-b2b047"
+  },
+  "rad1-261226182173b-040": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-01",
+   "fact": "left-pneumothorax-with-bilateral-hemotho-802c41"
+  },
+  "rad1-26122700546c0-073": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-00",
+   "fact": "leak-from-the-esophagus-8262f3"
+  },
+  "rad1-26122621588e7-021": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-18",
+   "fact": "large-empyema-from-a-perinephric-abscess-1f0aca"
+  },
+  "rad1-2612261826e3b-037": {
+   "status": "used",
+   "question": "step1-2612270316b45a7b-03",
+   "fact": "septic-emboli-651c97"
   }
  }
 }

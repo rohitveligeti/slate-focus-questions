@@ -1,67 +1,85 @@
 {
  "run": "26122703167d61bf",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262143ed4-062": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-081": {
-   "status": "claimed"
-  },
   "rad1-2612270049eeb-082": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-041": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says CT but the image is an MRI"
   },
   "rad1-26122700211e5-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MR but the image is a CT"
   },
   "rad1-2612270034181-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mucosal thickening with no cause given"
+  },
+  "rad1-26122621582d0-081": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621274b9-081": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Trapped mucus slowly expands a sinus; finding not visible; Tightly cropped view with no landmarks: it is not clear whether the cavity is jaw or maxillary sinus, so an expanding sinus mucocele is also defensible.; text alone: right at 25% and 26%"
   },
   "rad1-26122701104e8-025": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Trouble turning the eye upward; text alone: right at 25% and 35%"
   },
   "rad1-2612262120163-002": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'foreign body', but the explanation states that it is metallic and in the orbit, and the key (harm from an MRI magnet) is right only if it is a ferromagnetic metal, so the diagnosis goes beyond the caption."
   },
-  "rad1-26122700592be-085": {
-   "status": "claimed"
+  "rad1-26122700481b8-037": {
+   "status": "failed",
+   "note": "also defensible: Drying of an uncovered cornea"
+  },
+  "rad1-261226182224c-092": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Osmosis draws fluid into a bone cavity"
+  },
+  "rad1-26122702027e8-013": {
+   "status": "failed",
+   "note": "also defensible: Osmosis draws fluid into a bone cavity"
+  },
+  "rad1-26122622286c6-028": {
+   "status": "used",
+   "question": "step1-26122703167d61bf-01",
+   "fact": "parathyroid-adenoma-ef1ddb"
   },
   "rad1-26122616158d9-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703167d61bf-18",
+   "fact": "chest-wall-abscess-24289f"
   },
   "rad1-2612270025f03-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122703167d61bf-19",
+   "fact": "small-opacified-left-maxillary-sinus-962758"
+  },
+  "rad1-2612270122d52-041": {
+   "status": "used",
+   "question": "step1-26122703167d61bf-07",
+   "fact": "air-under-the-skin-of-the-neck-cc2c21"
+  },
+  "rad1-26122700592be-085": {
+   "status": "used",
+   "question": "step1-26122703167d61bf-17",
+   "fact": "thyroglossal-duct-cyst-532560"
+  },
+  "rad1-2612262143ed4-062": {
+   "status": "used",
+   "question": "step1-26122703167d61bf-00",
+   "fact": "graves-disease-a34247"
+  },
+  "rad1-26122700570b5-073": {
+   "status": "used",
+   "question": "step1-26122703167d61bf-09",
+   "fact": "gas-in-the-parotid-duct-5bf002"
   }
  }
 }

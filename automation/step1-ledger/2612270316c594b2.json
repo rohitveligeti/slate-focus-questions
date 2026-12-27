@@ -1,67 +1,91 @@
 {
  "run": "2612270316c594b2",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
   "rad1-2612262143ed4-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sclerotic lesion of the ischium with no diagnosis in the caption"
   },
   "rad1-26122700570b5-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-041": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-053": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-009": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lytic change of the ilium with no cause in the caption"
   },
   "rad1-2612270148932-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "destroyed phalanx with no cause in the caption"
   },
-  "rad1-2612262021965-057": {
-   "status": "claimed"
+  "rad1-2612261920338-013": {
+   "status": "failed",
+   "note": "tester chose Gluteus medius"
+  },
+  "rad1-26122621274b9-066": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-09",
+   "fact": "elbow-joint-effusion-d26353"
+  },
+  "rad1-2612262120163-042": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-15",
+   "fact": "subtrochanteric-femur-fracture-d813c2"
+  },
+  "rad1-2612262027b41-029": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-02",
+   "fact": "fatigue-fracture-of-the-femur-8c9b0f"
+  },
+  "rad1-261227004211d-074": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-14",
+   "fact": "arthritis-at-the-base-of-the-thumb-b1a260"
+  },
+  "rad1-2612262354cff-013": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-03",
+   "fact": "short-fibula-with-a-widened-ankle-5d243a"
+  },
+  "rad1-261226212503b-053": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-07",
+   "fact": "proximal-femur-fracture-reaching-the-sha-e3d796"
+  },
+  "rad1-2612261621f7b-058": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-16",
+   "fact": "triceps-tendon-avulsion-1f815b"
+  },
+  "rad1-26122621582d0-057": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-11",
+   "fact": "bone-tumor-with-a-codman-triangle-727054"
+  },
+  "rad1-2612270148b85-043": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-05",
+   "fact": "infected-loosening-of-a-knee-replacement-12cd11"
+  },
+  "rad1-26122621588e7-041": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-06",
+   "fact": "positive-ulnar-variance-acaef7"
+  },
+  "rad1-2612261525fd4-039": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-12",
+   "fact": "ankle-osteoarthritis-eb7107"
   },
   "rad1-26122700274d4-044": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316c594b2-19",
+   "fact": "hallux-varus-567a6a"
+  },
+  "rad1-2612262021965-057": {
+   "status": "used",
+   "question": "step1-2612270316c594b2-18",
+   "fact": "eumycetoma-ff04a1"
   }
  }
 }

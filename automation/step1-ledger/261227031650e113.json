@@ -1,67 +1,61 @@
 {
  "run": "261227031650e113",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612262125fd6-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-006": {
-   "status": "claimed"
-  },
   "rad1-26122700353e0-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-073": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-042": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-065": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "single B-line artifact, no cause in caption"
   },
   "rad1-2612270005409-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; The stem gives no site for the lump, and one ultrasound frame does not separate nodal metastasis from lymphoma or a mixed-echo mass; The reason given against mucinous carcinoma is wrong: it is most often an oval or round, circumscribed or microlobulated mass (PMID 38416927), so it does not 'need an uneven shape and tiny calcifications'."
+  },
+  "rad1-2612262125fd6-064": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-2612262237589-045": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and fibrin fill the alveoli"
   },
   "rad1-26122621582d0-016": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Leaf-like fronds of cellular stroma; Ultrasound appearance is nonspecific; the histology asked for cannot be reliably told from this image, and the stem gives no body site or other clue"
   },
-  "rad1-261226182173b-027": {
-   "status": "claimed"
+  "rad1-2612262003b9f-075": {
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-26122621274b9-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%; The reason given against mucinous carcinoma is false: it says the tumor would need an uneven shape and tiny calcifications, but pure mucinous carcinoma is commonly lobulated and 82% had no mammographic calcifications (Tan 2013, PMID 23374550)."
+  },
+  "rad1-2612262355772-021": {
+   "status": "used",
+   "question": "step1-261227031650e113-08",
+   "fact": "encysted-pleural-effusion-5e2168"
+  },
+  "rad1-2612262003b9f-015": {
+   "status": "used",
+   "question": "step1-261227031650e113-13",
+   "fact": "rib-fracture-d5b077"
+  },
+  "rad1-26122700546c0-037": {
+   "status": "used",
+   "question": "step1-261227031650e113-12",
+   "fact": "normal-lung-with-a-lines-5d5bb8"
+  },
+  "rad1-261226182173b-027": {
+   "status": "used",
+   "question": "step1-261227031650e113-18",
+   "fact": "interstitial-lung-disease-2d8fd5"
+  },
+  "rad1-2612270148148-042": {
+   "status": "used",
+   "question": "step1-261227031650e113-11",
+   "fact": "normal-lung-768416"
   }
  }
 }

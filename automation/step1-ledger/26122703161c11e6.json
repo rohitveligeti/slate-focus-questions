@@ -1,67 +1,81 @@
 {
  "run": "26122703161c11e6",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612262158f09-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-097": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-058": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-014": {
-   "status": "claimed"
+  "rad1-2612261618136-041": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
   "rad1-2612262319dac-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Its wall tension rises as it widens; also defensible: It can cause pain in the shoulder; 'Main finding' is ambiguous: the labelled distended gallbladder also has rising wall tension as it widens (Laplace) and can refer pain to the shoulder, so three options are true.; 'It can cause pain in the shoulder' is a defensible second answer, because pain from bile duct obst"
   },
-  "rad1-26122700353e0-051": {
-   "status": "claimed"
+  "rad1-261226161402e-048": {
+   "status": "failed",
+   "note": "tester chose It can cause pain in the shoulder; Two options defensible: the calcified-wall mass can be read as porcelain gallbladder (shoulder pain) or a calcified visceral artery aneurysm (Laplace wall tension); wall tension also rises with radius in a distended gallbladder, so option 1 is true either way; text alone: right at 35% and 42%; Second right option: a hepatic artery aneurysm can ruptur"
   },
-  "rad1-2612261618136-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-051": {
-   "status": "claimed"
+  "rad1-2612262224c4e-058": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Ischemia can worsen its scarring; finding not visible; The image does not make clear whether the opacified, narrowed tube is portal vein or bile duct; portal stenosis (raised gut vein pressure) and ischemic biliary stricture are both defensible"
   },
   "rad1-2612262315cd8-027": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood spaces lined by endothelium"
   },
-  "rad1-26122620291d5-038": {
-   "status": "claimed"
+  "rad1-26122701104e8-066": {
+   "status": "failed",
+   "note": "also defensible: Its wall tension rises as it widens"
   },
-  "rad1-2612270034f1f-083": {
-   "status": "claimed"
+  "rad1-2612270110410-070": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-02",
+   "fact": "superior-mesenteric-artery-thrombosis-9c3abb"
+  },
+  "rad1-2612261920338-014": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-12",
+   "fact": "splenic-artery-pseudoaneurysm-3cd6c3"
+  },
+  "rad1-2612270043fbd-051": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-16",
+   "fact": "liver-abscess-cc9cbc"
+  },
+  "rad1-2612270110fdf-097": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-06",
+   "fact": "shunt-from-the-portal-vein-to-the-chest-7de96b"
+  },
+  "rad1-2612262125fd6-069": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-04",
+   "fact": "hepatic-hemangioma-94fed0"
+  },
+  "rad1-2612261920338-047": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-01",
+   "fact": "lumbar-artery-pseudoaneurysm-99ab9c"
+  },
+  "rad1-2612262315cd8-042": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-07",
+   "fact": "anastomotic-biliary-stricture-b5ba5c"
+  },
+  "rad1-26122621264f7-041": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-08",
+   "fact": "hemoperitoneum-a0ed55"
+  },
+  "rad1-2612262354373-067": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-05",
+   "fact": "biliary-ascariasis-48d282"
+  },
+  "rad1-2612261925fa9-072": {
+   "status": "used",
+   "question": "step1-26122703161c11e6-11",
+   "fact": "cholangiocarcinoma-dad885"
   }
  }
 }

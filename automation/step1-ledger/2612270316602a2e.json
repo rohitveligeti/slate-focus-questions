@@ -1,67 +1,100 @@
 {
  "run": "2612270316602a2e",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:51+00:00",
  "questions": {
-  "rad1-2612262237589-015": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-049": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-015": {
-   "status": "claimed"
-  },
   "rad1-2612270148b85-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick colon wall with no cause in the caption"
   },
   "rad1-261227000371d-048": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-052": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-078": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense fluid with no cause in the caption"
   },
   "rad1-2612270013fb3-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "necrotic nodes with no cause in the caption"
   },
-  "rad1-2612261618136-018": {
-   "status": "claimed"
+  "rad1-2612270148932-078": {
+   "status": "failed",
+   "note": "finding not visible; The marked adrenals look near normal in size, so the abnormality is hard to see; the answer rests on the arrows alone"
   },
-  "rad1-2612262003b9f-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-023": {
-   "status": "claimed"
+  "rad1-26122701224d4-079": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
   "rad1-2612270110fdf-085": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Vessels twisted around their own stalk; also defensible: Mesenchymal cells turned malignant; finding not visible; One slice does not separate an ischemic loop from volvulus/closed-loop obstruction or an enhancing bowel tumor at the white arrow; more than one option is defensible."
+  },
+  "rad1-2612270021c89-066": {
+   "status": "failed",
+   "note": "tester chose Left gastric artery; also defensible: Jejunal and ileal arteries; also defensible: Splenic artery; finding not visible; Organ of origin cannot be determined from this single slice; stomach, jejunum, colon and pancreatic tail are all plausible"
+  },
+  "rad1-26122621239dc-023": {
+   "status": "failed",
+   "note": "tester chose Pus with liquefied dead tissue; also defensible: Sheets of malignant lymphoid cells; Image alone cannot separate abscess from necrotic lymphoma or a cystic pancreatic tumor, and the stem gives no fever or other clue"
+  },
+  "rad1-26122619297a9-057": {
+   "status": "failed",
+   "note": "also defensible: A bowel loop lost its blood supply"
+  },
+  "rad1-2612262003b9f-082": {
+   "status": "failed",
+   "note": "tester chose Sheets of malignant lymphoid cells; A thick enhancing wall with dark center and gas fits an abscess as well as bowel lymphoma, so two answers are defensible; text alone: right at 25% and 29%"
+  },
+  "rad1-2612261618136-018": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-14",
+   "fact": "multiple-liver-cysts-1987b3"
+  },
+  "rad1-2612270148fb2-054": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-16",
+   "fact": "perforated-stomach-with-free-air-5beb50"
+  },
+  "rad1-2612270021e10-015": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-06",
+   "fact": "liver-laceration-with-active-bleeding-ca4603"
+  },
+  "rad1-26122621264f7-029": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-05",
+   "fact": "thickened-gallbladder-with-fluid-around-a0a9cb"
+  },
+  "rad1-2612262237589-015": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-00",
+   "fact": "severe-fatty-liver-db1161"
+  },
+  "rad1-2612270148932-089": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-03",
+   "fact": "inflamed-splenic-flexure-of-the-colon-8b39ea"
+  },
+  "rad1-261227011003d-052": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-09",
+   "fact": "twisted-mesentery-with-small-bowel-obstr-dfe6ae"
+  },
+  "rad1-2612262041548-049": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-04",
+   "fact": "sarcoma-of-the-abdomen-36d31e"
   },
   "rad1-2612270128199-079": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316602a2e-19",
+   "fact": "lymphoma-of-the-bowel-648599"
+  },
+  "rad1-261226215676c-024": {
+   "status": "used",
+   "question": "step1-2612270316602a2e-10",
+   "fact": "abscesses-around-the-liver-and-spleen-74bd05"
   }
  }
 }

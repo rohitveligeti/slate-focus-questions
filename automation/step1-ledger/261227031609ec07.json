@@ -1,67 +1,75 @@
 {
  "run": "261227031609ec07",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612261621f7b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-016": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-039": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-014": {
-   "status": "claimed"
+  "rad1-261227002243c-026": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diaphragm nodule, cause not in caption"
   },
   "rad1-2612270012860-012": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-027": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nodule, cause not in caption"
   },
   "rad1-261227011003d-048": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal shift, cause not in caption"
   },
   "rad1-2612270116d5a-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-26122621577a8-043": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612261630c29-004": {
+   "status": "used",
+   "question": "step1-261227031609ec07-07",
+   "fact": "hemopneumothorax-177fb5"
+  },
+  "rad1-261227000374e-092": {
+   "status": "used",
+   "question": "step1-261227031609ec07-04",
+   "fact": "subcutaneous-emphysema-0dfde0"
   },
   "rad1-2612262356905-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227031609ec07-19",
+   "fact": "pneumonia-with-consolidation-ccd714"
+  },
+  "rad1-2612270110f7f-019": {
+   "status": "used",
+   "question": "step1-261227031609ec07-13",
+   "fact": "aspergilloma-d65ae3"
+  },
+  "rad1-2612262045e18-062": {
+   "status": "used",
+   "question": "step1-261227031609ec07-11",
+   "fact": "hydatid-cysts-of-the-liver-c139e1"
+  },
+  "rad1-2612270042f42-027": {
+   "status": "used",
+   "question": "step1-261227031609ec07-08",
+   "fact": "ground-glass-opacity-1a6ca0"
+  },
+  "rad1-2612262315cd8-014": {
+   "status": "used",
+   "question": "step1-261227031609ec07-05",
+   "fact": "tumor-in-a-main-bronchus-cf9c03"
+  },
+  "rad1-2612270012386-016": {
+   "status": "used",
+   "question": "step1-261227031609ec07-01",
+   "fact": "lung-cavity-d58dbf"
+  },
+  "rad1-2612261925fa9-091": {
+   "status": "used",
+   "question": "step1-261227031609ec07-10",
+   "fact": "obstructed-bronchus-with-lung-collapse-007a22"
   }
  }
 }

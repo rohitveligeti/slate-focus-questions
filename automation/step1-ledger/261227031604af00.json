@@ -1,67 +1,65 @@
 {
  "run": "261227031604af00",
- "state": "working",
- "started": "2026-12-27T03:16:11+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-26122621239dc-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-068": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-058": {
-   "status": "claimed"
+  "rad1-26122701481a3-043": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption only says a fistulous tract"
   },
   "rad1-2612270022437-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The printed label RFT (right fallopian tube) names the affected structure and points straight to the only tube option."
   },
-  "rad1-261227004211d-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-071": {
-   "status": "claimed"
+  "rad1-26122616126cf-062": {
+   "status": "failed",
+   "note": "also defensible: Lipid-filled spindle cells and collagen; text alone: right at 35% and 35%"
   },
   "rad1-2612262354cff-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-069": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
   },
   "rad1-2612262215b45-030": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Skin, hair and sebaceous glands"
   },
   "rad1-2612262337178-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Implantation in a healed incision; Cervical ectopic and cesarean scar pregnancy are both defensible on this single slice; the stem gives no surgical history to separate them"
   },
-  "rad1-2612262354cff-065": {
-   "status": "claimed"
+  "rad1-2612262024b44-064": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Crossing bundles of bland smooth muscle; Cystic leiomyoma and cystic fibrothecoma cannot be told apart on this single image, so two answers are defensible"
+  },
+  "rad1-2612270048b26-068": {
+   "status": "failed",
+   "note": "also defensible: The fimbrial end of a tube is blocked"
+  },
+  "rad1-2612262143ed4-044": {
+   "status": "used",
+   "question": "step1-261227031604af00-03",
+   "fact": "mature-cystic-teratoma-e4d6f0"
+  },
+  "rad1-2612270148148-072": {
+   "status": "used",
+   "question": "step1-261227031604af00-12",
+   "fact": "cesarean-scar-pregnancy-5f9c25"
+  },
+  "rad1-2612270003ea2-075": {
+   "status": "used",
+   "question": "step1-261227031604af00-13",
+   "fact": "placenta-percreta-607d8f"
+  },
+  "rad1-26122621239dc-065": {
+   "status": "used",
+   "question": "step1-261227031604af00-00",
+   "fact": "cervical-cancer-00deac"
   },
   "rad1-2612261621f7b-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227031604af00-19",
+   "fact": "adenomyosis-0a86a5"
   }
  }
 }

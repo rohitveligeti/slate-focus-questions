@@ -1,67 +1,66 @@
 {
  "run": "2612270316a92628",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612270122af5-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-031": {
-   "status": "claimed"
-  },
   "rad1-2612270042188-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal object over the chest"
   },
   "rad1-2612262354373-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-027": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-099": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-060": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodule, cause not in caption"
   },
   "rad1-2612270004f09-093": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Leaky capillaries flood the alveoli"
+  },
+  "rad1-2612270005409-031": {
+   "status": "failed",
+   "note": "The explanation diagnoses aspiration, but the caption says only that contrast entered the left tracheobronchial system, and the source article (World J Surg Oncol 6:8) is about a malignant esophago-respiratory fistula, which also makes 'Tumor nests with keratin pearls' hard to exclude."
+  },
+  "rad1-261226202563a-063": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612270002330-054": {
+   "status": "failed",
+   "note": "confidence 70; Image looks equally like bowel loops in the chest from a diaphragmatic hernia, which is not offered as an option"
+  },
+  "rad1-26122700481b8-058": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tumor nests with keratin pearls"
+  },
+  "rad1-26122619297a9-060": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: One lobe loses its air and shrinks; Raised right dome with a linear atelectatic band: lobar volume loss and phrenic weakness can both be defended"
+  },
+  "rad1-2612270012e3a-004": {
+   "status": "used",
+   "question": "step1-2612270316a92628-11",
+   "fact": "achalasia-faf26f"
+  },
+  "rad1-2612270021d9c-030": {
+   "status": "used",
+   "question": "step1-2612270316a92628-09",
+   "fact": "pneumomediastinum-0639ca"
+  },
+  "rad1-2612261525fd4-027": {
+   "status": "used",
+   "question": "step1-2612270316a92628-13",
+   "fact": "hemopneumothorax-177fb5"
+  },
+  "rad1-26122701105c1-051": {
+   "status": "used",
+   "question": "step1-2612270316a92628-08",
+   "fact": "acute-respiratory-distress-syndrome-a2a1ad"
+  },
+  "rad1-26122621269c7-099": {
+   "status": "used",
+   "question": "step1-2612270316a92628-15",
+   "fact": "right-lower-lobe-collapse-686783"
   }
  }
 }

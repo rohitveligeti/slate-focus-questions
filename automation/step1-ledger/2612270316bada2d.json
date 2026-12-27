@@ -1,67 +1,85 @@
 {
  "run": "2612270316bada2d",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612270128199-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-072": {
-   "status": "claimed"
-  },
   "rad1-2612262333cd6-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid in soft tissue, no cause given"
   },
   "rad1-26122700570b5-052": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "source of the leaked contrast not given"
   },
   "rad1-26122701223d8-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass nodule, no diagnosis"
   },
   "rad1-26122621239dc-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thin-walled cysts, no diagnosis"
   },
   "rad1-2612270110410-060": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Dullness, increased fremitus"
+  },
+  "rad1-2612261525fd4-021": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-2612262034a81-027": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262120163-083": {
+   "status": "failed",
+   "note": "also defensible: Macrophages and T cells form granulomas"
+  },
+  "rad1-2612262132f08-072": {
+   "status": "failed",
+   "note": "tester chose A single layer of mesothelial cells"
+  },
+  "rad1-2612262157ca5-096": {
+   "status": "failed",
+   "note": "tester chose Macrophages and T cells form granulomas; Nonspecific unilateral ground-glass/nodular opacity: granulomatous disease (1) and vasculitic hemorrhage (0) are both defensible with no history to separate them."
+  },
+  "rad1-2612270049eeb-078": {
+   "status": "failed",
+   "note": "tester chose Parts of the diaphragm fail to fuse"
+  },
+  "rad1-2612261530834-005": {
+   "status": "used",
+   "question": "step1-2612270316bada2d-05",
+   "fact": "pneumothorax-de9a18"
+  },
+  "rad1-2612262224c4e-040": {
+   "status": "used",
+   "question": "step1-2612270316bada2d-11",
+   "fact": "morgagni-hernia-441499"
+  },
+  "rad1-261227002808b-003": {
+   "status": "used",
+   "question": "step1-2612270316bada2d-09",
+   "fact": "esophageal-perforation-a09173"
+  },
+  "rad1-2612270128199-082": {
+   "status": "used",
+   "question": "step1-2612270316bada2d-00",
+   "fact": "lung-tuberculosis-963cc2"
   },
   "rad1-2612262233d3e-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316bada2d-18",
+   "fact": "aspirated-contrast-in-the-bronchi-0d0664"
   },
-  "rad1-2612261618136-082": {
-   "status": "claimed"
+  "rad1-2612270012386-026": {
+   "status": "used",
+   "question": "step1-2612270316bada2d-10",
+   "fact": "consolidation-in-both-lower-lobes-515d9d"
   }
  }
 }

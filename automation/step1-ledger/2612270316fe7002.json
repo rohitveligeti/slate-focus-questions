@@ -1,67 +1,66 @@
 {
  "run": "2612270316fe7002",
- "state": "working",
- "started": "2026-12-27T03:16:10+00:00",
+ "state": "done",
+ "finished": "2026-12-27T03:55:52+00:00",
  "questions": {
-  "rad1-2612261826e3b-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-064": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense material in the artery, cause not given"
   },
   "rad1-26122700353e0-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule, no diagnosis"
   },
   "rad1-26122617150d7-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
   },
-  "rad1-2612262157ca5-067": {
-   "status": "claimed"
+  "rad1-2612262120163-030": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
-  "rad1-26122701481a3-095": {
-   "status": "claimed"
+  "rad1-2612270034e74-049": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils and fibrin in the alveoli"
   },
-  "rad1-2612261620821-043": {
-   "status": "claimed"
+  "rad1-26122621239dc-094": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Neutrophils and fibrin in the alveoli; also defensible: Nests of malignant squamous cells; Single cavitating lesion with fever only: septic embolus, necrotizing pneumonia (neutrophils and fibrin in alveoli) and cavitating squamous cancer are all defensible"
   },
-  "rad1-2612262355a03-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-018": {
-   "status": "claimed"
+  "rad1-2612261826e3b-042": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%; The explanation states 'This is right middle lobe pneumonia', but the caption reports only consolidation with an air bronchogram, atelectasis and ground glass opacities and never gives pneumonia as the diagnosis."
   },
   "rad1-2612270025f03-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: The foregut forms an extra lung bud"
   },
-  "rad1-2612262319dac-087": {
-   "status": "claimed"
+  "rad1-2612262233d3e-012": {
+   "status": "used",
+   "question": "step1-2612270316fe7002-06",
+   "fact": "consolidation-in-both-lower-lobes-515d9d"
+  },
+  "rad1-2612262157ca5-067": {
+   "status": "used",
+   "question": "step1-2612270316fe7002-11",
+   "fact": "right-lung-agenesis-18206f"
   },
   "rad1-26122700353e0-012": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270316fe7002-18",
+   "fact": "right-diaphragmatic-hernia-c9a168"
   },
-  "rad1-2612262037211-009": {
-   "status": "claimed"
+  "rad1-2612270025f03-064": {
+   "status": "used",
+   "question": "step1-2612270316fe7002-01",
+   "fact": "pulmonary-alveolar-microlithiasis-c076a1"
+  },
+  "rad1-26122701481a3-095": {
+   "status": "used",
+   "question": "step1-2612270316fe7002-12",
+   "fact": "pulmonary-sequestration-aec537"
   }
  }
 }
