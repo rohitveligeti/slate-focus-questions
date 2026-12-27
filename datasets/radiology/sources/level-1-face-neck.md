@@ -4390,3 +4390,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-096
 - Image rocov2-test-001175: Malakoutikhah Z et al. (2022), CC BY, via PubMed Central (PMC9280752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280752>. Published caption: "Coronal T1W brain MRI with contrast shows heterogeneous mass legions on the right side, suggesting metastatic LAP"
+
+## rad1-261227011001a-001
+- Image rocov2-train-045368: Ahmadi MS et al. (2012), CC BY, via PubMed Central (PMC3846224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3846224>. Published caption: "X-ray of the Pharyngeal Region Showing a Metallic Density"
+
+## rad1-261227011001a-004
+- Image rocov2-train-054348: Nasra K et al. (2020), CC BY, via PubMed Central (PMC7676443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676443>. Published caption: "Coronal view - Non-contrast CT showing expanded mandible with prominent dense trabeculae."
+
+## rad1-261227011001a-005
+- Image rocov2-train-031488: Khan M et al. (2014), CC BY, via PubMed Central (PMC4095648) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4095648>. Published caption: "Coronal T2-weighted brain MRI showing a sinonasal mass involving the ethmoid/sphenoid sinuses (white arrows) with extension into the right orbit (white arrow head) and anterior cranial fossa (black arrow)."
+
+## rad1-261227011001a-007
+- Image rocov2-valid-000825: Şahin EA et al. (2022), CC BY, via PubMed Central (PMC9336083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336083>. Published caption: "Brain magnetic resonance imaging T2 fat-saturated; a skin-derived lobulated mass with a vertical length of approximately 7.4 cm and transverse dimensions of 4.6 × 4.3 cm at the level of the right nasal aperture at its widest point is observed. Invasion of the "
+
+## rad1-261227011001a-016
+- Image rocov2-train-019177: Medhi J et al. (2016), CC BY, via PubMed Central (PMC4881888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4881888>. Published caption: "MRI study of the oral cavity showing the tongue lesion"
+
+## rad1-261227011001a-027
+- Image rocov2-valid-000332: Singh G et al. (2022), CC BY, via PubMed Central (PMC9038595) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9038595>. Published caption: "Thyroid ultrasound of Case 1: long axis with doppler showing increased vascularity in the entire right lobe"
+
+## rad1-261227011001a-030
+- Image rocov2-train-006365: Proimos E et al. (2009), CC BY, via PubMed Central (PMC2737776) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2737776>. Published caption: "Coronal magnetic resonance imaging of the paranasal sinuses showing a round, bone-expanding lesion in the anterior part of the right maxillary sinus with invasion of the adjacent floor of the orbit, anterior ethmoids and nasal cavity."
+
+## rad1-261227011001a-034
+- Image rocov2-valid-008130: Dionísio S et al. (2021), CC BY, via PubMed Central (PMC8588906) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588906>. Published caption: "CT scan - coronal view. CT scan showing a homogeneous nodular mass of soft tissue with the erosion of the frontal maxillary apophysis extending into the nasal vestibule. CT: computed tomography"
+
+## rad1-261227011001a-036
+- Image rocov2-train-047871: Pradeep TG et al. (2010), CC BY, via PubMed Central (PMC2939439) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2939439>. Published caption: "T1 weighted contrast enhanced MRI scan coronal sections through the orbits showing contrast enhancing lacrimal gland lesions with central hypodense areas."
+
+## rad1-261227011001a-041
+- Image rocov2-train-006413: Sandhu SV et al. (2010), CC BY, via PubMed Central (PMC2996001) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2996001>. Published caption: "Coronal computed tomography images: an unerupted maxillary canine was seen near the mesial wall"
+
+## rad1-261227011001a-047
+- Image rocov2-train-038529: Ogundipe T et al. (2018), CC BY, via PubMed Central (PMC5969803) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5969803>. Published caption: "Computed tomography scan of the neck with supraclavicular mass"
+
+## rad1-261227011001a-083
+- Image rocov2-train-023723: Krüger M et al. (2013), CC BY, via PubMed Central (PMC3725788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3725788>. Published caption: "Case  4—preoperative OPTG. A general horizontal loss of bone in both jaws with additional vertical translucencies in the front aspect of the mandible and signs of erosion of the alveolar crest at the left lower quadrant."

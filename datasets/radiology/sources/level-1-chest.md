@@ -10375,3 +10375,69 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-100
 - Image rocov2-valid-000615: Hussain T et al. (2021), CC BY, via PubMed Central (PMC8752404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752404>. Published caption: "Chest X-ray showing multiple opacities"
+
+## rad1-261227011001a-002
+- Image rocov2-train-054919: Rupprecht H et al. (2017), CC BY, via PubMed Central (PMC5566116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5566116>. Published caption: "X-ray: multiple pellets in the chest"
+
+## rad1-261227011001a-006
+- Image rocov2-train-041577: Jehangir M et al. (2017), CC BY, via PubMed Central (PMC5438236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5438236>. Published caption: "Chest radiograph. Chest radiograph showing a large densely calcified left lung mass and additional small nodular opacities in the right lung mid zone, a few of which show central chunky calcifications"
+
+## rad1-261227011001a-009
+- Image rocov2-train-055606: Chopra S et al. (2021), CC BY, via PubMed Central (PMC8173629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8173629>. Published caption: "Axial view of a pulmonary CTA of the chest showing a small eccentric filling defect at the bifurcation of the left main pulmonary artery (marked by a white arrow) and extension into the left lower lobar artery.CTA, computed tomography angiogram"
+
+## rad1-261227011001a-015
+- Image rocov2-train-010155: Sarkar S et al. (2021), CC BY, via PubMed Central (PMC8097890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8097890>. Published caption: "Chest radiograph showing bilateral middle and lower zone alveolar opacities with sparing of upper zones"
+
+## rad1-261227011001a-021
+- Image rocov2-train-046725: Berrichi S et al. (2021), CC BY, via PubMed Central (PMC8319040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319040>. Published caption: "Axial lung window showing multiple ground-glass opacities and lower lobe consolidative areas."
+
+## rad1-261227011001a-028
+- Image rocov2-valid-009138: Narvel H et al. (2022), CC BY, via PubMed Central (PMC8920795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8920795>. Published caption: "CT pulmonary angiography showing bilateral axillary lymphadenopathy (red arrows)."
+
+## rad1-261227011001a-031
+- Image rocov2-train-054743: Imperiale L et al. (2014), CC BY, via PubMed Central (PMC4082177) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4082177>. Published caption: "Computed tomography scan of hyperdense lesion in the right subdiaphragmatic region and a plaque thickening of the diaphragmatic dome (arrow)."
+
+## rad1-261227011001a-037
+- Image rocov2-valid-004699: Kherbek H et al. (2022), CC BY, via PubMed Central (PMC8931821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931821>. Published caption: "Chest CT shows a high-density mass in the right breast infiltrating the chest wall, accompanied with a metastatic lesion in the right lung."
+
+## rad1-261227011001a-039
+- Image rocov2-train-056799: Al-Thani H et al. (2021), CC BY, via PubMed Central (PMC8068472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8068472>. Published caption: "CT chest showing chest tubes in situ (black arrow) and soft tissue emphysema (white arrows)."
+
+## rad1-261227011001a-043
+- Image rocov2-train-032986: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "The patient returned with cough and malaise a year later. CT showed an increase in the size of the nodules as well as cavitation. Bronchial lavage produced acid-fast bacilli, later proved to be mycobacterium avium intracellulare."
+
+## rad1-261227011001a-050
+- Image rocov2-test-004187: Prasad RM et al. (2021), CC BY, via PubMed Central (PMC8675614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675614>. Published caption: "Admission chest x-ray shows bilateral infiltrates and chronic emphysematous changes."
+
+## rad1-261227011001a-051
+- Image rocov2-valid-004866: Edriss M et al. (2022), CC BY, via PubMed Central (PMC9464421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464421>. Published caption: "Elevated left hemidiaphragm following surgery"
+
+## rad1-261227011001a-052
+- Image rocov2-train-045538: Henninger B et al. (2009), CC BY, via PubMed Central (PMC2769329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769329>. Published caption: "Chest radiograph demonstrating a mass in the left middle field."
+
+## rad1-261227011001a-054
+- Image rocov2-train-048727: Kubeček O et al. (2016), CC BY, via PubMed Central (PMC5000476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5000476>. Published caption: "Ultrasound image of enlarged lymph node in the left axilla"
+
+## rad1-261227011001a-059
+- Image rocov2-train-057756: Vishwakarma P et al. (2021), CC BY, via PubMed Central (PMC8004380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004380>. Published caption: "Chest X-ray showed bilateral multifocal mid and lower zone infiltrates/exudates in diabetic patients."
+
+## rad1-261227011001a-062
+- Image rocov2-train-002494: Hajjaj N et al. (2021), CC BY, via PubMed Central (PMC8318608) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318608>. Published caption: "Chest CT showing a round 1.7 cm pulmonary nodule in the right perihilar region with adjunct ground-glass opacity.CT: computed tomography."
+
+## rad1-261227011001a-075
+- Image rocov2-train-007911: Alfraji N et al. (2021), CC BY, via PubMed Central (PMC7787399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787399>. Published caption: "Chest x ray revealing persistent bibasilar infiltrates"
+
+## rad1-261227011001a-078
+- Image rocov2-train-048232: Mollaeian A et al. (2021), CC BY, via PubMed Central (PMC8130132) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8130132>. Published caption: "Computed tomography scan of chest. Multiple mediastinal lymph nodes are present with the largest one measuring 1.75 × 1.0 cm"
+
+## rad1-261227011001a-080
+- Image rocov2-test-002751: AlShanableh Z et al. (2022), CC BY, via PubMed Central (PMC8996821) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8996821>. Published caption: "Computed tomography scan images of the chest.Diffuse nodular infiltrates (blue arrows)."
+
+## rad1-261227011001a-084
+- Image rocov2-train-036186: Malhotra G et al. (2016), CC BY, via PubMed Central (PMC4940527) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940527>. Published caption: "Chest X-ray showing bibasilar and right middle lobe infiltrate on presentation."
+
+## rad1-261227011001a-085
+- Image rocov2-train-038857: Okuma K et al. (2011), CC BY, via PubMed Central (PMC3069951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3069951>. Published caption: "Two lung metastases."
+
+## rad1-261227011001a-087
+- Image rocov2-train-054570: Rassam S et al. (2021), CC BY, via PubMed Central (PMC8159269) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159269>. Published caption: "Thoracic X-ray with retrocardiac mass."

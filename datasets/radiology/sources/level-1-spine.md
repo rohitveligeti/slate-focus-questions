@@ -1753,3 +1753,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-061
 - Image rocov2-train-051312: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "A lateral cephalogram exhibits cochlear implant associated with the left ear (red arrow), posterior arch aplasia of C1 (yellow arrow), prognathic chin, and increased overjet & open bite."
+
+## rad1-261227011001a-049
+- Image rocov2-train-022227: Nomura S et al. (2021), CC BY, via PubMed Central (PMC7818722) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7818722>. Published caption: "Lumbar images obtained 40 days after prostate biopsy. Contrast-enhanced T1-weighted magnetic resonance image of the lumbar spine shows contrast-enhancement of the L2, L4, and L5 vertebral bodies"
+
+## rad1-261227011001a-073
+- Image rocov2-test-009772: Babici D et al. (2021), CC BY, via PubMed Central (PMC8735709) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8735709>. Published caption: "Axial MRI of the lumbar spine.Central disc extrusion extending to the right lateral recess and causing compression of the descending nerve roots."
+
+## rad1-261227011001a-086
+- Image rocov2-train-021335: Anderson DJ et al. (2021), CC BY, via PubMed Central (PMC8208333) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8208333>. Published caption: "Charcot spinal arthropathy.Severe narrowing with compression of the spinal cord/conus medullaris at this level."

@@ -4444,3 +4444,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-094
 - Image rocov2-train-005222: Duffy S et al. (2021), CC BY, via PubMed Central (PMC8233294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8233294>. Published caption: "Anterior humeral line (AHL, yellow dotted line) passing in front of the capitellum suggesting posterior/extension displacement of the distal humerus"
+
+## rad1-261227011001a-010
+- Image rocov2-test-002360: Lin KH et al. (2022), CC BY, via PubMed Central (PMC9587546) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587546>. Published caption: "MRI with gadolinium-DTPA enhancement revealed diffusely increased signal intensities in the myofascial planes of the bilateral iliopsoas, gluteus, obturator, pectineus, and hamstring muscles in the proton density image"
+
+## rad1-261227011001a-012
+- Image rocov2-test-000837: Hamdan R et al. (2022), CC BY, via PubMed Central (PMC8981953) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8981953>. Published caption: "Magnetic resonance imaging of the right scapular mass"
+
+## rad1-261227011001a-018
+- Image rocov2-test-006810: AlYami AH et al. (2022), CC BY, via PubMed Central (PMC9341479) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9341479>. Published caption: "Anteroposterior radiograph showing a well-defined expansile lytic lesion at the proximal third of the left humeral shaft."
+
+## rad1-261227011001a-019
+- Image rocov2-train-018551: Tzaveas A et al. (2008), CC BY, via PubMed Central (PMC2586011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2586011>. Published caption: "Oblique radiograph of the wrist showing the presence of two exostoses at the distal metaphysis of ulna and radius (arrows)."
+
+## rad1-261227011001a-029
+- Image rocov2-train-040131: Ghani UHM et al. (2021), CC BY, via PubMed Central (PMC8338125) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8338125>. Published caption: "MRI of right thigh showed heterogeneously enhancing mass at the anteromedial aspect of the right thigh as shown on the white arrow."
+
+## rad1-261227011001a-045
+- Image rocov2-valid-002530: Riecke J et al. (2021), CC BY, via PubMed Central (PMC8667449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8667449>. Published caption: "MRI showing the posterior tibial tendon on top of the medial malleolus. TP tibial posterior tendon, D flexor digitorum tendon, VN neurovascular bundle, H flexor hallucis longus tendon, P long peroneal tendon"
+
+## rad1-261227011001a-055
+- Image rocov2-train-022892: Wang JF et al. (2008), CC BY, via PubMed Central (PMC2529260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2529260>. Published caption: "X-ray of left shoulder shows destructive lesion of humerus."
+
+## rad1-261227011001a-074
+- Image rocov2-train-049930: Gharaibeh KA et al. (2014), CC BY, via PubMed Central (PMC4189767) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4189767>. Published caption: "T2 coronal MR imaging showed enlarged predominantly hyperintense right psoas and iliopsoas (as pointed by arrow) without any discrete fluid collection. Right kidney displaced anteriorly and laterally."

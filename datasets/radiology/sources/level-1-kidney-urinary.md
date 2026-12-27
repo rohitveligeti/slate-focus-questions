@@ -3085,3 +3085,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-089
 - Image rocov2-train-046183: McCorgray CA et al. (2021), CC BY, via PubMed Central (PMC8487666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487666>. Published caption: "CT Urogram demonstrating extravasation of contrast. The blue arrows show the severed ends of the right inferior collecting system. The red arrow shows the contrast extravasation."
+
+## rad1-261227011001a-003
+- Image rocov2-train-059137: Fursevich D et al. (2016), CC BY, via PubMed Central (PMC4792638) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792638>. Published caption: "CT appearance of the SFT.A coronal contrast-enhanced CT image demonstrates a heterogeneous peripherally enhancing mass in the upper pole of the left kidney (white arrows)."
+
+## rad1-261227011001a-022
+- Image rocov2-test-007841: Ohta R et al. (2022), CC BY, via PubMed Central (PMC8890593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890593>. Published caption: "Image of ultrasound-guided fluid aspiration from the prostate."
+
+## rad1-261227011001a-025
+- Image rocov2-train-021244: Mohamed AO et al. (2021), CC BY, via PubMed Central (PMC8096564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8096564>. Published caption: "Dilated posterior urethra on MCUG."
+
+## rad1-261227011001a-026
+- Image rocov2-train-010043: Bannowsky A (2008), CC BY, via PubMed Central (PMC2611977) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2611977>. Published caption: "Abdominal plain radiograph with sickle-shaped perirenal contrast medium extravasation."
+
+## rad1-261227011001a-053
+- Image rocov2-train-036498: Naranji I et al. (2013), CC BY, via PubMed Central (PMC3637467) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637467>. Published caption: "Computed tomography scan with persisting right PUJO and minor lymphadenopathy."
+
+## rad1-261227011001a-063
+- Image rocov2-train-042773: Sevilla C et al. (2017), CC BY, via PubMed Central (PMC5248551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5248551>. Published caption: "Second image of CT abdomen showing maximal extent of bladder lesion indicated by white arrow."
+
+## rad1-261227011001a-065
+- Image rocov2-train-017306: Matsui Y (2021), CC BY, via PubMed Central (PMC8193109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8193109>. Published caption: "Computed tomography (CT) showed a mass near the bladder right sidewall, and massive blood clots in the bladder."
+
+## rad1-261227011001a-079
+- Image rocov2-train-030092: Abid AF et al. (2010), CC BY, via PubMed Central (PMC2934583) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2934583>. Published caption: "IVU, shell injury of left upper ureter, contrast pass into drain tube"

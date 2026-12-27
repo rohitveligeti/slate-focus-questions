@@ -10132,3 +10132,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-088
 - Image rocov2-train-001846: Adesina A et al. (2015), CC BY, via PubMed Central (PMC4423025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423025>. Published caption: "Focal thickening of ascending colon."
+
+## rad1-261227011001a-011
+- Image rocov2-train-022294: Abudalou M et al. (2020), CC BY, via PubMed Central (PMC7749798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7749798>. Published caption: "Axial view abdominal CT scan without IV contrast showing a markedly distended stomach"
+
+## rad1-261227011001a-014
+- Image rocov2-train-019216: Wong VW et al. (2012), CC BY, via PubMed Central (PMC3398579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3398579>. Published caption: "Coronal CT image demonstrating intraabdominal fluid above the liver and along the right pericolic gutter (arrows). “Periportal tracking” is also present (arrowhead), suggestive of an extrahepatic biliary injury. Possible disruption of the extrahepatic bile duc"
+
+## rad1-261227011001a-032
+- Image rocov2-test-003740: Saha P et al. (2021), CC BY, via PubMed Central (PMC8193349) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8193349>. Published caption: "CECT abdomen showing vascular loop compressing the third part if duodenum with proximal dilatation."
+
+## rad1-261227011001a-033
+- Image rocov2-train-029999: Bokhari SMMA et al. (2020), CC BY, via PubMed Central (PMC7470574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7470574>. Published caption: "CT scan showing a swollen pancreas with inflammatory changes in surrounding areas."
+
+## rad1-261227011001a-035
+- Image rocov2-train-043448: Masood A et al. (2009), CC BY, via PubMed Central (PMC2722057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2722057>. Published caption: "Computed tomography scan of abdomen, showing a hypodense nodule in the right lobe of the liver."
+
+## rad1-261227011001a-038
+- Image rocov2-train-023884: Nachulewicz P et al. (2015), CC BY, via PubMed Central (PMC4603021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4603021>. Published caption: "Computed tomography (CT) scan: the round shape mass located in the head of the pancreas."
+
+## rad1-261227011001a-040
+- Image rocov2-train-059415: Van Dorpe J et al. (2017), CC BY, via PubMed Central (PMC5854327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5854327>. Published caption: "US image of the liver showing hyperechoic liver lesions (arrows) with comet-tail echoes (arrowhead)."
+
+## rad1-261227011001a-042
+- Image rocov2-train-015041: Cricco-Lizza E et al. (2019), CC BY, via PubMed Central (PMC6447105) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6447105>. Published caption: "Computed tomographic study of the abdomen and pelvis in the coronal plane revealing a 16-cm dilatation of the transverse colon."
+
+## rad1-261227011001a-046
+- Image rocov2-train-011230: Cadena M et al. (2019), CC BY, via PubMed Central (PMC6360270) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6360270>. Published caption: "Abdominal radiography showing sub-diaphragmatic free air (white arrows), Rigler´s sign (white triangles), air in both sides of the intestine wall; and Falciform ligament sign (black arrow)."
+
+## rad1-261227011001a-064
+- Image rocov2-train-055574: Nada KM et al. (2017), CC BY, via PubMed Central (PMC5468554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5468554>. Published caption: "Parenchymal emphysema of the right hepatic lobe (transverse section)."
+
+## rad1-261227011001a-067
+- Image rocov2-train-039001: VanderHeyden TR et al. (2012), CC BY, via PubMed Central (PMC3287964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3287964>. Published caption: "Repeat abdominal CT after initial hepatic resection. Several new, low-attenuation lesions are present in the right hepatic lobe. Similar, smaller lesions were present in the left hepatic lobe (not shown)."
+
+## rad1-261227011001a-069
+- Image rocov2-test-000823: Khan M et al. (2022), CC BY, via PubMed Central (PMC8980194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980194>. Published caption: "Computed tomography (CT) scan of the abdomen showing dilated intestinal loops (white arrow)"
+
+## rad1-261227011001a-070
+- Image rocov2-train-008115: Badour M et al. (2021), CC BY, via PubMed Central (PMC7852606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7852606>. Published caption: "Contrast enhanced CT scan abdomen and pelvis (sagittal view) showing significant reduction of the aortomesenteric angle (measuring 8.1°) and aortomesenteric distance measuring about 7 mm."
+
+## rad1-261227011001a-072
+- Image rocov2-train-017742: Grottesi A et al. (2021), CC BY, via PubMed Central (PMC8046013) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046013>. Published caption: "Abdominal CT scan showing distention, bundling and thickening of some small bowel loops in the left quadrant (arrow)."
+
+## rad1-261227011001a-077
+- Image rocov2-test-004677: Takagi S et al. (2022), CC BY, via PubMed Central (PMC9507323) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9507323>. Published caption: "Enhanced computed tomography showing multiple diverticula with extra-luminal gas in the ascending colon"
+
+## rad1-261227011001a-081
+- Image rocov2-test-007798: Li C et al. (2021), CC BY, via PubMed Central (PMC8803246) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8803246>. Published caption: "Axial CT demonstrating: (a) dilated fluid filled small bowel loops up stream to the acute transition point. b. Twisting of the small bowel around a fat density structure at the transition point, this fat density structure was demonstrated to represent a linear"
+
+## rad1-261227011001a-082
+- Image rocov2-valid-002501: Shaaban HE et al. (2022), CC BY, via PubMed Central (PMC9286300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286300>. Published caption: "Post-contrast coronal reformatted image in venous phase showing the mass involving the ascending colon, which shows marked enhancing mural thickening and hepatic flexure (arrow)"
+
+## rad1-261227011001a-088
+- Image rocov2-train-018656: Verhoef PA et al. (2009), CC BY, via PubMed Central (PMC2783065) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783065>. Published caption: "Computed tomography scan demonstrating compression of the duodenum between the patient's aorta (white arrow) and superior mesenteric artery (black arrow)."
+
+## rad1-261227011001a-089
+- Image rocov2-test-007356: Silangruz K et al. (2022), CC BY, via PubMed Central (PMC8930494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8930494>. Published caption: "Ill-defined soft tissue enlargement is seen at the level of the pancreatic head, approximately 4 cm in diameter."

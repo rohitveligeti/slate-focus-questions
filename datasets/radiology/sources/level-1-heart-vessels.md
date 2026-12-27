@@ -6106,3 +6106,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-099
 - Image rocov2-train-031029: Vizzardi E et al. (2010), CC BY, via PubMed Central (PMC2823714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823714>. Published caption: "Image of mass through the tricuspid valve."
+
+## rad1-261227011001a-013
+- Image rocov2-test-000934: Eftekharzadeh P et al. (2022), CC BY, via PubMed Central (PMC8980236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980236>. Published caption: "Cardiac catheterization during systole with basal hypercontraction and apical left ventricular (LV) ballooning out. Gold arrows show basal hypercontraction. White arrows show apical ballooning."
+
+## rad1-261227011001a-048
+- Image rocov2-train-029349: Mavrogeni SI et al. (2021), CC BY, via PubMed Central (PMC8237858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8237858>. Published caption: "Adenosine stress CMR image showing extensive perfusion defect in anterior and inferolateral wall of LV (dark area) in a patient with T2DM. This figure is original and based on data from Mavrogeni et al."
+
+## rad1-261227011001a-057
+- Image rocov2-train-043794: Fink RJ (2020), CC BY, via PubMed Central (PMC7752371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752371>. Published caption: "Computed tomography scan which shows dependent air‐fluid levels in the pericardial sac (white arrows)"
+
+## rad1-261227011001a-060
+- Image rocov2-train-057029: Zhang H et al. (2011), CC BY, via PubMed Central (PMC3195093) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3195093>. Published caption: "The 42 mm ASD measured by TTE."

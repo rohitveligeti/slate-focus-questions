@@ -4186,3 +4186,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-080
 - Image rocov2-train-002304: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Neurovascular conflict. A 68-year-old female with right trigeminal neuralgia. Axial contrast-enhanced T1-weighted MRI scan showing a tortuous right superior cerebellar artery loop (medial arrows), tapering and displacing (laterally and inferiorly) the cisterna"
+
+## rad1-261227011001a-008
+- Image rocov2-train-032543: Sieg EP et al. (2016), CC BY, via PubMed Central (PMC5156626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5156626>. Published caption: "Initial MRI (post-contrast)Coronal post-contrast MRI demonstrating the mass effect caused by the heterogeneously enhancing lesion."
+
+## rad1-261227011001a-020
+- Image rocov2-train-002651: Nikolaidis V et al. (2010), CC BY, via PubMed Central (PMC2853487) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2853487>. Published caption: "T2-weighted temporal bone MRI showing a homogenous mass with increased signal intensity relatively to the brain. Arrows indicate the mass."
+
+## rad1-261227011001a-023
+- Image rocov2-train-026818: Raeiq A (2018), CC BY, via PubMed Central (PMC5910015) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5910015>. Published caption: "Coronal unenhanced CT of the head at the level of EAM: large lucency left temporal lobe (blue arrow), tegmen tympani defect (red arrow), mass effect on left lateral ventricle (green arrow) and on medial temporal lobe (yellow arrow).CT - computed tomography, EA"
+
+## rad1-261227011001a-024
+- Image rocov2-test-001281: Oyedeji O et al. (2022), CC BY, via PubMed Central (PMC9559515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559515>. Published caption: "Axial T2 flair changes (arrows) correlating with diffusion restriction"
+
+## rad1-261227011001a-056
+- Image rocov2-train-023329: DU C et al. (2015), CC BY, via PubMed Central (PMC4301561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4301561>. Published caption: "Midline sagittal T2-weighted image captured on December 10, 2010 shows localized thickening of the subparietal galea aponeurotica with homogeneously slightly high signal intensity, as indicated by the white arrow."
+
+## rad1-261227011001a-061
+- Image rocov2-train-017721: Arif S et al. (2020), CC BY, via PubMed Central (PMC7538030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7538030>. Published caption: "Left vertebral artery angiogram AP view on DSA brain. Normal contrast flow in the left vertebral artery is visible (thick black arrow); however, basilar artery through out its course is attenuated with reduced contrast flow (thick white arrow).DSA, digital sub"
+
+## rad1-261227011001a-066
+- Image rocov2-train-001071: Conradie JM et al. (2021), CC BY, via PubMed Central (PMC7788005) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788005>. Published caption: "Right vertebral artery deviation"
+
+## rad1-261227011001a-068
+- Image rocov2-train-056830: Abuserewa ST et al. (2021), CC BY, via PubMed Central (PMC8286797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8286797>. Published caption: "CT venography of head (bone window) showing normal anatomical morphology of the right jugular foramen (red arrow), but on the other side, the left jugular foramen (blue arrow) appears hypoplastic and small in caliber"
+
+## rad1-261227011001a-071
+- Image rocov2-train-029135: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Axial T2 demonstrates hyperintensity within the left putamen."

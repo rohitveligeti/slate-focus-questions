@@ -1510,3 +1510,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701104e8-075
 - Image rocov2-train-035080: Massit H et al. (2015), CC BY, via PubMed Central (PMC4742036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4742036>. Published caption: "Dynamic postcontrast fat-suppressed coronal T1-weighted image: Lobulated left sided perineal mass measuring about 7 cm connected to the anal canal, with mild heterogeneous enhancement, it's associated with perineal fat infiltration and left side gluteal abcess"
+
+## rad1-261227011001a-017
+- Image rocov2-train-021632: Barra WF et al. (2010), CC BY, via PubMed Central (PMC2892690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2892690>. Published caption: "Pelvis CT showing a large pelvic mass."
+
+## rad1-261227011001a-044
+- Image rocov2-train-057660: Sethi S et al. (2018), CC BY, via PubMed Central (PMC6037825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6037825>. Published caption: "Axial CT image of the pelvis demonstrates a large fat containing mass within the presacral region (arrowheads). Fat within the mass is dark on the CT images (arrow)."
+
+## rad1-261227011001a-058
+- Image rocov2-train-046364: Fritz J et al. (2016), CC BY, via PubMed Central (PMC5102410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5102410>. Published caption: "Pre-operative pudendal nerve 3T MR neurography.Axial high spatial resolution T2-weighted MR image with fat suppression demonstrate abnormally hyperintense and thickened pudendal nerves bilaterally (arrows)."
+
+## rad1-261227011001a-076
+- Image rocov2-train-057330: Covali R (2017), CC BY, via PubMed Central (PMC5771253) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5771253>. Published caption: "Normal sized uterine cavity. Small isthmical synaechiaea on the left. The right fallopian tube is entirely visible, looks normal, but no contrast agent could pass beyond its end. Left hydrosalpinx . The contrast agent also opacified the periuterine veins, arou"
