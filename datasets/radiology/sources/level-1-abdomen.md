@@ -10063,3 +10063,72 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-095
 - Image rocov2-train-025367: Boufettal R et al. (2015), CC BY, via PubMed Central (PMC4725649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4725649>. Published caption: "Plain abdominal radiography showing retained videocapsule (arrow)"
+
+## rad1-26122701104e8-006
+- Image rocov2-train-000701: Leitão P et al. (2017), CC BY, via PubMed Central (PMC5282424) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5282424>. Published caption: "Coronal contrast enhanced CT image shows multiple abdominal hypodense lesions within liver (orange arrowhead) and lesser omentum (blue arrowhead) and peritoneum and above the bladder (green arrowhead)."
+
+## rad1-26122701104e8-022
+- Image rocov2-train-009978: Wakui N et al. (2013), CC BY, via PubMed Central (PMC3570150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3570150>. Published caption: "Abdominal computed tomography (CT) findings on admission. CT imaging revealed thickening of the ascending colon wall, numerous diverticula within and outside the colon wall and thickening of the surrounding fat layer (arrowheads)."
+
+## rad1-26122701104e8-026
+- Image rocov2-train-051844: Ali TA et al. (2021), CC BY, via PubMed Central (PMC8501236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8501236>. Published caption: "Ultrasound image showing multiple gallbladder polyps (yellow arrows)"
+
+## rad1-26122701104e8-028
+- Image rocov2-train-029613: Huynh R et al. (2021), CC BY, via PubMed Central (PMC7773674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7773674>. Published caption: "Transverse CT slice showing an absent spleen as denoted by a question mark."
+
+## rad1-26122701104e8-030
+- Image rocov2-train-013346: Yeung V et al. (2015), CC BY, via PubMed Central (PMC6319674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6319674>. Published caption: "Axial contrast-enhanced computed tomography (CT) image demonstrates a defined hypo-attenuating mass in the head of the pancreas (arrow), which abuts the second portion of the duodenum."
+
+## rad1-26122701104e8-034
+- Image rocov2-train-035904: Koh HC et al. (2009), CC BY, via PubMed Central (PMC2709896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2709896>. Published caption: "MRI enteroclysis. Green arrow shows a 22 mm peripherally enhancing soft tissue lesion in the right iliac fossa."
+
+## rad1-26122701104e8-036
+- Image rocov2-test-003137: Biswas J et al. (2022), CC BY, via PubMed Central (PMC9106554) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9106554>. Published caption: "Contrast-enhanced computed tomography of the abdomen showing a well-defined mild heterogeneously enhancing soft tissue density measuring about 5.8 × 4 cm noted in the right subhepatic space around the pyloroduodenal junction (blue arrow)"
+
+## rad1-26122701104e8-043
+- Image rocov2-train-024005: Yunce M et al. (2019), CC BY, via PubMed Central (PMC6332770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332770>. Published caption: "CT abdomen and pelvis coronal view demonstrating minimal ascites around liver"
+
+## rad1-26122701104e8-044
+- Image rocov2-train-049120: Biswas S et al. (2014), CC BY, via PubMed Central (PMC4010002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4010002>. Published caption: "CT image of the abdomen. The arrow indicates extensive subcutaneous collection of fluid and air in the abdominal wall."
+
+## rad1-26122701104e8-051
+- Image rocov2-valid-001635: Biondi M et al. (2022), CC BY, via PubMed Central (PMC9140029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9140029>. Published caption: "Axial contrast-enhanced fat-suppressed T1 weighted portal venous phase MRE images shows a severe small bowel thickening with an associated enteorcutaneous fistula (white arrows)."
+
+## rad1-26122701104e8-052
+- Image rocov2-train-006334: Chikkappa MG et al. (2009), CC BY, via PubMed Central (PMC2769425) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769425>. Published caption: "CT showing retropneumoperitoneum."
+
+## rad1-26122701104e8-054
+- Image rocov2-train-045541: Evdokimova A et al. (2018), CC BY, via PubMed Central (PMC6032805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032805>. Published caption: "Hepatobiliary contrast (Gd-EOB-DTPA) MRI in the axial plane showed a nodular lesion in the right liver lobe, with low signal intensity compared with the remaining liver, associated with a filling defect in the adjacent bile duct (arrows)."
+
+## rad1-26122701104e8-058
+- Image rocov2-train-036663: Arigami T et al. (2020), CC BY, via PubMed Central (PMC7572942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7572942>. Published caption: "Computed tomography revealed a swollen lymph node (35 mm × 33 mm) in station no. 9 along the celiac artery (arrow)"
+
+## rad1-26122701104e8-062
+- Image rocov2-train-004752: Ismaili N et al. (2009), CC BY, via PubMed Central (PMC2804016) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804016>. Published caption: "Pelvic computed tomography scan performed before chemotherapy treatment shows the Bulky anorectal process with enlarged lymph nodes in the inguinal areas (see arrows)."
+
+## rad1-26122701104e8-065
+- Image rocov2-train-029425: Ben-Ishay O et al. (2010), CC BY, via PubMed Central (PMC2843666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843666>. Published caption: "Computerized Tomography showing active bleeding into the lumen of the gallbladder."
+
+## rad1-26122701104e8-066
+- Image rocov2-train-058809: Ochoa JE et al. (2016), CC BY, via PubMed Central (PMC4856910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856910>. Published caption: "Selective angiography of superior mesenteric artery demonstrating an intraluminal blush in small bowel (white arrow). The Arc of Buhler clearly demonstrated (black arrow)."
+
+## rad1-26122701104e8-068
+- Image rocov2-train-019725: Chirayath S et al. (2021), CC BY, via PubMed Central (PMC8443833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8443833>. Published caption: "Abdominal lymphadenopathy noted on abdominal computed tomography, as indicated by red circle."
+
+## rad1-26122701104e8-073
+- Image rocov2-train-018224: Nakatsutsumi K et al. (2021), CC BY, via PubMed Central (PMC8334329) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8334329>. Published caption: "Computed tomography before emergency surgery showed massive ascites and free air as well as wall defects of the transverse colon (arrow)"
+
+## rad1-26122701104e8-077
+- Image rocov2-train-007586: Gadodia A et al. (2011), CC BY, via PubMed Central (PMC3005499) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3005499>. Published caption: "BMFT image shows adherent small bowel loops clumped in the central abdomen."
+
+## rad1-26122701104e8-078
+- Image rocov2-train-023307: Hossain MR et al. (2013), CC BY, via PubMed Central (PMC3603619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603619>. Published caption: "Enlarged view of CT scan image in cross section, showing a large well-circumscribed mildly enhancing mass having few calcification at left suprarenal region."
+
+## rad1-26122701104e8-085
+- Image rocov2-train-050697: Nabi J et al. (2012), CC BY, via PubMed Central (PMC3514267) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3514267>. Published caption: "Contrast-enhanced computed tomography of the gut mass (arrow) in axial section."
+
+## rad1-26122701104e8-087
+- Image rocov2-train-023169: El Imad T et al. (2018), CC BY, via PubMed Central (PMC5889150) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889150>. Published caption: "Computed tomography (CT) scan of the abdomen showing a nodular contour of the liver with moderate abdominopelvic ascites."
+
+## rad1-26122701104e8-088
+- Image rocov2-train-001846: Adesina A et al. (2015), CC BY, via PubMed Central (PMC4423025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423025>. Published caption: "Focal thickening of ascending colon."

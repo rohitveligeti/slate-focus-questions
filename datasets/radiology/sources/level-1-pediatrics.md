@@ -1159,3 +1159,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-056
 - Image rocov2-train-046545: Martinez-Mas J et al. (2016), CC BY, via PubMed Central (PMC4866869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4866869>. Published caption: "HASTE T2 Fat SuppressedThis feature shows CCAM (white arrow) separated from the gastric chamber (x) by the diaphragm."
+
+## rad1-26122701104e8-049
+- Image rocov2-train-049602: Jackson R et al. (2021), CC BY, via PubMed Central (PMC8167625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8167625>. Published caption: "High pressure distal loopogram demonstrating recto-bulbar fistula (white arrow) and expected position of neo-anus (paper clip)."

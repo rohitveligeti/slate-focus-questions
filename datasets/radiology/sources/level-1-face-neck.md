@@ -4339,3 +4339,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-090
 - Image rocov2-valid-005030: Rajae EG et al. (2021), CC BY, via PubMed Central (PMC8654877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654877>. Published caption: "preoperative orthopantomography showing an oval radiolucent lesion in mandible"
+
+## rad1-26122701104e8-017
+- Image rocov2-valid-000900: Zhang L et al. (2022), CC BY, via PubMed Central (PMC9356896) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356896>. Published caption: "Color Doppler ultrasound grading of hyperthyroidism level 2."
+
+## rad1-26122701104e8-021
+- Image rocov2-train-035019: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Anteroposterior neck X-ray demonstrated subcutaneous emphysema in the soft tissue of the neck and upper chest wall"
+
+## rad1-26122701104e8-025
+- Image rocov2-test-005005: Andriamiarintsoa H et al. (2022), CC BY, via PubMed Central (PMC9227701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9227701>. Published caption: "Oculocerebral CT scan with bone window: exophthalmia stage 3, with the absence of abnormalities in bone structure"
+
+## rad1-26122701104e8-027
+- Image rocov2-train-014569: Chahed H et al. (2017), CC BY, via PubMed Central (PMC5516674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5516674>. Published caption: "Cervical MRI; limited mass, iso intense in T1 sequence"
+
+## rad1-26122701104e8-031
+- Image rocov2-train-028371: Ray B et al. (2009), CC BY, via PubMed Central (PMC2812769) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2812769>. Published caption: "X-ray of the paranasal sinuses showing haziness of the left maxillary antrum with the dental structure near its roof (white arrow)"
+
+## rad1-26122701104e8-032
+- Image rocov2-train-057718: da Silva Ferreira M et al. (2020), CC BY, via PubMed Central (PMC7752596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752596>. Published caption: "CT scan (axial plane)—homogeneous 22 × 18 mm nodular formation in the posterior region of the base of the tongue"
+
+## rad1-26122701104e8-037
+- Image rocov2-train-040294: Gatti A et al. (2016), CC BY, via PubMed Central (PMC5090077) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5090077>. Published caption: "Computed tomography scan showing a mucosal lesion without bone involvement (coronal view)."
+
+## rad1-26122701104e8-039
+- Image rocov2-valid-008134: Khojah O et al. (2021), CC BY, via PubMed Central (PMC8604825) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8604825>. Published caption: "This is a scout image featuring the dysmorphic characteristics including micrognathia, beak-like nose, and receding forehead"
+
+## rad1-26122701104e8-056
+- Image rocov2-valid-001699: Ramm L et al. (2022), CC BY, via PubMed Central (PMC8885234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885234>. Published caption: "Ultrasound image using high-frequency linear probe showing presence of hypoechoic fluid collection (arrow) between fascial layers and underlying “dirty” hyperechoic A-lines with shadowing (*) indicating the presence of subcutaneous air."
+
+## rad1-26122701104e8-059
+- Image rocov2-train-034177: Dilek O et al. (2017), CC BY, via PubMed Central (PMC5585579) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585579>. Published caption: "Sagittally reconstructed CT image shows narrowing of the airway (arrows) to a better extent."
+
+## rad1-26122701104e8-071
+- Image rocov2-train-011973: Ghai S et al. (2021), CC BY, via PubMed Central (PMC8446145) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8446145>. Published caption: "47-Year-old male with PTC in left thyroid lobe (arrow). The image illustrates incorrect placement of calipers for measurement of size (distances A and B on the image) of the PTC. Distance A and distance B have been measured in the plane of the thyroid gland, w"
+
+## rad1-26122701104e8-076
+- Image rocov2-train-044352: Leite TF et al. (2015), CC BY, via PubMed Central (PMC5051033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5051033>. Published caption: "Anteroposterior esophagogram displaying the measures of the Zenker’s diverticulum."
+
+## rad1-26122701104e8-081
+- Image rocov2-train-012987: Allareddy V et al. (2012), CC BY, via PubMed Central (PMC3523569) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523569>. Published caption: "Hemihyperplasia seen as a much larger right side of the mandible on this panoramic reconstruction CBCT image."
+
+## rad1-26122701104e8-084
+- Image rocov2-train-027553: Alshehri WM et al. (2018), CC BY, via PubMed Central (PMC5896208) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5896208>. Published caption: "Soft tissue X-ray image showing adenoid enlargement."
+
+## rad1-26122701104e8-091
+- Image rocov2-valid-001278: Alkhaldi A et al. (2022), CC BY, via PubMed Central (PMC9122795) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9122795>. Published caption: "Cervical spine MRI (axial view) well‐defined retropharyngeal/danger space collection measuring 3.8 × 1.4 × 3.1 cm"
+
+## rad1-26122701104e8-092
+- Image rocov2-train-045121: Kitakawa D et al. (2009), CC BY, via PubMed Central (PMC2783057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2783057>. Published caption: "Orthopantomographic radiograph confirming the absence of deciduous (62, 74 and 75) and permanent teeth, mainly in the left mandibular area, and characterizing radicular and coronal changes."
+
+## rad1-26122701104e8-096
+- Image rocov2-test-001175: Malakoutikhah Z et al. (2022), CC BY, via PubMed Central (PMC9280752) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280752>. Published caption: "Coronal T1W brain MRI with contrast shows heterogeneous mass legions on the right side, suggesting metastatic LAP"

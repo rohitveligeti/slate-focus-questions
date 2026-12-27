@@ -6067,3 +6067,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-094
 - Image rocov2-train-012149: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "Four-chamber view on 2D echocardiography during diastole showing a complete atrioventricular (AV) septal defect Rastelli type A. There is a common AV valve, which makes it difficult to use the valves to identify the ventricles. Note that the moderator band is "
+
+## rad1-26122701104e8-002
+- Image rocov2-test-008522: Faraj R et al. (2022), CC BY, via PubMed Central (PMC9210766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210766>. Published caption: "A transvenous dual-chamber permanent pacemaker implanted through the right subclavian vein"
+
+## rad1-26122701104e8-007
+- Image rocov2-valid-007254: Samara OA et al. (2022), CC BY, via PubMed Central (PMC8986345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8986345>. Published caption: "Fluoroscopic image upon contrast injection at the level of the right brachiocephalic vein. Fluoroscopic image upon contrast injection at the level of the right brachiocephalic vein showing the contrast filling the right brachiocephalic vein (arrowhead), which "
+
+## rad1-26122701104e8-024
+- Image rocov2-train-003230: Lin AN et al. (2018), CC BY, via PubMed Central (PMC5856409) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5856409>. Published caption: "Right coronary artery multilevel narrowing (black arrows) during diagnostic angiography"
+
+## rad1-26122701104e8-029
+- Image rocov2-valid-006358: Saadi RP et al. (2021), CC BY, via PubMed Central (PMC8641778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641778>. Published caption: "Dominus® Coarctation Aorta delivery system advanced retrogradely until the tip of the sheath is slightly beyond the coarctation zone."
+
+## rad1-26122701104e8-038
+- Image rocov2-train-009882: Cantinotti M et al. (2021), CC BY, via PubMed Central (PMC7924023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7924023>. Published caption: "Asymptomatic 13-year-old boy evaluated with negative stress testing for murmur at preparticipation evaluation for sports competition. Parasternal short-axis view at the level of aortic root showing separate origins of circumflex (CFx) and left descending arter"
+
+## rad1-26122701104e8-063
+- Image rocov2-train-044629: Luo C et al. (2021), CC BY, via PubMed Central (PMC8330120) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8330120>. Published caption: "Long axial section of left ventricle of TEE showed massive aortic regurgitation before the procedure"
+
+## rad1-26122701104e8-064
+- Image rocov2-train-010114: Viqas Z et al. (2018), CC BY, via PubMed Central (PMC6235639) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6235639>. Published caption: "Computed tomography scan of the chest showing air in the left ventricle (arrowhead)."
+
+## rad1-26122701104e8-069
+- Image rocov2-train-003978: Shukla R et al. (2021), CC BY, via PubMed Central (PMC8389508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8389508>. Published caption: "Mitral valve prolapse. Significant billowing of the anterior mitral leaflets beyond the mitral annulus plane (blue arrow)LA: left atrium"
+
+## rad1-26122701104e8-074
+- Image rocov2-train-040315: Ohta K et al. (2013), CC BY, via PubMed Central (PMC3870635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3870635>. Published caption: "Angiography shows bleeding from celiac artery (arrow)."
+
+## rad1-26122701104e8-079
+- Image rocov2-test-007557: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9213089) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9213089>. Published caption: "First-pass perfusion imaging. First-pass perfusion image showing a decrease intake of contrast-medium in the perfusion segments of the circumflex coronary artery in a 9-year-old boy after the arterial switch operation. The finding were confirmed at invasive co"
+
+## rad1-26122701104e8-082
+- Image rocov2-train-040728: Regragui H et al. (2021), CC BY, via PubMed Central (PMC8265257) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8265257>. Published caption: "coronary angiography showing an anomalous origin of coronary artery with a right common trunk of the circumflex artery and the right coronary artery"
+
+## rad1-26122701104e8-097
+- Image rocov2-train-021259: Balakumar K (2009), CC BY, via PubMed Central (PMC2747402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747402>. Published caption: "The four-chamber view of the fetal heart shows normal-sized atria (RA - right atrium, LA - left atrium), and right ventricle (RV). The left ventricle (LV) is massively dilated and the aorta (A) can be traced arising from it. The fetal head is in the lower uter"
+
+## rad1-26122701104e8-099
+- Image rocov2-train-031029: Vizzardi E et al. (2010), CC BY, via PubMed Central (PMC2823714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823714>. Published caption: "Image of mass through the tricuspid valve."

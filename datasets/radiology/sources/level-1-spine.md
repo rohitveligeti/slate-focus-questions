@@ -1735,3 +1735,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-038
 - Image rocov2-train-023719: Agunbiade S et al. (2020), CC BY, via PubMed Central (PMC7837629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837629>. Published caption: "T2-weighted MRI of the cervical spine with a parasagittal view.The parasagittal view demonstrates high-grade partial spinal cord transection at the level of C1-C2. There is also an associated spinal cord contusion and a small amount of intrathecal blood."
+
+## rad1-26122701104e8-016
+- Image rocov2-train-008679: Toshkezi G et al. (2015), CC BY, via PubMed Central (PMC4641720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641720>. Published caption: "Preoperative Short TI Inversion Recovery (STIR) sagittal images. MRI of the thoracic spine STIR sagittal images revealed an extradural midline mass centered in the posterior elements of T5. The mass was extending into the spinal canal, with severe thoracic cor"
+
+## rad1-26122701104e8-033
+- Image rocov2-train-009696: Yamada C et al. (2021), CC BY, via PubMed Central (PMC8187537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8187537>. Published caption: "A cervical spine sagittal T2-weighted magnetic resonance image showing a C3-C4 spinal cord lesion"
+
+## rad1-26122701104e8-035
+- Image rocov2-train-005413: Tian Y et al. (2020), CC BY, via PubMed Central (PMC7732459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732459>. Published caption: "MRI T1WI (coronal image) showing corresponding intervertebral foramina around the cavity was enlarged. Left arrow: The part outside of the spinal canal. Right arrow: The part passing through the intervertebral foramen and inside of the spinal canal."
+
+## rad1-26122701104e8-042
+- Image rocov2-train-007490: Patel KR et al. (2015), CC BY, via PubMed Central (PMC4658788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4658788>. Published caption: "Preoperative sagittal computed tomography showing near complete destruction of C6 vertebral body (arrow)"
+
+## rad1-26122701104e8-053
+- Image rocov2-train-004259: Azam F et al. (2014), CC BY, via PubMed Central (PMC4127171) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4127171>. Published caption: "CT image of CFT in the paraspinal region (arrow)."
+
+## rad1-26122701104e8-061
+- Image rocov2-train-051312: Jagtap R et al. (2020), CC BY, via PubMed Central (PMC7709062) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7709062>. Published caption: "A lateral cephalogram exhibits cochlear implant associated with the left ear (red arrow), posterior arch aplasia of C1 (yellow arrow), prognathic chin, and increased overjet & open bite."

@@ -3076,3 +3076,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-093
 - Image rocov2-train-042181: Zhao XR et al. (2016), CC BY, via PubMed Central (PMC5008561) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5008561>. Published caption: "Coronal series showing space-occupying lesions in the dome of bladder combining with increased 18F-fluorodeoxyglucose metabolic activity unevenly: standard uptake value max 3.4."
+
+## rad1-26122701104e8-070
+- Image rocov2-test-009370: Isobe T et al. (2021), CC BY, via PubMed Central (PMC8560437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8560437>. Published caption: "Computed tomography scan showing blood clots in the bladder, but no ascites."
+
+## rad1-26122701104e8-083
+- Image rocov2-test-000407: Lopez O et al. (2022), CC BY, via PubMed Central (PMC9037850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9037850>. Published caption: "Retrograde urethrogram shows proximal short and narrow bulbar urethral stricture (arrowhead)."
+
+## rad1-26122701104e8-089
+- Image rocov2-train-046183: McCorgray CA et al. (2021), CC BY, via PubMed Central (PMC8487666) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487666>. Published caption: "CT Urogram demonstrating extravasation of contrast. The blue arrows show the severed ends of the right inferior collecting system. The red arrow shows the contrast extravasation."

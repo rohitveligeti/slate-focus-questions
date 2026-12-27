@@ -10315,3 +10315,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-092
 - Image rocov2-train-052139: Advani R et al. (2021), CC BY, via PubMed Central (PMC8371419) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8371419>. Published caption: "Chest CT showing bilateral COVID-19 changes"
+
+## rad1-26122701104e8-004
+- Image rocov2-train-051087: Maasdorp SD (2021), CC BY, via PubMed Central (PMC8203063) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8203063>. Published caption: "Chest X-ray image showing complete opacification of the left lung."
+
+## rad1-26122701104e8-008
+- Image rocov2-train-001323: Saleem MA et al. (2017), CC BY, via PubMed Central (PMC6159233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159233>. Published caption: "CT scan of thorax shows 1.2 cm pulmonary nodule. No associated mediastinal lymphadenopathy is seen. No other discrete nodules are present."
+
+## rad1-26122701104e8-009
+- Image rocov2-train-000109: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Axial reformatted CT chest with IV contrast demonstrating a cavitary lesion with internal dependent debris and an air-fluid level in the right upper lobe apical and anterior segment measuring 5.7 × 5.7 × 5.8 cm (yellow arrow).CT: computed tomography; IV: intra"
+
+## rad1-26122701104e8-011
+- Image rocov2-test-008577: Bak S et al. (2022), CC BY, via PubMed Central (PMC9239627) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239627>. Published caption: "On preoperative chest CT scan, a 3.0 × 2.8 cm relatively well-defined homogeneously enhancing mass (arrowhead) is detected in the right breast. CT = computed tomography."
+
+## rad1-26122701104e8-012
+- Image rocov2-valid-003294: Tasleem A et al. (2021), CC BY, via PubMed Central (PMC8729312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8729312>. Published caption: "Transverse view of CT scan of chest without contrast showing a right lung cavitary lesion with thickened walls measuring 3.3 cm x 3.7 cm."
+
+## rad1-26122701104e8-015
+- Image rocov2-train-013882: Barbosa DL et al. (2017), CC BY, via PubMed Central (PMC5487228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5487228>. Published caption: "A 38-year-old man with dyspnea, fever, and myalgia, rapidly evolving to respiratory failure. Axial computed tomography demonstrates bilateral ground-glass opacities and smooth septal thickening with central distribution."
+
+## rad1-26122701104e8-023
+- Image rocov2-train-014834: Manden PK et al. (2009), CC BY, via PubMed Central (PMC2714570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2714570>. Published caption: "CT chest showing extensive surgical emphysema and pneumomediastinum"
+
+## rad1-26122701104e8-040
+- Image rocov2-train-029995: Meiler S et al. (2020), CC BY, via PubMed Central (PMC7676698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676698>. Published caption: "Air bronchogram.Axial reconstructions of a CT in lung window showing air bronchogram."
+
+## rad1-26122701104e8-041
+- Image rocov2-train-030281: Walker TM et al. (2016), CC BY, via PubMed Central (PMC5198723) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5198723>. Published caption: "CT thorax image of case 1. Nodule seen in peripheral right lung field."
+
+## rad1-26122701104e8-045
+- Image rocov2-train-020769: Olagunju A et al. (2021), CC BY, via PubMed Central (PMC8059417) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059417>. Published caption: "Chest radiograph showing bibasilar predominant multifocal opacities (arrows)."
+
+## rad1-26122701104e8-046
+- Image rocov2-test-006716: Do TVC et al. (2021), CC BY, via PubMed Central (PMC8684541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684541>. Published caption: "Pulmonary nodule and diffuse ground-glass changes in February 2020"
+
+## rad1-26122701104e8-047
+- Image rocov2-train-052885: Tilkorn DJ et al. (2008), CC BY, via PubMed Central (PMC2583979) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2583979>. Published caption: "Preoperative chest x-ray displayed a mediastinal enlargement towards the right (→)."
+
+## rad1-26122701104e8-050
+- Image rocov2-train-040095: Holmes C et al. (2021), CC BY, via PubMed Central (PMC8380391) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8380391>. Published caption: "Arrow indicating anterior mediastinal mass on CT imaging"
+
+## rad1-26122701104e8-055
+- Image rocov2-valid-001329: Ahmed M et al. (2022), CC BY, via PubMed Central (PMC9559358) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9559358>. Published caption: "Chest X-ray on initial presentation showed bilateral diffuse airspace opacity and patchy consolidative changes at both lung parenchyma."
+
+## rad1-26122701104e8-057
+- Image rocov2-train-053442: Toutai C et al. (2020), CC BY, via PubMed Central (PMC7846958) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846958>. Published caption: "Chest CT scan showing a large excavated lesion caused by aspergillus in the right lung (arrow)CT: computed tomography"
+
+## rad1-26122701104e8-090
+- Image rocov2-train-025397: Takemura M et al. (2011), CC BY, via PubMed Central (PMC3189109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3189109>. Published caption: "Chest computed tomography showed a mediastinal mass lesion at caudal side of tracheal carina approximately 3 cm diameter. The lesion contained partially air density part (thin solid line) and solid portion (bold solid line). Dotted line showed esophageal lumen"
+
+## rad1-26122701104e8-093
+- Image rocov2-train-045197: Park H et al. (2021), CC BY, via PubMed Central (PMC7793335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7793335>. Published caption: "Portable chest anteroposterior radiograph obtained 17 minutes after re-intubation showing diffuse alveolar infiltration in both lungs."
+
+## rad1-26122701104e8-095
+- Image rocov2-train-003128: Younes I et al. (2021), CC BY, via PubMed Central (PMC8159476) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159476>. Published caption: "Chest x-ray showing bilateral patchy opacities."
+
+## rad1-26122701104e8-098
+- Image rocov2-train-004391: Kanchustambham V et al. (2017), CC BY, via PubMed Central (PMC5342890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5342890>. Published caption: "Multiple enlarged mediastinal and bilateral hilar lymph nodes"
+
+## rad1-26122701104e8-100
+- Image rocov2-valid-000615: Hussain T et al. (2021), CC BY, via PubMed Central (PMC8752404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8752404>. Published caption: "Chest X-ray showing multiple opacities"

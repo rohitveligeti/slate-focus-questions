@@ -4426,3 +4426,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-067
 - Image rocov2-train-020617: Packer JD et al. (2015), CC BY, via PubMed Central (PMC4765309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4765309>. Published caption: "An AP Pelvis of an athlete with bilateral cam deformities. There is an increased epiphyseal extension of the lateral proximal femoral physis in both hips."
+
+## rad1-26122701104e8-010
+- Image rocov2-train-016012: Yadav P et al. (2012), CC BY, via PubMed Central (PMC3518090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3518090>. Published caption: "60-year-old female with swelling in upper arm. MRI was done on 1.5 T Siemen's machine. Coronal T2WI showing hyperintense lobulated mass with fibrous septae (arrow)."
+
+## rad1-26122701104e8-060
+- Image rocov2-train-009915: D'Angelo F et al. (2008), CC BY, via PubMed Central (PMC2526075) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2526075>. Published caption: "AP view of a completely loosed cup."
+
+## rad1-26122701104e8-067
+- Image rocov2-train-012177: Batista JP et al. (2015), CC BY, via PubMed Central (PMC4427770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427770>. Published caption: "Lateral X-ray. Prominent posterior talar process."
+
+## rad1-26122701104e8-072
+- Image rocov2-train-053779: Wu K et al. (2021), CC BY, via PubMed Central (PMC7912515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912515>. Published caption: "Plain radiograph of the right clavicle showed osteolytic moth-eaten appearance with osteosclerotic periosteal reaction"
+
+## rad1-26122701104e8-086
+- Image rocov2-train-015551: Kelly JP et al. (2021), CC BY, via PubMed Central (PMC8110198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110198>. Published caption: "Oblique plain radiograph of the left hand demonstrating amputation through the ring finger middle phalanx."
+
+## rad1-26122701104e8-094
+- Image rocov2-train-005222: Duffy S et al. (2021), CC BY, via PubMed Central (PMC8233294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8233294>. Published caption: "Anterior humeral line (AHL, yellow dotted line) passing in front of the capitellum suggesting posterior/extension displacement of the distal humerus"

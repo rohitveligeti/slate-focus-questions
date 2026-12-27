@@ -4165,3 +4165,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-096
 - Image rocov2-train-015303: Mohammed AS et al. (2016), CC BY, via PubMed Central (PMC5004014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5004014>. Published caption: "T2 magnetic resonance imaging demonstrating central pontine myelinolysis."
+
+## rad1-26122701104e8-001
+- Image rocov2-test-002571: Igbokwe KK et al. (2021), CC BY, via PubMed Central (PMC8580127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8580127>. Published caption: "Ventriculoperitoneal catheter (yellow arrow) in situ traversing the right cerebral hemisphere into the lateral ventricles."
+
+## rad1-26122701104e8-003
+- Image rocov2-train-014011: Cordeiro NL et al. (2021), CC BY, via PubMed Central (PMC8405376) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8405376>. Published caption: "Pretreatment: Post-gadolinium coronal T1-weighted MRI showing diffuse posterior dural enhancement. Arrows show dural enhancement.MRI: magnetic resonance imaging"
+
+## rad1-26122701104e8-014
+- Image rocov2-train-034136: Biswas S et al. (2015), CC BY, via PubMed Central (PMC6180822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6180822>. Published caption: "Axial CT scan of the head in bone window showing a round corticated defect (arrow) in the sphenoid body."
+
+## rad1-26122701104e8-019
+- Image rocov2-train-025282: Buckley B et al. (2016), CC BY, via PubMed Central (PMC4956632) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4956632>. Published caption: "Sagittal fluid attenuated inversion recovery MRI sequence depicting several adjacent high signal pericallosal lesions resembling adjacent jewels in a Venus flytrap necklace, a style popular in the 1920s. The high signal lesions correlate with demyelinating pla"
+
+## rad1-26122701104e8-020
+- Image rocov2-train-037221: Abdalla AA et al. (2021), CC BY, via PubMed Central (PMC7954663) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7954663>. Published caption: "Computed tomography showing hydrocephalus that involves the lateral and third ventricles"
+
+## rad1-26122701104e8-048
+- Image rocov2-train-009267: Whitehead MT et al. (2013), CC BY, via PubMed Central (PMC3867890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3867890>. Published caption: "Coronal FIESTA-C (repetition time msec/echo time, 10/4) showing a horizontal interhypothalamic parenchymal band crossing the third ventricle (arrow)."
+
+## rad1-26122701104e8-080
+- Image rocov2-train-002304: Dalaqua M et al. (2021), CC BY, via PubMed Central (PMC8177680) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8177680>. Published caption: "Neurovascular conflict. A 68-year-old female with right trigeminal neuralgia. Axial contrast-enhanced T1-weighted MRI scan showing a tortuous right superior cerebellar artery loop (medial arrows), tapering and displacing (laterally and inferiorly) the cisterna"

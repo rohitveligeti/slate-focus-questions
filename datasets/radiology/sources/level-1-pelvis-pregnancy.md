@@ -1498,3 +1498,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227011003d-088
 - Image rocov2-train-009945: Sen J et al. (2009), CC BY, via PubMed Central (PMC2800938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2800938>. Published caption: "Sagittal T2-weighted scan of the right hemiscrotum with supernumerary testis at the lower pole"
+
+## rad1-26122701104e8-005
+- Image rocov2-valid-002060: Simões MFE et al. (2022), CC BY, via PubMed Central (PMC8870484) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870484>. Published caption: "Magnetic resonance study in T1 weighted sequence post gadolinium showing a heterogeneous mass in the pelvic region (orange arrows)."
+
+## rad1-26122701104e8-013
+- Image rocov2-train-026947: Galust H et al. (2016), CC BY, via PubMed Central (PMC5045325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045325>. Published caption: "Anteroposterior pelvic X-ray highlighting diffuse linear lucencies of the left hemipelvis indicative of subcutaneous air along the fascial planes Courtesy of"
+
+## rad1-26122701104e8-018
+- Image rocov2-train-026415: Jena SK et al. (2015), CC BY, via PubMed Central (PMC4628692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4628692>. Published caption: "CECT image showing bilateral calcified pelvic masses."
+
+## rad1-26122701104e8-075
+- Image rocov2-train-035080: Massit H et al. (2015), CC BY, via PubMed Central (PMC4742036) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4742036>. Published caption: "Dynamic postcontrast fat-suppressed coronal T1-weighted image: Lobulated left sided perineal mass measuring about 7 cm connected to the anal canal, with mild heterogeneous enhancement, it's associated with perineal fat infiltration and left side gluteal abcess"
