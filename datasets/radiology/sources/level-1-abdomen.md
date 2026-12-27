@@ -7447,3 +7447,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-066
 - Image rocov2-train-026578: Mota LM et al. (2020), CC BY, via PubMed Central (PMC7414330) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7414330>. Published caption: "Coronal image of abdomen tomography with stenosing lesions in sigmoid presenting impregnation with contrast, as shown by the pointing arrow."
+
+## rad1-261227002243c-004
+- Image rocov2-train-051228: Reyes JVM et al. (2021), CC BY, via PubMed Central (PMC8298106) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298106>. Published caption: "CTAP with contrast: coronal view demonstrating inflammatory thickening of cecum. CTAP, Computed tomography arterial portography."
+
+## rad1-261227002243c-013
+- Image rocov2-train-055243: Cappellani A et al. (2013), CC BY, via PubMed Central (PMC3737110) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3737110>. Published caption: "Coronal computed tomogram, showing a large mass of 40 × 25 cm, which extended from the posterior wall of the stomach to the spleen, enveloping the body and the tail of the pancreas."
+
+## rad1-261227002243c-018
+- Image rocov2-train-052283: Patel A et al. (2019), CC BY, via PubMed Central (PMC6693797) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6693797>. Published caption: "Computed Tomography of the Abdomen The red arrows denote the mesenteric fat stranding."
+
+## rad1-261227002243c-025
+- Image rocov2-valid-002642: Haider AA et al. (2022), CC BY, via PubMed Central (PMC9154049) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9154049>. Published caption: "Representative CT image of the abdomen showing ascites.Green arrows indicate the location of ascites."
+
+## rad1-261227002243c-033
+- Image rocov2-train-048585: Zafar M et al. (2021), CC BY, via PubMed Central (PMC8281174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281174>. Published caption: "Computerised Tomogram (CT) -Abdomen; Coronal view, grossly enlarged Stomach."
+
+## rad1-261227002243c-034
+- Image rocov2-train-001253: Tuktamyshov R et al. (2015), CC BY, via PubMed Central (PMC4430924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4430924>. Published caption: "CT scan. Extensive bulky retroperitoneal lymphadenopathy (lymph node of 35.4 mm is marked on the picture)."
+
+## rad1-261227002243c-037
+- Image rocov2-train-058670: Ambrogi G et al. (2021), CC BY, via PubMed Central (PMC7984877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7984877>. Published caption: "CT of November 2019 showing the important growth of the mass located between the left kidney and the psoas muscle."
+
+## rad1-261227002243c-038
+- Image rocov2-train-059822: Kanaparthi S et al. (2018), CC BY, via PubMed Central (PMC6141432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6141432>. Published caption: "Contrast enhanced Computed Tomography (CECT) abdomen showing homogenously enhancing conglomerated mass forming lymph nodes in aortic and para-aortic region with encasement of abdominal aorta, IVC, and renal vessels extending from D11 to L4 vertebrae."
+
+## rad1-261227002243c-041
+- Image rocov2-train-049968: Chandrasekharan R et al. (2017), CC BY, via PubMed Central (PMC6159243) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159243>. Published caption: "A 50-year-old male with history of blunt trauma abdomen. MDCT arterial phase image shows right hepatic artery (black arrow) distally showing ectatic arterial lumen (white arrow). The area of hypo attenuation adjacent to the ectatic vessel represents hepatic pa"
+
+## rad1-261227002243c-043
+- Image rocov2-test-009353: Xu SY et al. (2022), CC BY, via PubMed Central (PMC8896508) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8896508>. Published caption: "Ultrasound findings. Ultrasound revealed a 5.6 × 3.6 cm, inhomogeneous hypoechoic well-defined lesion (red arrow) in the pancreatic tail."
+
+## rad1-261227002243c-053
+- Image rocov2-train-015871: Simon M et al. (2020), CC BY, via PubMed Central (PMC7641679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641679>. Published caption: "Axial CT of the abdomen with contrast demonstrates intrahepatic biliary dilatation."
+
+## rad1-261227002243c-067
+- Image rocov2-train-028101: Khan SA et al. (2016), CC BY, via PubMed Central (PMC4859815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4859815>. Published caption: "CT Abdomen and Pelvis with IV Contrast Coronal CT images of the abdomen and pelvis demonstrating fluid-filled small bowel loops with mild-moderate wall thickening."
+
+## rad1-261227002243c-070
+- Image rocov2-train-008927: Landa E et al. (2020), CC BY, via PubMed Central (PMC7805503) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805503>. Published caption: "CT scan showing pancreatic fluid collection."

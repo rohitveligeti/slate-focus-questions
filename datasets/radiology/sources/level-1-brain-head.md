@@ -3085,3 +3085,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-072
 - Image rocov2-train-042423: Kumar R et al. (2007), CC BY, via PubMed Central (PMC1839762) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1839762>. Published caption: "Axial FLAIR sequence magnetic resonance image of brain at admission. There are hyperintense multifocal lesions in the deep grey nuclei, subcortical white matter and cortex."
+
+## rad1-261227002243c-005
+- Image rocov2-train-010148: Hadjivassiliou M et al. (2021), CC BY, via PubMed Central (PMC8004502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004502>. Published caption: "MRI scan from the illustrative case discussed in the text taken in 2020, which was 23 years after the original presentation. Whilst the baseline scan was normal, the scan above demonstrates significant atrophy of both the vermis and the hemisphere"
+
+## rad1-261227002243c-014
+- Image rocov2-train-029789: Ramirez J et al. (2020), CC BY, via PubMed Central (PMC7431907) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7431907>. Published caption: "Axial view of iron-sensitive T2* gradient echo (GRE) with red arrow pointing to cerebral microbleeds visualized as hypointensities (dark)."
+
+## rad1-261227002243c-015
+- Image rocov2-train-005967: Elsawaf Y et al. (2021), CC BY, via PubMed Central (PMC8005317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8005317>. Published caption: "Preoperative T2 FLAIR MRI - Horos ROI segmentation. Preoperative T2 FLAIR MRI demonstrating Horos region of interest (ROI) segmentation function with 3.6 cm x 3.4 cm x 4.8 cm mass of the left thalamus circumferentially outlined."
+
+## rad1-261227002243c-017
+- Image rocov2-train-018422: Mansour A et al. (2014), CC BY, via PubMed Central (PMC4331827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331827>. Published caption: "Axial pre-contrast T1WI shows a hyperintense mass in the right temporal lobe."
+
+## rad1-261227002243c-022
+- Image rocov2-train-025182: Al-Hashel JY et al. (2015), CC BY, via PubMed Central (PMC4546738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4546738>. Published caption: "MRI brain of the same patient, sagittal view showing oval mass in the third ventricle at foramen of Monro, with hydrocephalus shown by arrows."
+
+## rad1-261227002243c-024
+- Image rocov2-train-012907: Zywicke H et al. (2012), CC BY, via PubMed Central (PMC3420590) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420590>. Published caption: "Axial MRI demonstrates avidly enhancing mass in the left paraclinoid region."
+
+## rad1-261227002243c-027
+- Image rocov2-train-008068: Mohamed Ali AA et al. (2016), CC BY, via PubMed Central (PMC6243298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243298>. Published caption: "Bone window revealed an expansile, osteolytic lesion of the clivus involving dorsum sellae and the posterior clinoid process (arrow)."
+
+## rad1-261227002243c-060
+- Image rocov2-train-023633: El Khashab M et al. (2009), CC BY, via PubMed Central (PMC2649056) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2649056>. Published caption: "Brain CT scan of the patient demonstrates thick clot in the left medial temporal and clot in left middle cerebral artery accompanied by left temporal hypodensity."

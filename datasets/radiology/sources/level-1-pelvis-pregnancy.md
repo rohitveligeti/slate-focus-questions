@@ -964,3 +964,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-069
 - Image rocov2-test-001484: Hayat AM et al. (2022), CC BY, via PubMed Central (PMC8899131) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8899131>. Published caption: "Axial MRI pelvis demonstrates hematocolpos with compressed leftt hemivagina."
+
+## rad1-261227002243c-032
+- Image rocov2-train-021538: Cimpoca B et al. (2021), CC BY, via PubMed Central (PMC8151375) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8151375>. Published caption: "Transabdominal scan at 9 weeks of pregnancy confirms a trichorionic triamniotic (TCTA) pregnancy. Clear visualization of the two lambda signs and thick intertwin membranes, composed of a central layer of chorionic tissue sandwiched between two layers of amnion"
+
+## rad1-261227002243c-045
+- Image rocov2-test-004314: Restaino S et al. (2022), CC BY, via PubMed Central (PMC9316431) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316431>. Published caption: "Transvaginal ultrasound showing the interstitial pregnancy."
+
+## rad1-261227002243c-063
+- Image rocov2-train-035340: Lwanga A et al. (2018), CC BY, via PubMed Central (PMC5846802) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5846802>. Published caption: "The sagittal cross section from the computed tomography (CT) of the abdomen and pelvis, performed in 2009, illustrating one of the ovarian masses."

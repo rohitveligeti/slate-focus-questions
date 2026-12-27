@@ -3508,3 +3508,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-073
 - Image rocov2-train-048267: Michel CR et al. (2021), CC BY, via PubMed Central (PMC8246404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8246404>. Published caption: "Lateral X-ray of patient's right wrist demonstrating moderate volar soft tissue swelling"
+
+## rad1-261227002243c-006
+- Image rocov2-valid-005609: Amin S et al. (2022), CC BY, via PubMed Central (PMC9338774) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9338774>. Published caption: "Magnetic resonance imaging (T2-weighted image) of shoulder joints showing high signals in shoulder girdle muscles."
+
+## rad1-261227002243c-021
+- Image rocov2-train-047167: Delaney FT et al. (2020), CC BY, via PubMed Central (PMC7447733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7447733>. Published caption: "Plain radiograph of the forearm of an active intravenous drug user who presented with pain and erythema. Multiple linear radio-opaque foreign bodies representing retained needles (red arrow) are demonstrated within the volar soft tissues of the forearm"
+
+## rad1-261227002243c-047
+- Image rocov2-train-018328: Al Kaissi A et al. (2009), CC BY, via PubMed Central (PMC2769382) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769382>. Published caption: "A-P radiograph of the pelvis and proximal femur showed horizontal acetabulae, coxa vara, and short femoral necks with prominence of the lesser trochanters producing the “monkey wrench” appearance of the proximal femur. Note the remarkable prominence of the les"
+
+## rad1-261227002243c-051
+- Image rocov2-train-000041: Bedeschi MF et al. (2014), CC BY, via PubMed Central (PMC4130426) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4130426>. Published caption: "Chest X-ray showing bilateral clavicular hypoplasia."
+
+## rad1-261227002243c-061
+- Image rocov2-train-040816: Halula SE et al. (2015), CC BY, via PubMed Central (PMC4488545) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4488545>. Published caption: "Selected gray-scale axial ultrasound imaging of the right forearm soft tissue mass. A heterogeneous echogenic mass is demonstrated along the ventral forearm musculature displacing, rather than invading, surrounding structures (arrows)."
+
+## rad1-261227002243c-068
+- Image rocov2-test-008324: Albouk AM et al. (2022), CC BY, via PubMed Central (PMC9298604) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9298604>. Published caption: "Pelvic x-ray showed severe right hip arthritic changes."

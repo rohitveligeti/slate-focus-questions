@@ -880,3 +880,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-077
 - Image rocov2-test-003339: Chavan S et al. (2022), CC BY, via PubMed Central (PMC9079322) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9079322>. Published caption: "Chest radiograph in transient tachypnea of the newborn The radiograph shows typical features of TTN. Straightened ribs and increased intercostal space due to mild hyperinflation lungs. streaky infiltrates (white asterisks), fluid in horizontal lung fissures (w"
+
+## rad1-261227002243c-056
+- Image rocov2-train-012873: Dayasiri K et al. (2020), CC BY, via PubMed Central (PMC7641678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641678>. Published caption: "X-ray spine anteroposterior view: absent L5 vertebra and sacrum and bilateral iliac bones attaching to L4 vertebra."

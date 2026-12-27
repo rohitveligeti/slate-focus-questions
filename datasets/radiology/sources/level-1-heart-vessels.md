@@ -4663,3 +4663,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-070
 - Image rocov2-train-054103: Soon SY et al. (2009), CC BY, via PubMed Central (PMC2736945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2736945>. Published caption: "CXR showing patients enlarged mediastinal shadowing from chylopericardium."
+
+## rad1-261227002243c-003
+- Image rocov2-valid-006350: Sadioğlu RE et al. (2021), CC BY, via PubMed Central (PMC8742472) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8742472>. Published caption: "Lateral abdominal graphy- aortic calcifications."
+
+## rad1-261227002243c-008
+- Image rocov2-train-012688: Md Noh MSF (2020), CC BY, via PubMed Central (PMC7758118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7758118>. Published caption: "Computed tomography angiography image, in coronal section, showing the course of the malpositioned dialysis catheter, after puncturing through the internal jugular vein (medial aspect). The catheter is seen to course through the right subclavian artery (black "
+
+## rad1-261227002243c-009
+- Image rocov2-train-039354: Simpson JM (2009), CC BY, via PubMed Central (PMC2840777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2840777>. Published caption: "Transposition of the great arteries. The four chamber view was normal. The great arteries run parallel to the aorta, anterior to the pulmonary artery"
+
+## rad1-261227002243c-010
+- Image rocov2-train-042472: Baruah D et al. (2021), CC BY, via PubMed Central (PMC8009445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8009445>. Published caption: "Example of measurement of main pulmonary artery (MPA) diameter in a patient with pulmonary hypertension. Diameter of the MPA on cross-sectional imaging was measured in the scan plane of the pulmonary artery bifurcation where right main pulmonary artery is visu"
+
+## rad1-261227002243c-036
+- Image rocov2-valid-006852: Casey B et al. (2022), CC BY, via PubMed Central (PMC9542002) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9542002>. Published caption: "Transesophageal echocardiogram demonstrating a 5mm by 3mm anterior mitral valve vegetation"
+
+## rad1-261227002243c-039
+- Image rocov2-test-006026: Wu L et al. (2021), CC BY, via PubMed Central (PMC9334969) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9334969>. Published caption: "Intra-operative measurement of AAA"
+
+## rad1-261227002243c-054
+- Image rocov2-test-008234: Wang L et al. (2021), CC BY, via PubMed Central (PMC8771912) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771912>. Published caption: "Example of echocardiogram showing calcification of the aortic valve (yellow arrow)."
+
+## rad1-261227002243c-066
+- Image rocov2-train-001967: Patel NH et al. (2009), CC BY, via PubMed Central (PMC2922667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2922667>. Published caption: "Fluoroscopic image of descending aortogram in lateral view showing moderate size PDA"
+
+## rad1-261227002243c-069
+- Image rocov2-train-053618: Agarwal MM et al. (2007), CC BY, via PubMed Central (PMC2721539) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721539>. Published caption: "Magnetic resonance angiography showing critical narrowing of bilateral internal iliac arteries"

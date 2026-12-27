@@ -2821,3 +2821,24 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-071
 - Image rocov2-train-029426: Lucín Yagual TA et al. (2021), CC BY, via PubMed Central (PMC8142605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8142605>. Published caption: "Lateral cephalic X-ray. Mandibular prognathism was observed at the expense of maxillary hypoplasia (star). In soft tissues, there was drooping nasal tip (arrow); however, an unobstructed airway and preserved diameters were observed"
+
+## rad1-261227002243c-028
+- Image rocov2-train-057819: Buchholzer S et al. (2021), CC BY, via PubMed Central (PMC8028169) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8028169>. Published caption: "Case 1: Initial orthopantomogram revealing a round, well-circumscribed radiolucency around the upper cervical margin of the impacted left mandibular canine #33"
+
+## rad1-261227002243c-030
+- Image rocov2-train-043822: Kumar PS et al. (2020), CC BY, via PubMed Central (PMC7710432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710432>. Published caption: "Panoramic radiograph view showed a well-defined radiopacity located at the left posterior ramus of the mandible region."
+
+## rad1-261227002243c-042
+- Image rocov2-train-059414: Thompson LB et al. (2018), CC BY, via PubMed Central (PMC5965108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965108>. Published caption: "Axial computed tomography demonstrating anterior maxillary wall sinus erosion (arrow)."
+
+## rad1-261227002243c-044
+- Image rocov2-train-017770: Chen SL et al. (2021), CC BY, via PubMed Central (PMC8307750) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8307750>. Published caption: "Computed tomography scan showing a heterogeneous enhancing soft tissue mass approximately 3.5 cm in diameter in the left EAC without obvious osseous erosion."
+
+## rad1-261227002243c-046
+- Image rocov2-train-000140: Verma A et al. (2012), CC BY, via PubMed Central (PMC3444054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3444054>. Published caption: "Tracheal deviation and narrowing (transverse view). Also seen is the tracheostomy tube."
+
+## rad1-261227002243c-049
+- Image rocov2-train-002330: Koshy CG et al. (2011), CC BY, via PubMed Central (PMC3056373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056373>. Published caption: "Orthopantomogram shows a large expansile osteolytic lesion (arrows) involving both sides of the body of the mandible"
+
+## rad1-261227002243c-052
+- Image rocov2-train-052297: Chianetta E et al. (2021), CC BY, via PubMed Central (PMC7897435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7897435>. Published caption: "Neck CT scan shows a polylobed collection in right para-laryngeal situs and its anatomical relationships"

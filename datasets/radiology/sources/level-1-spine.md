@@ -1279,3 +1279,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-060
 - Image rocov2-train-056786: Al Kaissi A et al. (2008), CC BY, via PubMed Central (PMC2526066) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2526066>. Published caption: "Lateral spine radiograph shows platyspondyly of the thoracic vertebral bodies associated with widening of the intervertebral spaces."
+
+## rad1-261227002243c-001
+- Image rocov2-train-011027: Mladenov KV et al. (2020), CC BY, via PubMed Central (PMC8346390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346390>. Published caption: "(Case 5) Rib head protrusion into the spinal canal (arrow)"
+
+## rad1-261227002243c-007
+- Image rocov2-valid-007107: Finniss MC et al. (2022), CC BY, via PubMed Central (PMC9054429) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9054429>. Published caption: "CT scan demonstrating destruction of T12 - L1 vertebral bodies (red arrow)"
+
+## rad1-261227002243c-012
+- Image rocov2-train-000352: Pollak N et al. (2013), CC BY, via PubMed Central (PMC3728529) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728529>. Published caption: "Sagittal T2-weighted MRI of the neck shows bright signal representing a prevertebral fluid collection."

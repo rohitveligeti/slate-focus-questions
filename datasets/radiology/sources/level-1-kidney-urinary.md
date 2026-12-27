@@ -2434,3 +2434,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270022437-079
 - Image rocov2-train-007913: Dong B et al. (2014), CC BY, via PubMed Central (PMC4063624) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4063624>. Published caption: "CT scan showing a well-defined 2–3-cm mass invading the right renal pelvis. The mass shows poor contrast enhancement."
+
+## rad1-261227002243c-023
+- Image rocov2-train-058565: Fernando MH et al. (2017), CC BY, via PubMed Central (PMC5628229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628229>. Published caption: "Ultrasonography showing a large echogenic irregular mass lesion with internal vascularity in the left lateral wall of the bladder projecting into the lumen."
+
+## rad1-261227002243c-050
+- Image rocov2-train-058258: Dudekula A et al. (2014), CC BY, via PubMed Central (PMC4247957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247957>. Published caption: "CECT delayed phase shows the right ureter traversing behind the right IVC (arrow) with extrinsic compression at that site causing dilatation of the proximal ureter."
+
+## rad1-261227002243c-057
+- Image rocov2-train-042126: Jiang X et al. (2021), CC BY, via PubMed Central (PMC7982151) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7982151>. Published caption: "Computed tomographic scan demonstrating a left adrenal mass (arrow)."
+
+## rad1-261227002243c-064
+- Image rocov2-train-040683: Tang J et al. (2015), CC BY, via PubMed Central (PMC4467074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4467074>. Published caption: "MRI—Transverse section. T2 weighted phase. Multiple nodules of long T2 signal are visible in the right area of the prostate"
+
+## rad1-261227002243c-065
+- Image rocov2-train-035984: Sinclair N et al. (2014), CC BY, via PubMed Central (PMC4052936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4052936>. Published caption: "Axial contrast enhanced CT shows multiple, small, bilateral hypodense kidney lesions in keeping with lymphomatous involvement."
