@@ -2971,3 +2971,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-093
 - Image rocov2-train-005533: Ahmad R (2007), CC BY, via PubMed Central (PMC1810518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1810518>. Published caption: "Intravenous Urogram showing crossed fused renal ectopia."
+
+## rad1-26122701049c3-011
+- Image rocov2-train-026795: Kawamura Y et al. (2021), CC BY, via PubMed Central (PMC8088898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8088898>. Published caption: "Retrograde pyelogram showing narrow ureter of the lower pole. Black arrow shows the UPJ. White arrow shows the junction of the lower and upper poles of the ureter."
+
+## rad1-26122701049c3-012
+- Image rocov2-train-020032: Tuncer H et al. (2021), CC BY, via PubMed Central (PMC8357018) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8357018>. Published caption: "The cable demonstrates a circular shape in the urinary bladder."

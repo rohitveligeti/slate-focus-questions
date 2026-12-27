@@ -3952,3 +3952,45 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-099
 - Image rocov2-train-048492: Zhong P et al. (2021), CC BY, via PubMed Central (PMC7851902) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851902>. Published caption: "Hypersignal intensity of left temporal lobe in MRI with T2 flair"
+
+## rad1-26122701049c3-001
+- Image rocov2-train-044605: Weerasinghe C et al. (2009), CC BY, via PubMed Central (PMC2769435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769435>. Published caption: "CT head; CT scan of the patient’s head demonstrated high attenuation areas in the ventricles, indicating intraventricular bleeding (arrow)."
+
+## rad1-26122701049c3-005
+- Image rocov2-train-036656: Khan AA et al. (2014), CC BY, via PubMed Central (PMC4142298) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4142298>. Published caption: "MRI brain: large right frontal lobe mass."
+
+## rad1-26122701049c3-007
+- Image rocov2-train-055374: Whiley SP et al. (2012), CC BY, via PubMed Central (PMC3517877) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3517877>. Published caption: "Lodox radiograph showing a ventriculoperitoneal shunt."
+
+## rad1-26122701049c3-008
+- Image rocov2-train-053593: Gökçe Çokal B et al. (2017), CC BY, via PubMed Central (PMC5439050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5439050>. Published caption: "Bilateral and symmetrical T1 signal hyperintensity of the basal ganglia"
+
+## rad1-26122701049c3-019
+- Image rocov2-train-019642: Karandikar AA et al. (2009), CC BY, via PubMed Central (PMC2797749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2797749>. Published caption: "T2W axial MRI image of the brain shows bilateral symmetrical hyperintensities (arrows) involving the dentate nuclei and the deep cerebellar white matter. A few hypointense foci (arrowheads) are seen within the hyperintensities"
+
+## rad1-26122701049c3-025
+- Image rocov2-train-029169: Watanabe Y et al. (2011), CC BY, via PubMed Central (PMC3170869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3170869>. Published caption: "Diffusion-weighted MRI scan. Yellow arrow indicates the middle cerebral artery areas of high signal intensity."
+
+## rad1-26122701049c3-034
+- Image rocov2-train-041056: Williams R et al. (2011), CC BY, via PubMed Central (PMC3238497) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3238497>. Published caption: "MRI scan demonstrating: (a) high signal in the caudate nucleus and (b) cortical ribboning."
+
+## rad1-26122701049c3-040
+- Image rocov2-train-051328: Arif S et al. (2020), CC BY, via PubMed Central (PMC7641480) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641480>. Published caption: "Axial MRA image of the brain. The axial MRA image demonstrates the markedly attenuated caliber of the right ICA with faint opacification (red arrow). Left ICA (white arrow) and basilar artery (blue arrow) appear normal in caliber with normal contrast opacifica"
+
+## rad1-26122701049c3-064
+- Image rocov2-train-010075: Iqbal M et al. (2012), CC BY, via PubMed Central (PMC3292443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292443>. Published caption: "Brain MRI, T-1 sagittal view showing high signal in globus pallidus."
+
+## rad1-26122701049c3-080
+- Image rocov2-train-038795: Kashani P et al. (2016), CC BY, via PubMed Central (PMC5039284) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5039284>. Published caption: "Brain MRI showing hydrocephalus and CM-I."
+
+## rad1-26122701049c3-086
+- Image rocov2-valid-004987: Nasrollahi H et al. (2022), CC BY, via PubMed Central (PMC9167443) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167443>. Published caption: "brain magnetic resonance imaging (MRI) shows brain metastasis (arrow)"
+
+## rad1-26122701049c3-087
+- Image rocov2-train-053883: Yang J et al. (2013), CC BY, via PubMed Central (PMC3678777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3678777>. Published caption: "Enhanced magnetic resonance image (MRI) of the sagittal section of patient 1 showing the nodular lesions below the hypothalamus region. The posterior pituitary continued to lack the characteristic high signal."
+
+## rad1-26122701049c3-093
+- Image rocov2-train-014575: Malikova H et al. (2016), CC BY, via PubMed Central (PMC5126849) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5126849>. Published caption: "PCNSL. The involvement of the right optic chiasma"
+
+## rad1-26122701049c3-097
+- Image rocov2-train-059829: Qu H et al. (2013), CC BY, via PubMed Central (PMC3523955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3523955>. Published caption: "Computed tomography (CT) showed a high density vein of Galen and right thalamus swelling with decreased density."

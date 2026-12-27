@@ -4012,3 +4012,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-095
 - Image rocov2-test-000240: Shah HY et al. (2022), CC BY, via PubMed Central (PMC9234596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9234596>. Published caption: "CT showing a foreign object in the frontal sinus.Parasagittal CT of the paranasal sinuses on bone window showing 9.5 mm wide foreign object (air pellet) in the inferior aspect of the frontal sinus."
+
+## rad1-26122701049c3-002
+- Image rocov2-test-000797: Şahin EA et al. (2022), CC BY, via PubMed Central (PMC9336083) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336083>. Published caption: "T1 sagittal magnetic resonance imaging of the brain; a lobulated giant mass that causes narrowing of the right nasal aperture with external pressure, located on the skin, starting from the level of the nasal root and extending to the level of the right nasal a"
+
+## rad1-26122701049c3-003
+- Image rocov2-valid-008630: Boyer EF et al. (2022), CC BY, via PubMed Central (PMC9131441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9131441>. Published caption: "Subcutaneous, subconjunctival, and orbital emphysema can all be observed in this single axial section."
+
+## rad1-26122701049c3-016
+- Image rocov2-train-041178: Minagawa T et al. (2011), CC BY, via PubMed Central (PMC3350060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350060>. Published caption: "Preoperative contrast CT showing ill-demarcated low-density mass with enhancement of the adjacent temporal muscle."
+
+## rad1-26122701049c3-018
+- Image rocov2-train-018820: Yenigun A et al. (2016), CC BY, via PubMed Central (PMC5086371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5086371>. Published caption: "Axial neck CT image showing cervical subcutaneous gas (white arrow)."
+
+## rad1-26122701049c3-023
+- Image rocov2-train-042038: Gulec SA et al. (2007), CC BY, via PubMed Central (PMC1896163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1896163>. Published caption: "Transverse slice demonstrating FDG-positive lymph node. An US-guided FNA of this node was non-diagnostic."
+
+## rad1-26122701049c3-026
+- Image rocov2-train-010171: Sudhanthar S et al. (2019), CC BY, via PubMed Central (PMC6552945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6552945>. Published caption: "The mass effect upon the airway which is displaced from the left to right. The airway is not completely effaced, though it is significantly impacted. It is narrowed to approximately 7 mm at its point of maximum narrowing"
+
+## rad1-26122701049c3-033
+- Image rocov2-train-050634: Cruz MM et al. (2020), CC BY, via PubMed Central (PMC7669388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7669388>. Published caption: "Thyroid ultrasound with a 2.2 cm hypoechoic nodule in the right middle lobe with faint microcalcifications"
+
+## rad1-26122701049c3-039
+- Image rocov2-train-021873: Seerig MM et al. (2017), CC BY, via PubMed Central (PMC5585563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5585563>. Published caption: "Contrast-enhanced computed tomographic scan, axial view. Enlargement of palatine tonsils and bilateral hypodense masses with thick rim enhancement. Slight obliteration of the parapharyngeal space."
+
+## rad1-26122701049c3-048
+- Image rocov2-train-010416: Cagini C et al. (2014), CC BY, via PubMed Central (PMC4275749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4275749>. Published caption: "Coronal T1-weighted magnetic resonance imaging scan. Contrast agent was injected with fat suppression mode on. Peri-bulbar inflammation is more evident at the left lacrimal gland (red arrow)."
+
+## rad1-26122701049c3-051
+- Image rocov2-train-030920: Narayanan CD et al. (2009), CC BY, via PubMed Central (PMC2740236) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740236>. Published caption: "Contrast Computed Tomography (CT). Contrast CT film shows the heterogenous vascular lesion involving the right masseter."
+
+## rad1-26122701049c3-052
+- Image rocov2-train-002960: Bravo-Calderón DM et al. (2012), CC BY, via PubMed Central (PMC3489784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3489784>. Published caption: "Panoramic radiography demonstrating ill-defined radiolucent areas located bilaterally in the molar edentulous regions (white arrows)."
+
+## rad1-26122701049c3-055
+- Image rocov2-train-035356: Tecco S et al. (2014), CC BY, via PubMed Central (PMC4206860) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4206860>. Published caption: "First orthopantomograph, before the patient came to our attention: a general dentist had suggested the extraction of the impacted left lower first molar (in the blue circle), after viewing this orthopantomograph."
+
+## rad1-26122701049c3-060
+- Image rocov2-train-031708: Wu L et al. (2014), CC BY, via PubMed Central (PMC4081372) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081372>. Published caption: "Initial magnetic resonance imaging (MRI) scan of the nasopharynx showing soft-tissue thickening of the top wall of the nasopharynx (arrow)."
+
+## rad1-26122701049c3-068
+- Image rocov2-test-000430: Aldilaijan K et al. (2022), CC BY, via PubMed Central (PMC9491683) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491683>. Published caption: "Non-contrasted paranasal sinuses CT scan, coronal view for case 2.There is a complete opacification of sino-nasal cavities on both sides due to nasal polyps with opacified lamellar pneumatization of the inferior turbinate bilaterally. The pneumatization is com"
+
+## rad1-26122701049c3-072
+- Image rocov2-test-004832: Torrente N et al. (2022), CC BY, via PubMed Central (PMC9206394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9206394>. Published caption: "CT of the head showing retinal calcifications (arrows)."
+
+## rad1-26122701049c3-073
+- Image rocov2-train-007537: Zerener T et al. (2016), CC BY, via PubMed Central (PMC4925973) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4925973>. Published caption: "Orthopantomography showing the presence of kissing molars in each side of the mandible."
+
+## rad1-26122701049c3-074
+- Image rocov2-train-036292: Kumar M et al. (2017), CC BY, via PubMed Central (PMC5457591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5457591>. Published caption: "Contrast-enhanced magnetic resonance imaging showing the well-encapsulated lesion with thinning of the floor of the nasal cavity"
+
+## rad1-26122701049c3-091
+- Image rocov2-train-038296: Kassam K et al. (2013), CC BY, via PubMed Central (PMC3855955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3855955>. Published caption: "Sagittal Slice showing impingement of floor into posterior globe."

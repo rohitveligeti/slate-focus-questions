@@ -1114,3 +1114,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-072
 - Image rocov2-train-058041: Thomas J et al. (2007), CC BY, via PubMed Central (PMC2721620) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2721620>. Published caption: "Antenatal ultrasound at 24 weeks showing bilateral, symmetrically enlarged, echogenic kidneys filling the fetal abdomen. Liver is normal"
+
+## rad1-26122701049c3-066
+- Image rocov2-train-056896: Kusano C et al. (2017), CC BY, via PubMed Central (PMC5332300) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5332300>. Published caption: "Radiograph of patient at birth. It showed typical findings such as significant platyspondyly, shortening of long bones with ragged metaphyses, mild iliac hypoplasia, and delayed ossification of femur head with absence of pubic ossification delay."
+
+## rad1-26122701049c3-099
+- Image rocov2-train-002357: Suzuki H et al. (2013), CC BY, via PubMed Central (PMC3741951) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741951>. Published caption: "The chest X-ray of the first recipient-twin showed cardiac dilatation: the cardiothoracic ratio was 70%."

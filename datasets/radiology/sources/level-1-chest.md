@@ -9820,3 +9820,51 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-098
 - Image rocov2-train-006761: Nagata H et al. (2018), CC BY, via PubMed Central (PMC6277400) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6277400>. Published caption: "Chest CT scan 8 months after TAVI. The nodule in the right lower lobe grew larger"
+
+## rad1-26122701049c3-006
+- Image rocov2-valid-008452: Khan N et al. (2021), CC BY, via PubMed Central (PMC8654092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8654092>. Published caption: "CT of the chest revealing mediastinal lymphadenopathy."
+
+## rad1-26122701049c3-009
+- Image rocov2-train-012257: Galnares-Olalde JA et al. (2018), CC BY, via PubMed Central (PMC5889254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5889254>. Published caption: "18 F‐FDG PET/CT coronal fusion demonstrating generalized enlargement of cervical, axillary, mediastinal, abdominal, and inguinal lymph nodes, with increased FDG uptake."
+
+## rad1-26122701049c3-015
+- Image rocov2-test-004157: Khawaja I et al. (2022), CC BY, via PubMed Central (PMC8844295) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844295>. Published caption: "Admission chest CT scan showing bilateral peripheral ground-glass opacities"
+
+## rad1-26122701049c3-021
+- Image rocov2-train-055136: Heijboer F et al. (2021), CC BY, via PubMed Central (PMC8117474) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8117474>. Published caption: "CT pulmonary angiogram (axial plane) during the increase of shortness of breath, showing a pneumomediastinum, subcutaneous emphysema and ground-glass opacities related to COVID-19."
+
+## rad1-26122701049c3-029
+- Image rocov2-train-027086: Sharma N et al. (2008), CC BY, via PubMed Central (PMC2747452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747452>. Published caption: "Frontal chest radiograph shows mediastinal widening (arrows)"
+
+## rad1-26122701049c3-038
+- Image rocov2-valid-008938: Lewandowska K et al. (2022), CC BY, via PubMed Central (PMC9026867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9026867>. Published caption: "Computed tomography (CT) scan of the chest showing bilateral hilar adenopathy (white arrows), massive bilateral ground glass opacities in the middle and lower parts of the lungs (black arrows) accompanied by parenchymal infiltrations (black asterisks) and bron"
+
+## rad1-26122701049c3-041
+- Image rocov2-valid-004428: Chaurasia S et al. (2021), CC BY, via PubMed Central (PMC8733549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8733549>. Published caption: "High-resolution computed tomography chest showed bilateral peripheral ground-glass opacities with a right upper lobe cavity measuring 2.3 × 2.3 cm containing an opacity inside which was likely a fungal ball."
+
+## rad1-26122701049c3-053
+- Image rocov2-train-007080: Ang SH et al. (2012), CC BY, via PubMed Central (PMC3406272) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3406272>. Published caption: "Confluence of multiple B lines into what appears as the hyperechoic ‘white lung’."
+
+## rad1-26122701049c3-054
+- Image rocov2-train-044426: Huber MK et al. (2021), CC BY, via PubMed Central (PMC8487640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487640>. Published caption: "CT image of the pelvis. CT image of the pelvis showing conglomeration of pathologic adenopathy and left supraclavicular region (Virchow’s node) measuring 4.6 x 3.4 cm. Additional left supraclavicular node measures 2.4 x 1.6 cm."
+
+## rad1-26122701049c3-061
+- Image rocov2-train-022329: Khasawneh N et al. (2021), CC BY, via PubMed Central (PMC8434649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8434649>. Published caption: "CXR of COVID-19 subject showing severe lung tissue involvement."
+
+## rad1-26122701049c3-067
+- Image rocov2-train-044206: Suzuki S et al. (2014), CC BY, via PubMed Central (PMC4059496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059496>. Published caption: "Chest X-ray shows an abnormal shadow in the right lower lung field. The lesion is indicated by the arrow."
+
+## rad1-26122701049c3-069
+- Image rocov2-train-019750: Matsuzaki H et al. (2016), CC BY, via PubMed Central (PMC5056916) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056916>. Published caption: "FDG-PET 9 months after heavy ion radiotherapy. PET-CT shows mediastinal and hilar lymph node metastases 9 months after the heavy ion radiotherapy"
+
+## rad1-26122701049c3-081
+- Image rocov2-valid-008009: Alghanmi HA (2022), CC BY, via PubMed Central (PMC8956504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8956504>. Published caption: "CT scan chest of the same patient’s lung window showing a small nodule (arrow) 5 mm at the middle lobe on the right side."
+
+## rad1-26122701049c3-082
+- Image rocov2-train-055261: Nieder C et al. (2012), CC BY, via PubMed Central (PMC3431070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3431070>. Published caption: "Sagittal computed tomography scan of the chest showing local relapse in the lower inner quadrant of the breast after breast conserving surgery and adjuvant treatment."
+
+## rad1-26122701049c3-088
+- Image rocov2-train-033790: de Farias LPG et al. (2017), CC BY, via PubMed Central (PMC5746889) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5746889>. Published caption: "Anteroposterior chest X-ray showing a bilateral reticulonodular interstitial pattern that is more pronounced in the lower lobes."
+
+## rad1-26122701049c3-095
+- Image rocov2-test-009497: Verma A et al. (2021), CC BY, via PubMed Central (PMC9124334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9124334>. Published caption: "CECT Chest: Right-sided pleural thickening and nodular opacities."

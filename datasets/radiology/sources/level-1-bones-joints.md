@@ -4249,3 +4249,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-092
 - Image rocov2-train-025657: Font Segura J et al. (2013), CC BY, via PubMed Central (PMC3603655) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3603655>. Published caption: "Technetium-99 m bone scan: clearly visible “hot spot” in the distal humerus."
+
+## rad1-26122701049c3-004
+- Image rocov2-train-037754: Tan L et al. (2013), CC BY, via PubMed Central (PMC4341040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4341040>. Published caption: ": MRI of left shoulder, coronal view shows well defined soft tissue mass involving the cutaneous and subcutaneous, with fascia involvement."
+
+## rad1-26122701049c3-010
+- Image rocov2-train-056215: Szarmach A et al. (2016), CC BY, via PubMed Central (PMC4945009) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945009>. Published caption: "Meniscal extrusion is defined as the greatest distance (line No 3) from the most peripheral aspect of the meniscus (line No 2) to the border of the tibial plateau (line No 1)."
+
+## rad1-26122701049c3-044
+- Image rocov2-train-033044: Chouliaras V et al. (2021), CC BY, via PubMed Central (PMC8435209) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8435209>. Published caption: "Lateral radiograph of the patient's knee where the bony mass can be seen (yellow arrow)."
+
+## rad1-26122701049c3-056
+- Image rocov2-valid-003482: Cherif I et al. (2022), CC BY, via PubMed Central (PMC8755598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8755598>. Published caption: "X‐ray of the left foot with well‐limited osteocondensing lesions affecting the tarsals, metatarsal bones, and the hallux’ two phalanges (arrows)"

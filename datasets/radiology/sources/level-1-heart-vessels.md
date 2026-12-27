@@ -5776,3 +5776,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-100
 - Image rocov2-train-003387: Ayaz R et al. (2021), CC BY, via PubMed Central (PMC7962158) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962158>. Published caption: "The right aortic arch, malalignment ventricular septal defect, overriding aorta in the five-chamber view were shown"
+
+## rad1-26122701049c3-013
+- Image rocov2-test-001978: Yongguang G et al. (2022), CC BY, via PubMed Central (PMC8933876) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933876>. Published caption: "CCTA and curved planar reconstruction results. An atherosclerotic plaque was indicated by red arrow"
+
+## rad1-26122701049c3-027
+- Image rocov2-test-004459: George V et al. (2022), CC BY, via PubMed Central (PMC9271271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9271271>. Published caption: "LAO caudal view of the LAD after PTCA and LAD stent placement. Patent LAD after stent (black arrow) with continued visualization of LAD to pulmonary artery fistula (red arrow).Red arrow, left anterior descending artery to pulmonary artery fistula; black arrow,"
+
+## rad1-26122701049c3-031
+- Image rocov2-train-012672: D'souza N et al. (2010), CC BY, via PubMed Central (PMC2884463) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2884463>. Published caption: "Central venous catheter malpositioned in the contralateral subclavian vein"
+
+## rad1-26122701049c3-032
+- Image rocov2-train-045127: Covello BR et al. (2021), CC BY, via PubMed Central (PMC7920222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920222>. Published caption: "Axial T1 MRI at the C1-C2 level demonstrates T1 hyperintense crescent-shaped false lumen with T1 hypointense narrowed true lumen."
+
+## rad1-26122701049c3-035
+- Image rocov2-train-031775: Arora A et al. (2015), CC BY, via PubMed Central (PMC4569600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4569600>. Published caption: "Coronal MIP image showing a dilated and tortuous recanalised paraumbilical vein (solid arrows) arising from the left portal vein (interrupted arrow) and draining into the right common iliac vein (arrowhead)"
+
+## rad1-26122701049c3-037
+- Image rocov2-train-047010: Rani A et al. (2019), CC BY, via PubMed Central (PMC6709834) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6709834>. Published caption: "X-ray abdomen and pelvis showing the migrated guidewire in situ with distal end lying in femoral vein"
+
+## rad1-26122701049c3-045
+- Image rocov2-train-015320: Zhao H et al. (2020), CC BY, via PubMed Central (PMC7748311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748311>. Published caption: "“D shape” of interventricular septum."
+
+## rad1-26122701049c3-047
+- Image rocov2-train-041747: Schnedl WJ et al. (2010), CC BY, via PubMed Central (PMC2919552) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2919552>. Published caption: "MRI demonstrating the hemiazygos vein (HV) and the azygos vein (AV) enlarged to compensate this anomaly. They collect the blood return from dilated paravertebral venous collaterals (PVC)."
+
+## rad1-26122701049c3-057
+- Image rocov2-train-010949: Ho S et al. (2016), CC BY, via PubMed Central (PMC5045327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045327>. Published caption: "PAEF From Another ViewSagittal reformatted contrast-enhanced (IV only) CT image showing the presence of an AAA and associated fistula (arrow)."
+
+## rad1-26122701049c3-058
+- Image rocov2-train-022155: Lee KS et al. (2015), CC BY, via PubMed Central (PMC4676827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4676827>. Published caption: "The arrow indicates active bleeding in branches of left 5th lumbar artery"
+
+## rad1-26122701049c3-078
+- Image rocov2-train-022966: Salahuddin FF et al. (2013), CC BY, via PubMed Central (PMC3716220) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3716220>. Published caption: "Cardiac catheterization showing apical ballooning in the left ventricle."
+
+## rad1-26122701049c3-079
+- Image rocov2-train-052664: Kim JH et al. (2016), CC BY, via PubMed Central (PMC4801838) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4801838>. Published caption: "Coronary computed tomography angiogram. Large mass is located in the left atrium and appears heterogeneously low attenuating. The point of attachment appears to be the interatrial septum"

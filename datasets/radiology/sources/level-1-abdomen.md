@@ -9538,3 +9538,84 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-097
 - Image rocov2-test-009211: Canakis A et al. (2022), CC BY, via PubMed Central (PMC9479489) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9479489>. Published caption: "Upper GI stricture showing a thickened elongated jejunal stricture past the gastrojejunostomy."
+
+## rad1-26122701049c3-014
+- Image rocov2-train-001815: Baran KC et al. (2019), CC BY, via PubMed Central (PMC6612182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6612182>. Published caption: "CT abdomen on the day of presentation. The CT-scan shows dilatation of the excluded stomach and of the proximal small intestines with hyperdensity (arrow), which appeared to be intraluminal blood clots during laparoscopy"
+
+## rad1-26122701049c3-017
+- Image rocov2-train-033933: Ahmed M et al. (2010), CC BY, via PubMed Central (PMC3417999) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3417999>. Published caption: "Figure 2: Erect radiograph showing multiple air fluid levels."
+
+## rad1-26122701049c3-020
+- Image rocov2-test-003725: Bahl N et al. (2021), CC BY, via PubMed Central (PMC8487249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487249>. Published caption: "CT abdomen and pelvis showing subcutaneous air in the retroperitoneum extending into the left flank"
+
+## rad1-26122701049c3-022
+- Image rocov2-train-048954: Li L et al. (2017), CC BY, via PubMed Central (PMC5392352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5392352>. Published caption: "Computed tomography scan images showed new hepatic lesions appeared after 6 months of AZD9291 treatment"
+
+## rad1-26122701049c3-024
+- Image rocov2-train-019288: Nair N et al. (2016), CC BY, via PubMed Central (PMC4904707) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904707>. Published caption: "CT of the abdomen (coronal section) showing loops of colon (arrow) between the liver (asterisk) and the right hemidiaphragm."
+
+## rad1-26122701049c3-028
+- Image rocov2-train-049691: Cheungpasitporn W et al. (2011), CC BY, via PubMed Central (PMC3160386) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3160386>. Published caption: "Sagittal view of abdominal computed tomography (CT) examination of the patient. This abdominal CT scan shows a large retroperitoneal mass displacing the left kidney inferiorly and the spleen superiorly."
+
+## rad1-26122701049c3-030
+- Image rocov2-train-055769: Aydin I et al. (2013), CC BY, via PubMed Central (PMC3745869) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745869>. Published caption: "Direct abdominal X-ray image, obtained in a standing position, showing air almost completely filling the left upper quadrant of the fundus and extending into the right upper quadrant."
+
+## rad1-26122701049c3-036
+- Image rocov2-train-017895: Yokoyama N et al. (2006), CC BY, via PubMed Central (PMC1450288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1450288>. Published caption: "Plain computed tomography image showing a soft tissue density mass (arrow) within the right inguinal canal. The mass had no connection with intra-abdominal organs."
+
+## rad1-26122701049c3-046
+- Image rocov2-train-025854: Al Hajjar N et al. (2015), CC BY, via PubMed Central (PMC4402564) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4402564>. Published caption: "Axial contrast-enhanced abdominal computer tomography (CT): esophageal lumen (star); esophagojejunal anastomotic fistula (arrow)."
+
+## rad1-26122701049c3-049
+- Image rocov2-train-030135: Manatakis DK et al. (2015), CC BY, via PubMed Central (PMC4450339) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4450339>. Published caption: "Multiple hypervascular hepatic lesions."
+
+## rad1-26122701049c3-050
+- Image rocov2-train-055329: Chang CA et al. (2015), CC BY, via PubMed Central (PMC4616461) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616461>. Published caption: "Abdominal ultrasound scan demonstrates an ovoid homogenous hypoechoeic mass anterior to the inferior vena cava and aorta in the mid abdomen."
+
+## rad1-26122701049c3-059
+- Image rocov2-train-013841: Hong D et al. (2012), CC BY, via PubMed Central (PMC3500719) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3500719>. Published caption: "CT demonstrated a 13 × 14-mm, low-density mass in the pancreatic neck."
+
+## rad1-26122701049c3-063
+- Image rocov2-train-007514: Rutherford E et al. (2017), CC BY, via PubMed Central (PMC5127861) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5127861>. Published caption: "Multiple high signal splenic lesions (arrow heads) are visible on this short axis cine. No prior history of malignancy was present"
+
+## rad1-26122701049c3-065
+- Image rocov2-test-004508: Storm AC et al. (2022), CC BY, via PubMed Central (PMC9534365) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534365>. Published caption: "Abdominal computed tomography scan showing the gastrojejunal lumen-apposing metal stent."
+
+## rad1-26122701049c3-070
+- Image rocov2-valid-004068: Ogbue OD et al. (2021), CC BY, via PubMed Central (PMC8599462) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599462>. Published caption: "Cross-sectional view of the same contrast-enhanced CT scan of the abdomen demonstrating portal venous air."
+
+## rad1-26122701049c3-071
+- Image rocov2-train-052194: Zeidan Z et al. (2019), CC BY, via PubMed Central (PMC6617874) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6617874>. Published caption: "Axial CT highlighting a focal area of thickening in the wall of the sigmoid colon with surrounding diverticula."
+
+## rad1-26122701049c3-075
+- Image rocov2-train-039461: Kawai A et al. (2020), CC BY, via PubMed Central (PMC7683674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7683674>. Published caption: "Computed tomography scan reveals an iso-enhancing and well-defined nodule (approximately 16 × 13 mm) protruding from the upper edge at the fornix (arrow)"
+
+## rad1-26122701049c3-076
+- Image rocov2-train-025955: Dixon M et al. (2013), CC BY, via PubMed Central (PMC5649928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649928>. Published caption: "CT scan of the abdomen demonstrating a large mass arising from the tail of the pancreas."
+
+## rad1-26122701049c3-077
+- Image rocov2-test-001394: Vohra M et al. (2022), CC BY, via PubMed Central (PMC9104494) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9104494>. Published caption: "CECT abdomen and pelvis showing retroperitoneal lymph nodes (arrow)CECT: contrast-enhanced computed tomography"
+
+## rad1-26122701049c3-084
+- Image rocov2-train-033903: Matias-García B et al. (2021), CC BY, via PubMed Central (PMC7877070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7877070>. Published caption: "CT scan showing low-grade appendiceal mucinous neoplasms with liquid density adjacent to the caecum and retrocecum (*)"
+
+## rad1-26122701049c3-085
+- Image rocov2-train-015024: Rafay Khan Niazi M et al. (2021), CC BY, via PubMed Central (PMC8213380) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8213380>. Published caption: "Image of EUS-guided fine-needle biopsy. EUS-guided fine-needle biopsy of the pancreatic mass using a 22-gauge needle under Doppler guidance to avoid vascular interference. EUS: endoscopic ultrasonography"
+
+## rad1-26122701049c3-089
+- Image rocov2-train-043577: Zhang JL et al. (2018), CC BY, via PubMed Central (PMC5901933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5901933>. Published caption: "CT image obtained in a 54-year-old man. A round-shaped lymph node with a central low-attenuation area is visualized beside the right gastric artery."
+
+## rad1-26122701049c3-092
+- Image rocov2-train-039390: Aitelhaj M et al. (2014), CC BY, via PubMed Central (PMC4234522) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4234522>. Published caption: "Computed tomography image showing a large hypodense splenic lesion."
+
+## rad1-26122701049c3-094
+- Image rocov2-test-000882: Jidha TD et al. (2022), CC BY, via PubMed Central (PMC9422097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9422097>. Published caption: "Upper abdominal X-ray taken before laparotomy showed air under the diaphragm (arrow)"
+
+## rad1-26122701049c3-096
+- Image rocov2-test-003239: Alzahrani TS et al. (2021), CC BY, via PubMed Central (PMC8723734) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8723734>. Published caption: "Coronal CT image demonstrates inhomogeneous hyperdense mesenteric fat sparing the mesenteric vessels giving the appearance of fat ring sign.CT: computed tomography"
+
+## rad1-26122701049c3-098
+- Image rocov2-train-052302: Pirayesh E et al. (2015), CC BY, via PubMed Central (PMC4745405) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4745405>. Published caption: "Computed tomography scan showing multiple hypodense regions in the right liver lobe"
+
+## rad1-26122701049c3-100
+- Image rocov2-train-029283: Ridha A et al. (2017), CC BY, via PubMed Central (PMC5512048) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5512048>. Published caption: "Axial section of abdominal CT scan with contrast demonstrating swollen appendix with 9.8 mm diameter, no appendicolith present."

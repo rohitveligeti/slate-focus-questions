@@ -1399,3 +1399,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270054d22-081
 - Image rocov2-train-045005: Begum J et al. (2020), CC BY, via PubMed Central (PMC7727771) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727771>. Published caption: "MRI of the pelvis. Pelvic MRI: T2 signal MRI indicated the presence of the right-side functional rudimentary horn with hematometra in a unicornuate uterus. Both ovaries were demonstrated. MRI: magnetic resonance imaging"
+
+## rad1-26122701049c3-042
+- Image rocov2-train-004434: Akbar SA et al. (2016), CC BY, via PubMed Central (PMC5021459) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5021459>. Published caption: "Sagittal view of pelvic MRI showing 4.3 × 3.6 cm cervical mass extending to the lower uterine segment (LUS) and left vaginal fornix with evidence of parametrial invasion on the left side."
+
+## rad1-26122701049c3-043
+- Image rocov2-train-053850: Sargin MA et al. (2015), CC BY, via PubMed Central (PMC4491477) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4491477>. Published caption: "The thick swiss cheese pattern placenta"
+
+## rad1-26122701049c3-062
+- Image rocov2-valid-000818: Daume DL et al. (2022), CC BY, via PubMed Central (PMC9322997) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9322997>. Published caption: "MRI of patient 1 revealing a fluid collection in the right lower abdomen."
+
+## rad1-26122701049c3-083
+- Image rocov2-test-004328: Zhao X et al. (2022), CC BY, via PubMed Central (PMC8928164) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8928164>. Published caption: "The mass (horizontal arrow) showed hyperintense signal on T-2 weighted Magnetic resonance imaging (MRI) image. It was protruding outward compressing the endometrium but not communicating with the uterine cavity."
+
+## rad1-26122701049c3-090
+- Image rocov2-train-036909: Argaw MD et al. (2020), CC BY, via PubMed Central (PMC7720470) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7720470>. Published caption: "Transabdominal ultrasonic image of the intrauterine contraceptive device (copper-T 380A IUCD). Ultrasound image showed a centrally located copper-T 380A IUCD in the endometrial cavity"
