@@ -1144,3 +1144,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-088
 - Image rocov2-train-058032: Bhusal S et al. (2020), CC BY, via PubMed Central (PMC7654452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654452>. Published caption: "X-ray infantogram showing bilateral humerus and femur shortening."
+
+## rad1-26122701105c1-028
+- Image rocov2-train-020462: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto- (bulbar) urethral fistula. The DC shows that the distal rectum is communicating with bulbar urethra and distal urethra is opacified. The urethra is kinked acutely at the site of fistula (marked by an arrow). This is an intermediate type of ARM"
+
+## rad1-26122701105c1-093
+- Image rocov2-train-023471: Perret C et al. (2021), CC BY, via PubMed Central (PMC8247473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8247473>. Published caption: "Chest X-ray showing diffuse interstitial and alveolar infiltrates in a newborn with Hantavirus infection."
+
+## rad1-26122701105c1-100
+- Image rocov2-train-043489: Shetty SR et al. (2011), CC BY, via PubMed Central (PMC3335498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3335498>. Published caption: "Chest radiograph showing long and narrow thorax (barrel-shaped chest) with anterior compression."

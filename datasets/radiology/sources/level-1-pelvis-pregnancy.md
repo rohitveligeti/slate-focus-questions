@@ -1474,3 +1474,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-085
 - Image rocov2-train-016557: Kostamo K et al. (2018), CC BY, via PubMed Central (PMC5817301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5817301>. Published caption: "CT of the abdomen and pelvis shows a bulky and irregular pelvic mass measuring 7 × 5 × 6 cm (seen at the arrow in Figure 1)."
+
+## rad1-26122701105c1-017
+- Image rocov2-valid-009292: Chan A et al. (2022), CC BY, via PubMed Central (PMC8958868) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958868>. Published caption: "Axial, post-contrast CT, arterial phase demonstrating fetal head with hydrocephalus (horizontal arrow), fetal thoracic cavity located within the left side of the maternal abdomen (vertical arrow), and early filling of the engorged right ovarian vein (oblique a"
+
+## rad1-26122701105c1-071
+- Image rocov2-train-053677: García Jiménez A et al. (2009), CC BY, via PubMed Central (PMC2820290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2820290>. Published caption: "CT scanner image. Huge ovarian mass involving the anterior abdominal wall can be appreciated."
+
+## rad1-26122701105c1-082
+- Image rocov2-train-026521: Afzali N et al. (2013), CC BY, via PubMed Central (PMC3941312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3941312>. Published caption: "Case 2: Irregular uterine cavity and clover leaf appearance. Irregular border and beaded appearance in both fallopian tubes"
+
+## rad1-26122701105c1-092
+- Image rocov2-test-000278: Concatto NH et al. (2022), CC BY, via PubMed Central (PMC9254701) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254701>. Published caption: "A 30-year-old patient with total placenta previa. Sagittal T2-weighted HASTE sequence showing prominent retroplacental vessels (arrows) at the level of the isthmus and posterior body of the uterus, suggestive of a placenta accreta spectrum disorder."
+
+## rad1-26122701105c1-095
+- Image rocov2-test-008612: Mandal S et al. (2022), CC BY, via PubMed Central (PMC8890600) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890600>. Published caption: "CT abdomen pelvis (sagittal view) showing soft tissue mass involving the cervix with nonhomogeneous density suggesting an underlying cervical mass (black arrow)"

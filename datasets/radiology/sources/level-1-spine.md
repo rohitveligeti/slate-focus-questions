@@ -1720,3 +1720,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-074
 - Image rocov2-train-000164: Sogut O et al. (2014), CC BY, via PubMed Central (PMC4427464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427464>. Published caption: "The atlas was rotated on one articular process with 3-5 mm anterior displacement, compatible with type II subluxation in patient's computed tomography"
+
+## rad1-26122701105c1-043
+- Image rocov2-train-056399: Vierendeels C et al. (2021), CC BY, via PubMed Central (PMC7977012) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977012>. Published caption: "Lateral cervical X-ray showing soft tissue thickness of 30 mm in front of C5 (double arrow)."
+
+## rad1-26122701105c1-056
+- Image rocov2-train-039417: Lim SW et al. (2017), CC BY, via PubMed Central (PMC5753530) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753530>. Published caption: "MRI mid sagittal T2 weighted image of the lumboscral spine showing L4-L5 intervertebral disc destruction."
+
+## rad1-26122701105c1-087
+- Image rocov2-train-030201: Wang H et al. (2020), CC BY, via PubMed Central (PMC7727233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727233>. Published caption: "Sagittal T2 sequence MRI showing patchy hyperintensities throughout the cervical spinal cord"

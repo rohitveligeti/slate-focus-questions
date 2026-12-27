@@ -4240,3 +4240,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-095
 - Image rocov2-train-018094: Goswami M et al. (2017), CC BY, via PubMed Central (PMC5571395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5571395>. Published caption: "Intraoral periapical radiograph showing fusion of crowns with two separate roots with respect to 41 and 42 with lingual talon cusp"
+
+## rad1-26122701105c1-003
+- Image rocov2-train-057074: Kambadakone A et al. (2008), CC BY, via PubMed Central (PMC2766909) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766909>. Published caption: "Coronal CT scan reveals expansile maxillary lesions with obliteration of the antral cavity and extension to the floor of the orbit"
+
+## rad1-26122701105c1-008
+- Image rocov2-train-060023: Lee KP et al. (2017), CC BY, via PubMed Central (PMC5965225) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965225>. Published caption: "Anterior-posterior radiograph of the neck demonstrating extensive left-sided cervicofacial subcutaneous emphysema (arrows)."
+
+## rad1-26122701105c1-009
+- Image rocov2-train-031659: Taori K et al. (2011), CC BY, via PubMed Central (PMC3522327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522327>. Published caption: "Post-Contrast Sagittal 3D Gradient (TFE) T1 Weighted Images Show Involvement of the Left Hypoglossal Canal With Enhancing Intracranial Component."
+
+## rad1-26122701105c1-014
+- Image rocov2-train-047796: Yamamoto S et al. (2019), CC BY, via PubMed Central (PMC6701314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6701314>. Published caption: "Bone scintigraphic findings obtained during the initial visit. Bone scintigraphy shows a strong accumulation of technetium medronic acid (99mTc-MDP) in the right mandibular ramus."
+
+## rad1-26122701105c1-016
+- Image rocov2-train-041723: Blackburn J et al. (2018), CC BY, via PubMed Central (PMC6207865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6207865>. Published caption: "Thyroid ultrasound scan shows a round well circumscribed heterogeneous, highly vascular mass arising from the right lobe of the thyroid, measuring 21 x 17 x 17 mm."
+
+## rad1-26122701105c1-027
+- Image rocov2-valid-002931: Díaz-García A et al. (2022), CC BY, via PubMed Central (PMC9526541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9526541>. Published caption: "Axial CT scan image showing a right thyroid nodular lesion, discovered incidentally."
+
+## rad1-26122701105c1-035
+- Image rocov2-train-048906: Zheng Y et al. (2014), CC BY, via PubMed Central (PMC4081290) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4081290>. Published caption: "Computed tomography findings of case three showed a 3.3×4.0-cm mass on the posterior wall of the hypopharynx."
+
+## rad1-26122701105c1-036
+- Image rocov2-train-004167: Wang L et al. (2015), CC BY, via PubMed Central (PMC4322040) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4322040>. Published caption: "ONSD measurement.The ONSD measurement was assessed 3 mm posterior to the orbit. The ONSDs of the patient with increased ICPs were significantly enlarged."
+
+## rad1-26122701105c1-044
+- Image rocov2-train-058773: Sinnott JR et al. (2018), CC BY, via PubMed Central (PMC5965109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965109>. Published caption: "Left ocular ultrasound demonstrating optic disc elevation into the vitreous cavity (white arrow heads), as well as optic nerve sheath diameter measurements (white arrows)"
+
+## rad1-26122701105c1-048
+- Image rocov2-train-049654: Al-Noury K et al. (2011), CC BY, via PubMed Central (PMC3134835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3134835>. Published caption: "Axial Ct widening of the vomer (long arrow), bowing of the posteromedial maxilla (short arrow), and narrowing of the choana anterior to the pterygoid."
+
+## rad1-26122701105c1-057
+- Image rocov2-train-050504: Dualim DM et al. (2019), CC BY, via PubMed Central (PMC6609788) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6609788>. Published caption: "Axial view of the CECT neck showing a lobulated hypodense soft tissue mass measuring 4.3 cm × 3.9 cm ×5.2cm. It occupies the left thyroid bed from C7/T1 to T2/T3 vertebral level."
+
+## rad1-26122701105c1-058
+- Image rocov2-train-013736: Vasileiadis I et al. (2011), CC BY, via PubMed Central (PMC3173968) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3173968>. Published caption: "Axial T2-weighted MRI image. A well-bordered lesion was detected in the right external auditory canal. After intravenous gadolinium injection, the lesion had high signal intensity on T2-weighted image."
+
+## rad1-26122701105c1-065
+- Image rocov2-train-001395: Al Attar L et al. (2018), CC BY, via PubMed Central (PMC6263492) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6263492>. Published caption: "Left supraclavicular adenopathy with calcification of the conglomerate."
+
+## rad1-26122701105c1-068
+- Image rocov2-test-003782: Said A et al. (2022), CC BY, via PubMed Central (PMC9289316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9289316>. Published caption: "Ultrasounds showed a hypoechoic and plunging nodule tirads 5, 35*25MM."
+
+## rad1-26122701105c1-069
+- Image rocov2-test-003795: Marcianò A et al. (2021), CC BY, via PubMed Central (PMC8582901) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8582901>. Published caption: "Radiologic appearance of focal MRONJ lesion in left mandible."
+
+## rad1-26122701105c1-073
+- Image rocov2-train-021905: van Heijl M et al. (2009), CC BY, via PubMed Central (PMC2801469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2801469>. Published caption: "Contrast swallow video examination on day 10. Black arrows: contrast leakage (extravasation) in blind sinus. White arrows: contrast continuing in esophagus. White dotted arrows: nasogastric tube."
+
+## rad1-26122701105c1-075
+- Image rocov2-train-046026: De La Hoz Polo M et al. (2016), CC BY, via PubMed Central (PMC4877345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877345>. Published caption: "An 83-year-old woman with uncontrolled diabetes and a history of proliferative diabetic retinopathy and vision loss in the left eye. Axial US image shows thick membranes (arrowheads) in the vitreous and a tractional total chronic retinal detachment (arrows)"
+
+## rad1-26122701105c1-079
+- Image rocov2-train-058188: Karasmanis I et al. (2013), CC BY, via PubMed Central (PMC3638498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3638498>. Published caption: "CT of neck. Invading mass of the larynx with subglottic and intralaryngeal extension."
+
+## rad1-26122701105c1-098
+- Image rocov2-train-026983: Cukurova I et al. (2012), CC BY, via PubMed Central (PMC3338398) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3338398>. Published caption: "Coronal paranasal computed tomographic scan showing a concha bullosa inside the bilateral middle concha. Arrows indicate the inferior aspect of the middle conchae, from which the bilateral conchae bullosa originated."

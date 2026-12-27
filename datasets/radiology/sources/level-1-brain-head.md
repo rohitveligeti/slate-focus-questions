@@ -4108,3 +4108,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-092
 - Image rocov2-train-044564: Kesserwani H (2021), CC BY, via PubMed Central (PMC8032814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8032814>. Published caption: "FLAIR MRI: normal brain.FLAIR-MRI brain: fluid-attenuated inversion recovery magnetic resonance imaging of the brain"
+
+## rad1-26122701105c1-006
+- Image rocov2-valid-007264: Seeley EA et al. (2022), CC BY, via PubMed Central (PMC9410733) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9410733>. Published caption: "FLAIR sequence on brain MRI depicting multiple hyperintense signal foci (yellow arrows)."
+
+## rad1-26122701105c1-013
+- Image rocov2-valid-001120: Yang TH et al. (2022), CC BY, via PubMed Central (PMC9009014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009014>. Published caption: "The hypointensity on the Axi MPGR (MPGR = multiplanar gradient-recalled) series on brain MRI indicates multiple small old ICH in multiple areas, leading to a strong suspicion of hypertensive microangiopathy ICH. (Red arrows)"
+
+## rad1-26122701105c1-031
+- Image rocov2-train-037909: El El Maaqili MR et al. (2012), CC BY, via PubMed Central (PMC3538693) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3538693>. Published caption: "Vermis and right cerebellar lesions (arrow) with a peripheral heterogeneous enhancement after contrast injection and mass effect on the fourth ventricle."
+
+## rad1-26122701105c1-038
+- Image rocov2-valid-007556: Medina JC et al. (2022), CC BY, via PubMed Central (PMC9050616) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9050616>. Published caption: "Magnetic resonance imaging of the brain illustrates cortical and subcortical atrophy with mild compensatory ventricular ectasia"
+
+## rad1-26122701105c1-049
+- Image rocov2-train-047381: Elmaraghy C et al. (2021), CC BY, via PubMed Central (PMC8460338) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460338>. Published caption: "Axial contrast-enhanced T1-weighted image taken 3 months after admission shows enhancement within the right petrous apex and anterior aspect of the internal auditory canal."
+
+## rad1-26122701105c1-061
+- Image rocov2-train-019782: Borota L et al. (2014), CC BY, via PubMed Central (PMC4096498) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096498>. Published caption: "Diffusion-weighted magnetic resonance imaging performed 24 hours after treatment shows several scattered foci of fresh ischemia in the right cerebellar hemisphere."
+
+## rad1-26122701105c1-064
+- Image rocov2-train-033652: Raina S et al. (2009), CC BY, via PubMed Central (PMC2811984) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2811984>. Published caption: "Mid-sagittal T2-weighted MR image showing thin corpus callosum mainly involving rostrum and genu (arrows) with frontoparietal lobe atrophy"
+
+## rad1-26122701105c1-076
+- Image rocov2-train-006439: Lieverse AR et al. (2014), CC BY, via PubMed Central (PMC4254749) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4254749>. Published caption: "Lateral radiograph of the cranium with at least three areas of diplöic rarification (reduced radio-opacity) on the parietal bones, indicative of additional lesions."
+
+## rad1-26122701105c1-080
+- Image rocov2-train-037420: Nakashima K et al. (2021), CC BY, via PubMed Central (PMC8483815) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483815>. Published caption: "Brain contrast-enhanced magnetic resonance imaging when a disturbance of consciousness and diplopia occurred, shows diffuse, and linear enhancement along the cerebellar folia (arrows)."
+
+## rad1-26122701105c1-085
+- Image rocov2-train-021134: Shetty SS et al. (2016), CC BY, via PubMed Central (PMC4906170) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906170>. Published caption: "Brain MRI showing cerebral and cerebellar atrophy."
+
+## rad1-26122701105c1-091
+- Image rocov2-train-044170: Labarca G et al. (2016), CC BY, via PubMed Central (PMC5256957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5256957>. Published caption: "Magnetic resonance imaging revealing quadriventricular hydrocephalus, non‐specific periventricular change, and diffuse meningeal enhancement."

@@ -5995,3 +5995,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-094
 - Image rocov2-train-059093: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295524>. Published caption: "RAO (right anterior oblique) view of late phase showing abundant intercoronary anastomoses (Rentrop grade 3 intercoronary collateral) communicating with left coronary artery."
+
+## rad1-26122701105c1-012
+- Image rocov2-test-006303: Abdelsayed N et al. (2022), CC BY, via PubMed Central (PMC8932404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8932404>. Published caption: "Chest x-ray anterior-posterior (AP)/posterior-anterior (PA) with the yellow arrow showing an enlarged cardiac silhouette"
+
+## rad1-26122701105c1-025
+- Image rocov2-train-027786: Giannotta M et al. (2016), CC BY, via PubMed Central (PMC6195924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195924>. Published caption: "Coronal maximum intensity projection reconstruction, showing the origin of the two anomalous arteries from the descending aorta (arrows)."
+
+## rad1-26122701105c1-037
+- Image rocov2-train-054375: Agha AC et al. (2016), CC BY, via PubMed Central (PMC5235653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5235653>. Published caption: "Axial coronary CT angiogram with contrast demonstrating a tricuspid mass (white arrows) extending into the right atrium and ventricle at the level of the AV canal, with narrowing of the right atrioventricular orifice and mild dilation of the right atrium. RA=r"
+
+## rad1-26122701105c1-050
+- Image rocov2-train-020121: Sivakumar S et al. (2021), CC BY, via PubMed Central (PMC8232996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8232996>. Published caption: "Phase-sensitive inversion recovery late gadolinium enhancement imaging, axial view: there is extensive enhancement of the right ventricle free wall and patchy epicardial enhancement of the left ventricle"
+
+## rad1-26122701105c1-059
+- Image rocov2-valid-008324: Zhang S et al. (2022), CC BY, via PubMed Central (PMC9110687) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9110687>. Published caption: "Diameter of aortic root 55.19 mm × 67.09 mm."
+
+## rad1-26122701105c1-063
+- Image rocov2-valid-008924: Titus A et al. (2022), CC BY, via PubMed Central (PMC9044692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9044692>. Published caption: "Transesophageal echocardiogram (TEE) with contrast demonstrating apical hypertrophy and end-diastolic obliteration with an ejection fraction (EF) of 65%-70%"
+
+## rad1-26122701105c1-078
+- Image rocov2-train-052708: McCann JF et al. (2009), CC BY, via PubMed Central (PMC2726478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2726478>. Published caption: "First scan showing only mild dilation of left subclavian artery."
+
+## rad1-26122701105c1-084
+- Image rocov2-train-008584: Wong AHC et al. (2021), CC BY, via PubMed Central (PMC8171129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8171129>. Published caption: "Contrast-enhanced CT with coronal reconstruction (arterial phase) shows a fistula (arrow) between superior mesenteric artery (arrowhead) and grossly distended superior mesenteric vein (star)."
+
+## rad1-26122701105c1-089
+- Image rocov2-valid-000977: Li J et al. (2021), CC BY, via PubMed Central (PMC8520182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8520182>. Published caption: "Transthoracic echocardiography showing a jet of mitral regurgitation (large arrow) which immediately collides with the annuloplasty ring (arrowhead), redirecting the jet at a right angle into the central LA (small arrows). LA, left atrium; LV, left ventricle"
+
+## rad1-26122701105c1-096
+- Image rocov2-train-003020: Bhambi NS et al. (2019), CC BY, via PubMed Central (PMC6510006) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6510006>. Published caption: "Transesophageal echocardiogram showing the right ventricle with a proximal chamber (PC) and distal chamber (DC) separated by a muscular band"

@@ -3052,3 +3052,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-086
 - Image rocov2-train-044156: de Oliveira JL et al. (2011), CC BY, via PubMed Central (PMC3110373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110373>. Published caption: "Nuclear magnetic resonance showing severe dilation of right pyelocaliceal system and proximal ureter."
+
+## rad1-26122701105c1-023
+- Image rocov2-train-042385: Bezinque A et al. (2021), CC BY, via PubMed Central (PMC8350046) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8350046>. Published caption: "Lateral view pelvic X-ray identifies metal wire from hospital face mask in distal penile urethra, which was voided spontaneously."
+
+## rad1-26122701105c1-052
+- Image rocov2-test-003882: Liu L et al. (2021), CC BY, via PubMed Central (PMC8782597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8782597>. Published caption: "Right Testicular Masses on Ultrasound"
+
+## rad1-26122701105c1-053
+- Image rocov2-train-058115: Healy CF et al. (2016), CC BY, via PubMed Central (PMC4904708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4904708>. Published caption: "T2-weighted axial MRI at the level of the pubic symphysis demonstrating a T2 low signal intensity lesion adjacent to the right peripheral zone of the prostatic apex measuring 1.7 × 1.4 cm (arrow)."
+
+## rad1-26122701105c1-077
+- Image rocov2-train-041706: Castellana G et al. (2015), CC BY, via PubMed Central (PMC4410032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4410032>. Published caption: "Pelvic HRCT: microliths in the seminal vesicles. HRCT; High resolution computerized tomography scan."
+
+## rad1-26122701105c1-097
+- Image rocov2-train-009108: Kakoki K et al. (2015), CC BY, via PubMed Central (PMC4673852) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4673852>. Published caption: "Abdominal computed tomography revealed a large left adrenal mass with heterogeneous enhancement and extended intensity compatible with ileus"

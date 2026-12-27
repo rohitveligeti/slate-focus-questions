@@ -9943,3 +9943,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-096
 - Image rocov2-train-020846: Mounir B et al. (2021), CC BY, via PubMed Central (PMC8017362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017362>. Published caption: "abdominal CT revealing pneumo peritoneum (blue arrow), and moderate free fluid (red arrow), and fecal impaction of the large bowel (yellow arrow)"
+
+## rad1-26122701105c1-001
+- Image rocov2-test-007221: Safadi MF et al. (2022), CC BY, via PubMed Central (PMC9249010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249010>. Published caption: "Computed tomography of the abdomen.The figure shows a coronal section of the abdominal computed tomography with intravenous contrast enhancement in the arterial phase. The stomach occupies the upper two-thirds of the abdomen and compromises the abdominal organ"
+
+## rad1-26122701105c1-018
+- Image rocov2-train-042809: Paramythiotis D et al. (2014), CC BY, via PubMed Central (PMC4131801) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4131801>. Published caption: "Computed tomography image. Large mass occupying the lower abdomen."
+
+## rad1-26122701105c1-021
+- Image rocov2-valid-001801: DeBlieux PJ et al. (2022), CC BY, via PubMed Central (PMC9568411) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9568411>. Published caption: "KUB demonstrating dilated loops of the bowel.KUB: X-ray of kidneys, ureters, and bladder"
+
+## rad1-26122701105c1-024
+- Image rocov2-train-047029: Rast F et al. (2018), CC BY, via PubMed Central (PMC6054328) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6054328>. Published caption: "Computed tomography coronal view. Extensive lymphadenopathy throughout the chest, abdomen, and pelvis with a large conglomerate  of lymph nodes at the mesenteric root, encasing the celiac artery and portal venous confluence with near complete effacement of the"
+
+## rad1-26122701105c1-032
+- Image rocov2-train-038209: Spring S et al. (2015), CC BY, via PubMed Central (PMC4307700) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307700>. Published caption: "Bezoar in the stomach."
+
+## rad1-26122701105c1-033
+- Image rocov2-train-019610: Modaresi Esfeh J et al. (2016), CC BY, via PubMed Central (PMC4976674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4976674>. Published caption: "Post-contrast axial CT of the abdomen at the level of the gastric body reveals a large, loculated mass with a large amount of gas bubbles occupying most of the gastric body and fundus"
+
+## rad1-26122701105c1-039
+- Image rocov2-train-037947: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5829335) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5829335>. Published caption: "CT abdomen showing splenic enlargement of 14.8 cm."
+
+## rad1-26122701105c1-040
+- Image rocov2-train-008065: Alsahwan AG et al. (2021), CC BY, via PubMed Central (PMC8045044) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8045044>. Published caption: "An axial plane of CT abdomen showing large lobulated mass at the greater curvature."
+
+## rad1-26122701105c1-042
+- Image rocov2-train-034780: Gomes DC et al. (2017), CC BY, via PubMed Central (PMC5622839) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5622839>. Published caption: "Axial CT scan with contrast, demonstrating a heterogenous soft tissue mass with calcifications and lymphadenopathy"
+
+## rad1-26122701105c1-047
+- Image rocov2-train-037879: Dhruv S et al. (2021), CC BY, via PubMed Central (PMC7934108) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934108>. Published caption: "CT scan of the abdomen showing multiple metastatic abdominal wall implants along the midline anterior abdominal wall, measuring 4.1 cm in the periumbilical region and consistent with known finding of Sister Mary Joseph’s nodule in our patient."
+
+## rad1-26122701105c1-067
+- Image rocov2-train-022857: Vezakis A et al. (2014), CC BY, via PubMed Central (PMC4096521) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096521>. Published caption: "Contrast-enhanced computed tomography of the abdomen reveals a full thickness laceration of the pancreatic neck (arrow) with a lesser sac fluid collection (not shown), suggesting pancreatic duct disruption."
+
+## rad1-26122701105c1-070
+- Image rocov2-train-018084: Satiya J et al. (2019), CC BY, via PubMed Central (PMC6538410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6538410>. Published caption: "An axial view of the computed tomography scan of the abdomen demonstrating the erosion of the percutaneous endoscopic gastrostomy (PEG) tube through the stomach wall i.e. "buried bumper""
+
+## rad1-26122701105c1-099
+- Image rocov2-train-053460: Rosano N et al. (2021), CC BY, via PubMed Central (PMC8065936) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8065936>. Published caption: "A dilated small bowel loop with a caliber of more than 3 cm (dotted line) with trapped feces defines a ‘small bowel feces sign’. Bowel walls appear thin, and the folds flatten."

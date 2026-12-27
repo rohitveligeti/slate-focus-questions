@@ -4378,3 +4378,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110410-093
 - Image rocov2-train-029968: Chen S et al. (2021), CC BY, via PubMed Central (PMC8407998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407998>. Published caption: "Injury of the articular part of supraspinatus tendon 3."
+
+## rad1-26122701105c1-002
+- Image rocov2-train-054586: Calvo NJ et al. (2021), CC BY, via PubMed Central (PMC7971712) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7971712>. Published caption: "T1-weighted turbo spin echo MRI without contrast of the right thigh in coronal plane. A 20 × 6 × 5 cm multi-loculated mass with a superior lipogenic component (green arrow) and inferior non-lipogenic component measuring 9 × 5 × 5 cm (yellow arrow).MRI, magneti"
+
+## rad1-26122701105c1-015
+- Image rocov2-train-034742: Barner KL et al. (2019), CC BY, via PubMed Central (PMC6716981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6716981>. Published caption: "Anterior-posterior view radiograph of the right knee. The apex of the patella is indicated (black arrow) demonstrating a high riding patella (patella alta)."
+
+## rad1-26122701105c1-019
+- Image rocov2-train-053604: Shah RH et al. (2021), CC BY, via PubMed Central (PMC8421014) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8421014>. Published caption: "Right brachial plexus proton density-weighted MRI showing a 3.3cm by 2.6cm mass."
+
+## rad1-26122701105c1-022
+- Image rocov2-train-044752: Mohan K et al. (2018), CC BY, via PubMed Central (PMC6384034) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6384034>. Published caption: "Plain anteroposterior radiograph of right knee showing lateral patellar displacement (blue arrow)."
+
+## rad1-26122701105c1-026
+- Image rocov2-test-009771: Ezzati F et al. (2022), CC BY, via PubMed Central (PMC9498090) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9498090>. Published caption: "75-year-old female with scleroderma. There is partial osseous loss of the distal tufts of the middle and ring fingers, known as acro-osteolysis (yellow arrows). Soft-tissue calcifications are noted in the thumb, index, middle and ring fingers."
+
+## rad1-26122701105c1-029
+- Image rocov2-train-005058: Saadi SB et al. (2021), CC BY, via PubMed Central (PMC8505126) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8505126>. Published caption: "Osteolytic lesion superior to the loose press-fit modular acetabular component [62]."
+
+## rad1-26122701105c1-041
+- Image rocov2-train-049286: Weiss NA et al. (2015), CC BY, via PubMed Central (PMC4427222) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427222>. Published caption: "Axial proton density high resolution magnetic resonance imaging shows T2 prolongation in the Morel-Lavallee lesion of the anteromedial right thigh soft tissues."
+
+## rad1-26122701105c1-046
+- Image rocov2-train-026954: Rastogi R et al. (2008), CC BY, via PubMed Central (PMC2759591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2759591>. Published caption: "Radiograph of both hands shows acro-osteolysis"
+
+## rad1-26122701105c1-088
+- Image rocov2-train-043355: Lokadasan R et al. (2015), CC BY, via PubMed Central (PMC4462887) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4462887>. Published caption: "Computed tomography (CT) of the pelvis showed multiple lytic lesions."
