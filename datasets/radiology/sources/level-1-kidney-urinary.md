@@ -2029,3 +2029,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-044
 - Image rocov2-valid-007802: Ohta R et al. (2022), CC BY, via PubMed Central (PMC8890593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890593>. Published caption: "Pelvic computed tomography image showing fluid retention in the posterior part of the prostate."
+
+## rad1-2612270013fb3-035
+- Image rocov2-test-002921: Chippa V et al. (2022), CC BY, via PubMed Central (PMC9552574) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552574>. Published caption: "Non-enhanced CT image showing gas in the transplanted kidney proximal ureter (white arrow)."
+
+## rad1-2612270013fb3-042
+- Image rocov2-valid-009902: Fayed M et al. (2021), CC BY, via PubMed Central (PMC8740905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8740905>. Published caption: "Noncontrast CT scan of the abdomen in our patient.Right renal pelvis showing an increase in size (red arrow)."
+
+## rad1-2612270013fb3-054
+- Image rocov2-train-026844: Gajasinghe DG et al. (2016), CC BY, via PubMed Central (PMC4994218) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4994218>. Published caption: "CT scan showing a large irregular mucosal lesion in the left base of the bladder"
+
+## rad1-2612270013fb3-078
+- Image rocov2-train-012415: Antonescu O et al. (2021), CC BY, via PubMed Central (PMC8269974) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269974>. Published caption: "Digital subtraction angiography of the left renal artery demonstrates active extravasation from a subsegmental artery supplying the superior pole."
+
+## rad1-2612270013fb3-079
+- Image rocov2-train-056856: He L et al. (2013), CC BY, via PubMed Central (PMC3789079) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3789079>. Published caption: "Doppler sonography image of the right testicular region demonstrating a large mass with mixed echogenicity and blood flow signal."

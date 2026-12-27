@@ -6106,3 +6106,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-070
 - Image rocov2-train-057235: Ekiz E et al. (2013), CC BY, via PubMed Central (PMC3885191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3885191>. Published caption: "Nodular lesion located at the apex of the left lung."
+
+## rad1-2612270013fb3-007
+- Image rocov2-train-036698: Al-Jahdali H et al. (2012), CC BY, via PubMed Central (PMC3437305) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3437305>. Published caption: "The tip of the NGT has entered the right upper lobe bronchus."
+
+## rad1-2612270013fb3-008
+- Image rocov2-train-010259: Harders SW et al. (2014), CC BY, via PubMed Central (PMC4331828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331828>. Published caption: "This figure illustrates an enlarged ipsilateral hilar lymph node (N1 lymph node) in NSCLC. The imaging modality is CT."
+
+## rad1-2612270013fb3-015
+- Image rocov2-train-043876: Ordaya EE et al. (2021), CC BY, via PubMed Central (PMC8494381) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8494381>. Published caption: "Computed tomography of the chest showing a parasternal fluid collection (white arrow) and osteolysis of the left sixth rib (yellow arrow)."
+
+## rad1-2612270013fb3-029
+- Image rocov2-train-020182: Sciortino CM et al. (2009), CC BY, via PubMed Central (PMC2627309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2627309>. Published caption: "Computed tomography imaging at the second intercostal space shortly after chest tube insertion demonstrating subcutaneous emphysema due to persistent air leak originating from sites of repeated needle thoracostomy attempts (white arrow). The air leak was exace"
+
+## rad1-2612270013fb3-030
+- Image rocov2-test-008801: Chow J et al. (2022), CC BY, via PubMed Central (PMC8958460) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8958460>. Published caption: "Posterior-anterior projection upright chest radiograph of the patient with chronic left hemidiaphragm elevation from unknown etiology."
+
+## rad1-2612270013fb3-033
+- Image rocov2-train-000251: Reddy GB et al. (2020), CC BY, via PubMed Central (PMC7430135) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7430135>. Published caption: "Early stage COVID-19 (0–4 days): Axial CT scan of the chest in a 52-year-old man with COVID-19 predominantly demonstrates peripheral ground glass opacities (blue arrows)."
+
+## rad1-2612270013fb3-034
+- Image rocov2-test-001979: Bangolo AI et al. (2022), CC BY, via PubMed Central (PMC9099427) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9099427>. Published caption: "Chest x-ray showing patchy and confluent parenchymal infiltrates throughout the lungs."
+
+## rad1-2612270013fb3-037
+- Image rocov2-train-037308: Araujo B et al. (2015), CC BY, via PubMed Central (PMC4419232) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4419232>. Published caption: "Axial thoracic CT (lung window): multiple bilateral pulmonary nodules are identified in different stages of cavitation, a typical finding of pulmonary LCH."
+
+## rad1-2612270013fb3-040
+- Image rocov2-train-043554: Mizuta N et al. (2012), CC BY, via PubMed Central (PMC3271982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3271982>. Published caption: "Ultrasonography of the breast shows a 20 × 15 × 8.8-mm, well-demarcated, low-echoic lesion with slightly irregular margins (arrow)."
+
+## rad1-2612270013fb3-047
+- Image rocov2-train-004269: Karmali R et al. (2020), CC BY, via PubMed Central (PMC7562842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7562842>. Published caption: "A follow‐up chest, abdomen, and pelvis CT scan with contrast showing multiple enlarged mediastinal lymph nodes without any evidence of a hilar or lung parenchymal mass"
+
+## rad1-2612270013fb3-050
+- Image rocov2-train-036914: Arif M et al. (2020), CC BY, via PubMed Central (PMC7725420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7725420>. Published caption: "CTPA showing bilateral basal infiltrates, particularly on the left side in this section (see arrows), highly suggestive of COVID-19.CTPA, computed tomography pulmonary angiogram"
+
+## rad1-2612270013fb3-051
+- Image rocov2-train-055222: Wong T et al. (2016), CC BY, via PubMed Central (PMC4877348) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877348>. Published caption: "Saline-filled implants. High signal intensity identical to water is seen in saline-filled implants on T2-weighted sequence. Note the valves (arrows) at the anterior aspect of the shells, which are characteristic of saline-filled implants, but not silicone gel-"
+
+## rad1-2612270013fb3-053
+- Image rocov2-train-022119: Alfahad A et al. (2016), CC BY, via PubMed Central (PMC6195928) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195928>. Published caption: "Axial CT image showing enlarged non-calcified hilar nodes and a partially calcified pleural-based pulmonary nodule."
+
+## rad1-2612270013fb3-057
+- Image rocov2-train-032482: Natsui S et al. (2017), CC BY, via PubMed Central (PMC5965188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965188>. Published caption: "Plain radiograph demonstrates subcutaneous emphysema (arrow) and pneumomediastinum (arrowhead)."
+
+## rad1-2612270013fb3-062
+- Image rocov2-train-035877: Zainah H et al. (2013), CC BY, via PubMed Central (PMC3859033) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3859033>. Published caption: "Chest X-ray showing progression of diffuse pulmonary infiltrates."
+
+## rad1-2612270013fb3-064
+- Image rocov2-train-029691: Kasliwal P et al. (2009), CC BY, via PubMed Central (PMC2772242) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2772242>. Published caption: "ARDS in vivax malaria"
+
+## rad1-2612270013fb3-065
+- Image rocov2-train-036669: Aslam HM et al. (2019), CC BY, via PubMed Central (PMC6559437) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6559437>. Published caption: "Peribronchovascular and interlobular septal thickening Irregular, nodular or smooth, peribronchovascular fissure and interlobular septal thickening. Thickening of fissure as a result of the involvement of the lymphatics concentrated in the subpleural interstit"

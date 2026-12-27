@@ -2008,3 +2008,42 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-065
 - Image rocov2-test-002220: Michali MC et al. (2022), CC BY, via PubMed Central (PMC9067410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9067410>. Published caption: "Axial computer tomography (CT) shows thickening of the skin, the subcutaneous fat and the cartilages of the nose."
+
+## rad1-2612270013fb3-003
+- Image rocov2-train-027161: Garg RK et al. (2008), CC BY, via PubMed Central (PMC2614945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2614945>. Published caption: "Panoramic view of the jaws showing multiple unerupted supernumerary teeth mimicking premolar, missing gonial angles and underdeveloped maxillary sinuses."
+
+## rad1-2612270013fb3-005
+- Image rocov2-valid-005627: Priyamvada S et al. (2021), CC BY, via PubMed Central (PMC8526073) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8526073>. Published caption: "CT scan of the neck: coronal view.Arrows show the elongated styloid process.CT: computed tomography"
+
+## rad1-2612270013fb3-006
+- Image rocov2-train-037939: Kochanowski NE et al. (2018), CC BY, via PubMed Central (PMC6181250) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6181250>. Published caption: "Axial view showing the extension of the lesion mediolaterally, obliteration of the right maxillary sinus with lateral and anterior walls expansion (yellow arrows)."
+
+## rad1-2612270013fb3-013
+- Image rocov2-train-034164: Azad A (2008), CC BY, via PubMed Central (PMC2526067) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2526067>. Published caption: "Coronal T1 MRI brain and orbit. MRI performed 2 weeks after fine needle aspiration biopsy of the right orbital mass, but prior to commencing chemotherapy. The right orbital mass is shown causing displacement of the optic nerve."
+
+## rad1-2612270013fb3-018
+- Image rocov2-train-037476: Taib BG et al. (2015), CC BY, via PubMed Central (PMC4456717) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456717>. Published caption: "T2-weighted axial magnetic resonance image depicting a left-sided nasopharyngeal mass (arrow) and fluid filling left mastoid air cells."
+
+## rad1-2612270013fb3-019
+- Image rocov2-train-038324: Jakubowski JM et al. (2011), CC BY, via PubMed Central (PMC3350159) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350159>. Published caption: "Panoramic radiography showing a multilocular radiolucency of the right mandible."
+
+## rad1-2612270013fb3-048
+- Image rocov2-train-011585: Ledesma-Montes C et al. (2018), CC BY, via PubMed Central (PMC6010325) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6010325>. Published caption: "Case 2. Radiopaque giant lesion associated to a supernumerary right mandibular premolar. Two mandibular molars, two maxillary first molars and both maxillary lateral incisors are macrodonts. Additionally, left maxillary canine and both premolars are microdonti"
+
+## rad1-2612270013fb3-049
+- Image rocov2-train-050753: Darouassi Y et al. (2014), CC BY, via PubMed Central (PMC4247863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247863>. Published caption: "Axial MRI through the sphenoid sinus on T1 with gadolinium, showing a tissue process occupying the sinus with heterogeneous enhancement"
+
+## rad1-2612270013fb3-052
+- Image rocov2-train-019342: Pantazidou G et al. (2021), CC BY, via PubMed Central (PMC8086890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8086890>. Published caption: "A CT scan (axial view) showing a heterogenous soft tissue mass filling the left nasal cavity (blue arrow) obstructing the choana."
+
+## rad1-2612270013fb3-056
+- Image rocov2-train-010169: Sudhanthar S et al. (2019), CC BY, via PubMed Central (PMC6552945) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6552945>. Published caption: "The craniocaudal extent of the retropharyngeal fluid is 5 cm from the clivus through to the bottom of C4"
+
+## rad1-2612270013fb3-060
+- Image rocov2-train-024468: Lucas Z et al. (2014), CC BY, via PubMed Central (PMC4279822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279822>. Published caption: "Supraglottic-level CT showing airway narrowed by glottis mass (1) and lymph node metastasis (2)."
+
+## rad1-2612270013fb3-083
+- Image rocov2-train-001961: Elktaibi A et al. (2015), CC BY, via PubMed Central (PMC4919678) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4919678>. Published caption: "Contrast-enhanced axial computed tomography (CT) scan of neck shows a broad-based soft tissue mass arising from posterior and right side wall wall of trachea causing near total luminal narrowing and having both intraluminal and extraluminal components"
+
+## rad1-2612270013fb3-084
+- Image rocov2-train-010093: Haefliger S et al. (2021), CC BY, via PubMed Central (PMC8134641) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8134641>. Published caption: "Initial axial CT scan of the jaw. Axial section of a CT scan of the mandible showing bilateral, slightly expansile and mineralized lesions without signs of aggressive behaviour"

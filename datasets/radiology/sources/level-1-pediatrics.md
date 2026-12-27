@@ -736,3 +736,6 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612262354373-079
 - Image rocov2-train-046421: Stark Z et al. (2009), CC BY, via PubMed Central (PMC2654865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654865>. Published caption: "Severe ARO: Right hand radiograph, age 2 weeks. Note metaphyseal lucent bands in the distal ulna and radius (arrows) and short tubular bones."
+
+## rad1-2612270013fb3-021
+- Image rocov2-train-005548: Alorainy IA et al. (2010), CC BY, via PubMed Central (PMC2963757) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963757>. Published caption: "Proximal focal femoral deficiency: Frontal radiograph of the pelvis and both hips shows that the proximal femur is absent and the acetabulum is malformed on the left side. Only a hypoplastic portion of the distal left femur is apparent"

@@ -3979,3 +3979,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-068
 - Image rocov2-train-028680: Nina VJ et al. (2012), CC BY, via PubMed Central (PMC3277469) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3277469>. Published caption: "A chest X-ray shows right atrial enlargement."
+
+## rad1-2612270013fb3-009
+- Image rocov2-valid-005744: Fogel MA et al. (2022), CC BY, via PubMed Central (PMC9210755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210755>. Published caption: "Aortic root dilation. bSSFP cine image in a vertical long-axis view through the inlet and outlet of the LV demonstrates a significant dilation of the aortic root. Ao  aorta, LA  left atrium, LV left ventricle"
+
+## rad1-2612270013fb3-010
+- Image rocov2-valid-004306: Thapa S et al. (2022), CC BY, via PubMed Central (PMC8965043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8965043>. Published caption: "MRI of the heart with gadolinium. A mobile mass is seen within the right heart, in the right atrium, and the right ventricle. The intra-cardiac portion of the mass measures 5 x 1.8 cm."
+
+## rad1-2612270013fb3-011
+- Image rocov2-train-038964: Maloy J et al. (2018), CC BY, via PubMed Central (PMC6075502) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075502>. Published caption: "Transthoracic echocardiogram parasternal short view demonstrating enlargement of the right ventricle (RV) with bowing of the interventricular septum (straight line) toward the left ventricle (LV), demonstrating the “D” sign (outlined) of right ventricular over"
+
+## rad1-2612270013fb3-012
+- Image rocov2-train-037645: Changal KH et al. (2016), CC BY, via PubMed Central (PMC4783548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4783548>. Published caption: "Chest X-ray showing increased cardiothoracic ratio and prominent left pulmonary conus."
+
+## rad1-2612270013fb3-026
+- Image rocov2-train-055521: Kothari SS et al. (2010), CC BY, via PubMed Central (PMC2831910) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2831910>. Published caption: "Chest X-ray shows enlarged heart and increased markings in both lung fields."
+
+## rad1-2612270013fb3-032
+- Image rocov2-train-049949: Chaturvedi A et al. (2017), CC BY, via PubMed Central (PMC5265191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5265191>. Published caption: "Mixing artifact in the left atrium in a patient with severe mitral regurgitation. CECT shows marked left atrium enlargement (arrow) with mixing of opacified blood coming from pulmonary veins and non-opacificed blood from the left ventricle due to severe mitral"
+
+## rad1-2612270013fb3-059
+- Image rocov2-train-057053: Mahal S et al. (2021), CC BY, via PubMed Central (PMC8121130) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121130>. Published caption: "Cine-cardiac MRI showing severe apical hypertrophy, with a maximum thickness of 1.8 cm.MRI - magnetic resonance imaging"
+
+## rad1-2612270013fb3-063
+- Image rocov2-train-050844: Glodeanu A et al. (2020), CC BY, via PubMed Central (PMC7748613) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748613>. Published caption: "Two-dimensional transthoracic echocardiography, parasternal long axis view, illustrating dilated coronary sinus (L1-21mm diameter)"
+
+## rad1-2612270013fb3-073
+- Image rocov2-train-026089: Bhagat A et al. (2018), CC BY, via PubMed Central (PMC6248855) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6248855>. Published caption: "Two-dimensional echocardiography showing the prosthetic mitral valve along with its vegetations."
+
+## rad1-2612270013fb3-076
+- Image rocov2-train-034761: Ananthakrishna R et al. (2012), CC BY, via PubMed Central (PMC3540705) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3540705>. Published caption: "Two-dimensional transthoracic echocardiography in parasternal long axis view illustrating the vegetation (arrow head). In addition, significant submitral pathology can be appreciated. (LA: left atrium, MV: mitral valve, LV: left ventricle)."

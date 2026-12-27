@@ -1054,3 +1054,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-037
 - Image rocov2-test-001087: Toda S et al. (2021), CC BY, via PubMed Central (PMC8588671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8588671>. Published caption: "CT image showing 90-mm bone metastasis (indicated by arrows) causing spinal cord compression"
+
+## rad1-2612270013fb3-022
+- Image rocov2-test-000637: Jung C et al. (2021), CC BY, via PubMed Central (PMC8774787) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774787>. Published caption: "Sagittal CT reconstruction; 28 y/o female; congenital block vertebra C3/4 with degenerative changes in segments C4/5 and C5/6 representing a combination of ASDI and natural degenerative changes."
+
+## rad1-2612270013fb3-038
+- Image rocov2-train-036006: Kasai Y et al. (2009), CC BY, via PubMed Central (PMC2630963) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2630963>. Published caption: "Representative radiograph of anterior lumbar vertebral osteophytes; 72 years old male."
+
+## rad1-2612270013fb3-041
+- Image rocov2-train-040775: Merino-Urrutia W et al. (2018), CC BY, via PubMed Central (PMC5959389) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5959389>. Published caption: "Sagittal sequence with gadolinium. Dural enhancement."
+
+## rad1-2612270013fb3-058
+- Image rocov2-train-028437: Srivastava S et al. (2008), CC BY, via PubMed Central (PMC2533017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2533017>. Published caption: "Lateral radiograph of the cervical spine showing anterior osteophyte formation most marked at the C3/C4 vertebrae and calcification of the anterior longitudinal ligaments."

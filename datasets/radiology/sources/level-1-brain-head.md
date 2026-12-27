@@ -2596,3 +2596,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-028
 - Image rocov2-train-022394: Mandour C et al. (2014), CC BY, via PubMed Central (PMC4232029) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4232029>. Published caption: "Magnetic resonance imaging showed an intraventricular lesion with inhomogeneous enhancement and infiltrative borders"
+
+## rad1-2612270013fb3-001
+- Image rocov2-valid-007670: Patel A et al. (2022), CC BY, via PubMed Central (PMC9386311) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386311>. Published caption: "MRI brain with contrast, T1-weighted image showing 2.0 cm and 1.7 cm lesions within the right cerebellar hemisphere"
+
+## rad1-2612270013fb3-004
+- Image rocov2-train-046259: Rajapakse P et al. (2021), CC BY, via PubMed Central (PMC8319755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319755>. Published caption: "MRI brain with contrast showing mass-like peripherally enhancing lesions in the left frontal lobe."
+
+## rad1-2612270013fb3-031
+- Image rocov2-test-002165: Abbott A et al. (2021), CC BY, via PubMed Central (PMC8525692) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8525692>. Published caption: "CT of the head with worsening hypoattenuation in the left temporal lobe and new right temporal lobe hypoattenuation"
+
+## rad1-2612270013fb3-046
+- Image rocov2-train-007460: Shereef H et al. (2021), CC BY, via PubMed Central (PMC7945967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7945967>. Published caption: "CT of the head showing calcifications (blue arrow)."
+
+## rad1-2612270013fb3-069
+- Image rocov2-train-028379: Kunieda K et al. (2021), CC BY, via PubMed Central (PMC7981674) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981674>. Published caption: "Magnetic resonance imaging 14 mo after onset. T2‐weighted image showing high intensity and confined to a small region of the left dorsolateral medulla (yellow arrow)"

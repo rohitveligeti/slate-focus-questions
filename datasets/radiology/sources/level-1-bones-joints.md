@@ -2998,3 +2998,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-066
 - Image rocov2-train-002191: Kamath SD et al. (2021), CC BY, via PubMed Central (PMC8346278) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8346278>. Published caption: "X-ray of the left hip joint showing reduced joint space."
+
+## rad1-2612270013fb3-039
+- Image rocov2-train-021495: Pattanashetty OB et al. (2014), CC BY, via PubMed Central (PMC3970356) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970356>. Published caption: "X-ray of the right knee showing osteolytic lesion in proximal tibia."
+
+## rad1-2612270013fb3-070
+- Image rocov2-train-035366: Sampaio FM et al. (2017), CC BY, via PubMed Central (PMC5336304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5336304>. Published caption: "Radiography showing bone destruction."
+
+## rad1-2612270013fb3-071
+- Image rocov2-train-043829: Wickrematilake G (2017), CC BY, via PubMed Central (PMC5339526) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5339526>. Published caption: "Anteroposterior X-ray of the pelvis showing flattened and enlarged epiphyses of the femoral heads."
+
+## rad1-2612270013fb3-072
+- Image rocov2-train-044726: Smeets R et al. (2008), CC BY, via PubMed Central (PMC2358884) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2358884>. Published caption: "Contrast enhanced CT, soft tissue window: Soft tissue metastasis in the right vastus medialis/intermedius muscles."
+
+## rad1-2612270013fb3-074
+- Image rocov2-train-058232: de Oliveira Beraldo D et al. (2020), CC BY, via PubMed Central (PMC7499288) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499288>. Published caption: "X-ray of the right and left feet demonstrating bilateral bipartite sesamoid bone and absence of other alterations."
+
+## rad1-2612270013fb3-082
+- Image rocov2-train-017275: Miller J et al. (2014), CC BY, via PubMed Central (PMC4005421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005421>. Published caption: "Magnetic resonance imaging axial image of the Morel-Lavallée lesion over the left trochanteric region with extension to the back."

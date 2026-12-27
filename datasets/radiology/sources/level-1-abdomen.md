@@ -6025,3 +6025,81 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-261227001077c-059
 - Image rocov2-train-041209: Golabek T et al. (2013), CC BY, via PubMed Central (PMC3857900) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3857900>. Published caption: "Colovesical fistula: axial image in the delayed phase of CT urogram demonstrates bladder and rectal wall thickening (arrows) with contrast present in both (∗)."
+
+## rad1-2612270013fb3-002
+- Image rocov2-train-050108: Nobori C et al. (2016), CC BY, via PubMed Central (PMC5114765) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5114765>. Published caption: "Abdominal CT. The CT scan reveals a considerable amount of fluid and free air (arrow)"
+
+## rad1-2612270013fb3-014
+- Image rocov2-test-003572: Sudharshan M et al. (2021), CC BY, via PubMed Central (PMC8412842) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8412842>. Published caption: "Plain radiograph of the abdomen - erect view showing multiple dilated small bowel loops with air-fluid levels (arrows)."
+
+## rad1-2612270013fb3-016
+- Image rocov2-train-043159: Zakharia Y et al. (2014), CC BY, via PubMed Central (PMC4528897) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528897>. Published caption: "The retroperitoneal mass can be seen between the white arrows."
+
+## rad1-2612270013fb3-017
+- Image rocov2-train-052886: Natsuda S et al. (2015), CC BY, via PubMed Central (PMC4369934) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4369934>. Published caption: "Detection of free air in the patient with thyroid storm, a 55-year-old Japanese male. Contrast-enhanced abdominal CT shows the presence of free air in the surface of the liver associated with ascites."
+
+## rad1-2612270013fb3-020
+- Image rocov2-train-048116: Abdulrezzak U et al. (2014), CC BY, via PubMed Central (PMC3957970) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3957970>. Published caption: "Tc-99m nanocolloid liver scan. The anterior view showed a large cold area replacing most of the right lobe, leaving a rim of normal right lobe uptake and a larger left lobe."
+
+## rad1-2612270013fb3-023
+- Image rocov2-train-022233: Regino CA et al. (2020), CC BY, via PubMed Central (PMC7797408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7797408>. Published caption: "Liver MRI.Infiltrative lesions in segments IV, V, III, VII, and VIII."
+
+## rad1-2612270013fb3-024
+- Image rocov2-train-045933: Raphael C et al. (2010), CC BY, via PubMed Central (PMC3022673) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3022673>. Published caption: "Computed tomography scan of the abdomen performed in 2009 demonstrating an unchanged size of the liver lesion over the seven-year period but with the development of calcification."
+
+## rad1-2612270013fb3-025
+- Image rocov2-test-008543: Kallur A et al. (2022), CC BY, via PubMed Central (PMC8890457) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8890457>. Published caption: "computed tomography sagittal image. Pneumoperitoneum (arrows)"
+
+## rad1-2612270013fb3-027
+- Image rocov2-train-043999: Ogino-Nishimura E et al. (2013), CC BY, via PubMed Central (PMC3582076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3582076>. Published caption: "Computed tomography showing a mass in the right adrenal gland (arrow)."
+
+## rad1-2612270013fb3-028
+- Image rocov2-train-053123: Venkat S et al. (2019), CC BY, via PubMed Central (PMC6431445) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6431445>. Published caption: "Gadolinium-enhanced T1 abdominal MRI, coronal view, showing a large heterogeneous left adrenal mass."
+
+## rad1-2612270013fb3-036
+- Image rocov2-train-014949: Shahid S et al. (2021), CC BY, via PubMed Central (PMC7846890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7846890>. Published caption: "Sagittal view of a computed tomography scan showing a hypodense, heterogenous, extraperitoneal mass at the left iliac fossa, adjacent to the anterior abdomen."
+
+## rad1-2612270013fb3-043
+- Image rocov2-train-003433: Koechlin L et al. (2016), CC BY, via PubMed Central (PMC5149614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5149614>. Published caption: "Preoperative PET-CT scan revealed multiple nodules in the spleen and a hepatic lesion with high metabolic activity."
+
+## rad1-2612270013fb3-044
+- Image rocov2-train-036607: Mallick B et al. (2021), CC BY, via PubMed Central (PMC8121047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121047>. Published caption: "Abdominal tomography showing large necrotic periduodenal and peripancreatic lymph nodes (black arrow)"
+
+## rad1-2612270013fb3-045
+- Image rocov2-train-039573: Lashbrook DJ et al. (2006), CC BY, via PubMed Central (PMC1523371) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1523371>. Published caption: "Case 1. CECT identified a 1.5 cm lesion of low attenuation in the dome of the right lobe of the liver (arrow). The lesion demonstrates nodular peripheral enhancement on the portal venous phase."
+
+## rad1-2612270013fb3-055
+- Image rocov2-test-000494: Sahu S et al. (2022), CC BY, via PubMed Central (PMC9481334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481334>. Published caption: "CT of the abdomen showing situs inversus"
+
+## rad1-2612270013fb3-061
+- Image rocov2-train-043256: Yang B et al. (2021), CC BY, via PubMed Central (PMC8281219) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8281219>. Published caption: "T2-weighted magnetic resonance imaging (MRI) showed irregular pancreatic mass measuring 105 mm in the maximum diameter."
+
+## rad1-2612270013fb3-066
+- Image rocov2-train-009781: Zhou L et al. (2012), CC BY, via PubMed Central (PMC3488525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3488525>. Published caption: "Enhanced abdominal computed tomography shows a large low-density area over the entirety of the left and part of the right liver."
+
+## rad1-2612270013fb3-067
+- Image rocov2-valid-007666: Martins AR et al. (2022), CC BY, via PubMed Central (PMC9056061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056061>. Published caption: "Coronal sections of abdominal CT images revealed a mass of the abdominal wall invading the colon (yellow circle)."
+
+## rad1-2612270013fb3-068
+- Image rocov2-train-007212: Koskinas KC et al. (2008), CC BY, via PubMed Central (PMC2553061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2553061>. Published caption: "Upper gastrointestinal barium examination. The intrathoracic migration of the gastroesophageal junction (arrow) and large part of the stomach above the diaphragm (arrowheads) is confirmed."
+
+## rad1-2612270013fb3-075
+- Image rocov2-train-019167: Karia M et al. (2015), CC BY, via PubMed Central (PMC4637478) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4637478>. Published caption: "Ultrasound abdomen demonstrating a grossly distended gallbladder with a thickened posterior wall."
+
+## rad1-2612270013fb3-077
+- Image rocov2-train-019906: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT image reveals multiple small low-attenuation nodules in the liver. Note also hypodense mass involving the spleen (arrow)."
+
+## rad1-2612270013fb3-080
+- Image rocov2-train-016718: Jehangir W et al. (2015), CC BY, via PubMed Central (PMC5649952) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649952>. Published caption: "CT scan of abdomen showing thickening of the rectal mucosa."
+
+## rad1-2612270013fb3-081
+- Image rocov2-train-033970: Akram W et al. (2020), CC BY, via PubMed Central (PMC7510519) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7510519>. Published caption: "CT scan showing fistula between terminal ileum and sigmoid colon indicated by the yellow arrow"
+
+## rad1-2612270013fb3-085
+- Image rocov2-train-052063: Larentzakis A et al. (2008), CC BY, via PubMed Central (PMC2561010) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2561010>. Published caption: "CT-scan of the abdomen: This image shows an umbilical mass measured 2.5 cm, involving the adjacent adipose tissue."
+
+## rad1-2612270013fb3-086
+- Image rocov2-train-047308: Derebey M et al. (2017), CC BY, via PubMed Central (PMC5749273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5749273>. Published caption: "Coronal T2-weighted image. The mass extending from the gallbladder (arrows) and the gallbladder (GB) are seen."
+
+## rad1-2612270013fb3-087
+- Image rocov2-train-005123: Kazimi M et al. (2009), CC BY, via PubMed Central (PMC2654482) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2654482>. Published caption: "Oral and intravenous contrast enhanced computed tomography scan showing the mesenteric mass of the ileal small bowel segment (arrow)."
