@@ -3355,3 +3355,36 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-056
 - Image rocov2-train-045974: Fukui S et al. (2015), CC BY, via PubMed Central (PMC4616402) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4616402>. Published caption: "X-ray of the patient's right elbow joint. Osteolysis is seen (arrow)."
+
+## rad1-2612270029119-005
+- Image rocov2-train-046080: Platter M et al. (2021), CC BY, via PubMed Central (PMC7908667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7908667>. Published caption: "Axial CT image of the pelvis demonstrates a large area of bulky soft tissue calcification in the right ischiofemoral space (white arrow)"
+
+## rad1-2612270029119-011
+- Image rocov2-train-034551: Mehmood M et al. (2014), CC BY, via PubMed Central (PMC3997918) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997918>. Published caption: "Computed tomography cross section of the pelvis showing a skin defect corresponding to the eschar that was removed with underlying fat stranding, inflamed muscles and gas pockets throughout tissue planes."
+
+## rad1-2612270029119-020
+- Image rocov2-train-059918: Andrade Neto F et al. (2016), CC BY, via PubMed Central (PMC4938449) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4938449>. Published caption: "Radiograph of an adult with knee pain showing an aggressive, mixed metaphyseal lesion in the distal femur, with various foci of confluent calcification. The lesion is breaking through the cortex, with calcification also in the soft tissues (arrow)."
+
+## rad1-2612270029119-022
+- Image rocov2-train-039993: Zetter DR et al. (2020), CC BY, via PubMed Central (PMC7566983) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7566983>. Published caption: "CT of the abdomen and pelvis coronal view showing numerous osteolytic lesions throughout the thoracolumbar spine, pelvis, and proximal femurs"
+
+## rad1-2612270029119-027
+- Image rocov2-train-059706: Zhu YP et al. (2011), CC BY, via PubMed Central (PMC3168410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3168410>. Published caption: "Left inguinal mass on the CT scan."
+
+## rad1-2612270029119-029
+- Image rocov2-train-015834: Kant P et al. (2013), CC BY, via PubMed Central (PMC3821930) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3821930>. Published caption: "Anteroposterior view of radius and ulna showing increased radiodensity in all the bones, smoothening of the bone surfaces, and cylindrical appearance of the metacarpals."
+
+## rad1-2612270029119-059
+- Image rocov2-train-056347: Bassir RA et al. (2014), CC BY, via PubMed Central (PMC4317074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4317074>. Published caption: "Frontal plain radiograph showing a solitary calcification on the left knee"
+
+## rad1-2612270029119-064
+- Image rocov2-train-040625: Aradoini N et al. (2015), CC BY, via PubMed Central (PMC4742039) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4742039>. Published caption: "Radiography of the foot showing soft tissue swelling and destruction of the right first metatarsophalangeal joint"
+
+## rad1-2612270029119-065
+- Image rocov2-train-044557: Ali IK et al. (2018), CC BY, via PubMed Central (PMC5933576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5933576>. Published caption: "A postero-anterior shoulder view revealing a radiolucent osteolytic ill-defined lesion involving the acromioclavicular joint, suggestive of a metastatic lesion secondary to the primary lesion in the mandible."
+
+## rad1-2612270029119-073
+- Image rocov2-train-010622: Alaya Z et al. (2017), CC BY, via PubMed Central (PMC5491715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5491715>. Published caption: "Scan of the pelvis: erosions of the banks of the pubic symphysis with infiltration of the soft parts"
+
+## rad1-2612270029119-079
+- Image rocov2-train-015552: Kelly JP et al. (2021), CC BY, via PubMed Central (PMC8110198) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8110198>. Published caption: "Lateral plain radiograph of the left hand demonstrating amputation through the ring finger middle phalanx."

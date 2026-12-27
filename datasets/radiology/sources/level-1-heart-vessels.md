@@ -4462,3 +4462,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-067
 - Image rocov2-train-041655: Kolla KR et al. (2018), CC BY, via PubMed Central (PMC5908390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5908390>. Published caption: "Transthoracic echocardiogram during systole, showing ballooning of the mid-left ventricular cavity"
+
+## rad1-2612270029119-004
+- Image rocov2-test-001861: O'Beirn E et al. (2022), CC BY, via PubMed Central (PMC8761251) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8761251>. Published caption: "Axial slice of a non-contrast CT AP with arrows delineating calcified cavernosal arteries."
+
+## rad1-2612270029119-009
+- Image rocov2-train-023069: Ratican S et al. (2021), CC BY, via PubMed Central (PMC8364011) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364011>. Published caption: "Cardiac MRI with contrast showing neoplasm with biatrial and pericardial invasion, approximately 15 cm in diameter"
+
+## rad1-2612270029119-032
+- Image rocov2-train-031823: Liao ZY et al. (2010), CC BY, via PubMed Central (PMC2933598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2933598>. Published caption: "CT images: a displaced descending aorta (AO) constricting the left atrium (LA) is revealed."
+
+## rad1-2612270029119-034
+- Image rocov2-train-032437: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8249212) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8249212>. Published caption: "CT chest showing clot at the left ventricle"
+
+## rad1-2612270029119-045
+- Image rocov2-train-018199: Yaymaci B et al. (2010), CC BY, via PubMed Central (PMC2850188) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2850188>. Published caption: "Coronary angiography, right anterior oblique view with a caudal projection. Note the single coronary ostium and the right coronary artery and left main coronary artery originating from the solitary vessel. LMCA: Left main coronary artery; LAD: left anterior de"
+
+## rad1-2612270029119-085
+- Image rocov2-valid-007257: Bilotta C et al. (2021), CC BY, via PubMed Central (PMC8631727) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8631727>. Published caption: "Echocardiographic image: solid neoplasm floating in the left ventricle outflow chamber, connected to the anterolateral papillary muscle of the left ventricle and characterized by homogeneous density, large base implant, and regular margins."

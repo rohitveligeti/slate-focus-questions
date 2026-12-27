@@ -7111,3 +7111,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-071
 - Image rocov2-train-047785: Krusiński A et al. (2021), CC BY, via PubMed Central (PMC7803420) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7803420>. Published caption: "Axial contrast-enhanced CT scan with the presence of enlarged, necrotic mediastinal lymph nodes at the level of carina."
+
+## rad1-2612270029119-001
+- Image rocov2-valid-006399: Diraviam S et al. (2022), CC BY, via PubMed Central (PMC9123354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123354>. Published caption: "Chest CT showing a large lobulated mass (arrow) with partially spiculated margins medially, estimated at 8.4 × 9.5 × 9.7 cm in its greatest dimension. It demonstrates heterogeneous enhancement with peripheral neovascularization. It has invaded through the uppe"
+
+## rad1-2612270029119-002
+- Image rocov2-train-058596: Baradhi KM et al. (2018), CC BY, via PubMed Central (PMC6093592) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6093592>. Published caption: "CT chest showing bilateral pulmonary metastases"
+
+## rad1-2612270029119-006
+- Image rocov2-train-033964: Sinduja R et al. (2020), CC BY, via PubMed Central (PMC7781567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781567>. Published caption: "Mediolateral oblique view of left breast and axilla showing an equal to high-density oval lesion in the left axilla. Ultrasonography of the corresponding lesion showed a heterogenous hypoechoic finely spiculated lesion in the left axilla."
+
+## rad1-2612270029119-007
+- Image rocov2-train-012283: Elkattawy S et al. (2020), CC BY, via PubMed Central (PMC7660127) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7660127>. Published caption: "CT angiogram of the chest shows significant left lower lobe infiltrate. CT: computed tomography"
+
+## rad1-2612270029119-010
+- Image rocov2-train-029131: Di Carlo P et al. (2010), CC BY, via PubMed Central (PMC3014962) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3014962>. Published caption: "Transverse computed tomography scan shows circular masses in pulmonary fields."
+
+## rad1-2612270029119-012
+- Image rocov2-train-029103: Sethi AK et al. (2021), CC BY, via PubMed Central (PMC8235008) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235008>. Published caption: "PET scan showing right axillary mass (green arrow)"
+
+## rad1-2612270029119-015
+- Image rocov2-train-054123: Yan HB et al. (2020), CC BY, via PubMed Central (PMC7672915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7672915>. Published caption: "High-density shadows in all lobes of the lungs"
+
+## rad1-2612270029119-023
+- Image rocov2-train-017882: Farrokh D et al. (2017), CC BY, via PubMed Central (PMC5401729) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5401729>. Published caption: "Ultrasound examination of the axillary mass reveals a hypoechoic mass with irregular margins."
+
+## rad1-2612270029119-024
+- Image rocov2-train-021321: Reimão SM et al. (2017), CC BY, via PubMed Central (PMC5823057) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5823057>. Published caption: "Computerized tomography. Lesion in the posterior mediastinum in contact with the main bronchi, descending aorta, and azygos vein"
+
+## rad1-2612270029119-028
+- Image rocov2-train-028927: Mavromati M et al. (2018), CC BY, via PubMed Central (PMC6077566) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077566>. Published caption: "Preoperative computed tomography (CT) scan. This CT demonstrates large mediastinal and hilar lymph nodes with the largest being located in station VII (subcarinal nodes) with a 5.6 cm diameter (arrow) resulting in a mass effect on the bronchus and hilar vessel"
+
+## rad1-2612270029119-030
+- Image rocov2-train-049124: Wright T et al. (2019), CC BY, via PubMed Central (PMC6325068) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6325068>. Published caption: "CT chest ordered for hypoxemia and showed a nodule in the left upper lobe."
+
+## rad1-2612270029119-035
+- Image rocov2-train-022856: Buell KG et al. (2017), CC BY, via PubMed Central (PMC5650258) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5650258>. Published caption: "Chest computed tomography with intravenous contrast demonstrating chest wall collection extending into the anterior mediastinum"
+
+## rad1-2612270029119-036
+- Image rocov2-train-023577: Madke BS et al. (2010), CC BY, via PubMed Central (PMC3122596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3122596>. Published caption: "Chest roentgenogram showing widening of the mediastinum with a radiopaque mass extending into the superior mediastinum occupying the left upper and mid-zone with a right tracheal shift"
+
+## rad1-2612270029119-039
+- Image rocov2-train-007057: Dunlea DM et al. (2018), CC BY, via PubMed Central (PMC5875399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5875399>. Published caption: "A computed tomography scan showing severe bilateral, lower lobe-predominant panacinar emphysema in a patient with AATD homozygous for the Z mutation.Abbreviation: AATD, alpha-1 antitrypsin deficiency."
+
+## rad1-2612270029119-051
+- Image rocov2-train-025029: Wickrematilake G (2020), CC BY, via PubMed Central (PMC7728473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7728473>. Published caption: "CT scan of lungs showing rheumatoid lung nodules."
+
+## rad1-2612270029119-052
+- Image rocov2-train-043949: Guendouz FE et al. (2020), CC BY, via PubMed Central (PMC7603813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7603813>. Published caption: "coronal chest MRI T2-weighted revealed one nodular defined lesion in the left lung (arrow)"
+
+## rad1-2612270029119-070
+- Image rocov2-valid-003729: Urbanska EM et al. (2021), CC BY, via PubMed Central (PMC8161553) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161553>. Published caption: "FDG-PET/CT showing pleural metastasis in the right lung’s middle lobe."
+
+## rad1-2612270029119-075
+- Image rocov2-test-005307: Baikpour M et al. (2022), CC BY, via PubMed Central (PMC9025720) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9025720>. Published caption: "Unilateral–unilobar—hazy, right lower lobe infiltrate."
+
+## rad1-2612270029119-080
+- Image rocov2-train-025903: Higashioka K et al. (2015), CC BY, via PubMed Central (PMC4460202) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4460202>. Published caption: "Chest radiography. Reticular and nodular shadows in both lower lobes of the lungs and enlargement of the pulmonary hilum."
+
+## rad1-2612270029119-082
+- Image rocov2-train-021797: Zhang XH et al. (2013), CC BY, via PubMed Central (PMC3699360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3699360>. Published caption: "Posteroanterior radiograph showing the mass of interest (indicated with a long arrow) protruding from the pulmonary segment."

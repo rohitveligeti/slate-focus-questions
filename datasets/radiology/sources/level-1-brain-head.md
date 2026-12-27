@@ -2980,3 +2980,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-073
 - Image rocov2-train-054884: Waseem M et al. (2013), CC BY, via PubMed Central (PMC4028804) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4028804>. Published caption: "Axial view of brain material within the right side of the sphenoid sinus."
+
+## rad1-2612270029119-019
+- Image rocov2-train-028222: Khaiboullina SF et al. (2017), CC BY, via PubMed Central (PMC5581831) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5581831>. Published caption: "MRI examination (T1 weighted sagittal image) of patient F. Notice severe cerebellar atrophy."
+
+## rad1-2612270029119-021
+- Image rocov2-test-003895: Khatib S et al. (2022), CC BY, via PubMed Central (PMC8831211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8831211>. Published caption: "Brain MRI with and without contrast showing confluent T2 hyperintense signals (black arrow) in the bilateral centrum"
+
+## rad1-2612270029119-025
+- Image rocov2-train-053632: Sanyal S et al. (2015), CC BY, via PubMed Central (PMC4670981) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4670981>. Published caption: "MRI axial T2 weighted images show reduction in normal sulcation smooth agyric cortex (green arrow) with hydrocephalus in type I Lissencephaly"
+
+## rad1-2612270029119-072
+- Image rocov2-valid-009095: Shetty SP et al. (2022), CC BY, via PubMed Central (PMC9449334) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9449334>. Published caption: "Axial NECT shows an intraparenchymal contusion in right capsulo-ganglionic region and intraventricular bleed noted with minimal mass effect compressing basal cisterns - Rotterdam score 3NECT: non-contrast-enhanced computed tomography"
+
+## rad1-2612270029119-084
+- Image rocov2-train-059818: LeBlanc M et al. (2021), CC BY, via PubMed Central (PMC8466074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8466074>. Published caption: "MRI of Brain With a Sagittal Sinus Filling Defect"

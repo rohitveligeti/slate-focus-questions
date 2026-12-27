@@ -2605,3 +2605,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-074
 - Image rocov2-valid-005295: Moen CM et al. (2021), CC BY, via PubMed Central (PMC8586824) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8586824>. Published caption: "USS showing a 3.65cm U4 left thyroid nodule lesion (i.e., a suspicious thyroid nodule). USS - ultrasound"
+
+## rad1-2612270029119-003
+- Image rocov2-test-007573: Mavriqi L et al. (2022), CC BY, via PubMed Central (PMC9137649) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9137649>. Published caption: "Impacted symptomatic 18 on OPG."
+
+## rad1-2612270029119-008
+- Image rocov2-train-018752: Angouridakis N et al. (2011), CC BY, via PubMed Central (PMC3038985) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038985>. Published caption: "Computed tomography image showing a parotid mass adherent to overlying skin."
+
+## rad1-2612270029119-013
+- Image rocov2-train-021598: Yu L et al. (2014), CC BY, via PubMed Central (PMC4214473) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4214473>. Published caption: "Computed tomography scan revealing a soft-tissue mass with dense calcification located in the right buccal region."
+
+## rad1-2612270029119-040
+- Image rocov2-train-009863: Kassel TW et al. (2013), CC BY, via PubMed Central (PMC3626614) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3626614>. Published caption: "Initial chest radiograph of patient 2 shows clear lungs and right supraclavicular lymphadenopathy (arrowheads) which compresses and deviates the trachea."
+
+## rad1-2612270029119-041
+- Image rocov2-valid-005056: Alanazi FM et al. (2022), CC BY, via PubMed Central (PMC9167805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9167805>. Published caption: "CT showing enlarged heterogeneous right parotid gland. CT: computed tomography"
+
+## rad1-2612270029119-046
+- Image rocov2-train-024195: Xu VYY et al. (2017), CC BY, via PubMed Central (PMC5554548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554548>. Published caption: "MRI brain showing bilateral enlargement (arrows) of the lacrimal glands."
+
+## rad1-2612270029119-055
+- Image rocov2-train-032911: Ghalayani P et al. (2013), CC BY, via PubMed Central (PMC3927671) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3927671>. Published caption: "Panoramic radiograph showing a unilocular radiolucent area between central incisors. Note the roots of two central incisors are displaced distally"
+
+## rad1-2612270029119-058
+- Image rocov2-train-031403: Giugni AS et al. (2013), CC BY, via PubMed Central (PMC3608263) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3608263>. Published caption: "Bilateral exophthalmos as seen on MRI."
+
+## rad1-2612270029119-076
+- Image rocov2-test-003251: Ullah A et al. (2022), CC BY, via PubMed Central (PMC8947699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947699>. Published caption: "Panoramic X-ray film revealing poorly demarcated radiolucency in the right posterior maxilla."

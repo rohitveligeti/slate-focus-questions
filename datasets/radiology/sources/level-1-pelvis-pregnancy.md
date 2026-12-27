@@ -883,3 +883,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-068
 - Image rocov2-train-009430: Sahdev A (2016), CC BY, via PubMed Central (PMC4971689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4971689>. Published caption: "Seventy-six year old woman with a right sided malignant ovarian mass (arrow head). The mass extends to the right pelvic side wall and abuts the right external iliac vein (arrows). A distance of less than 3 mm from the pelvic side wall structures is highly sugg"
+
+## rad1-2612270029119-050
+- Image rocov2-train-003243: Kumar S et al. (2014), CC BY, via PubMed Central (PMC4090661) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4090661>. Published caption: "Magnetic Resonance Imaging (T2-Weighted, Sagittal Fat Suppression Image) Showing a Larger Mass Arising from Clitoris With Compression of the Urethra"
+
+## rad1-2612270029119-053
+- Image rocov2-train-048363: Ahmadi F et al. (2014), CC BY, via PubMed Central (PMC3901176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901176>. Published caption: "" Golf club" tube. Sacculation of both tubes in distal portion with an associated hydrosalpinx giving a Golf club-like appearance (arrows). Uterine cavity has normal size and shape."
+
+## rad1-2612270029119-060
+- Image rocov2-train-030681: Tal R et al. (2012), CC BY, via PubMed Central (PMC3540689) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3540689>. Published caption: "The monozygotic (monochorionic triamniotic) triplets in the 7th week."

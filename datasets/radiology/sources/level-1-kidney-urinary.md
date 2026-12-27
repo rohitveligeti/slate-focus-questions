@@ -2320,3 +2320,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-077
 - Image rocov2-train-029496: Kholis K et al. (2021), CC BY, via PubMed Central (PMC8486933) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8486933>. Published caption: "urologic ultrasonography showed a hyperechoic image in the bladder with sizes of 175 mm x 125 mm (red arrow)"
+
+## rad1-2612270029119-037
+- Image rocov2-train-019413: Jandou I et al. (2021), CC BY, via PubMed Central (PMC7937653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937653>. Published caption: "Abdomino-pelvic CT scan showed budding wall thickening of the anterior wall of the bladder."
+
+## rad1-2612270029119-048
+- Image rocov2-train-058121: Singh SK et al. (2010), CC BY, via PubMed Central (PMC2955229) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955229>. Published caption: "Computed tomography of the pelvis shows lobulated mass with contrast enhancement on left lateral wall of bladder"
+
+## rad1-2612270029119-049
+- Image rocov2-test-000467: Cross C et al. (2022), CC BY, via PubMed Central (PMC9293260) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9293260>. Published caption: "Contrast-enhanced abdominal computed tomography showing a hypodense region in the central right kidney (white arrow)."
+
+## rad1-2612270029119-067
+- Image rocov2-train-007358: Sharma A et al. (2012), CC BY, via PubMed Central (PMC3398309) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3398309>. Published caption: "Computed tomography scan of the abdomen showing a distended urinary bladder. Computed tomography image of the abdomen found a grossly distended urinary bladder extending out of the pelvis."
+
+## rad1-2612270029119-077
+- Image rocov2-train-044361: Lanary KA et al. (2008), CC BY, via PubMed Central (PMC2576183) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576183>. Published caption: "Retrograde ureterography showing the passage of contrast from the right ureter to the uterus."

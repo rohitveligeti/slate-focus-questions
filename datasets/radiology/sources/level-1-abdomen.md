@@ -7072,3 +7072,63 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270025f03-080
 - Image rocov2-train-052020: Saito A et al. (2021), CC BY, via PubMed Central (PMC8099007) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8099007>. Published caption: "Non-contrasted CT scan of the abdomen and pelvis (coronal view).The white arrow points at a large, abnormal heterogeneous structure that was found at the level of the head of the pancreas. Due to the mass effect of this structure, there is common bile duct com"
+
+## rad1-2612270029119-016
+- Image rocov2-train-009506: Karni D et al. (2014), CC BY, via PubMed Central (PMC4070643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070643>. Published caption: "Abdominal computed tomography. Abdominal computed tomography revealed a heterogeneous hypodense mass of the spleen with suspected necrotic changes."
+
+## rad1-2612270029119-018
+- Image rocov2-train-054670: Zepeda MR et al. (2021), CC BY, via PubMed Central (PMC8128537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8128537>. Published caption: "Abdominal computed tomographic scan showing dilated small bowel loops."
+
+## rad1-2612270029119-026
+- Image rocov2-valid-005757: Zhao X et al. (2021), CC BY, via PubMed Central (PMC8760024) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760024>. Published caption: "Axial CT image through the upper abdomen shows ascites (white arrow) adjacent to the liver."
+
+## rad1-2612270029119-033
+- Image rocov2-train-002952: Alshaikh S et al. (2017), CC BY, via PubMed Central (PMC5390533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5390533>. Published caption: "CT of abdomen and pelvis shows the retroperitoneal masses."
+
+## rad1-2612270029119-038
+- Image rocov2-test-004118: Moshref LH (2021), CC BY, via PubMed Central (PMC8601396) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8601396>. Published caption: "MRI abdomen and pelvis with contrast showing a large abdominal mass (arrow) in the left side of the abdominal cavity with homogeneously high in T1 and T2 WI and homogenous drop of the signal in the fat-sat sequences."
+
+## rad1-2612270029119-042
+- Image rocov2-train-044491: Sample J et al. (2020), CC BY, via PubMed Central (PMC7667610) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7667610>. Published caption: "Computed tomography scan of the abdomen showing gastric distension."
+
+## rad1-2612270029119-043
+- Image rocov2-train-037278: Yoshida N et al. (2019), CC BY, via PubMed Central (PMC6717955) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6717955>. Published caption: "Gastrografin contrast radiography through a long tube showing the closed loop (dotted red circle) and caliber change of small intestine (white arrow)."
+
+## rad1-2612270029119-044
+- Image rocov2-train-011229: Dutta U et al. (2016), CC BY, via PubMed Central (PMC6243350) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243350>. Published caption: "MR cholangiopancreatography showing the dilated common bile duct with abrupt cut-off (arrow)."
+
+## rad1-2612270029119-047
+- Image rocov2-train-005602: Proffitt T et al. (2017), CC BY, via PubMed Central (PMC5965195) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965195>. Published caption: "Abdominal radiograph with numerous dilated small bowel loops with air-fluid levels."
+
+## rad1-2612270029119-054
+- Image rocov2-train-028296: Lucerna A et al. (2018), CC BY, via PubMed Central (PMC5828042) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828042>. Published caption: "Axial view CT scan of the abdomen and pelvis showing a radiopaque FB in the liver (red arrow)."
+
+## rad1-2612270029119-057
+- Image rocov2-valid-006861: Belmoufid N et al. (2022), CC BY, via PubMed Central (PMC9135047) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9135047>. Published caption: "Contrast-enhanced CT image for Case 1 (coronal plane) demonstrating thickening of the caecum, the right and left large bowel wall, and increased mucosal enhancement (arrows)"
+
+## rad1-2612270029119-061
+- Image rocov2-train-018179: Liu MC et al. (2020), CC BY, via PubMed Central (PMC7655732) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7655732>. Published caption: "Esophageal stricture and a trivial contrast leak (arrow)."
+
+## rad1-2612270029119-062
+- Image rocov2-train-003458: Haug J et al. (2018), CC BY, via PubMed Central (PMC6077606) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077606>. Published caption: "Coronal contrast enhanced CT image demonstrates a long, hypodense tubular structure representing a normal appendix (arrow) invaginating in the lumen of the cecal base."
+
+## rad1-2612270029119-063
+- Image rocov2-train-007019: Michalopoulos A et al. (2011), CC BY, via PubMed Central (PMC3073921) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073921>. Published caption: "Contrast-enhanced abdominal computed tomography showing the cecal mass."
+
+## rad1-2612270029119-066
+- Image rocov2-train-009148: Long DA et al. (2020), CC BY, via PubMed Central (PMC7676807) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676807>. Published caption: "Sagittal view of computed tomography of abdomen/ pelvis with intravenous contrast demonstrating a 7.3 × 5.7 × 7.7 centimeter rim-enhancing fluid collection in the gallbladder fossa, denoted by black arrow."
+
+## rad1-2612270029119-068
+- Image rocov2-train-006627: Spernovasilis N et al. (2017), CC BY, via PubMed Central (PMC5394404) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5394404>. Published caption: "Ultrasound of the gallbladder, revealing thickened gallbladder wall with a layered appearance (arrow)."
+
+## rad1-2612270029119-069
+- Image rocov2-train-004931: Liu Q et al. (2014), CC BY, via PubMed Central (PMC4096735) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4096735>. Published caption: "Upper gastrointestinal barium X-ray revealed a defect in the duodenum with a tendency to displace the duodenum (arrow)."
+
+## rad1-2612270029119-078
+- Image rocov2-valid-000928: Vaz-Pereira R et al. (2022), CC BY, via PubMed Central (PMC8784178) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8784178>. Published caption: "Computerized tomography image. Right inguinal adenopathy (white arrow) and PCBCL (red arrow)."
+
+## rad1-2612270029119-081
+- Image rocov2-train-053641: Bassam A (2012), CC BY, via PubMed Central (PMC3549440) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3549440>. Published caption: "Pelvic X-RAY hours after the CT showed the gastric band and its connecting tube in the lower pelvis"
+
+## rad1-2612270029119-083
+- Image rocov2-train-005419: Abe I et al. (2012), CC BY, via PubMed Central (PMC3407736) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407736>. Published caption: "Abdominal computed tomography on the third postoperative day. A CT scan demonstrated that subcutaneous fluid had collected adjacent to the surgical wound and that the colon had become slightly distended and showed no wall thickening."

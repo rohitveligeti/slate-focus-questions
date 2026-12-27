@@ -1192,3 +1192,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122700136a0-094
 - Image rocov2-train-014754: Singh PK et al. (2008), CC BY, via PubMed Central (PMC2572605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2572605>. Published caption: "T2 weighted sagittal section showing massive prevertebral collection pushing the aorta anteriorly resulting in severe narrowing of aorta at mid thoracic level (arrowheads)."
+
+## rad1-2612270029119-014
+- Image rocov2-train-005523: Sapkas G et al. (2009), CC BY, via PubMed Central (PMC2680392) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680392>. Published caption: "Posterior view 99m-Tc MDP bone scan. The only area of increased tracer uptake is the left portion of the T12 vertebra."
+
+## rad1-2612270029119-017
+- Image rocov2-test-006437: Kaliaperumal C (2022), CC BY, via PubMed Central (PMC9310421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9310421>. Published caption: "Sagittal CT of thorax demonstrating position of the knife corresponding the T2 and T3 spinal level"
+
+## rad1-2612270029119-031
+- Image rocov2-train-026026: Ahmed G et al. (2021), CC BY, via PubMed Central (PMC7946570) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7946570>. Published caption: "Axial T2 MRI image at the T1 vertebral level.Note the T2 heterogeneously hyperintense intradural lesion (red arrow) in the right posterolateral aspect of the spinal cord. CSF (T2 hyperintense signal) can be seen surrounding the spinal cord, signifying no spina"
+
+## rad1-2612270029119-056
+- Image rocov2-train-057359: Spangler J et al. (2020), CC BY, via PubMed Central (PMC7434259) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434259>. Published caption: "Sagittal magnetic resonance imaging T2-weighted image of the cervical and thoracic spine. Flow voids appear black against white cerebrospinal fluid, and indicate extensive dilated vessels suggestive of dural arteriovenous fistulas. Orange arrows identify vesse"
+
+## rad1-2612270029119-071
+- Image rocov2-train-056676: Ogata T et al. (2012), CC BY, via PubMed Central (PMC3407708) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3407708>. Published caption: "Preoperative sagittal T2-weighted magnetic resonance imaging. Atrophy of the spinal cord with myelomalacia, which was observed as a high intensity lesion (arrow), was seen."
+
+## rad1-2612270029119-074
+- Image rocov2-train-045947: Ibebuike K et al. (2018), CC BY, via PubMed Central (PMC6306986) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6306986>. Published caption: "Sagittal cervical proton density weighted (PDW) MRI on day 3 post trauma/admission showing an intact but displaced C2-C3 disc protruding into the intraspinal canal and causing cord compression."
