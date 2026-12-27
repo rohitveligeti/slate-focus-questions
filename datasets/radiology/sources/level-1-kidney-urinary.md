@@ -3277,3 +3277,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-095
 - Image rocov2-train-022518: Iwase F et al. (2011), CC BY, via PubMed Central (PMC3161023) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161023>. Published caption: "Abdominal x-ray performed after contrast-enhanced CT on admission shows leakage of contrast material from the ureteropelvic junctions bilaterally."
+
+## rad1-2612270129bb7-007
+- Image rocov2-train-059579: Plagakis S et al. (2016), CC BY, via PubMed Central (PMC4996582) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4996582>. Published caption: "Case 1—CT urogram; sagittal image showing the proximity of ureter to the posterior aspect of the bladder in a congenital pelvic kidney."
+
+## rad1-2612270129bb7-009
+- Image rocov2-train-012924: Fuller M et al. (2016), CC BY, via PubMed Central (PMC5180074) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5180074>. Published caption: "Retrograde pyelography showing contrast extravasation into L4 and L5 disks space. Arrow demonstrates contrast extravasation into the L4 and L5 disk space."
+
+## rad1-2612270129bb7-039
+- Image rocov2-test-002520: Al Furaikh BF et al. (2021), CC BY, via PubMed Central (PMC8534299) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534299>. Published caption: "Sagittal CT image. Sagittal CT image of the abdomen demonstrating the soft tissue mass (arrow) extending from the bladder to the umbilicus. CT: computed tomography"
+
+## rad1-2612270129bb7-040
+- Image rocov2-valid-003166: Shazley O et al. (2022), CC BY, via PubMed Central (PMC8887623) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8887623>. Published caption: "Non-enhanced axial CT scan images of the abdomen and pelvis demonstrate a calcific density at the left ureterovesical junction (red arrow)."
+
+## rad1-2612270129bb7-054
+- Image rocov2-train-056606: Silva MA et al. (2017), CC BY, via PubMed Central (PMC5678535) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5678535>. Published caption: "Corticomedullary phase from the urotomography demonstrates the lesion (arrow) with wall and septa enhancement."
+
+## rad1-2612270129bb7-057
+- Image rocov2-train-002602: Ignasiak-Budzyńska K et al. (2021), CC BY, via PubMed Central (PMC8026316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026316>. Published caption: "MRI showed bilateral pelvicalyceal dilation and tortuous ureters."
+
+## rad1-2612270129bb7-063
+- Image rocov2-train-034239: Belaid R et al. (2020), CC BY, via PubMed Central (PMC7428957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7428957>. Published caption: "Abdominal computed tomography showing the two adrenal masses (two white arrows)."
+
+## rad1-2612270129bb7-085
+- Image rocov2-train-008135: Stanculeanu DL et al. (2016), CC BY, via PubMed Central (PMC4863514) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4863514>. Published caption: "Adrenal metastasis"
+
+## rad1-2612270129bb7-089
+- Image rocov2-train-019414: Jandou I et al. (2021), CC BY, via PubMed Central (PMC7937653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7937653>. Published caption: "Abdomino-pelvic CT scan revealed wall thickening, budding from the anterior wall of the bladder."
+
+## rad1-2612270129bb7-098
+- Image rocov2-train-008850: Souto KE et al. (2015), CC BY, via PubMed Central (PMC4795317) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4795317>. Published caption: "- Adrenal mass"

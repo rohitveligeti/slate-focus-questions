@@ -1858,3 +1858,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-088
 - Image rocov2-train-049498: Palama E et al. (2009), CC BY, via PubMed Central (PMC2769394) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769394>. Published caption: "CT scan of the thoracic cage-vertebrae showing (arrow) mass of smooth consistency laterally to the left at the level of T2 (thoracic) vertebra accompanied by osteolytic damage (erosions) of the vertebral bodies."
+
+## rad1-2612270129bb7-036
+- Image rocov2-train-048505: Arunath V et al. (2021), CC BY, via PubMed Central (PMC7812643) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7812643>. Published caption: "– Axial T2-weighted MRI image showing symmetrical bilateral hyperintense signal in posterior columns; the characteristic ‘inverted V sign.’"
+
+## rad1-2612270129bb7-068
+- Image rocov2-test-008934: Kosmidou P et al. (2022), CC BY, via PubMed Central (PMC8811827) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8811827>. Published caption: "Transverse computed tomography demonstrating flattened anterior osteophytes which cause invasive phenomena and compress the upper airway. The arrow pointing to the osteophytes at the C3-C4 vertebral level."

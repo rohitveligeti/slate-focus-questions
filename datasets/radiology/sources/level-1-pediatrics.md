@@ -1204,3 +1204,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122988-007
 - Image rocov2-train-024302: Downing B et al. (2020), CC BY, via PubMed Central (PMC7464602) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7464602>. Published caption: "Plain abdominal radiograph taken soon after birth, showing a double-bubble in the lower abdomen."
+
+## rad1-2612270129bb7-019
+- Image rocov2-train-055620: Shakya VC et al. (2009), CC BY, via PubMed Central (PMC2827101) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2827101>. Published caption: "An erect abdominal radiograph showing a dilated bowel loop with an air fluid level occupying more than half of the diameter of the abdomen."
+
+## rad1-2612270129bb7-082
+- Image rocov2-valid-004721: Uwaifo OO et al. (2022), CC BY, via PubMed Central (PMC9477129) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9477129>. Published caption: "X-ray shows the presence of an L-shaped object in the oral cavity on the day of admission."

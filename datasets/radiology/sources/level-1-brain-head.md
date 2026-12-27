@@ -4447,3 +4447,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-086
 - Image rocov2-test-003465: Randhawa HS et al. (2022), CC BY, via PubMed Central (PMC9095436) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9095436>. Published caption: "Mid-sagittal axial T1 image of a two-year-old child with developmental delay showing markedly hypoplastic corpus callosum (arrow)."
+
+## rad1-2612270129bb7-003
+- Image rocov2-test-000803: Makhchoune M et al. (2022), CC BY, via PubMed Central (PMC9486626) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9486626>. Published caption: "CT SCAN: hydrocephalus with pneumocephalus and pneumoventricle."
+
+## rad1-2612270129bb7-018
+- Image rocov2-test-003931: Truzzi GM et al. (2021), CC BY, via PubMed Central (PMC8663728) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8663728>. Published caption: "MRI of the brain shows a residual lesion in the left nucleocapsular region (red arrow)."
+
+## rad1-2612270129bb7-020
+- Image rocov2-train-006815: Cezar-Junior AB et al. (2020), CC BY, via PubMed Central (PMC7748374) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7748374>. Published caption: "Cranial CT-scan (axial slice) showing SAH occupying the basal cisterns and left Sylvian fissure."
+
+## rad1-2612270129bb7-026
+- Image rocov2-train-024637: Katyal N et al. (2018), CC BY, via PubMed Central (PMC5898835) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898835>. Published caption: "Magnetic resonance imaging (MRI) fluid-attenuated inversion recovery (FLAIR) imaging. Increased signal intensity in the left caudate head on T2 FLAIR imaging."
+
+## rad1-2612270129bb7-030
+- Image rocov2-train-060064: Tuncer ZS et al. (2012), CC BY, via PubMed Central (PMC3539383) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3539383>. Published caption: "Cranial CT scan: lesion on the right parietal lobe."
+
+## rad1-2612270129bb7-042
+- Image rocov2-test-003089: Alnass AJ et al. (2021), CC BY, via PubMed Central (PMC8557859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8557859>. Published caption: "Computed tomography axial image of the brain demonstrating a bilateral subcortical hypodensity located posteriorly (arrows)."
+
+## rad1-2612270129bb7-048
+- Image rocov2-train-030202: Wang H et al. (2020), CC BY, via PubMed Central (PMC7727233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7727233>. Published caption: "Axial T1 post-contrast sequence MRI showing a radial pattern of linear periventricular post-gadolinium enhancement"
+
+## rad1-2612270129bb7-049
+- Image rocov2-train-049203: Luster JD et al. (2021), CC BY, via PubMed Central (PMC8448276) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8448276>. Published caption: "T2/FLAIR hyperintensities of bilateral ACA and PCA territories.FLAIR: fluid-attenuated inversion recovery; ACA: anterior cerebral artery; PCA: posterior cerebral artery"
+
+## rad1-2612270129bb7-069
+- Image rocov2-train-014472: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5977054) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977054>. Published caption: "MRI brain showing calvarial mass lesion extending intracranially."

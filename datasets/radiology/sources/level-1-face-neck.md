@@ -4783,3 +4783,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-093
 - Image rocov2-train-039278: Song JS et al. (2017), CC BY, via PubMed Central (PMC5333435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333435>. Published caption: "Contrast enhanced computed tomography of head and neck illustrating right thyroid mass"
+
+## rad1-2612270129bb7-002
+- Image rocov2-train-035021: Alnofal WY et al. (2021), CC BY, via PubMed Central (PMC7931777) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7931777>. Published caption: "Non-contrast axial head and neck CT scan. The scan revealed subcutaneous emphysema involving the retropharyngeal space, surrounding the esophagus and extending between the neck fascia down into the upper chest, left axilla, supraclavicular regions as well as t"
+
+## rad1-2612270129bb7-004
+- Image rocov2-valid-005909: Hoshi I et al. (2022), CC BY, via PubMed Central (PMC8947915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947915>. Published caption: "Positron emission tomography/computed tomography showing abnormal accumulation of fluorodeoxyglucose in the oral mass (maximum standardized uptake value 7.2)."
+
+## rad1-2612270129bb7-017
+- Image rocov2-train-008147: Salvatori P et al. (2017), CC BY, via PubMed Central (PMC5443715) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5443715>. Published caption: "Pt no. 2. Coronal plane of the preoperative CT scan showing a radiopaque mass of the left maxilla"
+
+## rad1-2612270129bb7-022
+- Image rocov2-train-011728: Paul M et al. (2021), CC BY, via PubMed Central (PMC8302393) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302393>. Published caption: "CT scan of the neck with intravenous contrast (sagittal section) showing gas tracking into the retropharyngeal space (red arrows)L - left"
+
+## rad1-2612270129bb7-037
+- Image rocov2-train-045192: Adouani A et al. (2008), CC BY, via PubMed Central (PMC3161690) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3161690>. Published caption: "Computed tomography showing a wide osteolytic area in the left part of the mandible."
+
+## rad1-2612270129bb7-062
+- Image rocov2-train-050810: Hunasgi S et al. (2013), CC BY, via PubMed Central (PMC3606760) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3606760>. Published caption: "Radiographic examination revealed a multilocular radiolucency, extending from left condyle and coronoid process to right central and lateral incisors with thinning of lower border of mandible."
+
+## rad1-2612270129bb7-064
+- Image rocov2-train-023943: Fregnani ER et al. (2016), CC BY, via PubMed Central (PMC5045697) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045697>. Published caption: "Panoramic radiograph revealing a multilocular radiolucent destructive lesion in the right mandibular ramus."
+
+## rad1-2612270129bb7-073
+- Image rocov2-valid-009841: Pires AT et al. (2022), CC BY, via PubMed Central (PMC8864691) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8864691>. Published caption: "Image of a completely solid nodule, with echogenicity similar to the rest of the thyroid parenchyma, presenting a hypoechoic halo that should not be scored for the echogenicity or margin categories. The features of (scores for) this nodule were as follows: sol"
+
+## rad1-2612270129bb7-084
+- Image rocov2-train-039318: Gupta S et al. (2013), CC BY, via PubMed Central (PMC3804287) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3804287>. Published caption: "Dental pantomogram confirming congenitally absence of lower lateral incisors and upper midline supernumerary."

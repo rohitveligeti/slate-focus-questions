@@ -10846,3 +10846,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-100
 - Image rocov2-train-040595: Huang Z et al. (2020), CC BY, via PubMed Central (PMC7212967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7212967>. Published caption: "CT of abdomen and pelvis shows obstructive mass in sigmoid colon."
+
+## rad1-2612270129bb7-010
+- Image rocov2-test-009350: Billari WR et al. (2021), CC BY, via PubMed Central (PMC8716118) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8716118>. Published caption: "Coronal view CT of the abdomen and pelvis with intravenous contrast demonstrating a large fluid collection in the left upper quadrant (arrow).CT - computed tomography"
+
+## rad1-2612270129bb7-011
+- Image rocov2-train-012811: Shahryar M et al. (2017), CC BY, via PubMed Central (PMC5346828) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5346828>. Published caption: "Erect antroposterior radiograph that shows rocks in all parts of colon"
+
+## rad1-2612270129bb7-033
+- Image rocov2-train-007134: Tanaka R et al. (2015), CC BY, via PubMed Central (PMC4560205) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560205>. Published caption: "Abdominal computed tomography. Computed tomography findings show a massive pneumoperitoneum localized to the upper abdomen without collection of intra-abdominal fluid, pneumoretroperitoneum, or subcutaneous emphysema"
+
+## rad1-2612270129bb7-034
+- Image rocov2-train-053978: Bozdag A et al. (2021), CC BY, via PubMed Central (PMC8195548) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8195548>. Published caption: "Increase in peripancreatic streaking, and fluid. Non-contrast axial CT image showing an increase in peripancreatic streaking, and fluid. CT: computed tomography"
+
+## rad1-2612270129bb7-035
+- Image rocov2-test-007090: Abidoye O et al. (2022), CC BY, via PubMed Central (PMC9002020) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9002020>. Published caption: "Magnetic resonance imaging of the abdomen showing a large necrotic enhancing mass (arrows) centered in the small bowel mesentery."
+
+## rad1-2612270129bb7-038
+- Image rocov2-test-009657: Stephenson SG et al. (2022), CC BY, via PubMed Central (PMC8859820) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8859820>. Published caption: "Repeat anterior radiograph showing alignment of all six magnets with an obstructive bowel gas pattern."
+
+## rad1-2612270129bb7-045
+- Image rocov2-train-001845: Adesina A et al. (2015), CC BY, via PubMed Central (PMC4423025) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4423025>. Published caption: "CT image demonstrating portal venous gas."
+
+## rad1-2612270129bb7-046
+- Image rocov2-train-005760: Wang L et al. (2013), CC BY, via PubMed Central (PMC3563625) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3563625>. Published caption: "Abdominal CT scans in the patient. Abdominal CT scan was performed in the patient and showed two soft tissue masses in the pelvic cavity (one measuring 7.4×6.4 cm and the other measuring 8.0×4.6 cm). No abnormalities were seen in the bladder, liver, cervical s"
+
+## rad1-2612270129bb7-051
+- Image rocov2-valid-004545: Hashimoto S et al. (2021), CC BY, via PubMed Central (PMC8534965) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534965>. Published caption: "EUS image of ADM (diffuse type). The GB wall is diffusely thickened, and the layers of a thickened GB wall are preserved. Some anechoic areas (arrows) are visualized in the GB thickened wall."
+
+## rad1-2612270129bb7-055
+- Image rocov2-train-035591: Burroughs MA et al. (2020), CC BY, via PubMed Central (PMC7845755) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7845755>. Published caption: "CT abdomen/pelvis sagittal view.The yellow arrow demonstrates a large suprarenal mass causing displacement of adjacent structures."
+
+## rad1-2612270129bb7-058
+- Image rocov2-train-009707: Hefny AF et al. (2018), CC BY, via PubMed Central (PMC6197948) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6197948>. Published caption: "CT scan sagittal view showing a distended sigmoid colon (arrow) and a compressed bowel loops (arrow head)."
+
+## rad1-2612270129bb7-065
+- Image rocov2-test-003282: Yan L et al. (2022), CC BY, via PubMed Central (PMC9313894) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9313894>. Published caption: "ERUS 360° probe showed abnormal lymph nodes (oval, hypoechoic, long size:6 mm)"
+
+## rad1-2612270129bb7-070
+- Image rocov2-train-052097: Behranwala KA et al. (2005), CC BY, via PubMed Central (PMC1298342) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1298342>. Published caption: "Computed tomography scan showing a mass in the right iliac fossa region."
+
+## rad1-2612270129bb7-071
+- Image rocov2-train-016633: Ebrahimi M et al. (2017), CC BY, via PubMed Central (PMC5325915) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5325915>. Published caption: "Upright abdominal X-ray showing a stomachfull of glass particles"
+
+## rad1-2612270129bb7-076
+- Image rocov2-train-018841: Wells D et al. (2017), CC BY, via PubMed Central (PMC5965441) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965441>. Published caption: "Sagital suprapubic image demonstrates free fluid within the pelvis (white arrow) with a small bladder (black arrow) and thickened bowel (black arrow head), concerning for ischemic bowel."
+
+## rad1-2612270129bb7-086
+- Image rocov2-valid-005491: James J et al. (2022), CC BY, via PubMed Central (PMC9584636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9584636>. Published caption: "The CT Scan showing urachal sinus at the umbilicus"
+
+## rad1-2612270129bb7-088
+- Image rocov2-train-040229: Qu JW et al. (2017), CC BY, via PubMed Central (PMC5618746) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5618746>. Published caption: "Endoscopic retrograde cholangiopancreatography demonstrates the filling-defect in the common bile duct."
+
+## rad1-2612270129bb7-090
+- Image rocov2-test-003528: Becker EC et al. (2022), CC BY, via PubMed Central (PMC9361867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9361867>. Published caption: "Diffuse circumferential mural thickening predominantly involving the cecum (large arrow) with adjacent pericolonic fat stranding (small arrow)."
+
+## rad1-2612270129bb7-092
+- Image rocov2-train-040836: Song S et al. (2018), CC BY, via PubMed Central (PMC6132167) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6132167>. Published caption: "Fluoroscopic Image of Endoscopic Retrograde Cholangiopancreatography and Endoscopic Sphincterotomy. It is confirmed that the contrast is leaking from the branch of the right posterior hepatic duct (white arrow)"

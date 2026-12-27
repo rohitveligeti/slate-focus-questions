@@ -6445,3 +6445,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-099
 - Image rocov2-train-055791: Chandratilleke D et al. (2017), CC BY, via PubMed Central (PMC5353784) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5353784>. Published caption: "Computed tomography of the neck on initial presentation revealing wall thickening of the left distal common carotid artery with hazing of the adjacent fat (red arrow)"
+
+## rad1-2612270129bb7-001
+- Image rocov2-train-054083: Elmassry M et al. (2020), CC BY, via PubMed Central (PMC7491686) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7491686>. Published caption: "X-ray of the thoracic and lumbar spine showing the inferior vena cava filter with all six struts intact."
+
+## rad1-2612270129bb7-012
+- Image rocov2-train-001412: Goyal SK et al. (2008), CC BY, via PubMed Central (PMC2576163) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2576163>. Published caption: "CT thorax showing left sided superior vena Cava (large arrow)."
+
+## rad1-2612270129bb7-015
+- Image rocov2-train-017317: Esteves I et al. (2010), CC BY, via PubMed Central (PMC2902050) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2902050>. Published caption: "Intraoperative angiography showing inferior vena cava (IVC) filter placement."
+
+## rad1-2612270129bb7-016
+- Image rocov2-train-039452: Saghir I et al. (2018), CC BY, via PubMed Central (PMC6343859) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6343859>. Published caption: "X-ray showing the abnormal contour (black arrow) of the right heart border and evidence of recent pneumonic infiltrates."
+
+## rad1-2612270129bb7-021
+- Image rocov2-train-001704: Karima T et al. (2020), CC BY, via PubMed Central (PMC7934194) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7934194>. Published caption: "left atrial mass on 3D transoesophageal echocardiographraphy"
+
+## rad1-2612270129bb7-024
+- Image rocov2-valid-008413: Osman WAM et al. (2022), CC BY, via PubMed Central (PMC8940598) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8940598>. Published caption: "Chest X‐ray: It showed enlargement of cardiac outline with the absence of pulmonary infiltratesreference"
+
+## rad1-2612270129bb7-032
+- Image rocov2-train-051592: Geva T (2011), CC BY, via PubMed Central (PMC3036629) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3036629>. Published caption: "Late gadolinium enhancement imaging in the ventricular short-axis showing intense late hyperenhancement in the RVOT (white arrow) and weak hyperenhancement in the superior and inferior junctions between the interventricular septum and the free wall (yellow arr"
+
+## rad1-2612270129bb7-047
+- Image rocov2-train-004570: Luo J et al. (2021), CC BY, via PubMed Central (PMC7856786) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7856786>. Published caption: "Computed tomography (CT) showed equi- or low-density soft tissue collection around the aorta and an unclear boundary between the aorta and bowel"
+
+## rad1-2612270129bb7-052
+- Image rocov2-train-029032: Gupta ML et al. (2009), CC BY, via PubMed Central (PMC2813113) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2813113>. Published caption: "CT thorax showing dilated main pulmonary (asterisk) with normal looking left pulmonary artery (double arrow), and hypoplastic right pulmonary artery (single arrow)"
+
+## rad1-2612270129bb7-067
+- Image rocov2-train-041366: Khiatah B et al. (2020), CC BY, via PubMed Central (PMC7422076) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422076>. Published caption: "Arteriogram of the SMA demonstrates the brisk collateral flow to celiac branches including the hepatic artery proper (white arrowhead) and splenic artery (black arrowhead) via multiple pancreaticoduodenal collaterals (small white arrows)."
+
+## rad1-2612270129bb7-072
+- Image rocov2-test-001513: Singh A et al. (2022), CC BY, via PubMed Central (PMC9128791) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9128791>. Published caption: "Delayed phase on CT angiography demonstrating a large filling defect in the mid and distal right subclavian vein. The right internal jugular and superior vena cava were patents"
+
+## rad1-2612270129bb7-077
+- Image rocov2-train-001209: Sh Hassan AA et al. (2020), CC BY, via PubMed Central (PMC7732805) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7732805>. Published caption: "EchocardiographyEchocardiographic image showing a moderate atrial septal defect (arrow). RA: right atrium; LA: left atrium; RV: right ventricle."
+
+## rad1-2612270129bb7-079
+- Image rocov2-train-017962: Liu J et al. (2019), CC BY, via PubMed Central (PMC6756694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6756694>. Published caption: "Bedside chest X-ray showed an enlarged heart."
+
+## rad1-2612270129bb7-091
+- Image rocov2-valid-002844: Takeuchi I et al. (2021), CC BY, via PubMed Central (PMC8598314) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598314>. Published caption: "The ultrasound study revealed a high-echoic layer (arrow) surrounding the heart (arrowheads) suggesting clotting cardiac tamponade."
+
+## rad1-2612270129bb7-093
+- Image rocov2-train-014267: Raza N et al. (2021), CC BY, via PubMed Central (PMC8189833) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189833>. Published caption: "A cardiac MRI revealing a gigantic LV mass.LV, left ventricle; LA, left atrium; RV, right ventricle; RA, right atrium"
+
+## rad1-2612270129bb7-097
+- Image rocov2-train-049481: Karazanishvili L et al. (2020), CC BY, via PubMed Central (PMC7787829) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7787829>. Published caption: "Echocardiography showing a mass in the atrium before surgery."
+
+## rad1-2612270129bb7-100
+- Image rocov2-train-037823: Chapra AF et al. (2021), CC BY, via PubMed Central (PMC8136297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8136297>. Published caption: "PET scan coronal section image showing increased uptake by a pericardial mass lesion (arrowhead)PET: positron emission tomography"

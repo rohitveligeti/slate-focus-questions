@@ -1645,3 +1645,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-098
 - Image rocov2-train-036935: Popescu DE et al. (2021), CC BY, via PubMed Central (PMC8304331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8304331>. Published caption: "Transverse abdominal section revealing ascites and the presence of percutaneous thoracoamniotic shunt."
+
+## rad1-2612270129bb7-074
+- Image rocov2-train-030452: Luk J et al. (2007), CC BY, via PubMed Central (PMC1906865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1906865>. Published caption: "Computed tomography (CT) scan of the pelvic area showing a 10 cm × 9.5 cm mass in the cul-de-sac containing heterogenous echogenicities consisting of fat, fluid, soft tissue, and calcifications."
+
+## rad1-2612270129bb7-083
+- Image rocov2-valid-009470: Rudaitis V et al. (2022), CC BY, via PubMed Central (PMC9428636) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428636>. Published caption: "Transvaginal grayscale ultrasound image of the uterus in sagittal plane demonstrates gestational sac (arrow) implanted in the niche of previous caesarean scar site, crossing serosal line (red line), while uterine cavity line (green line) remains intact"

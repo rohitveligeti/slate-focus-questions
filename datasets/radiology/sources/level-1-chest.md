@@ -11098,3 +11098,57 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-096
 - Image rocov2-train-033756: Beretta F et al. (2020), CC BY, via PubMed Central (PMC7533597) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533597>. Published caption: "Chest X-ray. Chest X-ray description: small peripheral hazy opacity in medium field and more evident opacities at the medium-lower fields of both lungs, especially on the left side."
+
+## rad1-2612270129bb7-006
+- Image rocov2-train-019488: Yamamoto W et al. (2021), CC BY, via PubMed Central (PMC8269410) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269410>. Published caption: "A chest X-ray of a serious case of subcutaneous emphysema. Subcutaneous emphysema (SCE) massively extended as far as the neck region in 12 serious cases among 55 SCE (+) cases. Arrowheads indicate SCE in the neck region."
+
+## rad1-2612270129bb7-014
+- Image rocov2-train-037208: Wyatt RH et al. (2020), CC BY, via PubMed Central (PMC7676794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676794>. Published caption: "Aspirated contrast material during swallow study of patient diagnosed with wound botulism."
+
+## rad1-2612270129bb7-023
+- Image rocov2-train-002401: Wu R et al. (2021), CC BY, via PubMed Central (PMC8046408) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8046408>. Published caption: "The second mammogram. The mammogram displaying a well-defined borderline high-density mass in the left upper lateral region (arrowhead)."
+
+## rad1-2612270129bb7-025
+- Image rocov2-train-006688: Kitada M et al. (2011), CC BY, via PubMed Central (PMC3207949) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3207949>. Published caption: "CT showed a mass shadow measuring 30 mm in diameter in S9."
+
+## rad1-2612270129bb7-027
+- Image rocov2-train-044252: Artul S et al. (2013), CC BY, via PubMed Central (PMC3792541) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3792541>. Published caption: "Axial CT of chest (lung window) at the level of left main pulmonary artery showing a pedunculated mass 0.5 cm in the left main bronchus (white arrow)."
+
+## rad1-2612270129bb7-028
+- Image rocov2-train-053768: Masood I et al. (2015), CC BY, via PubMed Central (PMC4699069) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4699069>. Published caption: "Erect CXR showing free air under the diaphragm."
+
+## rad1-2612270129bb7-029
+- Image rocov2-train-031098: Khan FY et al. (2008), CC BY, via PubMed Central (PMC2700432) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700432>. Published caption: "Plain chest X-ray shows large mediastinal mass"
+
+## rad1-2612270129bb7-031
+- Image rocov2-train-018556: Chango Azanza JJ et al. (2021), CC BY, via PubMed Central (PMC8242271) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8242271>. Published caption: "Computed tomography of the chest showing a large anterior mediastinal mass (yellow arrows) with compression of the superior vena cava."
+
+## rad1-2612270129bb7-050
+- Image rocov2-train-053696: Blanco Jimenez J et al. (2021), CC BY, via PubMed Central (PMC8135628) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8135628>. Published caption: "Coronal section of the CT pulmonary angiogram. Bilateral hilar and subcarinal lymphadenopathy causing compression of the right upper lobe, bronchus intermedius, and left upper lobe.Yellow asterisks (*): Enlarged lymph nodes"
+
+## rad1-2612270129bb7-056
+- Image rocov2-train-047175: Qureshi JM et al. (2016), CC BY, via PubMed Central (PMC5143738) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5143738>. Published caption: "Axial CTA through the level of the aortic arch shows a homogenous anterior mediastinal mass (red arrow)."
+
+## rad1-2612270129bb7-059
+- Image rocov2-train-031714: Sergides NN et al. (2009), CC BY, via PubMed Central (PMC2740030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740030>. Published caption: "A chest CT-scan that performed, presented the Steinman wire to be located in the superior segment of the right lower lobe."
+
+## rad1-2612270129bb7-060
+- Image rocov2-train-025974: Granata V et al. (2021), CC BY, via PubMed Central (PMC8001230) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8001230>. Published caption: "Axillary lymph node with eccentric asymmetric cortical thickening with wide echogenic hilum and oval shape."
+
+## rad1-2612270129bb7-075
+- Image rocov2-train-047684: Moeindarbary S et al. (2021), CC BY, via PubMed Central (PMC8161710) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8161710>. Published caption: "Plain radiograph of posteroanterior view in supine position, showing diffuse ground-glass opacity in both lungs"
+
+## rad1-2612270129bb7-078
+- Image rocov2-train-055128: Estofolete CF et al. (2021), CC BY, via PubMed Central (PMC8309964) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8309964>. Published caption: "Patient 2—chest computed tomography showing bilateral multifocal ground-glass opacities (<25%) predominantly peripheral (red arrow)."
+
+## rad1-2612270129bb7-080
+- Image rocov2-train-052923: Aremu AA et al. (2013), CC BY, via PubMed Central (PMC3597858) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3597858>. Published caption: "Frontal chest radiograph showing a fairly well marginated, rounded homogenous opacity in the lateral aspect of the right middle lung zone"
+
+## rad1-2612270129bb7-081
+- Image rocov2-test-008979: Lewandowska K et al. (2022), CC BY, via PubMed Central (PMC9026867) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9026867>. Published caption: "Posteroanterior chest X-ray showing pulmonary emphysema, bilateral apical scaring (arrows), and some reticular and peribronchial lesions in the lower part of the left lung (asterisk)."
+
+## rad1-2612270129bb7-094
+- Image rocov2-train-016845: Khanal UP et al. (2021), CC BY, via PubMed Central (PMC8008694) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8008694>. Published caption: "Chest X-Ray showing dilated bronchi in areas circled in red"
+
+## rad1-2612270129bb7-099
+- Image rocov2-train-056590: Ghosh S et al. (2014), CC BY, via PubMed Central (PMC4005064) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005064>. Published caption: "A well-defined lesion of size 4.1 cm × 4.6 cm in the middle lobe of right lung abutting the mediastinal pleura along with left axillary lymphadenopathy."

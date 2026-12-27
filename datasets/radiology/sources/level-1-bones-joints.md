@@ -4777,3 +4777,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701223d8-053
 - Image rocov2-train-060061: Abrego MO et al. (2018), CC BY, via PubMed Central (PMC6157136) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6157136>. Published caption: "X-ray of the hind foot, lateral view, showing a 1.8 cm accessory posterior bone fragment (arrow)."
+
+## rad1-2612270129bb7-005
+- Image rocov2-test-003380: AlYami AH (2021), CC BY, via PubMed Central (PMC8664369) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8664369>. Published caption: "T1-weighted MR images demonstrating an intermediate signal, with a few areas of a low signal, and a large, well-defined, lobulated, oval-shaped mass measuring 3.0 cm in proximal–distal, 2.6 cm in anteroposterior, and 3.1 cm in medial–lateral dimensions. The ma"
+
+## rad1-2612270129bb7-008
+- Image rocov2-train-005569: Singh M et al. (2009), CC BY, via PubMed Central (PMC2740324) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2740324>. Published caption: "Case #2. AP Radiograph of left forearm showing a lytic lesion of the distal aspect of ulna with an indistinct medial margin and absence of periosteal reaction."
+
+## rad1-2612270129bb7-013
+- Image rocov2-train-007228: Nagalli S et al. (2020), CC BY, via PubMed Central (PMC7522176) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7522176>. Published caption: "X-ray of the left hand showing joint erosions at the wrist, metacarpophalangeal, and interphalangeal joints as indicated by the arrows."
+
+## rad1-2612270129bb7-041
+- Image rocov2-train-015985: Shu HT et al. (2021), CC BY, via PubMed Central (PMC8320518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8320518>. Published caption: "Anterior–posterior radiograph of the pelvis at final follow-up, with the yellow line demonstrating the measurement for pubic symphysis diastasis. The measurement value in this radiograph was 28.6 mm (a)."
+
+## rad1-2612270129bb7-043
+- Image rocov2-train-026569: Mathur R et al. (2009), CC BY, via PubMed Central (PMC4086567) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4086567>. Published caption: "Hypoplastic clavicles and bell shaped thorax"
+
+## rad1-2612270129bb7-044
+- Image rocov2-test-009285: Carmont MR et al. (2022), CC BY, via PubMed Central (PMC8901518) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8901518>. Published caption: "Pre-operative MRI T2 sagittal showing a very thickened but healed tendon, with some impingement on the postero-superior calcaneal tubercle (arrow)"
+
+## rad1-2612270129bb7-053
+- Image rocov2-train-043559: Moschouris H et al. (2012), CC BY, via PubMed Central (PMC3479942) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3479942>. Published caption: "Conventional radiograph of the left lower ribs shows a well-circumscribed, ovoid lytic lesion (arrow) near the anterior aspect of the left tenth rib, causing thinning of the cortex and expansion of the bone."
+
+## rad1-2612270129bb7-061
+- Image rocov2-train-005225: Duffy S et al. (2021), CC BY, via PubMed Central (PMC8233294) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8233294>. Published caption: "Gartland III (AO 4) injury with posteromedial displacement"
+
+## rad1-2612270129bb7-066
+- Image rocov2-train-010253: Vanhoenacker F et al. (2016), CC BY, via PubMed Central (PMC6100447) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100447>. Published caption: "Ligamentum mucosum.Sagittal FS T2-WI showing fluid-filled signal along the course of the infrapatellar plica (white arrows)."
+
+## rad1-2612270129bb7-087
+- Image rocov2-train-016672: Shearer H et al. (2007), CC BY, via PubMed Central (PMC2216021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2216021>. Published caption: "Sagittal MRI of the right ankle (fat-saturated T2-weighted) revealing a predominantly low signal intensity nodule in the synovial sheath of the flexor hallucis longus tendon (arrow)."
+
+## rad1-2612270129bb7-095
+- Image rocov2-train-044473: Ng BW et al. (2017), CC BY, via PubMed Central (PMC5393116) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5393116>. Published caption: "Type III Acromioclavicular joint dissociation."
+
+## rad1-2612270129bb7-096
+- Image rocov2-train-039646: Lynch TB et al. (2021), CC BY, via PubMed Central (PMC8049390) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8049390>. Published caption: "Anteroposterior radiograph of the right shoulder demonstrating a lytic lesion with cortical thinning affecting the distal clavicle."
