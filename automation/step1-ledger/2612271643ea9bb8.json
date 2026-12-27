@@ -1,16 +1,20 @@
 {
  "run": "2612271643ea9bb8",
- "state": "working",
- "started": "2026-12-27T16:43:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:51:47+00:00",
  "questions": {
-  "rad1-26122621582d0-079": {
-   "status": "claimed"
-  },
   "rad1-261226202563a-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-26122621582d0-079": {
+   "status": "failed",
+   "note": "confidence 72; The scan shows only nonspecific diffuse airspace disease. Linking it to a Kawasaki-like syndrome requires assuming COVID-19, and that syndrome is mainly pediatric, not typical of a 57-year-old with pneumonia."
   },
   "rad1-26122621254a9-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271643ea9bb8-02",
+   "fact": "anterior-mediastinal-mass-9d54a6"
   }
  }
 }

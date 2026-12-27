@@ -6706,3 +6706,90 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271631b698aa-00
 - Several mutations in the surfactant protein C gene (SFTPC) have been reported to cause familial pulmonary fibrosis. Surfactant protein C G100S mutation causes familial pulmonary fibrosis in Japanese kindred <https://pubmed.ncbi.nlm.nih.gov/21828032/>
 - Image from rad1-2612270116d5a-053: Image: Dybowska M et al. (2022), CC BY, via PubMed Central (PMC9499629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499629>. Published caption: "(a) Chest CT scans (lung window, coronal view) show patchy ground-glass opacities in accordance with COVID-19 dominant in the peripheral zones of the lower lungs (black arrows); (b) Chest CT scans (lung window, coronal view) after six months of follow-up show resolution of lung lesions (black arrows)."
+
+## step1-2612271643165da4-09
+- The mammary gland starts as a local thickening of the surface epithelium that folds inward to form a bud, which later sprouts and branches in the mammary fat pad. Mikkola and Millar, The mammary bud as a skin appendage, J Mammary Gland Biol Neoplasia 2006 <https://pubmed.ncbi.nlm.nih.gov/17111222/>
+- Image from rad1-26122700274d4-074: Image: Thompson C et al. (2021), CC BY, via PubMed Central (PMC8575327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8575327>. Published caption: "Bilateral breast MRIRight breast irregular enhancing mass (yellow arrow) at the 3:00 axis next to the implant measuring 1.9 cm anterior-posterior by 0.8 cm transverse by 0.9 cm craniocaudal located 2.7 cm from the nipple."
+
+## step1-2612271643165da4-08
+- The thymus normally forms in the neck from the third pharyngeal pouch and then descends to its place in the mediastinum. Krishnan et al., Ectopic cervical thymus, Ultrasound 2024 <https://pubmed.ncbi.nlm.nih.gov/39100796/>
+- Image from rad1-261227002808b-001: Image: Yuan Y et al. (2020), CC BY, via PubMed Central (PMC7594467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7594467>. Published caption: "Chest CT. Chest CT shows an irregular contours mass in anterior mediastinum with mild heterogenetic enhancement (white arrow)"
+
+## step1-2612271643165da4-05
+- Ground glass opacity is hazy lung with bronchial and vascular margins still visible, and partial filling of the airspaces is one cause. Dalpiaz G, Alveolar Pattern, Atlas of Diffuse Lung Diseases <https://pmc.ncbi.nlm.nih.gov/articles/PMC7124139>
+- Image from rad1-2612270122ba6-042: Image: Khandelwal K et al. (2021), CC BY, via PubMed Central (PMC7815968). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7815968>. Published caption: "Axial HRCT chest image of the patient (120 KV 100 mAs bone algorithm) at the level of heart showing bilateral multifocal ground glass lesions (open arrows) in both lower lobes in peripheral distribution"
+
+## step1-2612271643165da4-01
+- Pulmonary surfactant is made and secreted by alveolar type II cells, and it lowers surface tension and keeps the normal shape of the alveoli. Jiang et al., Pulmonary surfactant homeostasis associated genetic abnormalities and lung diseases <https://pubmed.ncbi.nlm.nih.gov/27455022/>
+- Image from rad1-26122622286c6-059: Image: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "Chest CT findings of a 32-year-old male patient: axial CT section through lung bases. A 32-year-old male patient presented with sudden-onset shortness of breath and chest pain after returning from abroad on a long-distance flight. A CT pulmonary angiogram was performed as a pulmonary embolus was suspected. His subsequent RT-PCR result was positive. An axial contrast-enhanced axial chest CT image demonstrated typical consolidative changes associated with COVID-19. The image showed bilateral large rounded consolidations predominantly posteriorly and within the periphery of both lower lobes. The largest lesion lay in the left lower lobe (red box). There was evidence of vascular engorgement (black arrows) and air bronchograms bilaterally (white arrows)COVID-19: coronavirus disease 2019; CT: computed tomography; RT-PCR: reverse transcription-polymerase chain reaction"
+
+## step1-26122716436e4cd2-01
+- RT-PCR for SARS-CoV-2 RNA in respiratory samples is the reference standard for diagnosing COVID-19, and a nasopharyngeal swab is the preferred sample. Matti et al., An alternative way to perform diagnostic nasopharyngeal swab for SARS-CoV-2 infection <https://pubmed.ncbi.nlm.nih.gov/33234296/>
+- Image from rad1-2612262215b45-088: Image: Marčić M et al. (2021), CC BY, via PubMed Central (PMC8299328). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8299328>. Published caption: "In January 2021, a 24-year-old male patient with history of Kleine-Levin disease was admitted to the emergency department as a SARS-Cov-2 positive with high fever, cough, dyspnea, anosmia, dysgeusia and fatigue. Symptoms worsened 6 days after the onset of infection, and lung MSCT showed areas of enhanced attenuation by the type of ground glass and patchy consolidations are seen on both sides-bilateral pneumonia (A)."
+
+## step1-26122716436e4cd2-03
+- When a malignant germ cell tumor is suspected among anterior mediastinal tumors in young men, the tumor markers AFP and hCG must be checked. Miyake et al., Malignant germ cell tumors in the mediastinum <https://pubmed.ncbi.nlm.nih.gov/2439890/>
+- Image from rad1-261227014824b-011: Image: Sahin A et al. (2014), CC BY, via PubMed Central (PMC4005089). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4005089>. Published caption: "Figure 1:The mass of 8x5 cm. occupying the anterior mediastinum."
+
+## step1-2612271643794e4c-02
+- In the human thymus, terminal deoxynucleotidyl transferase (TdT) is found only in the nuclei of cortical thymocytes. Deibel et al., Expression of terminal deoxynucleotidyl transferase in human thymus <https://pubmed.ncbi.nlm.nih.gov/6408169/>
+- Image from rad1-261227004211d-021: Image: Liu R et al. (2018), CC BY, via PubMed Central (PMC6334889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6334889>. Published caption: "Right anterior mediastinal mass that extends along the pericardium from the level of the aortic arch to the right ventricle"
+
+## step1-2612271643794e4c-00
+- Rapid antigen tests for COVID-19 detect the nucleocapsid or spike protein of SARS-CoV-2. Mahmoudinobar et al., Protein-based lateral flow assays for COVID-19 detection, Protein Eng Des Sel 2021 <https://pubmed.ncbi.nlm.nih.gov/33991088/>
+- Image from rad1-26122621565ef-094: Image: Attoh SA et al. (2020), CC BY, via PubMed Central (PMC7670026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7670026>. Published caption: "High resolution computerised tomography scan of a 60 year old female patient with COVID-19 (37 Military Hospital, Accra, Ghana, April 2020). Case 2: Axial image showing traction bronchiectasis in an area of ground-glass opacities (red arrows) and bilateral ‘crazy paving’ opacities (blue arrows)."
+
+## step1-2612271643794e4c-01
+- Calretinin is the preferred marker for identifying mesothelial cells in effusion samples and is more sensitive for them than HBME-1. Fetsch, Comparison of antibodies to HBME-1 and calretinin for the detection of mesothelial cells in effusion cytology <https://pubmed.ncbi.nlm.nih.gov/11536437/>
+- Image from rad1-26122620151fe-058: Image: Nakashima K et al. (2021), CC BY, via PubMed Central (PMC8338124). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8338124>. Published caption: "Chest X-ray at the first visit to our hospital. Chest X-ray at the first visit to our hospital showed large amount of pleural effusion."
+
+## step1-2612271643e27a2d-02
+- Developing T cells (thymocytes) in the thymus assemble their T-cell receptor genes by VDJ recombination. Sikes et al., The center of accessibility: D-beta control of V(D)J recombination, 2010 <https://pubmed.ncbi.nlm.nih.gov/20890731/>
+- T-cell receptor gene segments are joined by VDJ recombination in developing thymocytes. <https://pubmed.ncbi.nlm.nih.gov/11339350/>
+- Image from rad1-2612270148d27-041: Image: Razok A et al. (2021), CC BY, via PubMed Central (PMC7695957). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7695957>. Published caption: "CT scan of the chest with contrast, demonstrating an anterior mediastinal hypodense mass 23.2 × 15.7 mm in size."
+
+## step1-2612271643e27a2d-01
+- The lungs also act as a metabolic organ, and they clear serotonin and norepinephrine from the blood. Hechtman HB, Shepro D. Lung metabolism and systemic organ function. Circ Shock 1982 <https://pubmed.ncbi.nlm.nih.gov/6749326/>
+- Image from rad1-2612261613755-056: Image: Karacan A et al. (2021), CC BY, via PubMed Central (PMC8771018). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8771018>. Published caption: "A 66-year-old male COVID-19 patient presenting fever with cough for seven days. Multiple ground-glass opacities and consolidation with a thickened intralobular and interlobular septum (arrows)."
+
+## step1-2612271643ea9bb8-02
+- Mediastinal germ cell tumors most often arise in the anterior mediastinum and are more likely in patients with Klinefelter syndrome. El-Zaatari et al., Mediastinal Germ Cell Tumors: A Review and Update, 2021 <https://pubmed.ncbi.nlm.nih.gov/34029275/>
+- Patients with Klinefelter syndrome are predisposed to mediastinal nonseminomatous germ cell cancers. <https://pubmed.ncbi.nlm.nih.gov/3040921/>
+- Image from rad1-26122621254a9-075: Image: Iovine E et al. (2022), CC BY, via PubMed Central (PMC9024723). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9024723>. Published caption: "Frontal CT scan of the chest. A bulky and partially calcified mass originating from the anterior mediastinum and expanding into the right hemithorax is seen. The multi-chambered appearance of the mass appears similar to that observed on chest ultrasound. The mass caused a shift of the mediastinal structures to the left and compression of the right lung parenchyma. The middle lobe bronchus was not visualized, probably because it was completely compressed by the mass."
+
+## step1-2612271643be71ce-00
+- Loss of smell is common in COVID-19, and sustentacular (support) cells of the olfactory epithelium play a central role in how it arises. Butowt and von Bartheld, Anosmia in COVID-19, Neuroscientist 2021 <https://pubmed.ncbi.nlm.nih.gov/32914699/>
+- Image from rad1-26122617295da-039: Image: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan showing a subpleural line (arrows) in a patient with a confirmed diagnosis of COVID-19 who presented with a 9-day history of dry cough, dyspnea, and anosmia."
+
+## step1-2612271643be71ce-01
+- Pleural effusion can accompany acute pancreatitis; in one series of 11 such patients it was on the left in 6, on both sides in 4 and on the right in 1. Gumaste et al., Significance of pleural effusion in patients with acute pancreatitis, Am J Gastroenterol 1992 <https://pubmed.ncbi.nlm.nih.gov/1615941/>
+- A reactive pleural effusion is a known consequence of acute pancreatitis. <https://pubmed.ncbi.nlm.nih.gov/36694495/>
+- Image from rad1-2612262024b44-081: Image: Bini R et al. (2014), CC BY, via PubMed Central (PMC4012096). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4012096>. Published caption: "Chest x-ray. Black arrow indicates left pleural effusion."
+
+## step1-26122716439caf83-01
+- Dipalmitoylphosphatidylcholine is about half of the lipid in surfactant, which is made by alveolar type II cells and lines the alveoli. Batenburg JJ. Surfactant phospholipids: synthesis and storage. Am J Physiol 1992 <https://pubmed.ncbi.nlm.nih.gov/1566854/>
+- Image from rad1-2612270049eeb-057: Image: de Farias LPG et al. (2020), CC BY, via PubMed Central (PMC7458567). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458567>. Published caption: "Male patient, 70 years old. MDCT shows parenchymal bands/fibroatelectatic band opacities on the pulmonary periphery. Additionally, other opacities with ground-glass attenuation are observed. Positive RT-PCR for SARS-CoV-2."
+
+## step1-261227164329d6e9-00
+- The lungs also act as a metabolic organ, and they clear serotonin and norepinephrine from the blood. Hechtman HB, Shepro D. Lung metabolism and systemic organ function. Circ Shock 1982 <https://pubmed.ncbi.nlm.nih.gov/6749326/>
+- Image from rad1-2612262237589-043: Image: Varadarajan V et al. (2021), CC BY, via PubMed Central (PMC8606587). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606587>. Published caption: "A chest CT of a 35-year-old woman with no significant past medical history presenting with progressive dyspnea, chest pain, and hemoptysis showing typical ground-glass opacities and consolidation, which is seen in COVID-19. The patient was confirmed of COVID-19 with PCR testing."
+
+## step1-261227164329d6e9-02
+- In the thymic cortex, cortical epithelial cells show self-MHC with self-peptides, and thymocytes that can bind them pass positive selection. Zuniga et al., Thymocyte Survival and Death in the Thymic Medulla <https://pubmed.ncbi.nlm.nih.gov/42941850/>
+- Image from rad1-26122700429ad-020: Image: Landry I et al. (2021), CC BY, via PubMed Central (PMC8189530). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8189530>. Published caption: "Chest-CT with contrast, coronal view, 10.3 cm anterior mediastinal mass with two adjacent enlarged mediastinal lymph nodes"
+
+## step1-2612271643ee15c6-02
+- The thymus normally forms in the neck from the third pharyngeal pouch and then descends to its place in the mediastinum. Krishnan et al., Ectopic cervical thymus, Ultrasound 2024 <https://pubmed.ncbi.nlm.nih.gov/39100796/>
+- Image from rad1-26122617295da-020: Image: Iqbal M et al. (2021), CC BY, via PubMed Central (PMC8269992). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269992>. Published caption: "Complex, heterogeneous anterior mediastinal mass, extended into the right hemithorax (marked area)."
+
+## step1-2612271643ee15c6-00
+- The bronchial network of the lung is built in the embryo by repeated branching of the airways into a space-filling tree. Varner and Nelson, Computational models of airway branching morphogenesis <https://pubmed.ncbi.nlm.nih.gov/27269374/>
+- Image from rad1-2612270128199-098: Image: Bigdelian H et al. (2020), CC BY, via PubMed Central (PMC7688468). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7688468>. Published caption: "High-resolution computed tomography (HRCT) of the lungs in COVID-19 child showing bilateral multiple patchy areas of ground glass opacities."
+
+## step1-26122716430aa83b-02
+- When a malignant germ cell tumor is suspected among anterior mediastinal tumors in young men, the tumor markers AFP and hCG must be checked. Miyake et al., Malignant germ cell tumors in the mediastinum <https://pubmed.ncbi.nlm.nih.gov/2439890/>
+- Image from rad1-26122701481a3-004: Image: Aydın F et al. (2011), CC BY, via PubMed Central (PMC3590943). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590943>. Published caption: "Contrast-enhanced thorax CT shows soft tissue mass in theanterior mediastinum (arrow)"
+
+## step1-26122716430aa83b-00
+- RT-PCR for SARS-CoV-2 RNA in respiratory samples is the reference standard for diagnosing COVID-19, and a nasopharyngeal swab is the preferred sample. Matti et al., An alternative way to perform diagnostic nasopharyngeal swab for SARS-CoV-2 infection <https://pubmed.ncbi.nlm.nih.gov/33234296/>
+- Image from rad1-2612262132f08-079: Image: Dzefi-Tettey K et al. (2020), CC BY, via PubMed Central (PMC8042805). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8042805>. Published caption: "An axial non-enhanced chest CT scan of a 52-year-old man with breathlessness and cough of 14-days duration. Lung window image shows a reversed halo sign (arrow) with bilateral posterior basal consolidation. RT-PCR test confirmed COVID-19."

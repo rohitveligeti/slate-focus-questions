@@ -298,7 +298,7 @@
       "sourceURL": "https://doi.org/10.1038/s41597-024-03496-6",
       "factChecked": false,
       "releaseStatus": "beta",
-      "questionCount": 28103,
+      "questionCount": 28126,
       "packs": [
         {
           "id": "level-1-diagnosis",
@@ -471,15 +471,15 @@
         {
           "id": "step-1-abdomen",
           "name": "Step 1: Abdomen",
-          "version": 23,
+          "version": 24,
           "recommended": true,
           "level": 2,
           "path": "datasets/radiology/packs/step-1-abdomen.json",
-          "questionCount": 2082,
-          "bytes": 2912412,
-          "sha256": "fa6d154629d27ed6dbde6c9eb9530e5009019b917703cbeefd27f14bd81d2b82",
-          "imageCount": 2082,
-          "imageBytes": 127144809,
+          "questionCount": 2084,
+          "bytes": 2914944,
+          "sha256": "891c7eb260342f94a6bc4c122ea6cd24c27ab73807e2fa7011e708c657bc670a",
+          "imageCount": 2084,
+          "imageBytes": 127299992,
           "imagesPath": "datasets/radiology/images/"
         },
         {
@@ -513,15 +513,15 @@
         {
           "id": "step-1-chest",
           "name": "Step 1: Chest",
-          "version": 22,
+          "version": 23,
           "recommended": true,
           "level": 2,
           "path": "datasets/radiology/packs/step-1-chest.json",
-          "questionCount": 1636,
-          "bytes": 2302419,
-          "sha256": "8e147aa3ec4022a8ec8d181113a668eb3dc46ffdfb7d42d37023aff2754620e1",
-          "imageCount": 1636,
-          "imageBytes": 97592948,
+          "questionCount": 1657,
+          "bytes": 2332831,
+          "sha256": "3c5d21cb8b365daee83baddd9fec5bd87f759b7f5db4651c25fe278d89e076fd",
+          "imageCount": 1657,
+          "imageBytes": 98937433,
           "imagesPath": "datasets/radiology/images/"
         },
         {

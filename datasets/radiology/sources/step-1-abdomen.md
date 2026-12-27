@@ -8443,3 +8443,11 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227163193b88d-00
 - C-peptide is cut from proinsulin in beta cells, stored with insulin and released with it in equal molar amounts. Steiner, The proinsulin C-peptide: a multirole model, Exp Diabesity Res 2004 <https://pubmed.ncbi.nlm.nih.gov/15198367/>
 - Image from rad1-26122701102e7-058: Image: Arcovito G et al. (2020), CC BY, via PubMed Central (PMC7766336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7766336>. Published caption: "Frontal CT shows an expansive lesion of the pancreas head with irregular margins and indissociable from the superior mesenteric vein crushed for 38 cm."
+
+## step1-2612271643c9d108-03
+- The human pancreas secretes digestive proenzymes, which include chymotrypsinogens, proelastases and procarboxypeptidases. Szabo et al, Complex Formation of Human Proelastases with Procarboxypeptidases A1 and A2, J Biol Chem 2016 <https://pubmed.ncbi.nlm.nih.gov/27358403/>
+- Image from rad1-2612262354373-028: Image: Obana T et al. (2016), CC BY, via PubMed Central (PMC5028854). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5028854>. Published caption: "A hypoenhanced, irregular-shaped mass in the pancreatic head (red circle), as visualized by CT. The distance from the skin to the liver surface exceeded 4 cm (red arrows)."
+
+## step1-2612271643c9d108-00
+- IgM memory B cells, which protect against encapsulated bacteria, need the spleen for their generation or survival and are missing in people without a spleen. Kruetzmann et al., Human immunoglobulin M memory B cells controlling Streptococcus pneumoniae infections are generated in the spleen, J Exp Med 2003 <https://pubmed.ncbi.nlm.nih.gov/12682112/>
+- Image from rad1-26122701105c1-039: Image: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5829335). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5829335>. Published caption: "CT abdomen showing splenic enlargement of 14.8 cm."

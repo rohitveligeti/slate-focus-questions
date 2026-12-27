@@ -1,16 +1,21 @@
 {
  "run": "2612271643be71ce",
- "state": "working",
- "started": "2026-12-27T16:43:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:51:47+00:00",
  "questions": {
+  "rad1-2612270004f09-077": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
   "rad1-26122617295da-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271643be71ce-00",
+   "fact": "covid-19-pneumonia-2b1b15"
   },
   "rad1-2612262024b44-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271643be71ce-01",
+   "fact": "pleural-effusion-82ff44"
   }
  }
 }

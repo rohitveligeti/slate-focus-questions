@@ -1,16 +1,20 @@
 {
  "run": "26122716439caf83",
- "state": "working",
- "started": "2026-12-27T16:43:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:51:47+00:00",
  "questions": {
   "rad1-26122616158d9-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 45%"
   },
   "rad1-2612262354cff-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Calretinin protein; The mass is unmarked and lies along the right side of the mediastinum on one coronal slice; a pericardial or pleural (mesothelial) cyst or tumor cannot be excluded, so calretinin is also defensible."
+  },
+  "rad1-2612270049eeb-057": {
+   "status": "used",
+   "question": "step1-26122716439caf83-01",
+   "fact": "covid-19-pneumonia-a7a395"
   }
  }
 }

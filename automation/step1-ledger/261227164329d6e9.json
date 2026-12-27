@@ -1,16 +1,21 @@
 {
  "run": "261227164329d6e9",
- "state": "working",
- "started": "2026-12-27T16:43:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:51:47+00:00",
  "questions": {
-  "rad1-2612262237589-043": {
-   "status": "claimed"
-  },
   "rad1-2612262017f26-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 48%"
+  },
+  "rad1-2612262237589-043": {
+   "status": "used",
+   "question": "step1-261227164329d6e9-00",
+   "fact": "covid-19-pneumonia-33b675"
   },
   "rad1-26122700429ad-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227164329d6e9-02",
+   "fact": "anterior-mediastinal-mass-f9346d"
   }
  }
 }

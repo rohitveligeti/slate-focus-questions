@@ -1,40 +1,44 @@
 {
  "run": "2612271643165da4",
- "state": "working",
- "started": "2026-12-27T16:43:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T16:51:47+00:00",
  "questions": {
-  "rad1-26122620291d5-091": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-059": {
-   "status": "claimed"
+  "rad1-261226215676c-031": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "Consolidation and effusion together; two findings cannot be told apart in one set"
   },
   "rad1-26122617209fb-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-042": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Air sacs are only partly filled"
   },
   "rad1-2612262157df4-053": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Air sacs are completely filled; No marker shows the main finding. The obvious findings are a hilar tumor and pleural effusions; pulmonary artery compression is a consequence of the tumor, not an explanation of it, and filled air sacs could also be argued."
   },
-  "rad1-261227002808b-001": {
-   "status": "claimed"
+  "rad1-26122700545a0-023": {
+   "status": "failed",
+   "note": "Second right option: the caption places the abnormality both in the dilated intercostal-bronchial trunk and in the right lung itself (patchy hypervascularization of the right lung, inflammatory blushes), and the stem asks about the 'organ or vessel at the abnormal site', so 'Surfactant keeps its air"
   },
   "rad1-26122700274d4-074": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271643165da4-09",
+   "fact": "mass-in-the-left-breast-45d243"
   },
-  "rad1-2612270129fbf-028": {
-   "status": "claimed"
+  "rad1-261227002808b-001": {
+   "status": "used",
+   "question": "step1-2612271643165da4-08",
+   "fact": "anterior-mediastinal-mass-b6804d"
+  },
+  "rad1-2612270122ba6-042": {
+   "status": "used",
+   "question": "step1-2612271643165da4-05",
+   "fact": "ground-glass-opacity-1a6ca0"
+  },
+  "rad1-26122622286c6-059": {
+   "status": "used",
+   "question": "step1-2612271643165da4-01",
+   "fact": "covid-19-pneumonia-2322b0"
   }
  }
 }
