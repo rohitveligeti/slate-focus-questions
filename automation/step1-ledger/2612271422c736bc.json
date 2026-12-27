@@ -1,97 +1,136 @@
 {
  "run": "2612271422c736bc",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:44+00:00",
  "questions": {
-  "rad1-2612262037211-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-036": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-046": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-080": {
-   "status": "claimed"
-  },
   "rad1-2612270035d77-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-078": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-045": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-016": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-080": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass looks like a liver mass on this slice, so the gallbladder cannot be named"
   },
   "rad1-26122700571c6-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "findings in both stomach and liver, cause not given"
   },
   "rad1-2612270025f03-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "antral lesion missed by the first reader, antrum looks like a gallbladder here"
   },
-  "rad1-261227014824b-061": {
-   "status": "claimed"
+  "rad1-2612270128199-081": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Around the navel; finding not visible"
+  },
+  "rad1-2612262337178-063": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 28%"
+  },
+  "rad1-2612262125fd6-029": {
+   "status": "failed",
+   "note": "The testicular artery sentence ('Near the skin this artery runs in the spermatic cord') looks left over from another question and hides that the artery descends in the retroperitoneum through the lower abdomen behind the mesentery, so the reason given does not exclude it."
+  },
+  "rad1-26122700286f3-021": {
+   "status": "failed",
+   "note": "The varicocele rebuttal says the finding is not beside the left renal or testicular vein, but the fourth (ascending) part of the duodenum normally lies in front of the left renal and gonadal vessels, so the reason given is anatomically wrong."
+  },
+  "rad1-2612262233d3e-080": {
+   "status": "failed",
+   "note": "also defensible: High vein pressure opens side channels"
+  },
+  "rad1-26122616190a6-046": {
+   "status": "failed",
+   "note": "Second right option: 'Removes aged red blood cells' is also a normal job of the liver, whose macrophages clear senescent red cells and recycle their iron (Theurl et al., Nat Med 2016, https://doi.org/10.1038/nm.4146), so the reason given for rejecting it does not hold."
+  },
+  "rad1-261226182996d-019": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-12",
+   "fact": "esophageal-varices-6b4130"
+  },
+  "rad1-26122621262b3-080": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-06",
+   "fact": "liver-abscess-9200f2"
+  },
+  "rad1-2612270012e3a-030": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-21",
+   "fact": "splenic-rupture-e3bc31"
+  },
+  "rad1-2612270004f09-004": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-05",
+   "fact": "pneumoperitoneum-139ecb"
+  },
+  "rad1-2612262037211-039": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-00",
+   "fact": "acute-pancreatitis-46cc23"
+  },
+  "rad1-2612270110f7f-039": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-13",
+   "fact": "free-air-under-the-diaphragm-2789c7"
+  },
+  "rad1-26122700571c6-009": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-10",
+   "fact": "tumor-growing-up-the-inferior-vena-cava-d93238"
+  },
+  "rad1-26122701102e7-018": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-23",
+   "fact": "low-density-mass-in-the-spleen-4edac7"
   },
   "rad1-26122700353e0-009": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422c736bc-27",
+   "fact": "large-retroperitoneal-mass-around-the-le-6ab1c4"
+  },
+  "rad1-26122700353e0-057": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-14",
+   "fact": "massively-dilated-stomach-54b94a"
+  },
+  "rad1-2612262355772-045": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-15",
+   "fact": "mass-in-the-stomach-antrum-e323f4"
+  },
+  "rad1-261227014824b-061": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-26",
+   "fact": "mass-inside-the-bowel-causing-small-bowe-62db66"
   },
   "rad1-26122702027e8-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422c736bc-28",
+   "fact": "gallbladder-polyps-2e38ad"
+  },
+  "rad1-2612262009a3c-036": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-01",
+   "fact": "intussusception-50dc10"
   },
   "rad1-2612261625c75-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422c736bc-29",
+   "fact": "gas-tracking-down-the-spermatic-cord-int-9a7daf"
+  },
+  "rad1-26122701228ad-095": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-04",
+   "fact": "small-bowel-obstruction-7c8209"
+  },
+  "rad1-26122701104e8-078": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-11",
+   "fact": "large-left-suprarenal-mass-7bf8e6"
+  },
+  "rad1-261227014824b-016": {
+   "status": "used",
+   "question": "step1-2612271422c736bc-16",
+   "fact": "rectus-sheath-hematoma-730d0b"
   }
  }
 }

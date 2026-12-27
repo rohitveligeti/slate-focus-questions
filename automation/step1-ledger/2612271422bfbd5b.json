@@ -1,97 +1,127 @@
 {
  "run": "2612271422bfbd5b",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:50+00:00",
  "questions": {
-  "rad1-dx-014": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-098": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-006": {
-   "status": "claimed"
-  },
   "rad1-2612262355772-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a mass invading the skull base, no exact place"
   },
   "rad1-261227014814c-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only that the scan showed brain occupancy"
   },
   "rad1-2612270128a91-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-007": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-009": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate small areas, no single place and no cause"
   },
   "rad1-261227000371d-004": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-026": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nonspecific white matter spots, no cause or exact place"
   },
   "rad1-261227001077c-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "age, a date and part of a hospital name can be read"
   },
   "rad1-261226232956d-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "the visible lesion reaches well above the temporal lobe"
+  },
+  "rad1-26122700429ad-011": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Between the skull and the dura"
+  },
+  "rad1-26122700570b5-008": {
+   "status": "failed",
+   "note": "The caption places the lesion only in the 'brainstem', while the key needs it to be in the pons (a midbrain lesion would make 'Cerebral aqueduct' right), so the stated site goes beyond the caption and must be confirmed on the image."
+  },
+  "rad1-2612262354cff-006": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-26122701223de-022": {
+   "status": "failed",
+   "note": "also defensible: Storing memories of recent events"
+  },
+  "rad1-261226182996d-003": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 29%"
+  },
+  "rad1-dx-014": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-00",
+   "fact": "intracerebral-hemorrhage-d82e00"
+  },
+  "rad1-2612270148932-009": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-16",
+   "fact": "mass-of-the-right-cerebellopontine-ciste-7a844a"
+  },
+  "rad1-2612270034181-003": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-14",
+   "fact": "ring-enhancing-lesion-in-the-left-cerebe-283e7f"
+  },
+  "rad1-26122700355ad-013": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-18",
+   "fact": "radiation-change-in-both-temporal-lobes-e5a53a"
+  },
+  "rad1-261226232956d-026": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-23",
+   "fact": "masses-in-the-cerebellum-db1e9a"
+  },
+  "rad1-26122701481a3-070": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-15",
+   "fact": "sellar-and-suprasellar-mass-986a8d"
+  },
+  "rad1-2612270054d22-026": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-19",
+   "fact": "abnormal-signal-in-both-caudate-nuclei-1c3412"
+  },
+  "rad1-2612270054d22-007": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-10",
+   "fact": "enhancing-mass-in-the-left-cerebellopont-d7490f"
   },
   "rad1-2612270033928-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-29",
+   "fact": "symmetric-lesions-of-both-thalami-544cc5"
+  },
+  "rad1-261227012805a-002": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-17",
+   "fact": "abnormal-bright-tissue-around-the-corpus-79a4d7"
+  },
+  "rad1-2612270013fb3-069": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-27",
+   "fact": "lesion-of-the-left-lateral-medulla-d92ccf"
+  },
+  "rad1-2612270148932-005": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-21",
+   "fact": "abnormal-enhancement-in-the-left-putamen-87c027"
+  },
+  "rad1-26122701488a3-033": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-09",
+   "fact": "brain-metastasis-in-the-thalamus-5c8b32"
+  },
+  "rad1-2612270148fb2-098": {
+   "status": "used",
+   "question": "step1-2612271422bfbd5b-02",
+   "fact": "bilateral-hippocampal-lesions-d40ce6"
   }
  }
 }

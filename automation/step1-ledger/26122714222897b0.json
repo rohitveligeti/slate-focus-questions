@@ -1,97 +1,133 @@
 {
  "run": "26122714222897b0",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:50+00:00",
  "questions": {
-  "rad1-2612262041548-052": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-006": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-007": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-056": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-013": {
-   "status": "claimed"
-  },
   "rad1-261227004211d-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy subcortical lesions with no lobe or cause given"
   },
   "rad1-261227011001a-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a mass with mass effect, no place"
   },
   "rad1-2612270110f7f-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nonspecific white matter spots"
   },
   "rad1-26122621239dc-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-041": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only tumor, no place or type"
   },
   "rad1-261227011003d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says T1 but the picture is a FLAIR image; no cause given"
   },
   "rad1-26122701223de-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the lesion is almost the same gray as the brain and lies beside the ventricle"
   },
   "rad1-26122700552ed-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter lesions with no cause"
   },
   "rad1-261227001218c-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-012": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter lesions and shrinkage with no cause"
   },
   "rad1-261227014804b-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate masses, no exact place or type in the caption"
   },
   "rad1-261227002793e-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many places, no cause"
+  },
+  "rad1-2612270003e25-063": {
+   "status": "failed",
+   "note": "tester chose Cavity of the telencephalon; also defensible: Basal plate of the midbrain; finding not visible; No identifiable lesion matches the question: the image shows an infant-like brain with scalp swelling, which contradicts a 24-year-old, and no option is clearly keyed by the image."
+  },
+  "rad1-2612270021d9c-012": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 34%"
+  },
+  "rad1-2612262354cff-040": {
+   "status": "failed",
+   "note": "also defensible: Seeing with both eyes"
+  },
+  "rad1-2612270128a91-053": {
+   "status": "failed",
+   "note": "The most obvious abnormality is a cavum septi pellucidi/vergae, a cleft between the septal leaflets that does not derive from the telencephalic cavity; no arrow shows that the ventricles are meant"
+  },
+  "rad1-2612270048b26-005": {
+   "status": "used",
+   "question": "step1-26122714222897b0-14",
+   "fact": "frontal-lobe-hemorrhage-7295a6"
   },
   "rad1-2612270043fbd-003": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714222897b0-29",
+   "fact": "craniopharyngioma-9b6fdb"
+  },
+  "rad1-2612270148d27-003": {
+   "status": "used",
+   "question": "step1-26122714222897b0-20",
+   "fact": "mass-of-the-right-cerebellopontine-ciste-7a844a"
+  },
+  "rad1-26122700136a0-087": {
+   "status": "used",
+   "question": "step1-26122714222897b0-19",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-a7ce77"
+  },
+  "rad1-2612262319dac-006": {
+   "status": "used",
+   "question": "step1-26122714222897b0-02",
+   "fact": "brain-metastasis-in-the-thalamus-5c8b32"
+  },
+  "rad1-261227014824b-013": {
+   "status": "used",
+   "question": "step1-26122714222897b0-05",
+   "fact": "mass-next-to-the-superior-sagittal-sinus-060705"
+  },
+  "rad1-26122701488a3-007": {
+   "status": "used",
+   "question": "step1-26122714222897b0-03",
+   "fact": "lesions-in-both-globus-pallidi-28acb7"
+  },
+  "rad1-2612261525fd4-032": {
+   "status": "used",
+   "question": "step1-26122714222897b0-12",
+   "fact": "hemorrhagic-mass-in-the-cerebellum-e08993"
+  },
+  "rad1-2612262041548-052": {
+   "status": "used",
+   "question": "step1-26122714222897b0-00",
+   "fact": "subdural-hematoma-0b2809"
+  },
+  "rad1-2612270042b20-002": {
+   "status": "used",
+   "question": "step1-26122714222897b0-16",
+   "fact": "hemorrhage-in-both-occipital-lobes-ff3e68"
+  },
+  "rad1-26122700355ad-041": {
+   "status": "used",
+   "question": "step1-26122714222897b0-10",
+   "fact": "lesion-in-the-center-of-the-pons-156444"
+  },
+  "rad1-2612270129fbf-035": {
+   "status": "used",
+   "question": "step1-26122714222897b0-18",
+   "fact": "abnormal-bright-signal-at-the-right-sigm-e7c1f6"
   }
  }
 }

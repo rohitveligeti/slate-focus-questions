@@ -1,97 +1,121 @@
 {
  "run": "261227142220fa68",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:42+00:00",
  "questions": {
-  "rad1-26122617295da-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-043": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-013": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-076": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-099": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-037": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-063": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-092": {
-   "status": "claimed"
-  },
   "rad1-26122701049c3-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pancreas cannot be recognized on this endoscopic ultrasound"
   },
   "rad1-2612270148148-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pancreas cannot be recognized on this endoscopic ultrasound"
   },
   "rad1-26122621239dc-092": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pancreas cannot be recognized on this endoscopic ultrasound"
   },
   "rad1-2612262246b51-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "stomach cannot be recognized around the mass"
   },
   "rad1-26122701481a3-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "stomach wall layer cannot be recognized around the lesion"
   },
   "rad1-2612262355a03-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "place beside the rectum cannot be seen on the image"
   },
   "rad1-2612262355772-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "wall layer too hard for a student to identify"
   },
   "rad1-26122701223d8-079": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "esophagus cannot be recognized on this image"
   },
   "rad1-2612270122205-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "spleen cannot be recognized around the lesion"
   },
   "rad1-2612270055a38-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small, faint mass; pancreas cannot be recognized"
+  },
+  "rad1-2612270055a38-076": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel segment and cause not stated"
+  },
+  "rad1-26122701223de-054": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel segment and cause not stated"
+  },
+  "rad1-2612262340ee7-032": {
+   "status": "failed",
+   "note": "The explanation states 'This is a small bowel obstruction', but the caption reports only a dilated small bowel loop, which can also occur in ileus, so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612261815c73-043": {
+   "status": "failed",
+   "note": "also defensible: Bulging flanks dull to percussion"
+  },
+  "rad1-2612270128199-088": {
+   "status": "failed",
+   "note": "text alone: right at 23% and 31%"
+  },
+  "rad1-261227002820a-063": {
+   "status": "failed",
+   "note": "Printed label SAG GALLBLADDER names the organ the question asks the student to identify"
+  },
+  "rad1-26122701105c1-099": {
+   "status": "failed",
+   "note": "tester chose Stores and concentrates bile; finding not visible"
+  },
+  "rad1-26122617209fb-045": {
+   "status": "failed",
+   "note": "also defensible: White cell enzymes turn tissue into pus"
+  },
+  "rad1-2612270148474-013": {
+   "status": "used",
+   "question": "step1-261227142220fa68-04",
+   "fact": "free-air-in-the-abdomen-aeac6a"
+  },
+  "rad1-26122700570b5-037": {
+   "status": "used",
+   "question": "step1-261227142220fa68-11",
+   "fact": "gallbladder-carcinoma-e698a0"
+  },
+  "rad1-2612270034181-070": {
+   "status": "used",
+   "question": "step1-261227142220fa68-22",
+   "fact": "bile-duct-mass-with-dilated-ducts-688563"
+  },
+  "rad1-2612270148d27-045": {
+   "status": "used",
+   "question": "step1-261227142220fa68-27",
+   "fact": "lesion-in-the-right-side-of-the-liver-eb7a8c"
+  },
+  "rad1-26122617209fb-038": {
+   "status": "used",
+   "question": "step1-261227142220fa68-05",
+   "fact": "preseptal-abscess-ce92bb"
+  },
+  "rad1-2612262315cd8-058": {
+   "status": "used",
+   "question": "step1-261227142220fa68-01",
+   "fact": "ascites-82f0ef"
   }
  }
 }

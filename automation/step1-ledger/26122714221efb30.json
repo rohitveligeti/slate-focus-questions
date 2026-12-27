@@ -1,97 +1,113 @@
 {
  "run": "26122714221efb30",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:47+00:00",
  "questions": {
-  "rad1-dx-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-081": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-057": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-024": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-065": {
-   "status": "claimed"
-  },
   "rad1-26122701049c3-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense spots in many foot bones, no cause"
   },
   "rad1-261226232956d-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says shoulder joint, but the mass lies above the clavicle"
   },
   "rad1-2612270128199-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-020": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense leg bones, no cause"
   },
   "rad1-26122700592be-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Latissimus dorsi is a second defensible option: the stem asks which muscle attaches to the abnormal bone (the scapula), and latissimus dorsi commonly has an origin from the inferior angle of the scapula (Bhatt 2013, PMID 24403744), so its rejection as only a humeral muscle is incomplete; replace it."
+  },
+  "rad1-2612270027dcf-051": {
+   "status": "failed",
+   "note": "also defensible: Axillary artery"
+  },
+  "rad1-2612270029119-020": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-2612270013f13-021": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 31%"
+  },
+  "rad1-26122622286c6-002": {
+   "status": "used",
+   "question": "step1-26122714221efb30-14",
+   "fact": "medial-calcification-of-the-forearm-arte-cfdd45"
+  },
+  "rad1-2612262027b41-001": {
+   "status": "used",
+   "question": "step1-26122714221efb30-04",
+   "fact": "femoral-shaft-fracture-509e47"
+  },
+  "rad1-2612270148b85-041": {
+   "status": "used",
+   "question": "step1-26122714221efb30-16",
+   "fact": "ivory-vertebra-dc0e8d"
+  },
+  "rad1-26122700429ad-003": {
+   "status": "used",
+   "question": "step1-26122714221efb30-11",
+   "fact": "destructive-lesion-of-the-distal-ulna-a91d7c"
+  },
+  "rad1-2612262125fd6-065": {
+   "status": "used",
+   "question": "step1-26122714221efb30-17",
+   "fact": "hill-sachs-and-bankart-lesions-910326"
+  },
+  "rad1-2612262333cd6-019": {
+   "status": "used",
+   "question": "step1-26122714221efb30-15",
+   "fact": "lytic-lesion-of-the-proximal-humerus-a188f5"
+  },
+  "rad1-2612270122988-012": {
+   "status": "used",
+   "question": "step1-26122714221efb30-12",
+   "fact": "mixed-lytic-and-sclerotic-lesion-of-the-fad5b0"
+  },
+  "rad1-2612270202110-040": {
+   "status": "used",
+   "question": "step1-26122714221efb30-05",
+   "fact": "expanding-lytic-lesion-of-the-humeral-sh-7aa999"
+  },
+  "rad1-261227001077c-030": {
+   "status": "used",
+   "question": "step1-26122714221efb30-09",
+   "fact": "sternoclavicular-joint-dislocation-784604"
+  },
+  "rad1-2612262027b41-035": {
+   "status": "used",
+   "question": "step1-26122714221efb30-07",
+   "fact": "anterior-shoulder-dislocation-e9eb07"
+  },
+  "rad1-2612270122d52-077": {
+   "status": "used",
+   "question": "step1-26122714221efb30-22",
+   "fact": "bony-outgrowth-on-the-neck-of-the-fibula-d3c890"
+  },
+  "rad1-2612270034181-001": {
+   "status": "used",
+   "question": "step1-26122714221efb30-23",
+   "fact": "proximal-humerus-fracture-093d62"
+  },
+  "rad1-26122700552ed-003": {
+   "status": "used",
+   "question": "step1-26122714221efb30-19",
+   "fact": "cortical-lesion-of-the-tibial-shaft-ca5c83"
+  },
+  "rad1-2612270012386-088": {
+   "status": "used",
+   "question": "step1-26122714221efb30-27",
+   "fact": "lytic-lesion-of-the-lunate-f8a2b2"
+  },
+  "rad1-2612270048fb6-012": {
+   "status": "used",
+   "question": "step1-26122714221efb30-28",
+   "fact": "lisfranc-injury-23f4be"
   }
  }
 }

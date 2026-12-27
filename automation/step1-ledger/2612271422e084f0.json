@@ -1,97 +1,107 @@
 {
  "run": "2612271422e084f0",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:56+00:00",
  "questions": {
-  "rad1-2612261621f7b-031": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-099": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-050": {
-   "status": "claimed"
-  },
   "rad1-2612270122d52-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lower lobes, no cause"
   },
   "rad1-2612270128199-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates in both lungs, no cause"
   },
   "rad1-26122701228ad-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules in both lungs, no cause"
   },
   "rad1-2612270202110-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs, no cause"
   },
   "rad1-2612270042b20-057": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small opacities at both bases, no cause"
   },
   "rad1-2612270043fbd-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-034": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny nodules, caption names no place"
   },
   "rad1-2612262355796-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fills the right hemithorax, no organ named"
   },
   "rad1-2612270013f13-041": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one lung, no side or lobe in the caption"
   },
   "rad1-26122700355ad-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass and infiltrate in the right lung, no lobe or cause"
+  },
+  "rad1-2612261614554-020": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262143ed4-006": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Swelling of the face and arms; also defensible: Hoarse voice; Two defensible answers: the raised right hemidiaphragm supports phrenic paralysis, while a right upper mediastinal mass beside the superior vena cava also classically causes face and arm swelling"
+  },
+  "rad1-26122700546c0-091": {
+   "status": "failed",
+   "note": "also defensible: Paralysis of half the diaphragm"
+  },
+  "rad1-26122616190a6-099": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Trades gas with capillary blood; Arrows mark both pleural fluid and adjacent consolidated lung, so the gas exchange option is also defensible; text alone: right at 25% and 34%"
+  },
+  "rad1-2612270128a91-063": {
+   "status": "failed",
+   "note": "also defensible: Paralysis of half the diaphragm"
+  },
+  "rad1-2612262355796-016": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-22",
+   "fact": "pectus-excavatum-edadf3"
+  },
+  "rad1-2612262124a08-041": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-03",
+   "fact": "clot-in-the-left-pulmonary-artery-56d9aa"
+  },
+  "rad1-2612270011c2d-001": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-16",
+   "fact": "mass-in-the-right-lower-lung-004135"
+  },
+  "rad1-2612270110f8b-023": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-14",
+   "fact": "bilateral-hilar-lymph-node-enlargement-ef56c0"
+  },
+  "rad1-26122700353e0-067": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-19",
+   "fact": "tumor-obstructing-a-pulmonary-artery-b07069"
+  },
+  "rad1-2612262041548-044": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-04",
+   "fact": "covid-19-pneumonia-0d967c"
+  },
+  "rad1-261227004912c-062": {
+   "status": "used",
+   "question": "step1-2612271422e084f0-21",
+   "fact": "cyst-of-the-posterior-mediastinum-b0bba4"
   }
  }
 }

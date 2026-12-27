@@ -1,97 +1,100 @@
 {
  "run": "2612271422402a94",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:13+00:00",
  "questions": {
-  "rad1-2612262020e1a-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-074": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-052": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-032": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-016": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small, faint cord lesion"
   },
   "rad1-2612270110f7f-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "compartment and cause not stated"
   },
   "rad1-26122700355ad-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-054": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "collection hard to see"
   },
   "rad1-2612262354373-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "lesion blends with the cord"
   },
-  "rad1-2612270110f7f-045": {
-   "status": "claimed"
+  "rad1-2612270012e3a-052": {
+   "status": "failed",
+   "note": "tester chose Marrow that makes blood cells; The key needs a right-sided thoracic mass, but the caption gives neither side nor spinal level (only the lateral margin of the vertebral body), so the azygos vein and the explanation go beyond the caption."
+  },
+  "rad1-2612262354373-077": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
   },
   "rad1-2612270148d27-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Control of the bladder and bowel; also defensible: Vibration and joint position sense; finding not visible; Unmarked central cord signal is subtle and close to normal grey matter; the tract affected cannot be settled from this slice, so several options are arguable"
   },
-  "rad1-26122617256b0-009": {
-   "status": "claimed"
+  "rad1-261226182996d-036": {
+   "status": "failed",
+   "note": "The caption itself reports a scoliotic deformity centered at L2-L3, so 'Vertebrae rotate as well as tilt' also fits this scan and its rebuttal is wrong; the stem's neck pain also does not fit a lumbar L2-L3 lesion."
   },
-  "rad1-2612262340ee7-002": {
-   "status": "claimed"
+  "rad1-26122621588e7-054": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 36%"
+  },
+  "rad1-26122621565ef-074": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%; The key and explanation say the cord is squeezed/compressed, but the caption reports only cervical stenosis at C4/5 and never states cord compression, so the diagnosis goes beyond the caption."
+  },
+  "rad1-2612270055545-052": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612261620821-001": {
+   "status": "used",
+   "question": "step1-2612271422402a94-01",
+   "fact": "scoliosis-29ef04"
+  },
+  "rad1-2612270004f09-030": {
+   "status": "used",
+   "question": "step1-2612271422402a94-24",
+   "fact": "abnormal-cord-signal-at-c4-to-c5-68421a"
+  },
+  "rad1-26122700286f3-036": {
+   "status": "used",
+   "question": "step1-2612271422402a94-08",
+   "fact": "lumbosacral-transitional-vertebra-1090cc"
+  },
+  "rad1-26122701228ad-070": {
+   "status": "used",
+   "question": "step1-2612271422402a94-04",
+   "fact": "thinned-cervical-cord-with-bright-signal-1622e6"
+  },
+  "rad1-26122700211e5-033": {
+   "status": "used",
+   "question": "step1-2612271422402a94-17",
+   "fact": "spinal-epidural-abscess-b1a911"
+  },
+  "rad1-26122701105c1-043": {
+   "status": "used",
+   "question": "step1-2612271422402a94-10",
+   "fact": "cervical-spinal-stenosis-0c1701"
+  },
+  "rad1-2612270128a91-056": {
+   "status": "used",
+   "question": "step1-2612271422402a94-21",
+   "fact": "white-matter-hyperintensities-cc9c29"
+  },
+  "rad1-261227002820a-066": {
+   "status": "used",
+   "question": "step1-2612271422402a94-23",
+   "fact": "mass-at-the-lower-end-of-the-spinal-cord-6f129d"
+  },
+  "rad1-26122701102e7-073": {
+   "status": "used",
+   "question": "step1-2612271422402a94-09",
+   "fact": "burst-fracture-of-the-third-thoracic-ver-6b085b"
   }
  }
 }

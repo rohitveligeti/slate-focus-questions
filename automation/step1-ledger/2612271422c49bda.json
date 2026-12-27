@@ -1,97 +1,121 @@
 {
  "run": "2612271422c49bda",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:57+00:00",
  "questions": {
   "rad1-2612270021e10-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-096": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus, Hamman and Macklin facts are already used up"
   },
   "rad1-2612270049eeb-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse ground glass, no cause"
   },
   "rad1-261227002808b-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airspace opacities in all lobes, no cause"
   },
   "rad1-261227002820a-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mosaic pattern has several mechanisms, none in the caption"
   },
   "rad1-2612270029119-010": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-034": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "round masses in both lungs, no place or cause"
   },
   "rad1-261226215676c-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground glass with effusions, no cause"
   },
   "rad1-26122701104e8-041": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-022": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-016": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the nodule is only a few pixels wide"
   },
   "rad1-2612261826e3b-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause"
+  },
+  "rad1-2612270202110-009": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 30%"
+  },
+  "rad1-2612261618136-008": {
+   "status": "failed",
+   "note": "The key needs a tumor at the right lung apex, but the caption gives no side or apical site and reports only mediastinal invasion, which makes the left recurrent laryngeal or left phrenic nerve equally defensible."
   },
   "rad1-2612270004f09-041": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Left phrenic nerve; The mass fills the space from the trachea to the left subclavian vessels, so the left phrenic nerve is about as close as the left recurrent laryngeal nerve; text alone: right at 25% and 34%; The caption gives no side for the lesion, yet the key depends on it being left of the trachea; also the reason given for the left phrenic nerve is wrong, sin"
+  },
+  "rad1-2612270034e74-034": {
+   "status": "failed",
+   "note": "also defensible: Hyperresonance over the right chest"
+  },
+  "rad1-2612262020e1a-096": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 36%"
+  },
+  "rad1-2612261616ac3-022": {
+   "status": "failed",
+   "note": "also defensible: Right lower brachial plexus"
+  },
+  "rad1-2612261920338-001": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-04",
+   "fact": "bilateral-pleural-effusions-2035ba"
+  },
+  "rad1-2612270202110-007": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-07",
+   "fact": "mass-next-to-the-left-pericardium-497fd1"
+  },
+  "rad1-26122621262b3-031": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-17",
+   "fact": "mass-in-the-middle-lobe-of-the-right-lun-f29c29"
+  },
+  "rad1-2612261815c73-020": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-11",
+   "fact": "left-lower-lobe-consolidation-50e8e3"
+  },
+  "rad1-2612270049eeb-038": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-13",
+   "fact": "large-mass-in-the-right-lung-6e90d2"
+  },
+  "rad1-2612270148b85-066": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-26",
+   "fact": "mass-in-the-right-main-bronchus-ce2593"
+  },
+  "rad1-2612262125a3b-004": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-03",
+   "fact": "pneumothorax-bdd46c"
+  },
+  "rad1-2612262337178-007": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-27",
+   "fact": "mass-on-the-left-posterior-chest-wall-b4ce2b"
+  },
+  "rad1-261227002243c-029": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-24",
+   "fact": "dense-reticulations-at-both-lung-bases-400b48"
+  },
+  "rad1-2612262237589-087": {
+   "status": "used",
+   "question": "step1-2612271422c49bda-02",
+   "fact": "covid-19-pneumonia-ac769d"
   }
  }
 }

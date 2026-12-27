@@ -1,97 +1,134 @@
 {
  "run": "2612271422f205a8",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:45+00:00",
  "questions": {
-  "rad1-26122617256b0-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-039": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-051": {
-   "status": "claimed"
-  },
   "rad1-261227002808b-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, organ not stated"
   },
   "rad1-2612270049603-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass between organs, origin not stated"
   },
   "rad1-26122701104e8-006": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in several places"
   },
   "rad1-261227000374e-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says MRI, the image is a CT"
   },
   "rad1-2612270122ba6-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "image is upside down, so the organ is hard to name"
   },
   "rad1-2612270128199-057": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection with no organ or cause"
   },
   "rad1-2612262354373-016": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the right abdomen, organ not stated"
   },
   "rad1-2612270011c2d-047": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "findings in both the liver and the pancreas, no cause for the liver lesions"
   },
   "rad1-26122701223de-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peritoneal mass with no cause"
   },
   "rad1-2612262315cd8-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge mass, organ not stated"
   },
   "rad1-26122700545a0-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "a student cannot tell the pancreatic stump on this slice"
   },
   "rad1-2612270013fb3-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass fills the view, so the liver cannot be recognized as its place"
   },
   "rad1-261227002793e-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612270048b26-069": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Absorbs water and salts; finding not visible"
+  },
+  "rad1-261226202563a-042": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-26122617295da-022": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-14",
+   "fact": "appendiceal-mucinous-neoplasm-5b8d3f"
+  },
+  "rad1-2612262246b51-046": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-01",
+   "fact": "free-air-in-the-abdomen-aeac6a"
+  },
+  "rad1-2612270022437-011": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-15",
+   "fact": "mass-in-the-left-rectus-abdominis-muscle-0b6cdd"
+  },
+  "rad1-2612262125a3b-051": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-04",
+   "fact": "acute-pancreatitis-2e5899"
+  },
+  "rad1-261227012805a-067": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-10",
+   "fact": "stomach-mass-8d41b6"
+  },
+  "rad1-2612270045296-070": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-07",
+   "fact": "mass-in-the-gastric-fundus-6f54aa"
+  },
+  "rad1-2612270148433-044": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-20",
+   "fact": "lesion-in-the-right-side-of-the-liver-eb7a8c"
+  },
+  "rad1-2612270004f09-055": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-23",
+   "fact": "dilated-loop-of-small-bowel-ef7f70"
+  },
+  "rad1-2612270003e25-066": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-08",
+   "fact": "inflammation-of-the-left-colon-7e9248"
+  },
+  "rad1-261226212896b-039": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-02",
+   "fact": "liver-abscess-2375ae"
+  },
+  "rad1-26122616158d9-081": {
+   "status": "used",
+   "question": "step1-2612271422f205a8-22",
+   "fact": "gastric-tumor-c749c5"
   }
  }
 }

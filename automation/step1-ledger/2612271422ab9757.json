@@ -1,97 +1,133 @@
 {
  "run": "2612271422ab9757",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:45+00:00",
  "questions": {
-  "rad1-2612261621f7b-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-019": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-008": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-059": {
-   "status": "claimed"
-  },
   "rad1-2612270129bb7-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection in the left upper quadrant, no organ or cause given"
   },
   "rad1-2612270122af5-041": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-062": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-050": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid around an access port in the abdominal wall, no cause given"
   },
   "rad1-26122700570b5-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very small dark image, the duodenum cannot be recognized"
   },
   "rad1-2612262246b51-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-036": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large pelvic mass with no organ of origin given"
   },
   "rad1-2612262337178-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated colon and small bowel with no cause given"
   },
   "rad1-2612270045296-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated thick-walled small bowel with no segment or cause given"
+  },
+  "rad1-26122621262b3-059": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612270048b26-030": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Splenic vein; Organ of origin (jejunum or pancreatic tail) is not clear on this single slice, so superior mesenteric and splenic vein are both defensible; text alone: right at 28% and 32%"
+  },
+  "rad1-2612262242a77-044": {
+   "status": "failed",
+   "note": "The sentence 'An afferent loop exists only after surgery that joins the stomach to the jejunum' is false, because afferent loops also follow esophagus-to-jejunum reconstruction after total gastrectomy (8 of 18 cases in Kim 2003, PMID 14628863; also PMID 33269270); the key still fits best, but 'only'"
+  },
+  "rad1-26122701049c3-071": {
+   "status": "failed",
+   "note": "also defensible: Flat mesothelial cells"
+  },
+  "rad1-2612270048b26-018": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612270116d5a-035": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Intrinsic factor"
+  },
+  "rad1-2612270049eeb-040": {
+   "status": "failed",
+   "note": "also defensible: High pressure in the portal vein"
+  },
+  "rad1-26122701223d8-100": {
+   "status": "failed",
+   "note": "also defensible: Superior mesenteric vein"
+  },
+  "rad1-2612270122205-008": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-2612262027b41-019": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-01",
+   "fact": "gas-forming-liver-abscess-655ee8"
+  },
+  "rad1-261226215690a-062": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-11",
+   "fact": "gastric-varices-7c3925"
+  },
+  "rad1-261227004211d-036": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-27",
+   "fact": "solid-pancreatic-mass-c8270d"
+  },
+  "rad1-26122621254a9-037": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-12",
+   "fact": "right-adrenal-mass-a1f8c9"
+  },
+  "rad1-26122621150eb-060": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-02",
+   "fact": "acute-pancreatitis-f81c1a"
+  },
+  "rad1-2612270013fb3-045": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-15",
+   "fact": "liver-lesion-d7238e"
+  },
+  "rad1-2612270049eeb-080": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-23",
+   "fact": "gastric-diverticulum-216a10"
+  },
+  "rad1-2612262242a77-049": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-13",
+   "fact": "enlarged-gallbladder-dea3c7"
+  },
+  "rad1-26122700429ad-053": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-17",
+   "fact": "mass-in-the-body-and-tail-of-the-pancrea-48e78f"
+  },
+  "rad1-2612270148bae-041": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-24",
+   "fact": "abscesses-in-both-psoas-muscles-1de616"
+  },
+  "rad1-2612270028b94-036": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-26",
+   "fact": "mass-of-the-small-bowel-0d4ecf"
+  },
+  "rad1-2612262024b44-079": {
+   "status": "used",
+   "question": "step1-2612271422ab9757-03",
+   "fact": "intussusception-1af94a"
   }
  }
 }

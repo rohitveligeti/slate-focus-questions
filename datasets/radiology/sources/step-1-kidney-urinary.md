@@ -1709,3 +1709,226 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271352d352d4-13
 - The urachus forms from the allantois; remnants such as a urachal cyst can persist after birth, and infection is their most common complication. Yagi et al., Imaging of the umbilicus, Abdom Radiol 2025 <https://pubmed.ncbi.nlm.nih.gov/40423704/>
 - Image from rad1-2612270129bb7-039: Image: Al Furaikh BF et al. (2021), CC BY, via PubMed Central (PMC8534299). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8534299>. Published caption: "Sagittal CT image. Sagittal CT image of the abdomen demonstrating the soft tissue mass (arrow) extending from the bladder to the umbilicus. CT: computed tomography"
+
+## step1-2612271422b9c238-06
+- In renovascular hypertension the major stimulus for renin release is the drop in hydrostatic pressure in the afferent arteriole, sensed by the juxtaglomerular granular cells. Welch, The pathophysiology of renin release in renovascular hypertension, 2000 <https://pubmed.ncbi.nlm.nih.gov/11022891/>
+- Image from rad1-2612262024b44-010: Image: Hoksbergen AW et al. (2015), CC BY, via PubMed Central (PMC4454712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4454712>. Published caption: "Angiography showing a short high grade stenosis (arrow) and poststenotic dilatation of the left renal artery."
+
+## step1-2612271422b9c238-18
+- Cells of the zona fasciculata of the human adrenal cortex contain lipid droplets, abundant smooth endoplasmic reticulum and mitochondria with vesicular cristae. The human adrenal cortex: ultrastructure and base-line morphometric data, 1987 <https://pubmed.ncbi.nlm.nih.gov/3430652/>
+- Image from rad1-2612262354373-012: Image: Fernandez C et al. (2022), CC BY, via PubMed Central (PMC9197089). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9197089>. Published caption: "CT of the abdomen/pelvis with contrast showing low-attenuation masses present in both adrenal glands measuring 6.9 x 5.3 cm on the right (dark gray arrow) and 4.5 x 3.9 cm on the left (light gray arrow)"
+
+## step1-2612271422b9c238-05
+- The prostatic and vesical venous plexuses supply blood to the internal iliac vein. Venous drainage of the urinary bladder, 1979 <https://pubmed.ncbi.nlm.nih.gov/525248/>
+- Image from rad1-2612262135cc8-057: Image: Petralia G et al. (2012), CC BY, via PubMed Central (PMC3345940). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3345940>. Published caption: "High-resolution T2-weighted image of the prostate. PCa appeared as a lenticular low-signal intensity lesion of the anterior fibromuscular stroma infiltrating into the transitional zone."
+
+## step1-2612271422b9c238-03
+- Calcium-containing urinary stones are the most common, and calcium oxalate is the main component of most stones. Pathophysiology and Main Molecular Mechanisms of Urinary Stone Formation and Recurrence, Int J Mol Sci 2024 <https://pubmed.ncbi.nlm.nih.gov/38474319/>
+- Image from rad1-2612261513248-022: Image: Rhudd AR (2021), CC BY, via PubMed Central (PMC8297111). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8297111>. Published caption: "CT scan of abdomen - axial slice showing left renal pelvic stone with hydronephrosis"
+
+## step1-2612271422b9c238-21
+- The proximal tubule cells of the human kidney have a brush border on their luminal surface. Secretion of alpha-glucosidase from the brush border of human kidney proximal tubule cells, Eur J Cell Biol 1989 <https://pubmed.ncbi.nlm.nih.gov/2697557/>
+- Image from rad1-261227001077c-021: Image: Tomita M et al. (2015), CC BY, via PubMed Central (PMC4649084). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4649084>. Published caption: "Computed tomography showing the isolated right renal mass (arrow)."
+
+## step1-2612271422b9c238-22
+- Pituitary ACTH acts on receptors in the adrenal cortex to start cortisol synthesis. Papadimitriou A, Priftis KN. Regulation of the hypothalamic-pituitary-adrenal axis. Neuroimmunomodulation 2009 <https://pubmed.ncbi.nlm.nih.gov/19571587/>
+- Image from rad1-261226182996d-025: Image: Kohli HS et al. (2021), CC BY, via PubMed Central (PMC8425154). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8425154>. Published caption: "Initial CT image showing the apparent benign left adrenal incidentaloma, which is homogenous, rounded, and has a low density measuring 24.1 mm (maximum diameter).CT: computed tomography"
+
+## step1-2612271422b9c238-04
+- In the collecting duct of the kidney, vasopressin binds to the V2 receptor and raises water permeability by moving aquaporin-2 to the luminal membrane. The vasopressin-aquaporin-2 pathway syndromes, Handb Clin Neurol 2021 <https://pubmed.ncbi.nlm.nih.gov/34238461/>
+- Image from rad1-2612261625c75-018: Image: Fikri J et al. (2021), CC BY, via PubMed Central (PMC8675583). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8675583>. Published caption: "MRI shows hydronephrosis of the left kidney with a large mass within it centrally and further satellite lesions.MRI: magnetic resonance imaging."
+
+## step1-2612271422b9c238-24
+- The metanephric mesenchyme condenses around the ureteric bud tips and forms the nephrons. Anat Cell Biol 2013;46:19-31, figure 2 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3615609/figure/F2>
+- Renal cell carcinoma is a malignancy that originates from the renal tubular epithelium. <https://pubmed.ncbi.nlm.nih.gov/34575959/>
+- Image from rad1-261227011001a-003: Image: Fursevich D et al. (2016), CC BY, via PubMed Central (PMC4792638). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4792638>. Published caption: "CT appearance of the SFT.A coronal contrast-enhanced CT image demonstrates a heterogeneous peripherally enhancing mass in the upper pole of the left kidney (white arrows)."
+
+## step1-2612271422b9c238-29
+- The space of Retzius, or retropubic space, is an extraperitoneal space between the pubic symphysis and the bladder. Surgical Treatment of a Large Post-cesarean Hematoma in the Retzius Space, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10828530/>
+- Image from rad1-2612262355a03-031: Image: Sannu A et al. (2017), CC BY, via PubMed Central (PMC5650260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5650260>. Published caption: "Delayed axial post-contrast computed tomography image showing irregular thickening of the right posterolateral bladder wall involving the ureterovesical junction"
+
+## step1-2612271422b9c238-26
+- The scrotum develops from the labioscrotal swellings, and abnormal migration of these swellings causes scrotal anomalies. Heaton et al., Accessory scrotum with perineal lipoma/hamartoma mimicking penoscrotal pseudoduplication <https://pmc.ncbi.nlm.nih.gov/articles/PMC8879346/>
+- Image from rad1-2612270148474-069: Image: Chondros K et al. (2015), CC BY, via PubMed Central (PMC4415670). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4415670>. Published caption: "CT scan showing a solid soft-tissue mass of 3.6 × 3.7 × 5.8 cm in the right scrotum (white arrow)."
+
+## step1-2612271422b9c238-20
+- The short right adrenal vein drains straight into the inferior vena cava. A review of the anatomy and clinical significance of adrenal veins, Clin Anat 2014 <https://pubmed.ncbi.nlm.nih.gov/24737134/>
+- Image from rad1-261227001218c-062: Image: Shenouda M et al. (2016), CC BY, via PubMed Central (PMC4945327). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4945327>. Published caption: "Preoperative CT of the abdomen and pelvis (axial view) showing multilobulated mass involving the right adrenal gland."
+
+## step1-2612271422b9c238-25
+- In the human adrenal cortex the zona fasciculata makes cortisol, the glomerulosa aldosterone and the reticularis DHEA. A role for the NGFI-B family in adrenal zonation and adrenocortical disease, Endocr Res 2004 <https://pubmed.ncbi.nlm.nih.gov/15666793/>
+- Image from rad1-26122617295da-064: Image: Mohammed A et al. (2018), CC BY, via PubMed Central (PMC6430842). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6430842>. Published caption: "Abdominal CT scan showing left adrenal tumour of 9 cm"
+
+## step1-2612271422b9c238-02
+- The second and third portions of the duodenum lie in close proximity to the hilum of the right kidney, which puts them at risk in right-sided kidney surgery. Duodenal perforation after retroperitoneal laparoscopic radical nephrectomy, case report and discussion, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13082956/>
+- Image from rad1-2612262120163-064: Image: Sejima T et al. (2018), CC BY, via PubMed Central (PMC6158768). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6158768>. Published caption: "Enhanced CT scan of case 2 demonstrated a right renal tumor. The tumor was diagnosed as RCC by the radiologist who is the attending doctor and belongs to the Japan Radiological Society. RCC, renal cell carcinoma."
+
+## step1-2612271422b9c238-08
+- A urethral stricture is an abnormal narrowing of the urethra due to spongiofibrosis of the urethral mucosa and the underlying corpus spongiosum. Urethral reconstruction, review, Urologie 2024 <https://pubmed.ncbi.nlm.nih.gov/38833015/>
+- Image from rad1-2612262003b9f-076: Image: Prabhuswamy VK et al. (2013), CC BY, via PubMed Central (PMC3673348). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3673348>. Published caption: "Retrograde cystourethrogram showing stricture of bulbomembranous junction with dilated prostatic urethra with calculus."
+
+## step1-2612271422b9c238-07
+- Ureteral stricture is characterized by fibrotic remodeling of the ureteral wall. Attenuated crosstalk between urothelium and fibroblasts promotes ureteral stricture development, 2026 <https://pubmed.ncbi.nlm.nih.gov/41924262/>
+- After ureteral injury in rats, fibroblast proliferation and collagen deposition lead to a scar stricture. <https://pubmed.ncbi.nlm.nih.gov/42154419/>
+- Image from rad1-2612270043fbd-064: Image: Fuller M et al. (2016), CC BY, via PubMed Central (PMC5180074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5180074>. Published caption: "Retrograde pyelography showing ureteral stricture that has formed since initial intervention. Arrow demonstrates area of ureteral narrowing and stricture formation."
+
+## step1-2612271422b9c238-11
+- The ureter and the gonadal blood vessels are closely related, and a crossing testicular vein can obstruct the ureter. Ureteric obstruction by the right testicular vein: CT diagnosis, 1992 <https://pubmed.ncbi.nlm.nih.gov/1598749/>
+- Image from rad1-2612262319dac-081: Image: Ueki T et al. (2020), CC BY, via PubMed Central (PMC7399002). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7399002>. Published caption: "Enhanced abdominal computed tomography (CT) findings. Enhanced abdominal CT showed a 30-mm soft-tissue mass involving the left ureter in front of the bifurcation of the left common iliac artery (arrow)"
+
+## step1-2612271422b9c238-14
+- The bladder is lined by uroepithelium whose surface umbrella cells help form a tight barrier to ions, solutes and toxic metabolites. Apodaca, The uroepithelium: not just a passive barrier, Traffic 2004 <https://pubmed.ncbi.nlm.nih.gov/15086788/>
+- Image from rad1-261227014814c-088: Image: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in transverse plane again demonstrates enlarged bladder with no appreciable surrounding enlarged lymph nodes."
+
+## step1-2612271422a06d77-03
+- Occlusion of blood flow to a kidney lowers the pressure in the afferent arteriole, which stimulates renin release and raises systemic blood pressure. Welch, The pathophysiology of renin release in renovascular hypertension, Semin Nephrol 2000 <https://pubmed.ncbi.nlm.nih.gov/11022891/>
+- Image from rad1-2612261920338-062: Image: Zamani H et al. (2012), CC BY, via PubMed Central (PMC3425039). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3425039>. Published caption: "Angiography. Abdominal aorta injection: renal artery stenosis."
+
+## step1-2612271422a06d77-01
+- Prostate-specific antigen is a serine protease from the prostate that breaks down semenogelins and so liquefies semen. Anamthathmakula et al., Blocking serine protease activity prevents semenogelin degradation <https://pubmed.ncbi.nlm.nih.gov/35098308/>
+- Image from rad1-261226215690a-024: Image: Bhavsar A et al. (2014), CC BY, via PubMed Central (PMC4160650). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4160650>. Published caption: "Prostate cancer. Axial T2WI showing a right anterior transitional zone tumor within the midgland, likely also involving a portion of the anterior fibromuscular stroma. Notice that the tumor creates a slight anterior bulge (arrowheads). According to the TNM staging system, this tumor involves less than 50% of a single lobe of the prostate, thus indicating a T2 tumor."
+
+## step1-2612271422a06d77-24
+- The bladder wall is formed by detrusor smooth muscle, which relaxes to store urine and contracts to empty the bladder. Malysz and Petkov, Urinary bladder smooth muscle ion channels, Am J Physiol Renal Physiol 2020 <https://pubmed.ncbi.nlm.nih.gov/32628539/>
+- Image from rad1-26122701481a3-092: Image: Uttam M et al. (2016), CC BY, via PubMed Central (PMC4871382). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4871382>. Published caption: "CT showing enhancing soft tissue lesion in the urinary bladder suggesting neoplastic lesion."
+
+## step1-2612271422a06d77-11
+- Luteinizing hormone acts on the Leydig cells of the testis and stimulates them to make testosterone. Zirkin BR, Papadopoulos V. Leydig cells: formation, function, and regulation. Biol Reprod 2018 <https://pubmed.ncbi.nlm.nih.gov/29566165/>
+- Image from rad1-26122616178d9-060: Image: Zhang P et al. (2022), CC BY, via PubMed Central (PMC9202100). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9202100>. Published caption: "CT images of patients. The red arrow indicates the right testicular tumor, and the yellow arrow indicates the left cryptorchidism"
+
+## step1-2612271422a06d77-22
+- Metyrapone inhibits adrenal 11-beta-hydroxylase and is used in the treatment of Cushing syndrome. Therapy of Cushing's syndrome with steroid biosynthesis inhibitors, J Steroid Biochem Mol Biol 1994 <https://pubmed.ncbi.nlm.nih.gov/8043488/>
+- Image from rad1-261227004211d-014: Image: Gupta SS et al. (2017), CC BY, via PubMed Central (PMC5635638). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5635638>. Published caption: "15x13 cm and 16x11.6 cm fatty masses in the region of the right and left adrenal glands, respectively, abutting the kidneys with large feeding vessels."
+
+## step1-2612271422a06d77-23
+- The splenorenal ligament, which holds the spleen in its normal place, is lost when the left kidney is absent. The likely association between wandering spleen and absent left kidney, Emerg Radiol 2021 <https://pubmed.ncbi.nlm.nih.gov/33417114/>
+- Image from rad1-261227004211d-043: Image: Weckel A et al. (2022), CC BY, via PubMed Central (PMC9022006). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9022006>. Published caption: "Axial CT-Scan showing dense infiltration of left perinephric adipose tissue (“hairy kidney”)."
+
+## step1-2612271422a06d77-16
+- The human bladder gets its blood mainly from the superior and inferior vesical arteries. Andersson et al., Vascular dysfunction, bladder ischemia and aging bladder dysfunction, Ther Adv Urol 2017 <https://pubmed.ncbi.nlm.nih.gov/28042309/>
+- Image from rad1-2612270043fbd-056: Image: Pini GM et al. (2021), CC BY, via PubMed Central (PMC8298318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8298318>. Published caption: "Contrast-enhanced computerized tomography (CECT) of the bladder: Contrast-enhanced computed tomography revealed a 46-mm lesion on the dome of the bladder, with concomitant thickening of the bladder walls"
+
+## step1-2612271422a06d77-14
+- The space of Retzius, or retropubic space, is an extraperitoneal space between the pubic symphysis and the bladder. Surgical Treatment of a Large Post-cesarean Hematoma in the Retzius Space, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10828530/>
+- Image from rad1-2612270054d22-059: Image: Almoghrabi A et al. (2021), CC BY, via PubMed Central (PMC8115999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8115999>. Published caption: "Computed tomography showing bladder wall thickening (red arrow)."
+
+## step1-2612271422a06d77-21
+- In the prostate, dihydrotestosterone is made by 5-alpha-reductase, and finasteride and dutasteride inhibit this enzyme. Pathophysiology of Benign Prostatic Hyperplasia and Benign Prostatic Enlargement, Gerontology 2019 <https://pubmed.ncbi.nlm.nih.gov/30943489/>
+- Image from rad1-2612262355796-051: Image: Sreejith P et al. (2010), CC BY, via PubMed Central (PMC2878410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2878410>. Published caption: "CT scan showing hypodense lesions in the prostate"
+
+## step1-2612271422a06d77-25
+- Mirabegron is a selective beta-3 adrenoceptor agonist used to treat overactive bladder. Mirabegron in the Management of Overactive Bladder Syndrome, Int J Womens Health 2022 <https://pubmed.ncbi.nlm.nih.gov/36147890/>
+- Image from rad1-26122700481b8-064: Image: Yang Z et al. (2017), CC BY, via PubMed Central (PMC5556206). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5556206>. Published caption: "Abdominal CT shows a solid mass with relatively low density in comparison to the adjacent muscles in the bladder."
+
+## step1-2612271422a06d77-06
+- Chromaffin cells of the adrenal medulla contain PNMT, the enzyme that makes epinephrine from norepinephrine. Wong DL, Why is the adrenal adrenergic?, Endocr Pathol 2003 <https://pubmed.ncbi.nlm.nih.gov/12746560/>
+- Image from rad1-2612270129bb7-063: Image: Belaid R et al. (2020), CC BY, via PubMed Central (PMC7428957). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7428957>. Published caption: "Abdominal computed tomography showing the two adrenal masses (two white arrows)."
+
+## step1-2612271422a06d77-05
+- The enzyme 5-alpha-reductase controls the synthesis of dihydrotestosterone, an androgen that acts on the prostate. Pathophysiology of Benign Prostatic Hyperplasia and Benign Prostatic Enlargement, Gerontology 2019 <https://pubmed.ncbi.nlm.nih.gov/30943489/>
+- Image from rad1-2612270148bae-086: Image: Khan A et al. (2022), CC BY, via PubMed Central (PMC9355918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9355918>. Published caption: "A computed tomography scan of the pelvis revealed prostatic enlargement with a distended bladder"
+
+## step1-2612271422a06d77-26
+- The superior adrenal arteries are small branches of the inferior phrenic artery. StatPearls, Anatomy, Adrenal Glands <https://www.ncbi.nlm.nih.gov/sites/books/NBK482264/>
+- Image from rad1-2612270002330-062: Image: Chand R et al. (2020), CC BY, via PubMed Central (PMC7478770). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7478770>. Published caption: "CT scan of the abdomen and pelvis without contrast showing a low-attenuation mass in the left adrenal gland measuring 15.8 mm. An atrophic kidney is seen on the right side."
+
+## step1-26122714225cc789-15
+- A hydrocele is a collection of serous fluid between the two layers of the tunica vaginalis of the testis. StatPearls: Hydrocele <https://statpearls.com/point-of-care/23067>
+- Image from rad1-2612270148b85-020: Image: Najdawi F et al. (2021), CC BY, via PubMed Central (PMC8599095). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8599095>. Published caption: "Long axis of right testicle showing complex solid mass measuring 8.5 × 4.1 × 4.7 cm (a), extending beyond tunica albuginea (b). Initial CTa on 1/5/21."
+
+## step1-26122714225cc789-11
+- Seminiferous tubules are the functional unit of the testis, where Sertoli cells give structural and nutritional support to developing germ cells. The Mammalian Blood-Testis Barrier: Its Biology and Regulation, 2015 <https://pubmed.ncbi.nlm.nih.gov/26357922/>
+- Image from rad1-261227014814c-013: Image: Mayne KJ et al. (2021), CC BY, via PubMed Central (PMC8289448). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8289448>. Published caption: "Testicular ultrasound showing hypoechoic lesion right testis and normal left testis"
+
+## step1-26122714225cc789-10
+- In men with mumps, orchitis is the most common form of disease outside the salivary glands. Wu H et al. Mumps Orchitis: Clinical Aspects and Mechanisms. Front Immunol 2021 <https://pubmed.ncbi.nlm.nih.gov/33815357/>
+- Image from rad1-2612270021e10-054: Image: Hartman NC et al. (2022), CC BY, via PubMed Central (PMC9033341). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9033341>. Published caption: "Scrotal ultrasound demonstrating left testis mass."
+
+## step1-26122714225cc789-23
+- Mirabegron is a selective beta-3 adrenoceptor agonist; this receptor is highly expressed in the bladder and mediates detrusor relaxation during storage. O'Kane M et al. Mirabegron in the Management of Overactive Bladder Syndrome. Int J Womens Health 2022 <https://pubmed.ncbi.nlm.nih.gov/36147890/>
+- Image from rad1-2612262356905-034: Image: Rawal N et al. (2022), CC BY, via PubMed Central (PMC9587691). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9587691>. Published caption: "Axial CT image throughout the pelvis shows a 7 mm calcification (arrow) attached to the midline of the anterior wall of the urinary bladder."
+
+## step1-26122714225cc789-26
+- The right adrenal vein usually drains directly into the inferior vena cava, while the left one drains into the left renal vein. Cesmebasi et al., Anatomy and clinical significance of adrenal veins, Clin Anat 2014 <https://pubmed.ncbi.nlm.nih.gov/24737134/>
+- Image from rad1-26122700286f3-045: Image: Wang J et al. (2014), CC BY, via PubMed Central (PMC4122014). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122014>. Published caption: "Abdominal computed tomography (CT) scan revealing a 3.6 × 2.7 cm mass (red arrow) involving the right adrenal gland."
+
+## step1-26122714225cc789-05
+- Inhibin B is a glycoprotein produced almost exclusively by the Sertoli cells of the testis. The Sertoli cell: Novel clinical potentiality, 2015 <https://pubmed.ncbi.nlm.nih.gov/26859601/>
+- Inhibin B secreted by the testis exerts negative feedback on FSH secretion. <https://pubmed.ncbi.nlm.nih.gov/12479052/>
+- Image from rad1-2612270034181-032: Image: Berrondo C et al. (2011), CC BY, via PubMed Central (PMC3198716). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3198716>. Published caption: "Ultrasound image of the left testicle. Arrow annotates abnormal mass lesion within testicular parenchyma."
+
+## step1-26122714225cc789-01
+- The prostatic and vesical venous plexuses supply blood to the internal iliac vein. Venous drainage of the urinary bladder, 1979 <https://pubmed.ncbi.nlm.nih.gov/525248/>
+- Image from rad1-2612262156138-077: Image: Li H et al. (2022), CC BY, via PubMed Central (PMC8870978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8870978>. Published caption: "Multifocal prostate cancer seen as hypointense lesions on T2-weighted imaging (star), obscuring the boundaries between peripheral and transition zone, making zonal segmentation challenging."
+
+## step1-26122714225cc789-25
+- The left spermatic (testicular) vein enters the left renal vein at a right angle. Pryor JL, Howards SS. Varicocele. Urol Clin North Am 1987 <https://pubmed.ncbi.nlm.nih.gov/3303595/>
+- Image from rad1-2612270148433-043: Image: Sanford DI et al. (2022), CC BY, via PubMed Central (PMC9419541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9419541>. Published caption: "Computerized tomography scan of the abdomen and pelvis with contrast.Showing enlarged, heterogeneous left testicular mass measuring 7.0 × 6.0 cm."
+
+## step1-26122714225cc789-21
+- The splenorenal ligament is a key support of the spleen, and it is lost when the left kidney is absent. Thomas AK, Thomas R. The likely association between wandering spleen and absent left kidney. Emerg Radiol 2021 <https://pubmed.ncbi.nlm.nih.gov/33417114/>
+- Image from rad1-26122700570b5-016: Image: Thomas C et al. (2010), CC BY, via PubMed Central (PMC5649859). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649859>. Published caption: "CT shows left renal enhancing lesion with para-aortic lymph node mass."
+
+## step1-26122714225cc789-03
+- Finasteride inhibits the type 2 isoenzyme of 5-alpha-reductase and lowers dihydrotestosterone in the prostate by 70 to 90%. Foley CL, Kirby RS. 5 alpha-reductase inhibitors: what's new? Curr Opin Urol 2003 <https://pubmed.ncbi.nlm.nih.gov/12490813/>
+- Image from rad1-2612270012386-074: Image: Dell'Atti L (2017), CC BY, via PubMed Central (PMC5734078). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5734078>. Published caption: "Transrectal ultrasound in longitudinal section of prostate shows mild calcifications with 1 or multiple small foci without coarse shadow."
+
+## step1-26122714225cc789-20
+- The tail of the pancreas lies near the left kidney and can be injured when a mass of the left kidney is removed. Ceylan C et al. Recurrent pancreatic fistula occurring after nephrectomy. Turk J Urol 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4548573/>
+- Image from rad1-2612270148d27-036: Image: Singh A et al. (2021), CC BY, via PubMed Central (PMC8589336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8589336>. Published caption: "Computed tomography of the large heterogeneous solid renal mass on the left measuring 9.7 x 7.8 x 8.6 cm with extension through Gerota’s fascia and metastases to regional lymph nodes"
+
+## step1-26122714225cc789-14
+- In urinary schistosomiasis, Schistosoma haematobium eggs are deposited in the bladder wall and lead to progressive bladder disease. Bamgbola OF. Urinary schistosomiasis. Pediatr Nephrol 2014 <https://pubmed.ncbi.nlm.nih.gov/24469437/>
+- Image from rad1-261227002808b-073: Image: Abdulrahman SA et al. (2022), CC BY, via PubMed Central (PMC9142640). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9142640>. Published caption: "Ultrasound of the bladder showing a hyperechoic mass (14.5 mm × 21.3 mm) with multiple echogenic foci."
+
+## step1-26122714225cc789-18
+- In normal boys the epididymis is attached to the testis, most often at its head and tail. Turek PJ et al. Normal epididymal anatomy in boys. J Urol 1994 <https://pubmed.ncbi.nlm.nih.gov/8308996/>
+- Image from rad1-2612262333cd6-072: Image: Kamel R et al. (2016), CC BY, via PubMed Central (PMC5023839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5023839>. Published caption: "Ultrasound of the L testicle, revealing a heterogeneous infiltrating solid mass."
+
+## step1-26122714224a9985-19
+- The tail of the pancreas lies near the left kidney and can be injured when a mass of the left kidney is removed. Ceylan C et al. Recurrent pancreatic fistula occurring after nephrectomy. Turk J Urol 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4548573/>
+- Image from rad1-2612270048b26-026: Image: Ciancio G et al. (2021), CC BY, via PubMed Central (PMC8704680). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704680>. Published caption: "Computed tomography scan showing a renal mass infiltrating the left kidney (yellow arrow), also demonstrated a lymph node over the aorta (red arrow)."
+
+## step1-26122714224a9985-03
+- Mirabegron is a selective beta-3 adrenoceptor agonist; this receptor is highly expressed in the bladder and mediates detrusor relaxation during storage. O'Kane M et al. Mirabegron in the Management of Overactive Bladder Syndrome. Int J Womens Health 2022 <https://pubmed.ncbi.nlm.nih.gov/36147890/>
+- Image from rad1-2612270128a91-007: Image: Nicola M et al. (2021), CC BY, via PubMed Central (PMC7888511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7888511>. Published caption: "CT scan of the abdomen. CT scan showing 4-cm heterogeneous intravesical mass, located at the posterior and lateral right wall of the urinary bladder (arrow)CT: computed tomography"
+
+## step1-26122714224a9985-27
+- Defects of the ACTH receptor (MC2R) stop the adrenal cortex from making glucocorticoids. Meimaridou E et al. Familial glucocorticoid deficiency: New genes and mechanisms. Mol Cell Endocrinol 2013 <https://pubmed.ncbi.nlm.nih.gov/23279877/>
+- Image from rad1-2612262319dac-029: Image: Doleman B et al. (2013), CC BY, via PubMed Central (PMC3741700). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3741700>. Published caption: "Axial CT image at the level of the adrenal glands demonstrating bilateral adrenal masses (arrows)."
+
+## step1-26122714224a9985-20
+- Metyrapone inhibits 11-beta-hydroxylase and so lowers cortisol production by the adrenal gland. Engelhardt D, Weber MM. Therapy of Cushing's syndrome with steroid biosynthesis inhibitors. J Steroid Biochem Mol Biol 1994 <https://pubmed.ncbi.nlm.nih.gov/8043488/>
+- Image from rad1-2612262156138-014: Image: Johns AM et al. (2021), CC BY, via PubMed Central (PMC8713586). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8713586>. Published caption: "CT abdomen and pelvis without contrast demonstrating high density (40 HU), 2 cm left adrenal incidentaloma."
+
+## step1-26122714224a9985-16
+- Meningococcal sepsis can cause bleeding into the adrenal glands, known as Waterhouse-Friderichsen syndrome. Marnejon T, Watanakunakorn C. Purpura fulminans and adrenal hemorrhage due to group Y meningococcemia. South Med J 1991 <https://pubmed.ncbi.nlm.nih.gov/1901668/>
+- Image from rad1-2612261915812-022: Image: Kacem K et al. (2014), CC BY, via PubMed Central (PMC4102049). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4102049>. Published caption: "Postcontrast CT scan showed bilateral adrenal tumors (⇒)."
+
+## step1-26122714224a9985-09
+- In urinary schistosomiasis, Schistosoma haematobium eggs are deposited in the bladder wall and lead to progressive bladder disease. Bamgbola OF. Urinary schistosomiasis. Pediatr Nephrol 2014 <https://pubmed.ncbi.nlm.nih.gov/24469437/>
+- Image from rad1-26122615209e0-026: Image: Mahfoud T et al. (2013), CC BY, via PubMed Central (PMC3852514). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3852514>. Published caption: "Tumor of the right anterolateral wall of the urinary bladder"
+
+## step1-26122714224a9985-01
+- M3 muscarinic receptors mediate contraction of the human detrusor muscle, although they are a minority of its muscarinic receptors. Chess-Williams et al., The minor population of M3-receptors mediate contraction of human detrusor muscle in vitro <https://pubmed.ncbi.nlm.nih.gov/12123469/>
+- Image from rad1-261227000374e-065: Image: Kim JH et al. (2014), CC BY, via PubMed Central (PMC3994548). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3994548>. Published caption: "Preoperative computed tomography scan demonstrated multiple enhancing masses in the urinary bladder."
+
+## step1-26122714224a9985-07
+- The lower end of the peritoneal cavity is the rectovesical pouch in men and the rectovaginal pouch in women, and it is a low point both upright and supine. Trenkner, Radiological detection and diagnosis of pouch of Douglas lesions, Crit Rev Diagn Imaging 1988 <https://pubmed.ncbi.nlm.nih.gov/3053046/>
+- Image from rad1-26122700484c0-036: Image: Mirzakhani H et al. (2020), CC BY, via PubMed Central (PMC7499334). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499334>. Published caption: "Noncontrast CT abdomen in coronal plane demonstrates enlarged bladder to the level of the umbilicus."
+
+## step1-26122714224a9985-12
+- Morison's (hepatorenal) pouch is the peritoneal space between the right lobe of the liver and the right kidney. Morrison's Pouch: Anatomy and Radiological Appearance of Pathological Processes (PMC9968550) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9968550/>
+- Image from rad1-2612262237589-074: Image: Lahmar A et al. (2022), CC BY, via PubMed Central (PMC9389469). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9389469>. Published caption: "Transverse view of the patient’s abdominal computed tomography revealing an upper right polar renal tumor process with isodense contours, enhancing heterogeneously after injection of contrast agent"
+
+## step1-26122714224a9985-05
+- The space of Retzius, or retropubic space, is an extraperitoneal space between the pubic symphysis and the bladder. Surgical Treatment of a Large Post-cesarean Hematoma in the Retzius Space, 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10828530/>
+- Image from rad1-2612270029119-048: Image: Singh SK et al. (2010), CC BY, via PubMed Central (PMC2955229). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2955229>. Published caption: "Computed tomography of the pelvis shows lobulated mass with contrast enhancement on left lateral wall of bladder"
+
+## step1-26122714224a9985-15
+- Hantaviruses cause hemorrhagic fever with renal syndrome, in which the kidneys are injured. Mir S. Hantavirus Induced Kidney Disease. Front Med 2022 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8804099/>
+- Image from rad1-2612270048fb6-035: Image: Song JS et al. (2017), CC BY, via PubMed Central (PMC5333435). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333435>. Published caption: "Contrast enhanced computed tomography of abdomen revealing solid enhancing mass arising laterally from right kidney"
+
+## step1-26122714224a9985-14
+- The splenorenal ligament is a key support of the spleen, and it is lost when the left kidney is absent. Thomas AK, Thomas R. The likely association between wandering spleen and absent left kidney. Emerg Radiol 2021 <https://pubmed.ncbi.nlm.nih.gov/33417114/>
+- Image from rad1-2612270033928-007: Image: Orcurto A et al. (2013), CC BY, via PubMed Central (PMC3745923). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3745923>. Published caption: "Left kidney lesion with left para-aortic lymphadenopathies."

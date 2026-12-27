@@ -1,97 +1,136 @@
 {
  "run": "261227142202143b",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:53+00:00",
  "questions": {
-  "rad1-2612262132f08-085": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-089": {
-   "status": "claimed"
-  },
   "rad1-26122701102e7-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-069": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-002": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "image also seems to show a small right pneumothorax"
   },
   "rad1-26122701102e7-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny filling defects"
   },
   "rad1-26122700552ed-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no cause or single place"
   },
   "rad1-2612270005409-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates"
   },
   "rad1-26122701224d4-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse pattern without cause"
   },
   "rad1-261227014804b-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse haze, no stated cause"
   },
   "rad1-2612270027dcf-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no stated cause"
   },
   "rad1-2612270128a91-090": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "right heart border loss is hard to see"
   },
   "rad1-2612270128a91-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates"
   },
   "rad1-261227014804b-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "TB cannot be told from this film"
   },
   "rad1-2612262242a77-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two abnormal places"
   },
   "rad1-2612270148d27-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses without a diagnosis"
   },
   "rad1-2612270034181-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fissure cannot be recognized"
   },
   "rad1-2612270122ba6-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates"
   },
   "rad1-261227011001a-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lungs"
   },
-  "rad1-2612262158f09-031": {
-   "status": "claimed"
+  "rad1-2612262354373-044": {
+   "status": "failed",
+   "note": "'The right phrenic nerve runs beside it' is a possible second right option: the nerve passes medial to the right lung apex as it enters the chest and apical masses can invade it (the caption of q708 in review7 shows this), while the explanation places it only beside the heart."
   },
-  "rad1-26122700136a0-039": {
-   "status": "claimed"
+  "rad1-261226182996d-085": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262132f08-085": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Spoken vibrations feel stronger over it; finding not visible; The film does not show one clear main finding: left basal opacity with a lucent pocket could be effusion, consolidation or loculated air, so the key cannot be settled; text alone: right at 34% and 34%"
+  },
+  "rad1-2612270122d52-069": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: A superior pulmonary vein drains it; \"A superior pulmonary vein drains it\" is a possible second right option: the caption gives only the left lower ZONE, not the lower lobe, and the explanation places the opacity next to the heart border, where the lingula lies, which drains to the left superior pulmonary vein."
+  },
+  "rad1-26122701102e7-054": {
+   "status": "failed",
+   "note": "also defensible: C-shaped cartilage rings hold it open; \"Its somatic nerves sense sharp pain\" is a defensible second right option: the abnormal part is the cardiac silhouette, which includes the pericardium used to justify the key, and the fibrous and parietal pericardium has somatic pain fibers in the phrenic nerves."
+  },
+  "rad1-2612270005409-038": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: A superior pulmonary vein drains it; A single frontal view does not settle whether the opacity is in the lower or middle lobe, and the superior pulmonary vein option would be right for the middle lobe"
+  },
+  "rad1-26122621262b3-089": {
+   "status": "used",
+   "question": "step1-261227142202143b-01",
+   "fact": "pneumothorax-04ff94"
+  },
+  "rad1-261227002808b-048": {
+   "status": "used",
+   "question": "step1-261227142202143b-05",
+   "fact": "lung-metastases-5a861d"
+  },
+  "rad1-2612262125fd6-011": {
+   "status": "used",
+   "question": "step1-261227142202143b-11",
+   "fact": "bilateral-pleural-effusions-bbe243"
+  },
+  "rad1-26122700136a0-069": {
+   "status": "used",
+   "question": "step1-261227142202143b-03",
+   "fact": "covid-19-pneumonia-b8908c"
+  },
+  "rad1-26122620151fe-002": {
+   "status": "used",
+   "question": "step1-261227142202143b-04",
+   "fact": "bilateral-pleural-effusions-762100"
+  },
+  "rad1-2612270110f8b-030": {
+   "status": "used",
+   "question": "step1-261227142202143b-08",
+   "fact": "right-apical-nodule-c43c3f"
   }
  }
 }

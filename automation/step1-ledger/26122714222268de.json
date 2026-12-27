@@ -1,97 +1,128 @@
 {
  "run": "26122714222268de",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:43+00:00",
  "questions": {
-  "rad1-2612270148fb2-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-099": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-086": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-060": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-052": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fluid is hard to tell from many fluid-filled bowel loops, which look abnormal too"
   },
   "rad1-2612270011c2d-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated intestinal tract, no segment or cause given"
   },
   "rad1-2612270054d22-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-033": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no segment or cause given"
   },
   "rad1-26122701105c1-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loops, no segment or cause given"
   },
   "rad1-26122700570b5-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loops with air-fluid levels, no segment or cause given"
   },
   "rad1-261227002808b-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "colon cannot be told from small bowel on this film"
   },
   "rad1-2612270034e74-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-071": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated bowel loops, no segment or cause given"
   },
   "rad1-2612270012386-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcification in the right iliac fossa, no organ named"
   },
   "rad1-261227011003d-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "node is subtle and a huge spleen dominates the image"
+  },
+  "rad1-261227001218c-054": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Houses bacteria that ferment fiber; Right-sided dilated loops could be colon, so the affected bowel segment is not certain and two answers can be argued"
+  },
+  "rad1-26122700274d4-071": {
+   "status": "failed",
+   "note": "also defensible: Villi over crypts with Paneth cells"
+  },
+  "rad1-26122701223de-091": {
+   "status": "failed",
+   "note": "tester chose Small bowel mesentery; also defensible: Greater omentum; finding not visible; Organ marked by the arrow in the right iliac fossa cannot be identified with confidence, and early fullness does not match a right lower quadrant bowel finding; several options are defensible"
+  },
+  "rad1-26122700216cd-057": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 54%"
+  },
+  "rad1-2612270148fb2-075": {
+   "status": "used",
+   "question": "step1-26122714222268de-00",
+   "fact": "pneumoperitoneum-139ecb"
+  },
+  "rad1-2612261620373-052": {
+   "status": "used",
+   "question": "step1-26122714222268de-07",
+   "fact": "intussusception-df326c"
+  },
+  "rad1-26122616158d9-027": {
+   "status": "used",
+   "question": "step1-26122714222268de-06",
+   "fact": "liver-abscesses-066c7d"
+  },
+  "rad1-2612262355530-054": {
+   "status": "used",
+   "question": "step1-26122714222268de-24",
+   "fact": "pancreatic-cyst-2806e1"
+  },
+  "rad1-2612262139bb0-099": {
+   "status": "used",
+   "question": "step1-26122714222268de-01",
+   "fact": "bowel-obstruction-aea395"
+  },
+  "rad1-2612262215b45-065": {
+   "status": "used",
+   "question": "step1-26122714222268de-04",
+   "fact": "acute-pancreatitis-42644d"
+  },
+  "rad1-2612270148bae-021": {
+   "status": "used",
+   "question": "step1-26122714222268de-13",
+   "fact": "massively-dilated-stomach-54b94a"
+  },
+  "rad1-2612262355772-044": {
+   "status": "used",
+   "question": "step1-26122714222268de-12",
+   "fact": "dilated-intrahepatic-bile-ducts-9592a4"
+  },
+  "rad1-2612270012860-064": {
+   "status": "used",
+   "question": "step1-26122714222268de-17",
+   "fact": "small-bowel-obstruction-0eec34"
+  },
+  "rad1-2612270148474-098": {
+   "status": "used",
+   "question": "step1-26122714222268de-28",
+   "fact": "low-density-liver-lesion-6ce7d5"
+  },
+  "rad1-2612270148b85-088": {
+   "status": "used",
+   "question": "step1-26122714222268de-11",
+   "fact": "dense-mass-inside-the-terminal-ileum-12044f"
+  },
+  "rad1-26122700484c0-082": {
+   "status": "used",
+   "question": "step1-26122714222268de-16",
+   "fact": "severely-dilated-colon-767e3c"
   }
  }
 }

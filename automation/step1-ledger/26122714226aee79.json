@@ -1,97 +1,107 @@
 {
  "run": "26122714226aee79",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:12+00:00",
  "questions": {
-  "rad1-2612261513248-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-095": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-015": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-062": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-013": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-043": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny uptake, level hard to name"
   },
   "rad1-26122701104e8-053": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion type not stated, abbreviation only"
   },
   "rad1-26122700211e5-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "subtle epidural lesion"
   },
   "rad1-2612270148d27-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mixed diffuse and focal findings"
+  },
+  "rad1-2612270122ba6-047": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-261226182224c-074": {
+   "status": "failed",
+   "note": "The explanation diagnoses 'cervical' stenosis with compression of the spinal cord, but the caption says only spinal stenosis from bone or disc and gives neither the level nor cord compression, which the key also asserts."
+  },
+  "rad1-26122701223d8-078": {
+   "status": "failed",
+   "note": "The explanation says the arrow marks the dark lytic area, but the caption says the arrow marks tiny densities that are bony fragments from the adjacent degenerated facet joint."
+  },
+  "rad1-2612261920338-095": {
+   "status": "failed",
+   "note": "also defensible: Load crushes the front of the vertebra"
+  },
+  "rad1-26122700429ad-005": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 27%"
+  },
+  "rad1-2612261513248-016": {
+   "status": "used",
+   "question": "step1-26122714226aee79-00",
+   "fact": "absent-dens-840269"
   },
   "rad1-2612262354cff-033": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714226aee79-27",
+   "fact": "absent-dens-840269"
   },
-  "rad1-261227012805a-033": {
-   "status": "claimed"
+  "rad1-2612270042f42-001": {
+   "status": "used",
+   "question": "step1-26122714226aee79-24",
+   "fact": "lytic-lesion-of-the-t11-vertebra-62d5d0"
   },
   "rad1-2612270110410-020": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714226aee79-29",
+   "fact": "tumor-in-the-sacrum-that-fills-the-canal-5d8b53"
+  },
+  "rad1-261227001218c-050": {
+   "status": "used",
+   "question": "step1-26122714226aee79-14",
+   "fact": "bone-destroying-lesion-of-the-c5-vertebr-3f8f6b"
+  },
+  "rad1-2612270003ea2-022": {
+   "status": "used",
+   "question": "step1-26122714226aee79-17",
+   "fact": "bullet-in-the-sacral-canal-dcd4aa"
+  },
+  "rad1-2612262120163-014": {
+   "status": "used",
+   "question": "step1-26122714226aee79-02",
+   "fact": "vertebral-compression-fracture-42a288"
+  },
+  "rad1-261227012805a-033": {
+   "status": "used",
+   "question": "step1-26122714226aee79-28",
+   "fact": "multiple-lytic-bone-lesions-984b43"
+  },
+  "rad1-2612270116d5a-048": {
+   "status": "used",
+   "question": "step1-26122714226aee79-23",
+   "fact": "expansile-lesion-of-the-c3-vertebra-8354dd"
+  },
+  "rad1-2612262155a7d-043": {
+   "status": "used",
+   "question": "step1-26122714226aee79-13",
+   "fact": "facet-dislocation-at-c6-c7-5d814b"
+  },
+  "rad1-26122700286f3-064": {
+   "status": "used",
+   "question": "step1-26122714226aee79-15",
+   "fact": "abdominal-aortic-aneurysm-1cb79f"
+  },
+  "rad1-2612270048b26-017": {
+   "status": "used",
+   "question": "step1-26122714226aee79-16",
+   "fact": "discitis-at-l4-l5-with-epidural-spread-d08945"
   }
  }
 }

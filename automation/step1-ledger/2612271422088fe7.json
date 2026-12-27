@@ -1,97 +1,147 @@
 {
  "run": "2612271422088fe7",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:47+00:00",
  "questions": {
-  "rad1-2612262027b41-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-013": {
-   "status": "claimed"
-  },
   "rad1-2612262333cd6-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate lytic lesions, no single place"
   },
   "rad1-2612270148bae-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications in and around the knee, no cause"
   },
   "rad1-2612270122205-081": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no place or cause in the caption"
   },
   "rad1-2612270034e74-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered calcification, no cause"
   },
   "rad1-261227014804b-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small lesion in the tibial epiphysis"
   },
   "rad1-26122700353e0-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "coalition facts are used 3 times"
   },
   "rad1-261227014804b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "several dysplastic bones, no cause"
   },
   "rad1-26122700552ed-005": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 27% and 42%"
+  },
+  "rad1-261226212503b-088": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-261227001077c-035": {
+   "status": "failed",
+   "note": "The caption says only 'affected distal phalanx', not which digit; the key depends on it being a finger other than the thumb, since flexor pollicis longus (an option) inserts on the thumb's distal phalanx."
+  },
+  "rad1-2612262017f26-013": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 30%"
+  },
+  "rad1-2612262027b41-071": {
+   "status": "failed",
+   "note": "also defensible: Axillary nerve"
+  },
+  "rad1-2612270042188-006": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-08",
+   "fact": "soft-tissue-lesion-of-the-ring-finger-c7940a"
+  },
+  "rad1-2612270116d5a-020": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-13",
+   "fact": "lytic-lesion-of-the-talus-989ed6"
+  },
+  "rad1-2612270128199-006": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-21",
+   "fact": "expanding-lytic-lesion-of-the-proximal-f-769106"
   },
   "rad1-2612270148433-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422088fe7-27",
+   "fact": "bone-forming-lesion-of-the-left-iliac-bo-314add"
   },
-  "rad1-261227014814c-004": {
-   "status": "claimed"
+  "rad1-2612262124a08-046": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-01",
+   "fact": "femoral-neck-fracture-1f3b7b"
+  },
+  "rad1-2612270048fb6-059": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-17",
+   "fact": "plantar-heel-spur-d05b94"
+  },
+  "rad1-26122701488a3-061": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-24",
+   "fact": "lytic-lesions-in-both-ends-of-the-humeru-330d98"
+  },
+  "rad1-2612270012386-042": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-12",
+   "fact": "proximal-humerus-fracture-96a1df"
+  },
+  "rad1-2612270004f09-080": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-07",
+   "fact": "thickened-tibial-shaft-with-new-bone-c6830e"
+  },
+  "rad1-2612270022437-014": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-25",
+   "fact": "bone-destroying-lesion-of-the-distal-rad-3e2f7e"
   },
   "rad1-2612270122988-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422088fe7-29",
+   "fact": "lytic-lesions-of-the-left-femur-3117ea"
+  },
+  "rad1-2612270005409-002": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-16",
+   "fact": "proximal-humerus-fracture-0fabb9"
+  },
+  "rad1-2612270122ba6-014": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-18",
+   "fact": "calcified-masses-behind-the-knee-ba5f9c"
+  },
+  "rad1-261227014814c-004": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-28",
+   "fact": "distal-femur-fracture-afdb1d"
+  },
+  "rad1-2612270004f09-010": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-23",
+   "fact": "dense-soft-tissue-lesion-beside-the-midd-2e8752"
+  },
+  "rad1-2612270049eeb-017": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-22",
+   "fact": "subcutaneous-calcification-1fad50"
+  },
+  "rad1-2612270055545-050": {
+   "status": "used",
+   "question": "step1-2612271422088fe7-11",
+   "fact": "calcification-at-the-achilles-tendon-ins-c11644"
   }
  }
 }

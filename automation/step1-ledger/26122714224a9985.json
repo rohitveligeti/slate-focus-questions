@@ -1,97 +1,109 @@
 {
  "run": "26122714224a9985",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:11+00:00",
  "questions": {
-  "rad1-2612261613755-090": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-007": {
-   "status": "claimed"
-  },
   "rad1-26122616190a6-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-036": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-063": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "huge cystic mass, kidney origin cannot be seen on this slice"
   },
   "rad1-261227011003d-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "large mass, kidney origin cannot be seen on this slice"
   },
   "rad1-2612262354cff-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-035": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "no kidney on the slice, adrenal origin cannot be told from a liver or kidney mass"
   },
   "rad1-261226201373d-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives honeycomb kidneys and a hematoma without a cause"
   },
   "rad1-2612270025f03-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-031": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-021": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-077": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic mass without a named organ"
   },
   "rad1-2612262157ca5-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "huge mass, kidney origin cannot be seen on this slice"
   },
-  "rad1-261226215676c-014": {
-   "status": "claimed"
+  "rad1-2612261620373-031": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612261613755-090": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-261227002820a-005": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 40%"
+  },
+  "rad1-2612270048b26-026": {
+   "status": "used",
+   "question": "step1-26122714224a9985-19",
+   "fact": "large-solid-left-kidney-mass-with-enlarg-04bd5f"
+  },
+  "rad1-2612270128a91-007": {
+   "status": "used",
+   "question": "step1-26122714224a9985-03",
+   "fact": "calcification-on-the-front-wall-of-the-b-ab01d1"
+  },
+  "rad1-2612262319dac-029": {
+   "status": "used",
+   "question": "step1-26122714224a9985-27",
+   "fact": "bilateral-adrenal-masses-357284"
+  },
+  "rad1-2612262156138-014": {
+   "status": "used",
+   "question": "step1-26122714224a9985-20",
+   "fact": "left-adrenal-gland-mass-7746f2"
+  },
+  "rad1-2612261915812-022": {
+   "status": "used",
+   "question": "step1-26122714224a9985-16",
+   "fact": "bilateral-adrenal-tumors-14b60b"
+  },
+  "rad1-26122615209e0-026": {
+   "status": "used",
+   "question": "step1-26122714224a9985-09",
+   "fact": "bladder-mass-8a929b"
+  },
+  "rad1-261227000374e-065": {
+   "status": "used",
+   "question": "step1-26122714224a9985-01",
+   "fact": "thickened-bladder-wall-3e4fc9"
+  },
+  "rad1-26122700484c0-036": {
+   "status": "used",
+   "question": "step1-26122714224a9985-07",
+   "fact": "pelvic-fluid-with-barium-85e4ff"
+  },
+  "rad1-2612262237589-074": {
+   "status": "used",
+   "question": "step1-26122714224a9985-12",
+   "fact": "kidney-scar-with-a-dilated-ureter-f279a2"
+  },
+  "rad1-2612270029119-048": {
+   "status": "used",
+   "question": "step1-26122714224a9985-05",
+   "fact": "bladder-wall-mass-4f6c67"
+  },
+  "rad1-2612270048fb6-035": {
+   "status": "used",
+   "question": "step1-26122714224a9985-15",
+   "fact": "low-density-area-in-the-right-kidney-9b3a37"
+  },
+  "rad1-2612270033928-007": {
+   "status": "used",
+   "question": "step1-26122714224a9985-14",
+   "fact": "left-kidney-mass-with-enlarged-lymph-nod-85575d"
   }
  }
 }

@@ -1,97 +1,125 @@
 {
  "run": "2612271422898b78",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:44+00:00",
  "questions": {
-  "rad1-2612261915812-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-055": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-044": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass, organ not stated"
   },
   "rad1-2612262319dac-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in both spleen and liver, cause not given"
   },
   "rad1-2612262156138-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass, organ not stated"
   },
   "rad1-2612270005409-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-014": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colonic wall thickening, no segment and no cause"
   },
   "rad1-2612262246b51-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Gastrosplenic ligament; The mass spans the anterior abdominal wall and the peritoneal cavity beside the stomach and colon, so its origin is unclear on this one unmarked slice; the linea alba and the gastrosplenic ligament can both be argued."
   },
-  "rad1-2612261513248-078": {
-   "status": "claimed"
+  "rad1-2612270028b94-005": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-2612270012386-062": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 29%"
   },
   "rad1-26122701102e7-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Low fibrinogen in the blood"
+  },
+  "rad1-26122700552ed-047": {
+   "status": "failed",
+   "note": "tester chose Secretes trypsinogen; finding not visible; Two organs look abnormal: the massively distended stomach (intrinsic factor) is more conspicuous than the pancreatic tissue around the duodenum (trypsinogen), so two options are defensible"
+  },
+  "rad1-2612270049603-025": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Packs dietary fat into chylomicrons"
+  },
+  "rad1-2612262027b41-073": {
+   "status": "failed",
+   "note": "The image note says the blue outline marks the dark gas-containing area (the abscess), but the caption says the outlined arch marks the liver nestled within the ribs."
+  },
+  "rad1-26122700546c0-032": {
+   "status": "used",
+   "question": "step1-2612271422898b78-14",
+   "fact": "low-density-mass-in-the-spleen-4edac7"
+  },
+  "rad1-26122701224d4-014": {
+   "status": "used",
+   "question": "step1-2612271422898b78-05",
+   "fact": "fluid-filled-lesion-in-the-left-liver-lo-d41a68"
+  },
+  "rad1-26122700570b5-044": {
+   "status": "used",
+   "question": "step1-2612271422898b78-15",
+   "fact": "thickened-cecal-wall-with-dilated-small-65588c"
+  },
+  "rad1-26122701223d8-059": {
+   "status": "used",
+   "question": "step1-2612271422898b78-13",
+   "fact": "mass-in-the-front-abdominal-wall-72736c"
+  },
+  "rad1-2612270017c2a-014": {
+   "status": "used",
+   "question": "step1-2612271422898b78-24",
+   "fact": "multiple-liver-lesions-with-bright-rims-a1ff51"
+  },
+  "rad1-2612261915812-032": {
+   "status": "used",
+   "question": "step1-2612271422898b78-00",
+   "fact": "acute-pancreatitis-46cc23"
+  },
+  "rad1-26122621588e7-068": {
+   "status": "used",
+   "question": "step1-2612271422898b78-02",
+   "fact": "dilated-small-bowel-loops-60a3e2"
+  },
+  "rad1-26122621577a8-059": {
+   "status": "used",
+   "question": "step1-2612271422898b78-21",
+   "fact": "germ-cell-tumor-0e90e9"
+  },
+  "rad1-2612262237589-055": {
+   "status": "used",
+   "question": "step1-2612271422898b78-08",
+   "fact": "filling-defect-in-the-common-bile-duct-9176d2"
+  },
+  "rad1-26122700552ed-097": {
+   "status": "used",
+   "question": "step1-2612271422898b78-22",
+   "fact": "median-arcuate-ligament-compression-619d8b"
+  },
+  "rad1-2612261513248-078": {
+   "status": "used",
+   "question": "step1-2612271422898b78-27",
+   "fact": "small-bowel-tumor-4dc28a"
+  },
+  "rad1-2612262139bb0-055": {
+   "status": "used",
+   "question": "step1-2612271422898b78-01",
+   "fact": "small-bowel-obstruction-3f7c9c"
   },
   "rad1-26122702027e8-046": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422898b78-29",
+   "fact": "splenic-angiosarcoma-f6d8d9"
+  },
+  "rad1-2612262340ee7-045": {
+   "status": "used",
+   "question": "step1-2612271422898b78-06",
+   "fact": "fistula-from-the-pelvis-to-the-thigh-2ebc87"
   }
  }
 }

@@ -1,97 +1,64 @@
 {
  "run": "26122714228fc48c",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:00+00:00",
  "questions": {
-  "rad1-2612262120163-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-001": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-005": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-092": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-013": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-007": {
-   "status": "claimed"
-  },
   "rad1-2612262124a08-047": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-056": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "tumor source cannot be told from the image, and a date and hospital are printed on it"
   },
   "rad1-2612262337178-005": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-004": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the two groups of specks are too faint on one small image"
   },
   "rad1-2612270148bae-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild skin thickening with no cause"
   },
   "rad1-26122700592be-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass looks mediastinal on this slice, so its lobe cannot be named"
   },
   "rad1-2612262233d3e-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified nodules with no cause, plus other findings"
+  },
+  "rad1-2612262120163-093": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 32%"
+  },
+  "rad1-261226202563a-092": {
+   "status": "failed",
+   "note": "confidence 72; text alone: right at 25% and 33%"
+  },
+  "rad1-2612262333cd6-080": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Surface ectoderm; The view does not show whether this is a node mass or a breast mass; if it is a breast mass, surface ectoderm is also a correct answer, so two options can be defended."
+  },
+  "rad1-26122617256b0-094": {
+   "status": "used",
+   "question": "step1-26122714228fc48c-04",
+   "fact": "pulmonary-embolism-f8018f"
+  },
+  "rad1-2612262009a3c-001": {
+   "status": "used",
+   "question": "step1-26122714228fc48c-01",
+   "fact": "hemopneumothorax-74daf1"
+  },
+  "rad1-2612270002330-004": {
+   "status": "used",
+   "question": "step1-26122714228fc48c-23",
+   "fact": "large-left-breast-mass-16829b"
+  },
+  "rad1-26122616126cf-005": {
+   "status": "used",
+   "question": "step1-26122714228fc48c-02",
+   "fact": "pneumomediastinum-with-subcutaneous-emph-df7a29"
   }
  }
 }

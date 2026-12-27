@@ -1,97 +1,140 @@
 {
  "run": "26122714228b9547",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:44+00:00",
  "questions": {
-  "rad1-2612262037211-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-068": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-091": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in the left lower abdomen, organ not stated"
   },
   "rad1-2612270033928-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, organ not stated"
   },
   "rad1-261227001218c-057": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass, organ not stated"
   },
   "rad1-2612270148148-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bowel segment not stated"
   },
   "rad1-2612262333cd6-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the shunt cannot be recognized on this one slice"
   },
   "rad1-261227002820a-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in many places"
   },
   "rad1-2612270033928-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names neither the organ nor a cause"
   },
   "rad1-26122700286f3-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass between organs, origin not stated"
   },
   "rad1-26122621239dc-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic mass in the left upper abdomen, organ not stated"
   },
   "rad1-2612270054d22-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption calls it a false positive, colonoscopy found nothing"
   },
   "rad1-2612270128199-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass from pelvis to abdomen, organ not stated"
   },
   "rad1-261227004211d-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no place or cause"
   },
   "rad1-2612270148bae-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "abdominal and pelvic mass, organ not stated"
+  },
+  "rad1-261226232956d-047": {
+   "status": "failed",
+   "note": "The explanation states 'This is an intussusception', but the caption says only 'a multiplex ring-formed mass connected with the small intestine' and gives no such diagnosis."
+  },
+  "rad1-2612262157df4-070": {
+   "status": "failed",
+   "note": "also defensible: Intrinsic factor"
+  },
+  "rad1-2612270034e74-019": {
+   "status": "used",
+   "question": "step1-26122714228b9547-14",
+   "fact": "mass-in-the-right-iliopsoas-muscle-4fa77e"
+  },
+  "rad1-2612270042188-005": {
+   "status": "used",
+   "question": "step1-26122714228b9547-26",
+   "fact": "large-mass-inside-the-stomach-25ee33"
+  },
+  "rad1-2612270017c2a-008": {
+   "status": "used",
+   "question": "step1-26122714228b9547-28",
+   "fact": "loculated-liver-mass-546caa"
+  },
+  "rad1-26122700571c6-056": {
+   "status": "used",
+   "question": "step1-26122714228b9547-13",
+   "fact": "chronic-pancreatitis-d50c5d"
+  },
+  "rad1-2612270048b26-011": {
+   "status": "used",
+   "question": "step1-26122714228b9547-20",
+   "fact": "jejunal-mass-6f5038"
+  },
+  "rad1-2612270043fbd-068": {
+   "status": "used",
+   "question": "step1-26122714228b9547-01",
+   "fact": "acute-pancreatitis-25e6b5"
+  },
+  "rad1-2612270148bae-030": {
+   "status": "used",
+   "question": "step1-26122714228b9547-21",
+   "fact": "masses-in-both-adrenal-glands-b020c6"
+  },
+  "rad1-2612262020e1a-031": {
+   "status": "used",
+   "question": "step1-26122714228b9547-03",
+   "fact": "liver-abscess-062505"
+  },
+  "rad1-2612262037211-047": {
+   "status": "used",
+   "question": "step1-26122714228b9547-00",
+   "fact": "markedly-widened-small-bowel-from-adhesi-6b7c5f"
+  },
+  "rad1-2612262356905-071": {
+   "status": "used",
+   "question": "step1-26122714228b9547-18",
+   "fact": "stomach-perforation-cea4fb"
+  },
+  "rad1-261227002820a-067": {
+   "status": "used",
+   "question": "step1-26122714228b9547-08",
+   "fact": "rectal-cancer-046b17"
+  },
+  "rad1-26122701481a3-051": {
+   "status": "used",
+   "question": "step1-26122714228b9547-19",
+   "fact": "fatty-lesion-of-the-pancreatic-head-830e8e"
   }
  }
 }

@@ -1,97 +1,123 @@
 {
  "run": "261227142200b5f5",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:52+00:00",
  "questions": {
-  "rad1-2612262017f26-064": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-016": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-002": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-009": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-084": {
-   "status": "claimed"
-  },
   "rad1-26122701487e4-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung opacities, no cause or lobe"
   },
   "rad1-2612270012860-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pattern without a cause"
   },
   "rad1-2612270110f8b-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "arrows on small, unclear findings"
   },
   "rad1-2612270128199-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in both lower lobes, no cause"
   },
   "rad1-2612270055545-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid and gas collections, space not stated"
   },
   "rad1-2612262354cff-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates, no cause"
   },
   "rad1-2612270034181-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with aortic branch, neither lobe nor lesion named"
   },
   "rad1-2612262337178-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection, space not stated"
   },
   "rad1-26122700136a0-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass spread over many places"
   },
   "rad1-2612270043fbd-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass patches, no cause"
   },
   "rad1-26122701487e4-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion in the right lung, lobe not stated"
   },
-  "rad1-26122617295da-073": {
-   "status": "claimed"
+  "rad1-261226182224c-016": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-2612270012e3a-060": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Its cause infects type II pneumocytes; finding not visible; Unilateral, blurry-edged nodules on a noisy scan cannot be separated from nodular pneumonia (including COVID-19), so the viral option is also defensible"
+  },
+  "rad1-2612262315cd8-036": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 33%"
+  },
+  "rad1-26122700211e5-040": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 26%"
+  },
+  "rad1-26122620291d5-002": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-02",
+   "fact": "pulmonary-embolism-27bfe2"
+  },
+  "rad1-2612262120163-009": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-07",
+   "fact": "pleural-effusion-f27371"
+  },
+  "rad1-2612261826e3b-010": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-11",
+   "fact": "phyllodes-tumor-of-the-breast-fbaebc"
+  },
+  "rad1-2612270048fb6-003": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-21",
+   "fact": "mediastinal-mass-241a61"
+  },
+  "rad1-26122702027e8-084": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-08",
+   "fact": "subcutaneous-emphysema-b32166"
   },
   "rad1-2612270017c2a-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227142200b5f5-28",
+   "fact": "eosinophilic-pneumonia-in-the-left-upper-016dbe"
   },
-  "rad1-2612270054d22-091": {
-   "status": "claimed"
+  "rad1-26122621588e7-038": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-03",
+   "fact": "covid-19-pneumonia-b8908c"
+  },
+  "rad1-2612262017f26-064": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-00",
+   "fact": "tension-pneumothorax-13828e"
+  },
+  "rad1-2612262355796-046": {
+   "status": "used",
+   "question": "step1-261227142200b5f5-15",
+   "fact": "ground-glass-opacities-in-the-right-lowe-423cab"
   }
  }
 }

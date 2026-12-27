@@ -1110,3 +1110,91 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271352d71749-21
 - CT can show calcium deposits around the dens, including in the transverse ligament, in the crowned dens syndrome of crystal deposition disease. Scutellari et al., The crowned dens syndrome: evaluation with CT imaging <https://pubmed.ncbi.nlm.nih.gov/17361376/>
 - Image from rad1-2612262139bb0-034: Image: Romero AB et al. (2021), CC BY, via PubMed Central (PMC7885401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7885401>. Published caption: "Sagittal computed tomography of cervical spine revealing a large, retrodental calcific mass following the contour of the transverse ligament of atlas, causing severe spinal canal stenosis. The radiographic finding is highlighted by the arrow"
+
+## step1-26122714226aee79-00
+- The atlas pivots around the dens, and the atlantoaxial joint provides about half of the rotation of the neck. C1-C2 Rotatory Subluxation in Adults: A Narrative Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC9316247/>
+- Image from rad1-2612261513248-016: Image: Thavarajah D et al. (2012), CC BY, via PubMed Central (PMC3954263). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3954263>. Published caption: "Axial computed tomography demonstrating a traumatic anterior arch atlas fracture"
+
+## step1-26122714226aee79-27
+- The atlas pivots around the dens, and the atlantoaxial joint provides about half of the rotation of the neck. C1-C2 Rotatory Subluxation in Adults: A Narrative Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC9316247/>
+- Image from rad1-2612262354cff-033: Image: Nogueira Gomes T et al. (2022), CC BY, via PubMed Central (PMC9249022). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249022>. Published caption: "CT neck sagittal view showing area of calcification posterior to the odontoid process (red arrow)."
+
+## step1-26122714226aee79-24
+- The anterior branches of the thoracic spinal nerves are the intercostal nerves. Fiber arrangements of nerves belonging to ventral and dorsal divisions in the proximal region of the brachial plexus <https://pubmed.ncbi.nlm.nih.gov/14872287/>
+- Dissection of the 1st to 11th posterior intercostal spaces of cadavers found an intercostal nerve in the bundle of each space. <https://pubmed.ncbi.nlm.nih.gov/40326085/>
+- Image from rad1-2612270042f42-001: Image: Al-Shamy G et al. (2011), CC BY, via PubMed Central (PMC3141711). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3141711>. Published caption: "Pre-operative axial computed tomography (CT) windowed for bone at the level of T6 shows an osteolytic and expansile lesion predominantly involving the left vertebral body, posterior elements, and proximal rib with a large intra-thoracic soft tissue component."
+
+## step1-26122714226aee79-29
+- The external anal sphincter responds to S2 root stimulation and is supplied through the pudendal nerve from S2, S3 and S4. Usefulness of external anal sphincter EMG recording for intraoperative neuromonitoring of the sacral roots <https://pubmed.ncbi.nlm.nih.gov/33064201/>
+- Image from rad1-2612270110410-020: Image: Rehman OF et al. (2020), CC BY, via PubMed Central (PMC7805515). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805515>. Published caption: "Axial CT image of a large expansile lytic lesion involving the midline sacrum compressing the bladder and ureters anteriorly. CT: Computed Tomography"
+
+## step1-26122714226aee79-14
+- In one skeletal sample, a bifid spinous process was most common in C2 (89%), followed by C5 (83%) and C4 (79%). The configuration of cervical spinous processes, J Forensic Sci 2012 <https://pubmed.ncbi.nlm.nih.gov/22040199/>
+- Image from rad1-261227001218c-050: Image: Wu K et al. (2021), CC BY, via PubMed Central (PMC7912515). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7912515>. Published caption: "An osteolytic lesion (arrow) was observed over the vertebral body of C5"
+
+## step1-26122714226aee79-17
+- Parasympathetic fibers from S2 to S4 form the pelvic splanchnic nerves, which make the detrusor muscle contract to empty the bladder. StatPearls: Anatomy, Abdomen and Pelvis, Bladder <https://www.ncbi.nlm.nih.gov/books/NBK531465/>
+- Image from rad1-2612270003ea2-022: Image: Ugwuegbulem E et al. (2022), CC BY, via PubMed Central (PMC9270191). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9270191>. Published caption: "CT of chest, abdomen, and pelvis (sagittal view) revealing infiltrating sacral mass (red arrow)"
+
+## step1-26122714226aee79-02
+- Compression and flexion forces on the front of the spine cause vertebral compression fractures that damage the anterior column and give a wedge shape. Soultanis et al., Outcome of thoracolumbar compression fractures, Injury 2021 <https://pubmed.ncbi.nlm.nih.gov/34049701/>
+- Image from rad1-2612262120163-014: Image: Mitchell RM et al. (2017), CC BY, via PubMed Central (PMC5547187). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5547187>. Published caption: "A sagittal section from a CT scan of a patient aged 71 years. The grade 3 L1 fracture and grade 2 L4 fracture (indicated) were not reported by the radiologist. The patient went on to suffer a hip fracture 3 years later"
+
+## step1-26122714226aee79-28
+- The osteoclast is the normal bone-resorbing cell, and it carries out the bone destruction in osteolytic disease. Pathogenesis of myeloma bone disease (PubMed 15003820) <https://pubmed.ncbi.nlm.nih.gov/15003820/>
+- Image from rad1-261227012805a-033: Image: Ghernautan V et al. (2021), CC BY, via PubMed Central (PMC8423116). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8423116>. Published caption: "CT of the chest with contrast showing the bone lytic lesions in the thoracic vertebrae and L1 vertebra."
+
+## step1-26122714226aee79-23
+- The diaphragm is the main inspiratory muscle, and its phrenic motoneurons lie in the C3 to C5 spinal cord. Therapeutic Strategies Targeting Respiratory Recovery after Spinal Cord Injury, 2023 <https://pubmed.ncbi.nlm.nih.gov/37296640/>
+- Image from rad1-2612270116d5a-048: Image: Kumar V et al. (2017), CC BY, via PubMed Central (PMC5611870). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5611870>. Published caption: "Sagittal CT of cervical spine image showing expansile lesion at C3 with preserved surrounding cortex."
+
+## step1-26122714226aee79-13
+- C7 radiculopathy weakens the triceps brachii, so C7 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
+- Image from rad1-2612262155a7d-043: Image: Li Z et al. (2013), CC BY, via PubMed Central (PMC3776745). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3776745>. Published caption: "Preoperative CT scan shows a lesion located at the posterior elements of the C7 vertebra.There is an expansile lesion with cortical destruction and surrounding sclerosis. The boundaries are unclear and mottled densities of calcification can be seen within the lesion."
+
+## step1-26122714226aee79-15
+- The abdominal aorta runs from T12 to about L4, where it divides into the two common iliac arteries. Multiple Variations in Abdominal Aorta Branching and Their Clinical Significance, Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11441833/>
+- Image from rad1-26122700286f3-064: Image: Dias Antunes J et al. (2022), CC BY, via PubMed Central (PMC9550215). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9550215>. Published caption: "Computed tomography scan of the lumbar spine.Soft tissue mass that infiltrates the L4 vertebral body (stars), the pedicle, and left transverse apophysis (arrow), extending to the L3-L4 and L4-L5 intersomatic spaces and also intracanal extension."
+
+## step1-26122714226aee79-16
+- L5 radiculopathy can weaken the extensor hallucis longus. Spontaneous perineural hematoma of a lumbar nerve root presenting as radiculopathy <https://pubmed.ncbi.nlm.nih.gov/42475740/>
+- An L5 root problem weakened the left extensor hallucis longus and tibialis anterior. <https://pubmed.ncbi.nlm.nih.gov/21441749/>
+- Image from rad1-2612270048b26-017: Image: Akhtar S et al. (2016), CC BY, via PubMed Central (PMC4735619). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4735619>. Published caption: "A soft tissue density enhancing expansile lytic lesion involving the spinous process of the L5 vertebra"
+
+## step1-2612271422402a94-01
+- Scoliosis is a three-dimensional deformity with lateral curvature of the spine accompanied by vertebral rotation and sagittal imbalance. Effect of growth hormone to spinal growth and recombinant human growth hormone to scoliosis, PubMed <https://pubmed.ncbi.nlm.nih.gov/39524395/>
+- Image from rad1-2612261620821-001: Image: Sarlak AY et al. (2009), CC BY, via PubMed Central (PMC2633314). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633314>. Published caption: "Eight-year-old girl with Lenke type 3CN scoliosis (Patient no 7) Preoperative anteroposterior radiograph shows 50.4° thoracic curve and 60.6° lumbar curve."
+
+## step1-2612271422402a94-24
+- Diaphragm activity is controlled by phrenic motoneurons located in the C3 to C5 spinal cord. Therapeutic Strategies Targeting Respiratory Recovery after Spinal Cord Injury, 2023 <https://pubmed.ncbi.nlm.nih.gov/37296640/>
+- Image from rad1-2612270004f09-030: Image: Kassim NK et al. (2021), CC BY, via PubMed Central (PMC8043642). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8043642>. Published caption: "Another MRI of cervical and thoracic spine at day 34 post injury showed an increased T2 weighted signal from C4 to C5 with cord."
+
+## step1-2612271422402a94-08
+- Hox genes control the division of the spine into cervical, thoracic, lumbar, sacral and caudal regions. Iimura et al., Establishment of Hox vertebral identities in the embryonic spine precursors (2009) <https://pubmed.ncbi.nlm.nih.gov/19651306/>
+- Image from rad1-26122700286f3-036: Image: Sumarriva G et al. (2022), CC BY, via PubMed Central (PMC8929233). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929233>. Published caption: "Anteroposterior lower lumbar spine preoperative radiograph demonstrates prominent L5 transverse processes bilaterally (left greater than right). The left transverse process appears to articulate with the sacrum (arrow demonstrates articulation)."
+
+## step1-2612271422402a94-04
+- The greater occipital nerve originates from the C2 spinal nerve and supplies the posterior scalp. Anatomy of the greater occipital nerve block in infants <https://pubmed.ncbi.nlm.nih.gov/31270900/>
+- Image from rad1-26122701228ad-070: Image: Atencia S et al. (2014), CC BY, via PubMed Central (PMC4134465). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4134465>. Published caption: "Lateral radiograph of the cervical spine. A focal circular osteolytic area is present within the dorsal arch of the axis (arrow)."
+
+## step1-2612271422402a94-17
+- The spinal epidural space lies between the dura and the bony canal and holds fat, connective tissue and the internal vertebral venous plexus. StatPearls, Epidural Anesthesia <https://www.ncbi.nlm.nih.gov/books/NBK542219/>
+- Epidural abscesses favor the thoracic and lumbar canal, where the space is larger and holds more fat and the Batson venous plexus. <https://www.ncbi.nlm.nih.gov/books/NBK441890/>
+- Image from rad1-26122700211e5-033: Image: Rajput D et al. (2010), CC BY, via PubMed Central (PMC3087997). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3087997>. Published caption: "Midsagittal T2W1 image showing hyperintense lesion on posterior aspect of spinal canal of thickness 10 mm extending from D5 to D7 level"
+
+## step1-2612271422402a94-10
+- In C5 radiculopathy, weakness or denervation of the deltoid was found in all patients, so C5 is its dominant myotome. Determining C5, C6 and C7 myotomes in cervical radiculopathy, Clin Neurophysiol Pract <https://pubmed.ncbi.nlm.nih.gov/33748550/>
+- The deltoid is the muscle that abducts the arm. <https://pubmed.ncbi.nlm.nih.gov/11641698/>
+- Image from rad1-26122701105c1-043: Image: Vierendeels C et al. (2021), CC BY, via PubMed Central (PMC7977012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7977012>. Published caption: "Lateral cervical X-ray showing soft tissue thickness of 30 mm in front of C5 (double arrow)."
+
+## step1-2612271422402a94-21
+- In the central nervous system, myelination is carried out by oligodendrocytes. Regulators of oligodendrocyte differentiation <https://pubmed.ncbi.nlm.nih.gov/38503504/>
+- Image from rad1-2612270128a91-056: Image: Zantah M et al. (2016), CC BY, via PubMed Central (PMC4773541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773541>. Published caption: "MRI of spine showing intramedullary demyelination in the spinal cord, evident as enhanced T2 signal, with peripheral contrast enhancement, extending from C2 to T1 vertebral body (arrows)."
+
+## step1-2612271422402a94-23
+- Conus medullaris syndrome typically disturbs bladder, bowel and sexual function while sparing much of the leg power. Conus Medullaris Syndrome Following Traumatic Thoracolumbar Burst Fractures, 2026 <https://pubmed.ncbi.nlm.nih.gov/42861426/>
+- Image from rad1-261227002820a-066: Image: Karber B et al. (2016), CC BY, via PubMed Central (PMC5002298). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5002298>. Published caption: "MRI spine, with and without contrast: expansile, somewhat lobulated mass in conus medullaris (see arrow)."
+
+## step1-2612271422402a94-09
+- The T10 dermatome lies at the umbilicus. StatPearls: Dermatomes <https://www.statpearls.com/point-of-care/29335>
+- Image from rad1-26122701102e7-073: Image: Kamio S et al. (2021), CC BY, via PubMed Central (PMC8364545). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364545>. Published caption: "Antero–posterior view of the thoracic spine radiograph. Soft tissue density mass is visualized on the left of Th9–10 (white arrow). The mass makes the left transverse process and posterior rib indistinct. This suggests paravertebral lesion"

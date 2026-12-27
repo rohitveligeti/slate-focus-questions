@@ -1,97 +1,104 @@
 {
  "run": "26122714222cae96",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:48+00:00",
  "questions": {
-  "rad1-2612261625c75-085": {
-   "status": "claimed"
+  "rad1-2612270116d5a-082": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "postoperative epidural mass, its nature is not stated"
   },
   "rad1-2612262034a81-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-003": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-037": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-036": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-019": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation diagnoses a subdural hematoma, but the caption says only 'left fronto-temporo-parietal subacute haematoma' and never names the subdural space, so the diagnosis behind the key goes beyond the caption."
   },
   "rad1-26122701481a3-015": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation describes the image as 'this side view', but the caption says it is an axial CT."
   },
-  "rad1-26122700481b8-012": {
-   "status": "claimed"
+  "rad1-2612261625c75-085": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Cells from elsewhere seed the brain; Multiple hemorrhages with edema also fit hemorrhagic metastases, so two answers can be defended"
   },
-  "rad1-261227002808b-034": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-058": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-029": {
-   "status": "claimed"
+  "rad1-2612270202110-006": {
+   "status": "failed",
+   "note": "confidence 65; Exact site is hard to judge on one lateral view: bolts look partly superimposed, and no specific brain area is shown"
   },
   "rad1-2612262041548-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 27%"
   },
-  "rad1-2612262315cd8-021": {
-   "status": "claimed"
+  "rad1-26122621262b3-069": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
+  },
+  "rad1-2612262356905-038": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 62%"
+  },
+  "rad1-2612270011c2d-036": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 32%"
+  },
+  "rad1-2612262125fd6-060": {
+   "status": "used",
+   "question": "step1-26122714222cae96-02",
+   "fact": "subarachnoid-hemorrhage-7f9781"
+  },
+  "rad1-2612262233d3e-014": {
+   "status": "used",
+   "question": "step1-26122714222cae96-10",
+   "fact": "middle-cerebral-artery-occlusion-a6d219"
   },
   "rad1-2612270021d9c-051": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714222cae96-28",
+   "fact": "posterior-fossa-lesion-2b2991"
   },
-  "rad1-2612270116d5a-082": {
-   "status": "claimed"
+  "rad1-2612262315cd8-021": {
+   "status": "used",
+   "question": "step1-26122714222cae96-27",
+   "fact": "lytic-lesion-of-the-temporal-skull-b10796"
+  },
+  "rad1-261226232471b-019": {
+   "status": "used",
+   "question": "step1-26122714222cae96-15",
+   "fact": "basal-ganglia-calcification-6de0b3"
+  },
+  "rad1-2612262157df4-068": {
+   "status": "used",
+   "question": "step1-26122714222cae96-06",
+   "fact": "brain-metastases-00a6bc"
+  },
+  "rad1-261227002820a-054": {
+   "status": "used",
+   "question": "step1-26122714222cae96-12",
+   "fact": "small-left-carotid-canal-da9286"
+  },
+  "rad1-261227002808b-034": {
+   "status": "used",
+   "question": "step1-26122714222cae96-20",
+   "fact": "mass-in-the-medial-middle-cranial-fossa-08ed41"
+  },
+  "rad1-2612270110410-029": {
+   "status": "used",
+   "question": "step1-26122714222cae96-25",
+   "fact": "low-density-area-in-the-medial-temporal-beda25"
+  },
+  "rad1-2612270002330-037": {
+   "status": "used",
+   "question": "step1-26122714222cae96-11",
+   "fact": "internal-carotid-artery-occlusion-0cbfc8"
+  },
+  "rad1-2612262017f26-068": {
+   "status": "used",
+   "question": "step1-26122714222cae96-13",
+   "fact": "aneurysm-of-the-posterior-inferior-cereb-d5737a"
+  },
+  "rad1-26122700355ad-039": {
+   "status": "used",
+   "question": "step1-26122714222cae96-09",
+   "fact": "superior-sagittal-sinus-without-flow-3c25e7"
   }
  }
 }

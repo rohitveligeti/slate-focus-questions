@@ -1,97 +1,91 @@
 {
  "run": "2612271422889cc3",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:12+00:00",
  "questions": {
-  "rad1-261227002808b-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-089": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-002": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-054": {
-   "status": "claimed"
-  },
   "rad1-2612270021d9c-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "adnexal mass, organ not stated"
   },
   "rad1-2612270013f13-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "adnexal mass, organ not stated"
   },
   "rad1-2612270012e3a-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "adnexal mass, organ not stated"
   },
   "rad1-2612270202110-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-038": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "isthmus hard to recognize"
   },
   "rad1-2612270122d52-091": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid-filled mass, cause not stated"
   },
   "rad1-26122700592be-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-082": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-081": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny scrotal calcification, structure not stated"
   },
   "rad1-261227011003d-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uneven wall, cause not stated"
+  },
+  "rad1-2612262143ed4-089": {
+   "status": "failed",
+   "note": "The foreign-body distractor says an intrauterine device is 'a thin bright T in the uterus', but this is a T2 MRI, where a device gives a signal void (dark); the bright T belongs to ultrasound, X-ray or CT."
+  },
+  "rad1-26122621582d0-061": {
+   "status": "failed",
+   "note": "The scan is an MRI, but the rebuttal describes an intrauterine device as 'a thin bright T', which is its look on X-ray, CT or ultrasound; on MRI a device gives little or no signal and looks dark."
+  },
+  "rad1-2612270033928-034": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Urothelium that stretches with urine; The cluster of round cysts could be read as either dilated bowel or a multicystic kidney on this single unlabelled view"
   },
   "rad1-261227012805a-081": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
+  },
+  "rad1-2612270148148-082": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Enterocytes that absorb nutrients; The arrow sits at the waist between stomach and duodenum, so if this is a double bubble both chief cells (stomach) and enterocytes (duodenum) fit the abnormal organ"
+  },
+  "rad1-261227002808b-053": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: A germ cell makes mature tissues; finding not visible; Cystic adnexal lesion with a round echogenic nodule could be read as ectopic pregnancy or mature teratoma, and both are options"
+  },
+  "rad1-26122619297a9-022": {
+   "status": "used",
+   "question": "step1-2612271422889cc3-06",
+   "fact": "mature-cystic-teratoma-ea05fa"
+  },
+  "rad1-2612270148d27-037": {
+   "status": "used",
+   "question": "step1-2612271422889cc3-14",
+   "fact": "dilated-bowel-loops-in-a-fetus-1e7559"
+  },
+  "rad1-2612270035d77-021": {
+   "status": "used",
+   "question": "step1-2612271422889cc3-19",
+   "fact": "enlarged-bright-fetal-lungs-4cc47b"
+  },
+  "rad1-2612270148bae-002": {
+   "status": "used",
+   "question": "step1-2612271422889cc3-05",
+   "fact": "intrauterine-device-67beb0"
+  },
+  "rad1-26122701228ad-081": {
+   "status": "used",
+   "question": "step1-2612271422889cc3-24",
+   "fact": "dilated-vessels-on-the-fetal-side-of-the-5037c3"
   }
  }
 }

@@ -2969,3 +2969,328 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271352d5edfc-23
 - Endolymphatic sac tumors have a follicular or papillary and adenoid pattern on histology. Endolymphatic sac tumours (PMID 9726042) <https://pubmed.ncbi.nlm.nih.gov/9726042/>
 - Image from rad1-2612261630c29-034: Image: Apaydin M et al. (2010), CC BY, via PubMed Central (PMC3423690). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3423690>. Published caption: "Coronal T1 post-contrast MR image shows endolymphatic sac tumour on the left vestibular aqueduct."
+
+## step1-26122714222cae96-02
+- Rupture of an intracranial aneurysm is the underlying cause in 85% of spontaneous subarachnoid hemorrhages. Macdonald and Schweizer, Spontaneous subarachnoid haemorrhage, Lancet 2017 <https://pubmed.ncbi.nlm.nih.gov/27637674/>
+- Image from rad1-2612262125fd6-060: Image: Patel R et al. (2012), CC BY, via PubMed Central (PMC3542926). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3542926>. Published caption: "Hospital day 3 CT head without contrast: Diffuse subarachnoid blood products. There are also blood products layering within the occipital horns of the bilateral lateral ventricles. There are also subarachnoid blood products extending inferiorly surrounding the cervical cord. This is consistent with rupture of the patient's known basilar artery aneurysm. The ventricles are further enlarged with findings of transependymal CSF migration. There is no herniation."
+
+## step1-26122714222cae96-10
+- The lateral lenticulostriate arteries arise from the middle cerebral artery, including its M1 segment. Sen et al., Arterial vascularisation of the anterior perforated substance, Singapore Med J 2011 <https://pubmed.ncbi.nlm.nih.gov/21731992/>
+- Image from rad1-2612262233d3e-014: Image: Haider AS et al. (2018), CC BY, via PubMed Central (PMC5929888). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5929888>. Published caption: "Initial digital subtraction angiography image from a right internal carotid artery angiogram again reveals an M1 middle cerebral artery occlusion (arrow) on the right with leptomeningeal collaterals. Also confirmed are the right superior hypophyseal and anterior communicating artery aneurysms (double arrows)"Right" indicates the patient's right side."
+
+## step1-26122714222cae96-28
+- Damage to the cerebellum can cause an ataxic gait, which affects safe walking; the cerebellum has a role in balance reactions. Kelly and Shanley, Rehabilitation of ataxic gait following cerebellar lesions, Physiother Theory Pract 2016 <https://pubmed.ncbi.nlm.nih.gov/27458875/>
+- Image from rad1-2612270021d9c-051: Image: Moshref R et al. (2021), CC BY, via PubMed Central (PMC8381464). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8381464>. Published caption: "Preoperative image - CT brain axial cut shows obstructive hydrocephalus showing posterior fossa lesion"
+
+## step1-26122714222cae96-27
+- The temporalis muscle originates from the temporal fossa and inserts on the coronoid process of the mandible. Prasidha et al., The temporalis muscle, a cadaveric study, J Plast Reconstr Aesthet Surg 2020 <https://pubmed.ncbi.nlm.nih.gov/32139338/>
+- Image from rad1-2612262315cd8-021: Image: Sambasivan M et al. (2010), CC BY, via PubMed Central (PMC2964798). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964798>. Published caption: "Plain CT head, coronal section, shows a focal osteolytic lesion in the right high temporal region, with interruption of the outer table and an intact inner table of the skull"
+
+## step1-26122714222cae96-15
+- The striatum and its connections control procedural or habit memory, while the hippocampus and nearby temporal structures control declarative memory. Izquierdo et al., The connection between the hippocampal and the striatal memory systems, Neurotox Res 2006 <https://pubmed.ncbi.nlm.nih.gov/17062373/>
+- Image from rad1-261226232471b-019: Image: Ghogare AS et al. (2021), CC BY, via PubMed Central (PMC8786577). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786577>. Published caption: "CT Brain showing bilateral basal ganglia whitish calcification (indicated by the colored arrows)."
+
+## step1-26122714222cae96-06
+- Metastatic cells travel through the blood, stick to brain microvessels and cross the blood-brain barrier. Kuang G et al. Bacteria-related signals in brain metastases <https://pmc.ncbi.nlm.nih.gov/articles/PMC13437796>
+- Image from rad1-2612262157df4-068: Image: Lehrer EJ et al. (2018), CC BY, via PubMed Central (PMC6213912). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6213912>. Published caption: "A T1 post-contrast axial magnetic resonance image of a contrast-enhancing tumor (circled in red). This patient is a 57-year-old female with metastatic breast carcinoma. The image and presentation are consistent with a brain metastasis."
+
+## step1-26122714222cae96-12
+- In the direction of blood flow, the petrous segment of the internal carotid artery runs inside bone and is followed by the cavernous segment within the cavernous sinus. Ziyal et al., Proposed classification of segments of the internal carotid artery, Neurol Med Chir 2005 <https://pubmed.ncbi.nlm.nih.gov/15849455/>
+- Image from rad1-261227002820a-054: Image: Arif S et al. (2020), CC BY, via PubMed Central (PMC7641480). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7641480>. Published caption: "Axial MRA 3-D reformatted image of the brain. Axial MRA 3-D reformatted image visualizes the intracranial arterial system. Right ICA appears attenuated in caliber (red arrows) involving its cavernous, clinoid, and supraclinoid segments. Subtle marginal irregularities (white arrow) are also noted in bilateral MCA and ACA. The right posterior communicating artery appears hypo-plastic (normal anatomical variant).ICA - internal carotid artery; MCA - middle cerebral artery; ACA - anterior cerebral artery"
+
+## step1-26122714222cae96-20
+- Meckel's cave, which holds the trigeminal ganglion, is in the medial portion of the middle cranial fossa. Sabancı et al., Meckel's cave, World Neurosurg 2011 <https://pubmed.ncbi.nlm.nih.gov/21986433/>
+- Image from rad1-261227002808b-034: Image: Abdelmasih R et al. (2021), CC BY, via PubMed Central (PMC8059482). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059482>. Published caption: "CT brain without contrast: arrow showing a mixed-density mass measuring 2.7 x 2.6 cm, which is seen in the medial aspect of the left middle cranial fossa adjacent to the left temporal lobe suggesting an intracranial neoplasm"
+
+## step1-26122714222cae96-25
+- The amygdala lies in the front of the medial temporal lobe, and fear conditioning depends on plasticity there. Hermans et al., How the amygdala affects emotional memory, Neurobiol Learn Mem 2014 <https://pubmed.ncbi.nlm.nih.gov/24583373/>
+- Image from rad1-2612270110410-029: Image: Garcia M et al. (2022), CC BY, via PubMed Central (PMC9358060). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358060>. Published caption: "Repeat CT brain without contrast. CT brain without contrast shows a new ill-defined hypoattenuation intermixed with bandlike curvilinear hyper attenuation in the right medial temporal lobe (red arrows)."
+
+## step1-26122714222cae96-11
+- The superior and inferior hypophyseal arteries, which supply the pituitary, arise from the internal carotid artery. Arteries to the pituitary (PMID 8254920) <https://pubmed.ncbi.nlm.nih.gov/8254920/>
+- Image from rad1-2612270002330-037: Image: Siddiqui AA et al. (2012), CC BY, via PubMed Central (PMC3284869). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3284869>. Published caption: "Selective injection in the right common carotid artery on digital subtraction angiography showing exclusive termination of the right internal carotid artery into the ophthalmic artery with no contribution to cerebral circulation. The external carotid artery is also not providing any collateral contribution to the cerebral vascular supply."
+
+## step1-26122714222cae96-13
+- The lateral trunk of the posterior inferior cerebellar artery supplies the surface of the cerebellar tonsil and hemisphere. Lister et al., Microsurgical anatomy of the posterior inferior cerebellar artery, Neurosurgery 1982 <https://pubmed.ncbi.nlm.nih.gov/7070615/>
+- Image from rad1-2612262017f26-068: Image: Krahulik D et al. (2020), CC BY, via PubMed Central (PMC7463481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7463481>. Published caption: "Angiography with distal aneurysm on the left PICA"
+
+## step1-26122714222cae96-09
+- Arachnoid granulations are most numerous in the walls of the superior sagittal sinus and pass cerebrospinal fluid into it. Neuroanatomy, Superior Sagittal Sinus, StatPearls <https://www.ncbi.nlm.nih.gov/sites/books/NBK546615/>
+- Image from rad1-26122700355ad-039: Image: Munira Y et al. (2012), CC BY, via PubMed Central (PMC3492079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492079>. Published caption: "Magnetic resonance venography showing absence of signal of part of right transverse sinus and superior sagittal sinus."
+
+## step1-2612271422137bce-22
+- Fibers from the prefrontal cortex of both hemispheres pass through the genu and rostrum of the corpus callosum. Park et al., Corpus callosal connection mapping, Hum Brain Mapp 2008 <https://pubmed.ncbi.nlm.nih.gov/17133394/>
+- Image from rad1-2612270129fbf-024: Image: Lee MS et al. (2021), CC BY, via PubMed Central (PMC8657278). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8657278>. Published caption: "Enhancing intra-axial mass measuring 5.5 cm x 3.6 cm x 3.2 cm is predominantly located in the deep white matter of the right frontal lobe and also crosses midline (via the genu of the corpus callosum). Mass demonstrates DWI hyperintense signal, consistent with hypercellularity.DWI, diffusion-weighted imaging"
+
+## step1-2612271422137bce-15
+- A sellar and suprasellar mass can compress the optic chiasm and cause visual defects. Hanona et al., Clinical response to dabrafenib plus trametinib in papillary craniopharyngiomas, Front Oncol 2024 <https://pubmed.ncbi.nlm.nih.gov/39664200/>
+- Image from rad1-26122701487e4-012: Image: Alghamdi K et al. (2021), CC BY, via PubMed Central (PMC8487248). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8487248>. Published caption: "T1-weighted brain MRI post-contrast axial view shows a large sellar/supraseller mass engulfing the anterior aspect of the circle of the Willis and extending to the third ventricle."
+
+## step1-2612271422137bce-20
+- After an infarct of the pons, both middle cerebellar peduncles can become bright on T2 because the pontocerebellar fibers that run through them degenerate. Shen et al., Bilateral wallerian degeneration of the middle cerebellar peduncles, J Neurol Sci 2018 <https://pubmed.ncbi.nlm.nih.gov/29627018/>
+- Image from rad1-2612270110f7f-074: Image: Guan Y et al. (2021), CC BY, via PubMed Central (PMC8263453). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263453>. Published caption: "case 1: Brain MRI shouwed lesion in right brachium pontis on Flair on admission"
+
+## step1-2612271422137bce-04
+- Neurons of the striatum project to the external and internal segments of the globus pallidus. Fujiyama, Anatomical connections of the basal ganglia, 2009 <https://pubmed.ncbi.nlm.nih.gov/19378803/>
+- Image from rad1-2612262315cd8-008: Image: Choayb S et al. (2021), CC BY, via PubMed Central (PMC8121601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8121601>. Published caption: "Axial CT scan showing bilateral calcifications of the globus pallidus."
+
+## step1-2612271422137bce-21
+- Rootlets of the hypoglossal nerve cross the space beside the medulla, whose floor is formed by the lower clivus and the front of the foramen magnum. Liyadipita et al., The Vagoaccessory Triangle: The Arena of ELITE, Asian J Neurosurg 2025 <https://pubmed.ncbi.nlm.nih.gov/40485798/>
+- Image from rad1-261227000374e-072: Image: Manhas A et al. (2016), CC BY, via PubMed Central (PMC4807918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4807918>. Published caption: "February Coronal MRICraniocervical junction mass"
+
+## step1-2612271422137bce-28
+- The maxillary nerve leaves the cranial cavity through the foramen rotundum and enters the pterygopalatine fossa. Bhat et al., Morphological and Morphometric Analysis of the Maxillary Nerve, 2025 <https://pubmed.ncbi.nlm.nih.gov/41846796/>
+- Image from rad1-2612270148474-046: Image: Mason A et al. (2016), CC BY, via PubMed Central (PMC5040629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5040629>. Published caption: "Brain MRI, Sagittal View Without Contrast EnhancementA large temporal lobe mass bridging the skull base into the left pterygomaxillary region."
+
+## step1-2612271422137bce-09
+- The fornix carries hippocampal output to the mammillary bodies. The fornix review (PubMed 25431558) <https://pubmed.ncbi.nlm.nih.gov/25431558/>
+- Image from rad1-2612270148bae-065: Image: Alexandri M et al. (2022), CC BY, via PubMed Central (PMC8796183). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8796183>. Published caption: "FLAIR axial images demonstrating high signal alterations in the mamillary bodies"
+
+## step1-2612271422137bce-07
+- The pineal gland receives noradrenergic sympathetic fibers that come from the superior cervical ganglion. Phansuwan-Pujito et al., Cholinergic innervation and function in the mammalian pineal gland, Microsc Res Tech 1999 <https://pubmed.ncbi.nlm.nih.gov/10469464/>
+- Image from rad1-26122621577a8-040: Image: Faizah M et al. (2012), CC BY, via PubMed Central (PMC3432225). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3432225>. Published caption: "Three year-old boy with increased penile size. T1WI post-gadolinium sagittal MRI of the brain shows an enhancing pineal gland tumour (arrow). Histology was consistent with germinoma."
+
+## step1-2612271422137bce-18
+- Patients with left dorsolateral or superior medial frontal lesions switch less often between word groups on verbal fluency tests, including tests of words that begin with a given letter. Troyer et al., Clustering and switching on verbal fluency, Neuropsychologia 1998 <https://pubmed.ncbi.nlm.nih.gov/9705059/>
+- Image from rad1-261226182996d-001: Image: Hess RM et al. (2021), CC BY, via PubMed Central (PMC8608669). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8608669>. Published caption: "Contrast-enhanced MRI showing a 9.7 x 3.9 x 2.6 cm (98 cc) ring enhancing lesion of the left frontal lobe in the prior area of infarction. MRI, magnetic resonance imaging"
+
+## step1-2612271422137bce-19
+- The pontine nuclei provide the principal input to the cerebellum and project to its hemispheres as mossy fibers. Kratochwil et al., The Long Journey of Pontine Nuclei Neurons, Front Neural Circuits 2017 <https://pubmed.ncbi.nlm.nih.gov/28567005/>
+- Image from rad1-2612270122988-006: Image: Sethi P et al. (2017), CC BY, via PubMed Central (PMC5573036). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573036>. Published caption: "MRI of the brain (sagittal view) shows a large right cerebellar ring-enhancing lesion indicated by the arrow.MRI of the brain from the side (sagittal view) shows a large ring-enhancing mass in the cerebellum, which is seen as an irregular oval-appearing lesion with a bright white outline and is indicated by the arrow. MRI - magnetic resonance imaging."
+
+## step1-2612271422c7f2fc-17
+- The heel-shin test is a bedside test of cerebellar function, and it separates people with ataxia from healthy controls. Power, Instrumented Objective Clinical Examination of Cerebellar Ataxia, 2022 <https://pubmed.ncbi.nlm.nih.gov/33852136/>
+- Image from rad1-2612270013fb3-001: Image: Patel A et al. (2022), CC BY, via PubMed Central (PMC9386311). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9386311>. Published caption: "MRI brain with contrast, T1-weighted image showing 2.0 cm and 1.7 cm lesions within the right cerebellar hemisphere"
+
+## step1-2612271422c7f2fc-06
+- Injury to a paramedian perforating branch of the basilar artery caused an infarct of the pons. Yanagawa et al., Pontine infarction induced by injury of the perforating branch of the basilar artery, Neurol Med Chir (Tokyo) 2008 <https://pubmed.ncbi.nlm.nih.gov/18719323/>
+- Image from rad1-2612262354cff-004: Image: Lodhi U et al. (2016), CC BY, via PubMed Central (PMC4906176). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906176>. Published caption: "A 35-year-old male with axial T2-weighted FLAI image showing heterogeneous, predominantly hyperintense signal in the pons (arrow)."
+
+## step1-2612271422c7f2fc-08
+- The posterior cerebral artery supplies blood to the occipital lobe and visual cortex. Morphology and variations of the posterior cerebral artery: a literature review <https://pubmed.ncbi.nlm.nih.gov/40291304/>
+- Image from rad1-261227014804b-018: Image: Shetty G et al. (2014), CC BY, via PubMed Central (PMC4135283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4135283>. Published caption: "Axial T2 weighted image showing welldefined lobulated racemose ring lesion (10–14mm in size) in the left occipital lobe"
+
+## step1-2612271422c7f2fc-09
+- A pineal mass can cause dorsal midbrain (Parinaud) syndrome, which includes light-near dissociation: pupils react poorly to light but still constrict for near vision. Orvis et al., Case Report of Parinaud Syndrome in a Pediatric Patient, J Binocul Vis Ocul Motil 2024 <https://pubmed.ncbi.nlm.nih.gov/39882639/>
+- Image from rad1-2612261513248-057: Image: McNally ME et al. (2012), CC BY, via PubMed Central (PMC5649892). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5649892>. Published caption: "MRI brain (saggital) reveals obstructive hydrocephalus caused by an enhancing pineal gland mass (large arrow) and leptomeningeal carcinomatosis (LC) (small arrow)."
+
+## step1-2612271422c7f2fc-11
+- Axons that link the visual cortex of one hemisphere to the other pass through the splenium of the corpus callosum. Saenz and Fine, Topographic organization of V1 projections through the corpus callosum in humans, NeuroImage 2010 <https://pubmed.ncbi.nlm.nih.gov/20553894/>
+- Image from rad1-26122701488a3-005: Image: Mimouni Y et al. (2022), CC BY, via PubMed Central (PMC9248999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9248999>. Published caption: "Brain magnetic resonance imaging performed before the antibiotic therapy (axial section, diffusion-weighted imaging (DWI)).DWI shows a focal, isolated, ovoid, hyperintense signal on the splenium of the corpus callosum (arrow)."
+
+## step1-2612271422c7f2fc-16
+- Recognizing objects by touch is usually a function of the opposite sensory cortex, and its loss is called astereognosis. Khormi, Isolated post-traumatic astereognosis: a case-based review, 2022 <https://pubmed.ncbi.nlm.nih.gov/34694463/>
+- Image from rad1-2612270025f03-003: Image: Chandra MS et al. (2022), CC BY, via PubMed Central (PMC9531848). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9531848>. Published caption: "Axial view of T2 weighted MRI depicting hyperintensity in left parietal lobe MRI, magnetic resonance imaging"
+
+## step1-2612271422c7f2fc-28
+- The fornix carries the outgoing fibers of the hippocampus to the septal nuclei, anterior thalamus and mammillary bodies. Kantarci, Fractional anisotropy of the fornix and hippocampal atrophy in Alzheimer's disease, Front Aging Neurosci 2014 <https://pubmed.ncbi.nlm.nih.gov/25431558/>
+- Image from rad1-2612270148433-001: Image: Yassin A et al. (2020), CC BY, via PubMed Central (PMC7585839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7585839>. Published caption: "MRI-FLAIR of patient 2; showing hyperintensity of bilateral mesial temporal areas including unci/hippocampi. FLAIR: Fluid-Attenuated Inversion Recovery."
+
+## step1-2612271422c7f2fc-25
+- The medial thalamic nuclei are part of the human arousal system, and damage to the paramedian thalami on both sides usually impairs consciousness and causes hypersomnia. Luigetti et al., Bilateral thalamic stroke transiently reduces arousals and NREM sleep instability, J Neurol Sci 2011 <https://pubmed.ncbi.nlm.nih.gov/21059468/>
+- Image from rad1-2612270049eeb-003: Image: Nagarajan E et al. (2018), CC BY, via PubMed Central (PMC6039156). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6039156>. Published caption: "T2/FLAIR sequence of the axial view of the MRI brain shows the bilateral thalamic hyperintensities (red and white arrows)Abbreviations:FLAIR = fluid attenuation inversion recovery; MRI = magnetic resonance imaging"
+
+## step1-2612271422c7f2fc-26
+- In 185 patients with focal brain damage, those with parietal damage, and above all right parietal damage, scored worst on copying drawings (constructional apraxia). Villa et al., Constructive disabilities in focal brain-damaged patients, Neuropsychologia 1986 <https://pubmed.ncbi.nlm.nih.gov/3774135/>
+- Image from rad1-261227001218c-014: Image: Mandal S et al. (2021), CC BY, via PubMed Central (PMC8318614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8318614>. Published caption: "MRI (Axial View) Showing the Homogenous Lesion in the Right Parietal Lobe"
+
+## step1-2612271422c7f2fc-24
+- Osteocytes are the most abundant cells of bone and the only cells embedded in its mineral matrix. Schneider et al., Towards quantitative 3D imaging of the osteocyte lacuno-canalicular network, Bone 2010 <https://pubmed.ncbi.nlm.nih.gov/20691297/>
+- Image from rad1-2612270129bb7-069: Image: Hashmi H et al. (2018), CC BY, via PubMed Central (PMC5977054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5977054>. Published caption: "MRI brain showing calvarial mass lesion extending intracranially."
+
+## step1-2612271422c7f2fc-15
+- The diencephalon gives rise to the thalami, hypothalamus, optic cups and neurohypophysis. StatPearls chapter on brain embryology (NBK563181) <https://www.ncbi.nlm.nih.gov/sites/books/NBK563181/>
+- Image from rad1-26122700211e5-018: Image: Jdidia NB et al. (2021), CC BY, via PubMed Central (PMC8817192). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8817192>. Published caption: "bilateral and symmetrical flair hyperintensity on the dorsomedial thalami"
+
+## step1-2612271422c7f2fc-23
+- The ventricular system of the brain develops from the lumen of the neural tube. Lowery and Sive, Totally tubular: the mystery behind function and origin of the brain ventricular system, BioEssays 2009 <https://pubmed.ncbi.nlm.nih.gov/19274662/>
+- Image from rad1-2612270148148-035: Image: Vaswani AK et al. (2014), CC BY, via PubMed Central (PMC4062848). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4062848>. Published caption: "Postcontrast T1WI shows only dilated ventricles with no evidence of meningeal enhancement."
+
+## step1-2612271422c7f2fc-03
+- After an infarct of the pons, both middle cerebellar peduncles can become bright on T2 because the pontocerebellar fibers that run through them degenerate. Shen et al., Bilateral wallerian degeneration of the middle cerebellar peduncles, J Neurol Sci 2018 <https://pubmed.ncbi.nlm.nih.gov/29627018/>
+- Image from rad1-2612270034f1f-050: Image: Khair AM et al. (2022), CC BY, via PubMed Central (PMC9023167). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9023167>. Published caption: "Case 2: T2/FLAIR hyperintense lesions in the middle cerebellar peduncles with extension to the cerebellar white matter. FLAIR: fluid-attenuated inversion recovery"
+
+## step1-2612271422c7f2fc-02
+- The superficial territory of the middle cerebral artery includes the greater part of the lateral surface of the cerebral hemisphere. Gonzalez Delgado M, Bogousslavsky J. Superficial middle cerebral artery territory infarction. 2012 <https://pubmed.ncbi.nlm.nih.gov/22377875/>
+- Image from rad1-26122701481a3-009: Image: Namad T et al. (2016), CC BY, via PubMed Central (PMC4856506). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4856506>. Published caption: "Brain MRI (axial section, injected T1-weighted sequence) showing a huge right temporal mass, taking contrast heterogeneously, with a shift of the midline"
+
+## step1-2612271422c7f2fc-27
+- In the central nervous system, myelination is carried out by oligodendrocytes. Regulators of oligodendrocyte differentiation <https://pubmed.ncbi.nlm.nih.gov/38503504/>
+- Image from rad1-2612270048fb6-039: Image: Kumar P et al. (2006), CC BY, via PubMed Central (PMC2913650). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2913650>. Published caption: "T2W axial image at the level of the centrum semi-ovale. Confluent and discrete T2 hyperintense lesions are seen in the subcortical white matter with the involvement of ‘u’ fibres bilaterally in an asymmetrical distribution."
+
+## step1-2612271422c7f2fc-12
+- The bones of the cranial base form by endochondral ossification: a cartilage plate called the chondrocranium forms first and is replaced by bone. Belli et al., Sphenoidal-clival neoformation: an endoscopic approach, J Craniofac Surg 2012 <https://pubmed.ncbi.nlm.nih.gov/22421822/>
+- Image from rad1-2612270110fdf-050: Image: Abdul-Hussein A et al. (2007), CC BY, via PubMed Central (PMC1994955). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1994955>. Published caption: "Magnetic Resonance Imaging of the Brain: a large mass in the clivus extending anteriorly to involve the nasopharynx and sphenoid sinus and posteriorly to destroy the clivus and lie anterior to the pons."
+
+## step1-2612271422c7f2fc-14
+- Dopamine neurons of the ventral midbrain form the nigrostriatal pathway, which starts in the substantia nigra and ends in the striatum. Mishra et al., Molecular Determinants of A9 Dopaminergic Neurons, Neuromolecular Med 2025 <https://pubmed.ncbi.nlm.nih.gov/40397062/>
+- Image from rad1-26122700274d4-011: Image: Navarro-Ballester A et al. (2021), CC BY, via PubMed Central (PMC8351525). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351525>. Published caption: "Magnetic resonance imaging of the brain.Brain magnetic resonance T2‐weighted‐FLAIR (fluid‐attenuated inversion recovery) imaging coronal section shows hyperintensity in the midbrain (arrow)."
+
+## step1-2612271422883f27-23
+- The putamen, globus pallidus and internal capsule are supplied by the lateral lenticulostriate arteries. Ture et al., Arteries of the insula, J Neurosurg 2000 <https://pubmed.ncbi.nlm.nih.gov/10761659/>
+- Image from rad1-2612270005409-008: Image: Singh T et al. (2018), CC BY, via PubMed Central (PMC6150751). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6150751>. Published caption: "MRI brain axial T2 FLAIR sequence showing hyperintensities in bilateral basal ganglia.MRI: Magnetic resonance imaging; FLAIR: Fluid attenuated inversion recovery."
+
+## step1-2612271422883f27-02
+- Climbing fibers come from the inferior olive and supervise plasticity at the synapses between parallel fibers and Purkinje cells in the cerebellum. D'Angelo, Physiology of the cerebellum, Handb Clin Neurol 2018 <https://pubmed.ncbi.nlm.nih.gov/29903454/>
+- Image from rad1-26122700211e5-001: Image: Sethi P et al. (2017), CC BY, via PubMed Central (PMC5573036). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5573036>. Published caption: "MRI of the brain (coronal view) shows a right cerebellar ring-enhancing lesion.MRI of the brain from a vertical, frontal plan (coronal view) showing a large (25.3 mm diameter) ring-enhancing lesion in the patient's cerebellum, which is indicated by the arrow. MRI - magnetic resonance imaging."
+
+## step1-2612271422883f27-28
+- Central diabetes insipidus results from disease of the hypothalamus, pituitary stalk or posterior pituitary that lowers the synthesis or release of vasopressin. Farrell, Neuroimaging of central diabetes insipidus <https://pubmed.ncbi.nlm.nih.gov/34238459/>
+- In central diabetes insipidus, large volumes of dilute urine are passed because of vasopressin deficiency. <https://pubmed.ncbi.nlm.nih.gov/32646670/>
+- Image from rad1-2612262337178-040: Image: Dabbous Z et al. (2021), CC BY, via PubMed Central (PMC8428511). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428511>. Published caption: "Case 2. Magnetic resonance image of the pituitary gland showing a mass lesion infiltrating the pituitary stalk."
+
+## step1-2612271422883f27-14
+- The facial nerve emerges from the facial nerve nucleus in the pons. Toulgoat et al., Facial nerve: from anatomy to pathology, Diagn Interv Imaging 2013 <https://pubmed.ncbi.nlm.nih.gov/23891166/>
+- Image from rad1-2612262355796-009: Image: Lodhi U et al. (2016), CC BY, via PubMed Central (PMC4906176). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906176>. Published caption: "A 35-year-old male with contrast-enhanced axial T1 image showing an expansile heterogeneous patchy enhancement within the pons (arrow)."
+
+## step1-2612271422883f27-20
+- The perforant pathway is the projection from the entorhinal cortex to the dentate gyrus and other fields of the hippocampal formation. Witter, The perforant path: projections from the entorhinal cortex to the dentate gyrus, Prog Brain Res 2007 <https://pubmed.ncbi.nlm.nih.gov/17765711/>
+- Image from rad1-2612270148b85-067: Image: Otiniano-Sifuentes R et al. (2020), CC BY, via PubMed Central (PMC7843919). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7843919>. Published caption: "Brain MRI FLAIR protocol, showing signal hyperintensity, and atrophy at the mesial temporal level and bilateral hippocampi."
+
+## step1-2612271422883f27-03
+- Cerebellar disease causes gait problems, dysmetria, intention tremor, dysdiadochokinesia, dysarthria and nystagmus. Serrallach et al., Neuroimaging in cerebellar ataxia in childhood: a review, J Neuroimaging 2022 <https://pubmed.ncbi.nlm.nih.gov/35749078/>
+- Image from rad1-26122700274d4-041: Image: Rajapakse P et al. (2021), CC BY, via PubMed Central (PMC8319755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8319755>. Published caption: "MRI brain with contrast showing a non-enhancing mass-like lesion in the left cerebellum."
+
+## step1-2612271422883f27-11
+- More than 95% of the neurons in the striatum are GABAergic medium-sized spiny neurons. Matamales et al., Striatal medium-sized spiny neurons, PLoS One 2009 <https://pubmed.ncbi.nlm.nih.gov/19274089/>
+- Image from rad1-2612270129bb7-026: Image: Katyal N et al. (2018), CC BY, via PubMed Central (PMC5898835). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5898835>. Published caption: "Magnetic resonance imaging (MRI) fluid-attenuated inversion recovery (FLAIR) imaging. Increased signal intensity in the left caudate head on T2 FLAIR imaging."
+
+## step1-2612271422883f27-13
+- The third and fourth cranial nerves travel within the dural covering of the cavernous sinus to the superior orbital fissure. Johnston, Parasellar syndromes, Curr Neurol Neurosci Rep 2002 <https://pubmed.ncbi.nlm.nih.gov/12169223/>
+- Image from rad1-26122700592be-040: Image: Saifudheen K et al. (2011), CC BY, via PubMed Central (PMC3420747). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3420747>. Published caption: "Coronal T1-weighted contrast image shows enhancing lesion in the cavernous sinus bilaterally with sphenoid sinus fullness (black arrow)."
+
+## step1-2612271422883f27-25
+- Lesions of the left posterior parietal lobule (angular gyrus) can cause Gerstmann syndrome: left-right disorientation, acalculia, finger agnosia and agraphia. Vallar, Spatial neglect, Balint-Homes' and Gerstmann's syndrome, and other spatial disorders, CNS Spectr 2007 <https://pubmed.ncbi.nlm.nih.gov/17603404/>
+- Image from rad1-2612270110f8b-008: Image: Shrestha S et al. (2020), CC BY, via PubMed Central (PMC7752560). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752560>. Published caption: "Contrast MRI brain showing a large heterogeneous enhancing lesion in left parieto‐occipital region reaching up to ventricle"
+
+## step1-2612271422883f27-12
+- The thalamus holds glutamatergic relay cells that project to the cortex and interact with GABA cells of the reticular nucleus. Jones, Thalamic organization and function after Cajal, Prog Brain Res 2002 <https://pubmed.ncbi.nlm.nih.gov/12143393/>
+- Image from rad1-2612270034f1f-025: Image: Solmaz S et al. (2015), CC BY, via PubMed Central (PMC4805320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4805320>. Published caption: "Axial fluid-attenuated inversion recovery magnetic resonance imaging images of the brain demonstrating the increased signal at the medial parts of both thalami."
+
+## step1-2612271422883f27-08
+- The anterior inferior cerebellar artery supplies the middle cerebellar peduncle, lower pons, upper medulla and front lower part of the cerebellum. Pandian et al., Infarct of the Middle Cerebellar Peduncle Mimicking Bell's Palsy, Cureus 2024 <https://pubmed.ncbi.nlm.nih.gov/39310426/>
+- Image from rad1-261227004912c-005: Image: Chandran CJ et al. (2010), CC BY, via PubMed Central (PMC2924518). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2924518>. Published caption: "Axial T2 image showing hyperintensity in the right pons and cerebellum"
+
+## step1-2612271422883f27-27
+- The anterior and mediodorsal nuclei of the thalamus are part of the networks that support memory, and thalamic infarcts can cause amnesia. Nishio, Neuroanatomical networks supporting memory, Brain Nerve 2015 <https://pubmed.ncbi.nlm.nih.gov/26618762/>
+- A small left thalamic infarct with damage to the intralaminar and medial nuclei caused a memory disturbance. <https://pubmed.ncbi.nlm.nih.gov/1417513/>
+- Image from rad1-2612270003ea2-019: Image: Wang J et al. (2013), CC BY, via PubMed Central (PMC3677012). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3677012>. Published caption: "Diffusion-weighted imaging performed six days after the admission showed a larger area of high signal intensity bilaterally in paramedian thalami than before."
+
+## step1-2612271422883f27-26
+- The mammalian pineal gland works only if its sympathetic nerve supply from the superior cervical ganglion is intact. Csernus and Mess, Biorhythms and pineal gland, Neuro Endocrinol Lett 2003 <https://pubmed.ncbi.nlm.nih.gov/15073565/>
+- Image from rad1-2612270148148-093: Image: Lim JW et al. (2010), CC BY, via PubMed Central (PMC2964789). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2964789>. Published caption: "T1-weighted gadolinium-enhanced axial magnetic resonance (MR) images (B) showing an inhomogenous enhancing mass in the pineal gland"
+
+## step1-2612271422883f27-06
+- The posterior cerebral artery supplies the ventrolateral thalamus through branches such as the thalamogeniculate arteries. Georgiadis AL et al. Anatomy of sensory findings in patients with posterior cerebral artery territory infarction. 1999 <https://pubmed.ncbi.nlm.nih.gov/10404985/>
+- Image from rad1-2612270055545-017: Image: Şenol Ö et al. (2016), CC BY, via PubMed Central (PMC5075467). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5075467>. Published caption: "T1-weighted axial MR image with contrast showing a thalamic ring-enhancing lesion in the left side of the brain"
+
+## step1-2612271422bfbd5b-00
+- A spontaneous intracerebral hemorrhage is a blood clot that arises in the brain parenchyma. Fewel et al., Spontaneous intracerebral hemorrhage: a review, Neurosurg Focus 2003 <https://pubmed.ncbi.nlm.nih.gov/15344894/>
+- Image from rad1-dx-014: Image: Carvalho JA et al. (2021), CC BY, via PubMed Central (PMC8786574). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8786574>. Published caption: "Cranial CT scan showing an acute intracerebral haemorrhage with vasogenic edema"
+
+## step1-2612271422bfbd5b-16
+- Hearing loss is among the most common presenting symptoms of tumors in the cerebellopontine angle and internal auditory canal. Pediatric cerebellopontine angle and internal auditory canal tumors, 2013 <https://pubmed.ncbi.nlm.nih.gov/23909617/>
+- Image from rad1-2612270148932-009: Image: Dejam D et al. (2021), CC BY, via PubMed Central (PMC8556764). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8556764>. Published caption: "Preoperative T1-weighted MRI with contrast demonstrating right CPA mass indicated by the red arrow. CPA, cerebellopontine angle"
+
+## step1-2612271422bfbd5b-14
+- Limb ataxia from a stroke of the cerebellum usually lies on the same side as the lesion. Deluca et al., Hemi- and monoataxia in cerebellar hemispheres and peduncles stroke lesions, Cerebellum 2012 <https://pubmed.ncbi.nlm.nih.gov/22351351/>
+- Image from rad1-2612270034181-003: Image: Parekh R et al. (2014), CC BY, via PubMed Central (PMC4248556). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4248556>. Published caption: "Magnetic resonance imaging of the brain showing ring enhancing lesion in the left cerebellum with mass effect on the fourth ventricle, on initial presentation."
+
+## step1-2612271422bfbd5b-18
+- Damage to the hippocampi on both sides, in the medial temporal lobes, causes severe anterograde amnesia. Servais A et al. Subjective experience in three patients with severe amnesia <https://pmc.ncbi.nlm.nih.gov/articles/PMC13474263>
+- Image from rad1-26122700355ad-013: Image: Nakashima K et al. (2022), CC BY, via PubMed Central (PMC8758326). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8758326>. Published caption: "FLAIR image of brain MRI after development of neurological symptoms reveals high-intensity area in bilateral temporal lobes (red arrowheads)."
+
+## step1-2612271422bfbd5b-23
+- Mass lesions in the cerebellum can compress the fourth ventricle and cause hydrocephalus. Akhaddar et al., Cerebellar abscesses secondary to occipital dermoid cyst with dermal sinus, Surg Neurol 2002 <https://pubmed.ncbi.nlm.nih.gov/12480239/>
+- Image from rad1-261226232956d-026: Image: Judd O et al. (2009), CC BY, via PubMed Central (PMC2809469). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2809469>. Published caption: "MRI of brain. Note space occupying lesions to cerebellum."
+
+## step1-2612271422bfbd5b-15
+- A sellar tumor that extended above the sella and pressed on the optic chiasm caused progressive bitemporal hemianopia. Vezzosi et al., Primary sellar melanocytic tumor, Pituitary 2009 <https://pubmed.ncbi.nlm.nih.gov/18034307/>
+- Image from rad1-26122701481a3-070: Image: Al-Sharafi BA et al. (2013), CC BY, via PubMed Central (PMC3806158). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806158>. Published caption: "MRI sagittal view (T1-weighted with IV contrast) showing an enhanced sellar and suprasellar mass 2.2 × 2.2 × 2.4 cm (approximately 2.5 years before developing pituitary apoplexy in November 2005)."
+
+## step1-2612271422bfbd5b-19
+- An infarct of the caudate nucleus can cause chorea of the opposite limbs. Saris, Chorea caused by caudate infarction, Arch Neurol 1983 <https://pubmed.ncbi.nlm.nih.gov/6615294/>
+- Damage to both caudate nuclei has been reported with chorea on both sides. <https://pubmed.ncbi.nlm.nih.gov/31199214/>
+- Image from rad1-2612270054d22-026: Image: Lucas SB et al. (2021), CC BY, via PubMed Central (PMC8047670). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047670>. Published caption: "Case 12: Brain MR imaging (axial T2-weighted image) demonstrating multiple confluent white matter hyperintensities. There are significant hyperintensities bilaterally in the caudate, partly extending into the adjacent anterior putamen but sparing the thalami. The genu of corpus callosum is strikingly spared but the splenium/posterior body shows hyperintensities."
+
+## step1-2612271422bfbd5b-10
+- Tumors of the cerebellopontine angle can disturb cranial nerves V to VIII, depending on where they lie. Nakamura et al., Facial and cochlear nerve function after surgery of cerebellopontine angle meningiomas, Neurosurgery 2005 <https://pubmed.ncbi.nlm.nih.gov/15987543/>
+- Symptoms of cerebellopontine angle tumors include hearing deficit and facial nerve dysfunction. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7881946/>
+- Image from rad1-2612270054d22-007: Image: Arthurs BJ et al. (2009), CC BY, via PubMed Central (PMC2803477). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803477>. Published caption: "Post-treatment MRI. Most recent enhanced T1-axial MRI of the brain showing an enhancing lesion of the left cerebellopontine angle with a smaller maximum diameter than prior to gamma knife treatment."
+
+## step1-2612271422bfbd5b-29
+- The thalamus forms from the diencephalon, whose cavity becomes the third ventricle. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700>
+- The thalamus is the major derivative of the diencephalon. <https://pmc.ncbi.nlm.nih.gov/articles/PMC3349951>
+- Image from rad1-2612270033928-003: Image: Salam A et al. (2008), CC BY, via PubMed Central (PMC2278152). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2278152>. Published caption: "MRI Head showing bilateral symmetrical lesions in both thalami giving high signal changes on T2 weighted images."
+
+## step1-2612271422bfbd5b-17
+- Patients with callosal lesions show that the splenium transfers picture and letter information between the hemispheres. Suzuki et al., Dissociation of letter and picture naming resulting from callosal disconnection, Neurology 1998 <https://pubmed.ncbi.nlm.nih.gov/9818866/>
+- Image from rad1-261227012805a-002: Image: Al-Hameed M et al. (2020), CC BY, via PubMed Central (PMC7746315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7746315>. Published caption: "Sagittal pre-contrast T1-weighted MRI of the brain. Sagittal pre-contrast T1-weighted MRI of the brain demonstrates a hyperintense lesion (red arrows) along the anterior and posterior aspects of the superior margin of the corpus callosum, curving around the splenium. Additionally, there is associated splenial hypoplasia (blue arrow) of the corpus callosum."
+
+## step1-2612271422bfbd5b-27
+- Swallowing is controlled by a pattern generator in the dorsal medulla that activates the nucleus ambiguus, whose neurons supply the pharynx. Martino et al., Dysphagia in a patient with lateral medullary syndrome, Gastroenterology 2001 <https://pubmed.ncbi.nlm.nih.gov/11487551/>
+- Image from rad1-2612270013fb3-069: Image: Kunieda K et al. (2021), CC BY, via PubMed Central (PMC7981674). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981674>. Published caption: "Magnetic resonance imaging 14 mo after onset. T2‐weighted image showing high intensity and confined to a small region of the left dorsolateral medulla (yellow arrow)"
+
+## step1-2612271422bfbd5b-21
+- The cavities within the telencephalon develop into the lateral ventricles. Comprehensive review of the cerebral aqueduct: anatomy, embryology, imaging, genetics, molecular, and pathology (PMC13291700) <https://pmc.ncbi.nlm.nih.gov/articles/PMC13291700>
+- The striatum is thought to form from swellings in the ventral telencephalon, the ganglionic eminences. <https://pubmed.ncbi.nlm.nih.gov/9579790/>
+- Image from rad1-2612270148932-005: Image: Abdelghany M et al. (2014), CC BY, via PubMed Central (PMC3970396). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3970396>. Published caption: "Coronal T1 postcontrast demonstrates enhancement in the left putamen and right caudothalamic groove."
+
+## step1-2612271422bfbd5b-09
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
+- Image from rad1-26122701488a3-033: Image: Murthy A et al. (2013), CC BY, via PubMed Central (PMC5358249). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5358249>. Published caption: "Necrotic left thalamic rim enhancing mass measuring about 2.5 × 2.3 cm."
+
+## step1-2612271422bfbd5b-02
+- Lesions of both hippocampi cause persistent anterograde amnesia, with loss of the ability to retain new information. Kostic, Bilateral hippocampal infarction and amnesia <https://pubmed.ncbi.nlm.nih.gov/26226729/>
+- Image from rad1-2612270148fb2-098: Image: Vedes E et al. (2012), CC BY, via PubMed Central (PMC3336236). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3336236>. Published caption: "T2-weighted image on the coronal plane showing cortico-subcortical bilateral hyperintensity involving the mesiotemporal region, including amygdala and hippocampi with sulci and temporal horns enlargement."
+
+## step1-26122714222897b0-14
+- Acquired injury of the lower inner prefrontal cortex causes disrupted social behavior and poor personal judgment. Adida et al. Decision-making and schizophrenia (review) <https://pubmed.ncbi.nlm.nih.gov/22212839/>
+- Image from rad1-2612270048b26-005: Image: Mansour A et al. (2014), CC BY, via PubMed Central (PMC4331827). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331827>. Published caption: "Axial post-contrast T1WI shows a slit-like center (white arrow) in an otherwise intensely, solidly contrast-enhancing mass in the right frontal white-matter. The mass causes little mass-effect relative to its large size."
+
+## step1-26122714222897b0-29
+- A suprasellar craniopharyngioma can compress the optic chiasm and cause bitemporal hemianopia. Overly 2009, Bitemporal hemianopia arising from a suprasellar craniopharyngioma <https://pubmed.ncbi.nlm.nih.gov/19861217/>
+- Image from rad1-2612270043fbd-003: Image: Kwang Sheng N et al. (2022), CC BY, via PubMed Central (PMC9375858). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9375858>. Published caption: "Coronal cut of the T2-weighted magnetic resonance imaging showed a well-defined hyperintense mass at the suprasellar area compressing the adjacent brain structure (red arrow)."
+
+## step1-26122714222897b0-20
+- Hearing loss is among the most common presenting symptoms of tumors in the cerebellopontine angle and internal auditory canal. Pediatric cerebellopontine angle and internal auditory canal tumors, 2013 <https://pubmed.ncbi.nlm.nih.gov/23909617/>
+- Image from rad1-2612270148d27-003: Image: Suga T et al. (2021), CC BY, via PubMed Central (PMC7981949). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981949>. Published caption: "MRI image. Axial magnetic resonance image shows a 30 mm×30 mm well-defined mass involving the right cerebellopontine angle"
+
+## step1-26122714222897b0-19
+- The corpus callosum is the main commissure between the hemispheres, and its fibers cross to join matching areas of cortex. Fabri et al., Functional topography of the corpus callosum as revealed by fMRI and behavioural studies, Neuropsychologia 2023 <https://pubmed.ncbi.nlm.nih.gov/36906223/>
+- Image from rad1-26122700136a0-087: Image: Kalia V et al. (2010), CC BY, via PubMed Central (PMC2963744). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2963744>. Published caption: "Axial T2W MRI of the brain shows symmetric areas of hyperintensity involving the splenium of the corpus callosum (arrow)"
+
+## step1-26122714222897b0-02
+- Damage to the ventral posterior nuclei of the thalamus causes sensory loss on the opposite side of the body. Schmahmann, Vascular syndromes of the thalamus, Stroke <https://pubmed.ncbi.nlm.nih.gov/12933968/>
+- Patients with one-sided thalamic lesions had sensory loss on the opposite side. <https://pubmed.ncbi.nlm.nih.gov/8190279/>
+- Image from rad1-2612262319dac-006: Image: Hassanzadeh Rad A et al. (2017), CC BY, via PubMed Central (PMC5329764). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5329764>. Published caption: "The coronal view of brain MRI with bilateral signal intensity in both thalamus"
+
+## step1-26122714222897b0-05
+- Predominant leg weakness is attributed to damage in the paracentral lobule, the motor area next to the midline. Toyoda, Anterior cerebral artery and Heubner's artery territory infarction, Front Neurol Neurosci 2012 <https://pubmed.ncbi.nlm.nih.gov/22377877/>
+- Image from rad1-261227014824b-013: Image: Hanna R et al. (2020), CC BY, via PubMed Central (PMC7734695). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7734695>. Published caption: "Mass measuring 5.5 x 3 x 3 cm, abutting and likely invading the midline superior sagittal sinus and the premotor and motor strip on the left. Heterogeneous enhancement with areas of somewhat decreased signal noted within it. Lobulated, with fairly well-defined margins."
+
+## step1-26122714222897b0-03
+- Patients with lesions of the globus pallidus on both sides had dystonia, parkinsonism or abulia. Munchau et al., Unilateral lesions of the globus pallidus, J Neurol Neurosurg Psychiatry 2000 <https://pubmed.ncbi.nlm.nih.gov/10990510/>
+- Image from rad1-26122701488a3-007: Image: Christopher R et al. (2008), CC BY, via PubMed Central (PMC2771954). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2771954>. Published caption: "MRI (T2W) in a 12- year old boy with methylmalonic acidemia. Note the bilateral symmetrical hyperintensities involving the medial globus pallidi"
+
+## step1-26122714222897b0-12
+- The Purkinje cells and the deep nuclei of the cerebellum arise from the ventricular zone of the alar plate of the metencephalon. ten Donkelaar, Development and developmental disorders of the human cerebellum (2003) <https://pubmed.ncbi.nlm.nih.gov/14504962/>
+- Image from rad1-2612261525fd4-032: Image: Jiang T et al. (2016), CC BY, via PubMed Central (PMC4983054). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4983054>. Published caption: "Image of the right cerebellar tumor, with moderate enhancement"
+
+## step1-26122714222897b0-00
+- A subdural hematoma actually forms within the dura, where bleeding continues into the dural border cell layer. Miller JD, Nader R. Acute subdural hematoma from bridging vein rupture. J Neurosurg 2014 <https://pubmed.ncbi.nlm.nih.gov/24313607/>
+- Image from rad1-2612262041548-052: Image: Oudghiri N et al. (2014), CC BY, via PubMed Central (PMC4372310). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4372310>. Published caption: "Computerized tomography scan of the head demonstrating a midline shift and a large left sided subdural hematoma"
+
+## step1-26122714222897b0-16
+- Cortical blindness is loss of vision in both eyes with a normal eye exam and normal pupils, caused by lesions of both occipital lobes. Vision disorders of central origin, J Fr Ophtalmol <https://pubmed.ncbi.nlm.nih.gov/12527835/>
+- Image from rad1-2612270042b20-002: Image: Rawat A et al. (2020), CC BY, via PubMed Central (PMC7873890). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7873890>. Published caption: "Magnetic resonance imaging shows T2-weighted cortical and subcortical hyperintensities in bilateral occipital region."
+
+## step1-26122714222897b0-10
+- Infarction of the base of the pons on both sides causes weakness of all four limbs, with trouble speaking and swallowing. Kim et al., Recurrent pontine base infarction: a controlled study, Cerebrovasc Dis 2002 <https://pubmed.ncbi.nlm.nih.gov/12011550/>
+- Corticospinal fibers pass through the base of the pons. <https://pubmed.ncbi.nlm.nih.gov/15852473/>
+- Image from rad1-26122700355ad-041: Image: van Burgel ND et al. (2010), CC BY, via PubMed Central (PMC3009961). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009961>. Published caption: "DUAL TSE at presentation with a diffuse lesion located centrally in the pons."
+
+## step1-26122714222897b0-18
+- Venous blood of the brain commonly drains through the transverse and sigmoid sinuses to the jugular bulb. Radoi et al., Bilateral absence of the transverse sinuses, Folia Morphol 2022 <https://pubmed.ncbi.nlm.nih.gov/34308541/>
+- Image from rad1-2612270129fbf-035: Image: Lakhkar B et al. (2010), CC BY, via PubMed Central (PMC2823148). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823148>. Published caption: "MRI T1W image showing iso- to hyperintense area in the region of right sigmoid sinus (arrow)"

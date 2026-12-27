@@ -572,3 +572,59 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612271352bae987-10
 - Ovarian vein thrombosis is explained by the Virchow triad: a hypercoagulable state, venous stasis and endothelial trauma. Ovarian vein thrombosis mimicking acute abdomen: a case report and literature review <https://pubmed.ncbi.nlm.nih.gov/22196690/>
 - Image from rad1-26122617150d7-048: Image: Kumar A et al. (2021), CC BY, via PubMed Central (PMC8257459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8257459>. Published caption: "Computerized tomography of abdomen showing enlarged and thrombosed right ovarian vein"
+
+## step1-2612271422a3aef6-02
+- In tubal pregnancy, trophoblast invasion may penetrate the tubal wall, which ultimately leads to rupture of the fallopian tube. von Rango et al., Apoptosis of extravillous trophoblast cells <https://pubmed.ncbi.nlm.nih.gov/14580375/>
+- Image from rad1-dx-092: Image: Helmy S et al. (2015), CC BY, via PubMed Central (PMC4489732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4489732>. Published caption: "Ultrasound image of a right tubal ectopic pregnancy at 6+2 weeks gestation.A gestation sac is seen adjacent to the right ovary."
+
+## step1-2612271422a3aef6-11
+- Unicornuate uterus with a rudimentary horn is a consequence of arrested development of one of the two Müllerian ducts. Delić R, Pregnancy in a Unicornuate Uterus with Non-Communicating Rudimentary Horn <https://pubmed.ncbi.nlm.nih.gov/34113213/>
+- Image from rad1-2612270054d22-039: Image: Aziz MU et al. (2015), CC BY, via PubMed Central (PMC4641280). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4641280>. Published caption: "Unicornuate Uterus."
+
+## step1-2612271422a3aef6-24
+- Fetal urine and lung fluid are the two primary sources of amniotic fluid in late gestation. Physiology of amniotic fluid volume regulation, 1997 <https://pubmed.ncbi.nlm.nih.gov/9199840/>
+- Image from rad1-2612262354373-026: Image: Jutur PS et al. (2010), CC BY, via PubMed Central (PMC2890924). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890924>. Published caption: "Coronal USG of the fetal kidneys shows bilateral echogenic enlarged kidneys (arrows)"
+
+## step1-2612271422a3aef6-08
+- In pelvic congestion syndrome, absent or incompetent venous valves lead to venous insufficiency with backward flow in the pelvic veins. StatPearls, Pelvic Congestion Syndrome <https://www.statpearls.com/point-of-care/26856>
+- Image from rad1-2612262246b51-038: Image: Fisahn C et al. (2016), CC BY, via PubMed Central (PMC5101106). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5101106>. Published caption: "Intrauterine venography. Enlarged left ovarian vein (arrow) and huge ovarian varix (within circle)"
+
+## step1-2612271422a3aef6-23
+- The subarachnoid space, which is divided into cisterns, is filled with cerebrospinal fluid and separates the arachnoid from the pia. Adeeb N et al. The intracranial arachnoid mater: a comprehensive review. Childs Nerv Syst 2013 <https://pubmed.ncbi.nlm.nih.gov/22961357/>
+- Image from rad1-26122700274d4-047: Image: O'Sullivan C et al. (2017), CC BY, via PubMed Central (PMC5402237). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5402237>. Published caption: "Enlargement of the cisterna magna."
+
+## step1-2612271422a3aef6-15
+- An intrauterine device can perforate the uterus and migrate into the abdominal cavity. Al-Darwish AS et al., Intraperitoneal migration of an intrauterine device. J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/40727069/>
+- Image from rad1-2612270021e10-056: Image: Darlong LM et al. (2009), CC BY, via PubMed Central (PMC2734899). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2734899>. Published caption: "Migrated Cu-T in plain X-ray pelvis"
+
+## step1-2612271422a3aef6-18
+- Mature cystic teratomas of the ovary contain skin and other ectodermal tissue in almost all cases and are typically filled with sebaceous material, keratin and hair. Mature Cystic Teratoma: An Integrated Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC10093990/>
+- Image from rad1-dx-087: Image: Lee KH et al. (2016), CC BY, via PubMed Central (PMC4989355). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4989355>. Published caption: "Abdominal computed tomography findings. The imaging indicates a mature cystic teratoma of the left ovary and right subhepatic space"
+
+## step1-2612271422a3aef6-29
+- Amniotic fluid recirculates by fetal swallowing and absorption through the fetal gastrointestinal tract. Assessment of Amniotic Fluid Volume in Pregnancy, Radiographics 2023 <https://pubmed.ncbi.nlm.nih.gov/37200220/>
+- Image from rad1-2612270005409-062: Image: Page R et al. (2014), CC BY, via PubMed Central (PMC4283398). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4283398>. Published caption: "Ultrasound image demonstrating intra-abdominal loops of bowel dilatation in fetal gastroschisis at 33 weeks of gestation."
+
+## step1-2612271422a3aef6-09
+- A pseudoaneurysm forms when the wall of an artery is disrupted, for example the internal maxillary artery. Cogollo 2021, internal maxillary artery pseudoaneurysm <https://pubmed.ncbi.nlm.nih.gov/34118557/>
+- Image from rad1-2612262157df4-078: Image: Damodharan K (2016), CC BY, via PubMed Central (PMC6195931). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195931>. Published caption: "Coronal maximum intensity projection reconstructed images of the CT angiogram clearly demonstrates the pseudoaneurysm of the ascending portion of the right uterine artery (short arrow) compared with normal appearance of the left uterine artery (curved arrow). Long arrow indicates free fluid in the abdomen on the right side."
+
+## step1-2612271422889cc3-06
+- Benign ovarian teratomas arise from germ cells, often after an error of meiosis. Parrington et al., The origin of ovarian teratomas, J Med Genet 1984 <https://pubmed.ncbi.nlm.nih.gov/6363699/>
+- Image from rad1-26122619297a9-022: Image: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Axial CT image of a 37-year-old female with a mature cystic teratoma shows a rounded Rokitansky nodule (arrowheads) made up of fat and a tooth-like structure in a high-density cystic mass"
+
+## step1-2612271422889cc3-14
+- The stomach and intestines secrete gastrointestinal fluids and absorb nutrients and fluids. Aquaporin water channels in stomach and intestines, 2016 <https://pubmed.ncbi.nlm.nih.gov/27589719/>
+- Image from rad1-2612270148d27-037: Image: Silva P et al. (2015), CC BY, via PubMed Central (PMC4706883). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4706883>. Published caption: "Intestinal loop dilatation with 23 mm at 33rd week."
+
+## step1-2612271422889cc3-19
+- Fetal lung fluid secretion is, with fetal urine, one of the two primary sources of amniotic fluid in late gestation. Physiology of amniotic fluid volume regulation, 1997 <https://pubmed.ncbi.nlm.nih.gov/9199840/>
+- Image from rad1-2612270035d77-021: Image: Afzal S et al. (2019), CC BY, via PubMed Central (PMC6663057). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6663057>. Published caption: "Axial ultrasound of the fetal thorax shows bilateral enlarged echogenic lungs (a) and the centrally placed heart (solid white arrow)Echogenic normal placenta (p) is seen posteriorly; oligohydroamnios is also noted."
+
+## step1-2612271422889cc3-05
+- The contraceptive effect of intrauterine devices has been attributed in part to a foreign body reaction in the endometrium. Smith-McCune K et al., Differential Effects of the Hormonal and Copper Intrauterine Device on the Endometrial Transcriptome. 2020 <https://pmc.ncbi.nlm.nih.gov/articles/PMC7181869/>
+- Image from rad1-2612270148bae-002: Image: Shields HM et al. (2018), CC BY, via PubMed Central (PMC6280224). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6280224>. Published caption: "Case # 2, Mirena hormonal intrauterine device in uterus (arrow), CT of Abdomen."
+
+## step1-2612271422889cc3-24
+- The placenta is an endocrine organ that secretes peptide hormones, including human chorionic gonadotropin. Secretion of placental peptide hormones: functions and trafficking, 2025 <https://pubmed.ncbi.nlm.nih.gov/40575259/>
+- Image from rad1-26122701228ad-081: Image: Umazume T et al. (2011), CC BY, via PubMed Central (PMC3094260). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3094260>. Published caption: "Transabdominal ultrasound study. Placental parenchyma (asterisk) and dilated subchorionic vessels (arrows) at 35 weeks' gestation. These vessels are up to 2.5 centimeters in diameter."

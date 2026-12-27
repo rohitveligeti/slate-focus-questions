@@ -1,97 +1,105 @@
 {
  "run": "2612271422bc168f",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:06+00:00",
  "questions": {
-  "rad1-2612270055545-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-029": {
-   "status": "claimed"
-  },
   "rad1-2612270116d5a-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-013": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-016": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-014": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives a soft tissue lesion with no place"
   },
   "rad1-2612270148fb2-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-036": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives an enhancing mass with no place"
   },
   "rad1-2612270012860-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-005": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "anterior neck fluid, no organ or space stated"
   },
   "rad1-26122700353e0-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright area around the ear, tissue not stated and hard to place"
   },
-  "rad1-2612270048fb6-004": {
-   "status": "claimed"
+  "rad1-2612270128a91-019": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Auriculotemporal nerve; The auriculotemporal nerve also carries parotid sensation, so two answers can be defended"
   },
-  "rad1-2612270035d77-030": {
-   "status": "claimed"
+  "rad1-261226182996d-030": {
+   "status": "failed",
+   "note": "The stem says the patient 'has this MRI', but the caption says the image is a contrast-enhanced CT."
   },
-  "rad1-26122701223d8-075": {
-   "status": "claimed"
+  "rad1-2612270129fbf-032": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
-  "rad1-26122700136a0-049": {
-   "status": "claimed"
+  "rad1-2612262337178-017": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 37%"
   },
-  "rad1-26122701105c1-058": {
-   "status": "claimed"
+  "rad1-261227011001a-007": {
+   "status": "failed",
+   "note": "tester chose Sphenopalatine artery"
+  },
+  "rad1-2612262355a03-032": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 25%"
+  },
+  "rad1-2612270002330-053": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
+  },
+  "rad1-26122700286f3-029": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-01",
+   "fact": "optic-nerve-atrophy-6a0ff2"
+  },
+  "rad1-2612270122af5-014": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-06",
+   "fact": "masses-in-both-orbits-a0cb2c"
   },
   "rad1-2612262037211-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422bc168f-29",
+   "fact": "retropharyngeal-or-prevertebral-abscess-9e3a5b"
+  },
+  "rad1-2612262021965-009": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-19",
+   "fact": "bilateral-carotid-body-tumors-d58e48"
+  },
+  "rad1-26122701223d8-075": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-26",
+   "fact": "dislocation-of-the-jaw-joints-f3038e"
+  },
+  "rad1-2612270035d77-030": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-25",
+   "fact": "swollen-brachial-plexus-b150e3"
+  },
+  "rad1-2612270122988-020": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-15",
+   "fact": "tongue-mass-6a8e14"
+  },
+  "rad1-2612270122af5-036": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-11",
+   "fact": "mass-inside-the-eye-at-the-ciliary-body-3f316e"
+  },
+  "rad1-261227011001a-016": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-04",
+   "fact": "large-tongue-lesion-768cc8"
+  },
+  "rad1-26122701105c1-058": {
+   "status": "used",
+   "question": "step1-2612271422bc168f-28",
+   "fact": "subchondral-cysts-of-the-jaw-joint-c87c77"
   }
  }
 }

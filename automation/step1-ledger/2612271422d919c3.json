@@ -1,97 +1,123 @@
 {
  "run": "2612271422d919c3",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:07+00:00",
  "questions": {
-  "rad1-26122619297a9-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-004": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-032": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-023": {
-   "status": "claimed"
-  },
   "rad1-2612261613755-067": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-001": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the slice does not let a student name the swollen vessel as a coronary artery"
   },
   "rad1-2612270048b26-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "fetal scan, chambers cannot be identified by a student"
   },
   "rad1-2612262020e1a-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large heart with no cause in the caption"
   },
   "rad1-2612270122988-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "chamber cannot be named from this single unlabelled view"
   },
   "rad1-26122700552ed-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-056": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the dilatation is subtle, the measured right ventricle is smaller than the left"
   },
   "rad1-2612262354373-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings on one image, a caval mass and a septal defect"
+  },
+  "rad1-2612262333cd6-064": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 42%"
+  },
+  "rad1-2612262224c4e-001": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 44%"
+  },
+  "rad1-2612262124a08-042": {
+   "status": "failed",
+   "note": "also defensible: Moderator band"
+  },
+  "rad1-2612270110f7f-084": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Common pulmonary vein; finding not visible; The finding is not marked and only normal-structure labels are printed; a student cannot tell which labelled chamber or vessel is abnormal"
+  },
+  "rad1-26122621577a8-031": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-03",
+   "fact": "pulmonary-embolism-d11375"
+  },
+  "rad1-26122619297a9-012": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-00",
+   "fact": "pericardial-effusion-e6b17d"
+  },
+  "rad1-2612262242a77-050": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-02",
+   "fact": "tricuspid-valve-vegetation-948029"
+  },
+  "rad1-2612270128a91-011": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-22",
+   "fact": "large-mass-in-the-right-atrium-7de18c"
+  },
+  "rad1-2612270148932-038": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-20",
+   "fact": "coronary-sinus-defect-c9832e"
+  },
+  "rad1-26122702027e8-060": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-07",
+   "fact": "narrowing-of-the-proximal-left-anterior-16c7df"
+  },
+  "rad1-2612262135cc8-004": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-04",
+   "fact": "ascending-aortic-aneurysm-0b5fc7"
+  },
+  "rad1-261226232471b-080": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-05",
+   "fact": "coronary-artery-stenosis-c11de3"
+  },
+  "rad1-26122617256b0-028": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-27",
+   "fact": "large-filling-defect-in-the-left-atrium-b5db2f"
+  },
+  "rad1-26122622286c6-003": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-12",
+   "fact": "pericardial-effusion-2a9cb8"
+  },
+  "rad1-26122617295da-024": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-10",
+   "fact": "myocardial-infarction-daa960"
+  },
+  "rad1-26122621254a9-023": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-08",
+   "fact": "internal-carotid-artery-occlusion-64f12d"
+  },
+  "rad1-26122700274d4-022": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-28",
+   "fact": "large-mass-in-the-right-atrium-c4790f"
+  },
+  "rad1-2612270148b85-077": {
+   "status": "used",
+   "question": "step1-2612271422d919c3-23",
+   "fact": "abnormal-flow-from-the-aorta-to-the-pulm-31fca3"
   }
  }
 }

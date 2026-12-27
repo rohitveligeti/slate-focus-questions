@@ -1,97 +1,107 @@
 {
  "run": "2612271422a3aef6",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:12+00:00",
  "questions": {
-  "rad1-2612270042b20-034": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-045": {
-   "status": "claimed"
-  },
-  "rad1-dx-092": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-099": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-073": {
-   "status": "claimed"
-  },
   "rad1-2612262124a08-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type and exact organ not stated"
   },
   "rad1-2612270122af5-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-039": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-076": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "procedural leak of contrast"
   },
   "rad1-2612270148b85-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "lost surgical wire"
   },
   "rad1-2612270045296-064": {
-   "status": "claimed"
-  },
-  "rad1-dx-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "rectum hard to name on this slice"
   },
   "rad1-2612270021e10-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uterine mass, cause not stated"
   },
   "rad1-261227014804b-100": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cervix hard to recognize"
   },
   "rad1-2612270129fbf-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "adnexal mass, organ not stated"
   },
-  "rad1-26122700545a0-075": {
-   "status": "claimed"
+  "rad1-2612262224c4e-074": {
+   "status": "failed",
+   "note": "tester chose Endometrial glands within muscle; finding not visible; Irregular cavity with venous intravasation fits genital tuberculosis as well as adenomyosis, so two answers can be defended"
+  },
+  "rad1-261227012805a-073": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Endometrial glands within muscle; Fibroid and focal adenomyosis cannot be separated reliably on this image"
+  },
+  "rad1-26122700211e5-077": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
+  },
+  "rad1-26122615209e0-064": {
+   "status": "failed",
+   "note": "also defensible: Bundles of bland smooth muscle"
+  },
+  "rad1-2612270013f13-026": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-dx-092": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-02",
+   "fact": "ruptured-ectopic-pregnancy-beceb3"
+  },
+  "rad1-2612270054d22-039": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-11",
+   "fact": "unicornuate-uterus-fa5bf9"
+  },
+  "rad1-2612262354373-026": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-24",
+   "fact": "enlarged-bright-kidneys-in-a-fetus-a280a7"
+  },
+  "rad1-2612262246b51-038": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-08",
+   "fact": "pelvic-congestion-syndrome-d3684b"
+  },
+  "rad1-26122700274d4-047": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-23",
+   "fact": "subarachnoid-hemorrhage-225e7f"
+  },
+  "rad1-2612270021e10-056": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-15",
+   "fact": "intrauterine-device-outside-the-uterus-ef1018"
+  },
+  "rad1-dx-087": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-18",
+   "fact": "mature-cystic-teratoma-e4d6f0"
   },
   "rad1-2612270005409-062": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422a3aef6-29",
+   "fact": "dilated-fetal-bowel-loops-21000e"
+  },
+  "rad1-2612262157df4-078": {
+   "status": "used",
+   "question": "step1-2612271422a3aef6-09",
+   "fact": "pseudoaneurysm-beside-the-jaw-ea0754"
   }
  }
 }

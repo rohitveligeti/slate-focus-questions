@@ -1,97 +1,108 @@
 {
  "run": "2612271422b4bae8",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:02+00:00",
  "questions": {
-  "rad1-2612270148148-090": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-017": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-099": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-051": {
-   "status": "claimed"
-  },
   "rad1-26122700216cd-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-082": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-083": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection in the right neck, no named space or organism"
   },
   "rad1-2612270012386-034": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck mass with no stated side or space"
   },
   "rad1-2612270021d9c-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collections with no named space"
   },
-  "rad1-26122700216cd-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-020": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-037": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-068": {
-   "status": "claimed"
+  "rad1-26122700484c0-030": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption describes a complex lesion of two regions without naming it"
   },
   "rad1-261227002793e-012": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The caption says only 'left sinonasal region', while the explanation adds the maxillary sinus; since the olfactory nerves lie in the nasal roof, 'Sense of smell' is also defensible as a second right option."
+  },
+  "rad1-2612270042b20-037": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 37%"
+  },
+  "rad1-261227014814c-068": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Osteons around central canals; The mass sits at the nasal bones and anterior septum and has destroyed the nasal bones, so osteons (bone) can be defended as well as olfactory epithelium; the anterior septum is also mostly not olfactory lining.; The caption says the mass erodes the frontal and nasal bones, and these are compact bone with osteons, so 'Osteons around ce"
+  },
+  "rad1-2612270013f13-013": {
+   "status": "failed",
+   "note": "also defensible: Sphenopalatine artery"
+  },
+  "rad1-2612270122205-020": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 34%"
   },
   "rad1-261227014814c-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The stem says the man 'is seen in clinic', but the caption describes an emergency patient who was intubated and could not be extubated for imaging."
+  },
+  "rad1-26122700592be-017": {
+   "status": "failed",
+   "note": "text alone: right at 27% and 46%"
+  },
+  "rad1-2612270110410-082": {
+   "status": "failed",
+   "note": "confidence 65; \"Lifting of the upper eyelid\" is a defensible second answer: the superior tarsal muscle also lifts the lid and its sympathetic fibers climb through the neck, so a cervical nodal mass or its removal can cause ptosis (Horner syndrome), and the explanation wrongly says lid lifting depends only on the o"
+  },
+  "rad1-261227001218c-073": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270043fbd-033": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-25",
+   "fact": "frontal-lobe-herniation-through-the-crib-207bf0"
+  },
+  "rad1-26122700546c0-046": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-16",
+   "fact": "expansile-lesion-of-the-right-mandible-22681f"
+  },
+  "rad1-2612270055545-044": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-06",
+   "fact": "lesion-on-the-left-base-of-the-tongue-85e9ee"
+  },
+  "rad1-2612270027dcf-045": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-15",
+   "fact": "enlarged-lymph-node-in-the-lower-left-ne-d1cbcd"
+  },
+  "rad1-2612262157df4-083": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-17",
+   "fact": "mass-in-the-choana-e2ff9a"
+  },
+  "rad1-2612270017c2a-045": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-03",
+   "fact": "widened-tear-ducts-nasolacrimal-ducts-2de433"
+  },
+  "rad1-261227000374e-048": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-02",
+   "fact": "mass-on-the-epiglottis-717a9f"
+  },
+  "rad1-261227000371d-051": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-08",
+   "fact": "inflammation-of-the-orbit-af4d37"
+  },
+  "rad1-2612270148b85-099": {
+   "status": "used",
+   "question": "step1-2612271422b4bae8-07",
+   "fact": "dilated-left-superior-ophthalmic-vein-c17f4f"
   }
  }
 }

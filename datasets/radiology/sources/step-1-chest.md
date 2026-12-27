@@ -4260,3 +4260,659 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-26122713526d02de-24
 - Patients treated with anti-tumor necrosis factor agents have an increased risk of active tuberculosis. Doffinger et al., Human immunodeficiencies that predispose to intracellular bacterial infections (2005) <https://pubmed.ncbi.nlm.nih.gov/15956841/>
 - Image from rad1-261226202563a-045: Image: Khan AN et al. (2010), CC BY, via PubMed Central (PMC2883201). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2883201>. Published caption: "A chest radiograph shows calcification at both the lung apices associated with a right lower paratracheal calcified lymph node due to healed tuberculosis"
+
+## step1-2612271422d47df4-21
+- Variants of the PROS1 gene cause hereditary protein S deficiency, which can present with deep vein thrombosis and pulmonary embolism. Wei et al., Hereditary protein S deficiency with pulmonary embolism, Chinese Journal of Pediatrics 2022 <https://pubmed.ncbi.nlm.nih.gov/35090231/>
+- Image from rad1-261226202563a-080: Image: Nimmatoori DP et al. (2020), CC BY, via PubMed Central (PMC7500711). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500711>. Published caption: "Bilateral Pulmonary Embolism (PE)CT angiography of the chest showing large filling defects in bilateral pulmonary arteries, segmental, and subsegmental arteries, suggesting massive PE."
+
+## step1-2612271422d47df4-16
+- The internal thoracic artery gives sternal, anterior intercostal and perforating branches, and it is the main blood supply of the sternum. Variations in collateral contributions to the blood supply to the sternum <https://pubmed.ncbi.nlm.nih.gov/12497215/>
+- Image from rad1-2612262017f26-026: Image: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC9254712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9254712>. Published caption: "CT scan of a patient who suffered a traffic accident, showing the comminuted-displaced fracture lines in the manubrium (A), rib fractures (B), and hemothorax (C) on the left."
+
+## step1-2612271422d47df4-02
+- Marfan syndrome, caused by mutations of the fibrillin-1 gene FBN1, is complicated by pneumothorax in about 5 to 11 percent of patients. Neuville et al., Respiratory manifestations of Marfan's syndrome, Rev Mal Respir 2015 <https://pubmed.ncbi.nlm.nih.gov/25765122/>
+- Image from rad1-26122621582d0-006: Image: Kanji R et al. (2020), CC BY, via PubMed Central (PMC7752482). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7752482>. Published caption: "This chest X‐ray shows a large right‐sided pneumothorax with a degree of mediastinal shift suggesting tensioning (The chest X‐ray you should never see!). Furthermore, features of a pneumomediastinum are present including the continuous diaphragm sign, air around the aortic arch, and bilateral subcutaneous emphysema around the neck and the right side of the thorax"
+
+## step1-2612271422d47df4-11
+- An interscalene nerve block often causes temporary phrenic nerve palsy, with paralysis of the diaphragm on the same side. Karve et al., Pulmonary impairment after interscalene block: a systematic review, 2026 <https://pubmed.ncbi.nlm.nih.gov/42630729/>
+- Image from rad1-2612270027dcf-022: Image: Haji Datoo A et al. (2022), CC BY, via PubMed Central (PMC9403383). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9403383>. Published caption: "Right side (red arrow) demonstrating elevated diaphragm compared to the left side (blue arrow)"
+
+## step1-2612271422d47df4-05
+- The superficial fascia lies throughout the body, connects the skin with the deep fascia and holds a variable amount of fat. Hwang and Choi, Superficial fascia in the cheek and the superficial musculoaponeurotic system, J Craniofac Surg 2018 <https://pubmed.ncbi.nlm.nih.gov/29621090/>
+- Image from rad1-2612262125a3b-096: Image: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "A portal supine chest radiograph showing surgical emphysema (solid white arrow) following placement of chest drain (curved arrow). Note the shallow pneumothorax (hollow white arrow). Surgical emphysema makes diagnosis of a pneumothorax difficult"
+
+## step1-2612271422d47df4-01
+- Hydralazine can cause drug-induced lupus with inflammation of the serous linings, including pleural effusions. Sahyouni et al., Large pericardial effusion in hydralazine-induced lupus, JACC Case Rep 2026 <https://pubmed.ncbi.nlm.nih.gov/42606397/>
+- Image from rad1-2612262027b41-050: Image: Hanabusa Y et al. (2022), CC BY, via PubMed Central (PMC9240951). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9240951>. Published caption: "Chest radiograph on admission. Chest radiograph showing a massive left pleural effusion, with mediastinal deviation to the right."
+
+## step1-2612271422d47df4-22
+- TP53 is the most frequently mutated gene in human cancer. Szymanska K, Hainaut P. TP53 and mutations in human cancer <https://pubmed.ncbi.nlm.nih.gov/12673364/>
+- Image from rad1-2612262020e1a-053: Image: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC9302605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302605>. Published caption: "Repeat thoracic CT.CT chest showing innumerable lung lesions, which is worse than the previous studies raising concern for progressive metastatic disease"
+
+## step1-2612271422d47df4-19
+- The thoracic esophagus is supplied mainly by esophageal branches of the thoracic aorta. StatPearls chapter on the esophagus (NBK482513) <https://www.ncbi.nlm.nih.gov/books/NBK482513/>
+- Image from rad1-2612270148148-022: Image: Qiu Y et al. (2021), CC BY, via PubMed Central (PMC7968162). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7968162>. Published caption: "CT sagittal reconstruction image of the chest. The figure shows that a slender fish bone traverses the esophagus, mediastinum, and left main bronchus"
+
+## step1-2612271422d47df4-13
+- In people with chronic obstructive pulmonary disease, inhaled fluticasone raises the risk of serious pneumonia. Kew and Seniukovich, Inhaled steroids and risk of pneumonia for COPD, Cochrane Database Syst Rev 2014 <https://pubmed.ncbi.nlm.nih.gov/24615270/>
+- Image from rad1-2612262224c4e-055: Image: Jayachamarajapura Onkarmurthy N et al. (2021), CC BY, via PubMed Central (PMC8272944). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8272944>. Published caption: "CXR showing bilateral reticular opacities consistent with multifocal pneumonia. CXR, chest X-ray"
+
+## step1-261227142272aa6b-25
+- Bleomycin causes an interstitial pneumonitis that can lead to lung fibrosis. Jules-Elysee et al., Bleomycin-induced pulmonary toxicity, Clin Chest Med 1990 <https://pubmed.ncbi.nlm.nih.gov/1691067/>
+- Image from rad1-261227002808b-030: Image: Doan T et al. (2021), CC BY, via PubMed Central (PMC7948305). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7948305>. Published caption: "Axial Computed Tomography Scan of the Chest in Lung WindowBilateral irregular subpleural reticulation is present in the lower lobes (blue circles), along with scattered ground-glass opacities."
+
+## step1-261227142272aa6b-17
+- The axillary artery is the continuation of the subclavian artery and runs from the outer border of the first rib to the lower border of the teres major. Unusual branching pattern of axillary artery associated with the high origin of ulnar artery, 2013 <https://pubmed.ncbi.nlm.nih.gov/23919202/>
+- Image from rad1-2612262333cd6-010: Image: Wu PS et al. (2022), CC BY, via PubMed Central (PMC9381986). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9381986>. Published caption: "A mediastinal window with 16-slice spiral CT showed that the left axilla had a slightly circular and low-density shadow, with a cross-sectional area of approximately 33 mm × 47 mm and a CT value of approximately 33 HU. The mass was closely related to the chest wall, with a slender pedicle faintly visible."
+
+## step1-261227142272aa6b-26
+- Subcarinal nodes (station 7) are a landmark seen by ultrasound from inside the esophagus, a method that reaches structures next to the esophagus. Issa et al., Using the Endoscope for Endobronchial Ultrasound in the Esophagus, J Vis Exp 2023 <https://pubmed.ncbi.nlm.nih.gov/38078614/>
+- Mediastinal nodes next to the esophagus can be sampled by a needle passed through its wall. <https://pubmed.ncbi.nlm.nih.gov/17138681/>
+- Image from rad1-2612262355772-026: Image: Jung HS et al. (2015), CC BY, via PubMed Central (PMC4396541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4396541>. Published caption: "Chest computed tomography scan shows the multiple metastatic lymph nodes enlargement at subcarinal area (white arrow)."
+
+## step1-261227142272aa6b-04
+- In a large prevention trial, tamoxifen raised the rates of pulmonary embolism and deep vein thrombosis. Fisher et al., Tamoxifen for prevention of breast cancer (NSABP P-1), J Natl Cancer Inst 1998 <https://pubmed.ncbi.nlm.nih.gov/9747868/>
+- Image from rad1-2612261815c73-089: Image: Nguyen SM et al. (2017), CC BY, via PubMed Central (PMC5630464). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630464>. Published caption: "Computed tomography angiography demonstrating thrombi in lower lobe segmental arteries bilaterally"
+
+## step1-261227142272aa6b-22
+- In the upright position, pleural fluid first collects between the base of the lung and the diaphragm, in the subpulmonic region. Comparative interpretation of CT and standard radiography of the pleura, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC6100645/>
+- Image from rad1-2612270122988-056: Image: Mehmood S et al. (2021), CC BY, via PubMed Central (PMC8302076). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8302076>. Published caption: "CT scan chest coronal view: Figure demonstrates a mass lesion at the right lung base with an area of calcification. White arrows demonstrate the edges of the mass lesion. Yellow arrow denotes the area of calcification in the mass."
+
+## step1-261227142272aa6b-13
+- Afferent lymph enters a lymph node at the subcapsular sinus, and breast cancer cells that arrive in this lymph can colonize the node. Jana S et al., The Multifaceted Effects of Breast Cancer on Tumor-Draining Lymph Nodes <https://pmc.ncbi.nlm.nih.gov/articles/PMC8351123>
+- Image from rad1-261227000371d-008: Image: Faheem B et al. (2020), CC BY, via PubMed Central (PMC7769493). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769493>. Published caption: "There is extensive axillary lymphadenopathy with a conglomeration of all of the lymph nodes in the right axilla measuring approximately 6.5 cm. The largest lymph node within this conglomeration is 3.6 cm on the right and 3.3 cm on the left."
+
+## step1-261227142272aa6b-11
+- In adults with pulmonary sequestration, the most common location was the left lower lobe (56%). Alsumrain and Ryu, Pulmonary sequestration in adults, BMC Pulm Med 2018 <https://pubmed.ncbi.nlm.nih.gov/29871620/>
+- Image from rad1-2612270148b85-073: Image: Mandal S et al. (2020), CC BY, via PubMed Central (PMC7526969). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7526969>. Published caption: "A CT scan of the chest further shows a 50.3-mm mass in the lower lobe of the left lung along with an enlarged left-sided mediastinal lymph node."
+
+## step1-261227142272aa6b-19
+- Congenital lobar emphysema most often affects the left upper lobe (50% in one series). Ulku et al., Congenital lobar emphysema, Pediatr Int 2008 <https://pubmed.ncbi.nlm.nih.gov/19261115/>
+- Image from rad1-2612270148474-017: Image: Yousaf MN et al. (2020), CC BY, via PubMed Central (PMC7769789). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7769789>. Published caption: "CT chest.CT chest showing a focal ground-glass attenuation in the left upper lobe of lung."
+
+## step1-261227142272aa6b-01
+- Pneumomediastinum has occurred in healthy young men after they smoked cocaine and strained against a closed airway. Salzman et al., Pneumomediastinum after cocaine smoking, South Med J 1987 <https://pubmed.ncbi.nlm.nih.gov/3686147/>
+- Pneumomediastinum, pneumothorax and air under the skin followed cocaine inhalation and marijuana smoking. <https://pubmed.ncbi.nlm.nih.gov/3615227/>
+- Image from rad1-26122700545a0-002: Image: Jaensch S et al. (2019), CC BY, via PubMed Central (PMC6409058). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6409058>. Published caption: "Axial CT showing free air surrounding mediastinal structures."
+
+## step1-261227142272aa6b-20
+- In a study of adults with inhaled foreign bodies, the right lower lobe was the most frequent site of lodgement (30%), ahead of the left lower lobe (20.7%). Toyama et al., Bronchoscopic removal of lower airway foreign body, BMC Pulm Med 2026 <https://pubmed.ncbi.nlm.nih.gov/41904541/>
+- Image from rad1-2612262355796-045: Image: Do TVC et al. (2021), CC BY, via PubMed Central (PMC8684541). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8684541>. Published caption: "Multiple nodular masses in the right lower lobe in January 2019"
+
+## step1-261227142272aa6b-18
+- A tracheal bronchus arises most often from the right wall of the trachea above the carina and may supply the right upper lobe. Barat and Konrad, Tracheal bronchus, Am J Otolaryngol 1987 <https://pubmed.ncbi.nlm.nih.gov/3592078/>
+- Image from rad1-26122700353e0-007: Image: Tan S et al. (2021), CC BY, via PubMed Central (PMC8221653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8221653>. Published caption: "Axial view of repeat CT chest two months after initial CT, re-demonstrating dominant mass in the right upper lobe, measuring up to 6.4 x 5.2 cm."
+
+## step1-261227142272aa6b-28
+- The human trachea has uniform C-shaped cartilage, while the bronchi have cartilage plates. Kumar et al., Human trachea and bronchi: Structural adaptations in respiratory health, Bioinformation 2026 <https://pubmed.ncbi.nlm.nih.gov/42701747/>
+- Image from rad1-2612262333cd6-006: Image: Imzil A et al. (2022), CC BY, via PubMed Central (PMC9340121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9340121>. Published caption: "Thoracic CT scan: axial section through the parenchymal window passing through the trachea. The transverse diameter of the trachea is 47.3 mm; the sagittal diameter is 26.7 mm."
+
+## step1-261227142200b5f5-02
+- The pulmonary arteries carry deoxygenated blood to the capillaries that line the alveoli. Clark and Tawhai, Pulmonary Vascular Dynamics, Compr Physiol <https://pubmed.ncbi.nlm.nih.gov/31187894/>
+- Image from rad1-26122620291d5-002: Image: Mostajeran K et al. (2021), CC BY, via PubMed Central (PMC8263235). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8263235>. Published caption: "Computed tomography angiography coronal view demonstrated a large saddle embolism as shown by the red arrow."
+
+## step1-261227142200b5f5-07
+- Light's criteria, which are recommended to separate exudates from transudates, use the protein and lactate dehydrogenase levels of the pleural fluid. Mohan et al. 2023, A practical approach to pseudoexudative pleural effusions <https://pubmed.ncbi.nlm.nih.gov/37172787/>
+- A consensus statement recommends Light's criteria to distinguish exudate from transudate and testing pleural fluid for total protein and LDH. <https://pubmed.ncbi.nlm.nih.gov/36344225/>
+- Image from rad1-2612262120163-009: Image: Luttmann KF et al. (2022), CC BY, via PubMed Central (PMC8849488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8849488>. Published caption: "Left pleural effusion at the lung base with tracking along the lateral pleural surface"
+
+## step1-261227142200b5f5-11
+- Axillary drainage is the principal lymphatic path of the breast. Anatomy and physiology of lymphatic drainage of the breast from the perspective of sentinel node biopsy <https://pubmed.ncbi.nlm.nih.gov/11245383/>
+- Image from rad1-2612261826e3b-010: Image: Foà R et al. (2014), CC BY, via PubMed Central (PMC4170978). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4170978>. Published caption: "The axial CT scan at first diagnosis, showing a contrast-enhanced solid mass (arrow) in the right axilla, with a total extrapleural growth."
+
+## step1-261227142200b5f5-21
+- The thymus is a primary lymphoid organ in which T cells develop, are selected against self-reactivity and are exported as naive T cells. Thapa and Farber, The Role of the Thymus in the Immune Response (2019) <https://pubmed.ncbi.nlm.nih.gov/30927993/>
+- Image from rad1-2612270048fb6-003: Image: Mallett I et al. (2021), CC BY, via PubMed Central (PMC7872593). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7872593>. Published caption: "Axial computed tomography with contrast image of the chest. Contrast within the vessels appears white. A heterogeneously enhancing mass is seen occupying the anterior mediastinum (asterisk). There is significant compression of the trachea (black arrow) at the level of the carina, which is smaller in diameter than the adjacent orogastric tube (black circle). White arrows indicate brachiocephalic, left carotid, and left subclavian vessels just superior to their origins from the aortic arch. The superior vena cava (which should be in the vicinity of the white circle) is conspicuously absent."
+
+## step1-261227142200b5f5-08
+- The platysma is attached to the skin on its outer side and to the deep fascia on its inner side, so it lies in the layer under the skin of the neck. Minelli et al., The Functional Anatomy and Innervation of the Platysma, Aesthet Surg J 2023 <https://pubmed.ncbi.nlm.nih.gov/37186556/>
+- The platysma partly arises from the subcutaneous tissue below the clavicle and is mostly supplied by the cervical branch of the facial nerve. <https://pubmed.ncbi.nlm.nih.gov/28027174/>
+- Image from rad1-26122702027e8-084: Image: Gupta B et al. (2010), CC BY, via PubMed Central (PMC2945510). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2945510>. Published caption: "X-ray chest with bilateral intercostal drains; the arrows depicting areas of subcutaneous emphysema"
+
+## step1-261227142200b5f5-28
+- The left main bronchus forms the upper and lower lobe bronchi, and the upper one also gives the lingular bronchus. StatPearls, Pulmonary Lobectomy <https://www.statpearls.com/point-of-care/24390>
+- Image from rad1-2612270017c2a-018: Image: Ngo DQ et al. (2021), CC BY, via PubMed Central (PMC8241540). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8241540>. Published caption: "CT chest. Red arrow - Superior lingular lesion"
+
+## step1-261227142200b5f5-03
+- In lungs from people who died of COVID-19, SARS-CoV-2 infected type 2 pneumocytes in the alveoli and ciliated cells in the airways. Hou et al. SARS-CoV-2 Reverse Genetics Reveals a Variable Infection Gradient in the Respiratory Tract <https://pubmed.ncbi.nlm.nih.gov/32526206/>
+- Image from rad1-26122621588e7-038: Image: Pakdemirli E et al. (2020), CC BY, via PubMed Central (PMC7482987). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7482987>. Published caption: "A 67-year-old female patient with positive RT-PCR test for COVID-19The patient's CT images showed a subpleural band, a common finding in our cohort of patients. An axial contrast-enhanced CT image demonstrated a thin curvilinear subpleural band seen posteriorly in both lower lobes (black arrows). In addition, there were patches of peripheral ground-glass opacification (red boxes) and thickened interlobular septa (white arrows)COVID-19: coronavirus disease 2019; CT: computed tomography; RT-PCR: reverse transcription-polymerase chain reaction"
+
+## step1-261227142200b5f5-00
+- Nitrous oxide is very soluble and moves from the blood into closed gas-filled cavities of the body faster than nitrogen leaves, so the cavities expand; its use has been followed by pneumothorax. Davidson et al., Recreational use of nitrous oxide causes pneumothorax, Ups J Med Sci 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC10710853/>
+- Breathing 50% nitrous oxide enlarged pneumothoraces in an animal study. <https://pubmed.ncbi.nlm.nih.gov/11727690/>
+- Image from rad1-2612262017f26-064: Image: Feriani N et al. (2016), CC BY, via PubMed Central (PMC4842357). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4842357>. Published caption: "Chest CT scan showing left-sided pneumothorax."
+
+## step1-261227142200b5f5-15
+- The bronchus intermedius divides into the middle lobe and lower lobe bronchi of the right lung. Sharma et al., True Tracheal Bronchus, J Assoc Physicians India 2025 <https://pubmed.ncbi.nlm.nih.gov/40836735/>
+- Image from rad1-2612262355796-046: Image: Keraliya AR et al. (2015), CC BY, via PubMed Central (PMC4444788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4444788>. Published caption: "A 22-year-old male with nodular sclerosing HL on treatment with an ABVD regimen and complaining of new onset cough without fever. Axial contrast-enhanced lung window CT image shows patchy ground-glass opacities in the right lower lobe with peripheral subpleural distribution suggestive of drug toxicity"
+
+## step1-2612271422dd2b80-23
+- In humans only a portion of the proximal esophagus has striated muscle, and the rest of its muscle layer is smooth. Embracing change: striated-for-smooth muscle replacement in esophagus development <https://pmc.ncbi.nlm.nih.gov/articles/PMC4976477/>
+- Image from rad1-2612270012386-043: Image: Chourmouzi D et al. (2008), CC BY, via PubMed Central (PMC2585102). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2585102>. Published caption: "Barium oesophagogram showing dilatation of the entire oesophagus, multiple air bubbles, and filling defects."
+
+## step1-2612271422dd2b80-01
+- A patient with a massive left pneumothorax had hyperresonance and diminished breath sounds over the left side of the chest. Sandeyl et al. Massive spontaneous pneumothorax with mediastinal shift. Int J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/40383059/>
+- In a hydropneumothorax, percussion was hyperresonant over the air and dull over the fluid. <https://pubmed.ncbi.nlm.nih.gov/43235430/>
+- Image from rad1-2612262024b44-004: Image: Shah S et al. (2021), CC BY, via PubMed Central (PMC8521300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8521300>. Published caption: "Chest X‐ray showing right‐sided pneumothorax"
+
+## step1-2612271422dd2b80-06
+- The most common route of spread in pulmonary metastases is through the blood, by way of the pulmonary arteries to the capillaries of the lung. Franquet et al., Respir Med 2020 <https://pubmed.ncbi.nlm.nih.gov/32469707/>
+- Image from rad1-2612270013f13-049: Image: Dorn C et al. (2014), CC BY, via PubMed Central (PMC4039653). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4039653>. Published caption: "Computed tomography scan of the thorax after five cycles of chemotherapy showing multiple metastatic lesions (black and white arrows) corresponding to pulmonary metastasis."
+
+## step1-2612271422dd2b80-00
+- Angiotensin-converting enzyme is abundant on the endothelium of the lung capillaries, the site where circulating angiotensin I is converted to angiotensin II. Cziraki et al., Pulmonary capillary endothelium-bound angiotensin converting enzyme, Gen Pharmacol 2000 <https://pubmed.ncbi.nlm.nih.gov/11827728/>
+- Pulmonary endothelium converts angiotensin I to angiotensin II. <https://pubmed.ncbi.nlm.nih.gov/10096936/>
+- Image from rad1-26122621239dc-059: Image: Ordookhanian C et al. (2021), CC BY, via PubMed Central (PMC8139605). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8139605>. Published caption: "Chest X-ray reveals lung changes characteristic of COVID-19.COVID-19: coronavirus disease 2019"
+
+## step1-2612271422dd2b80-09
+- The bronchus intermedius divides into the middle lobe and lower lobe bronchi of the right lung. Sharma et al., True Tracheal Bronchus, J Assoc Physicians India 2025 <https://pubmed.ncbi.nlm.nih.gov/40836735/>
+- Image from rad1-26122701049c3-067: Image: Suzuki S et al. (2014), CC BY, via PubMed Central (PMC4059496). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4059496>. Published caption: "Chest X-ray shows an abnormal shadow in the right lower lung field. The lesion is indicated by the arrow."
+
+## step1-2612271422dd2b80-05
+- Spontaneous pneumomediastinum commonly follows a rise in intra-alveolar pressure, as in a Valsalva maneuver, asthma, cough or vomiting, that ruptures marginal alveoli. Aghayev E et al. Pneumomediastinum and soft tissue emphysema of the neck. Forensic Sci Int 2005 <https://pubmed.ncbi.nlm.nih.gov/16139108/>
+- Image from rad1-2612261620373-079: Image: Abootalebi SN et al. (2021), CC BY, via PubMed Central (PMC8051522). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051522>. Published caption: "Chest computer tomography revealing significant emphysematous. A: pneumothorax; B: pneumomediastinum; and C: subcutaneous emphysema."
+
+## step1-2612271422dd2b80-03
+- Pleural fluid is produced by filtration from the capillaries of the parietal pleura. Agostoni and Zocchi, Pleural liquid and its exchanges, Respir Physiol Neurobiol 2007 <https://pubmed.ncbi.nlm.nih.gov/17884738/>
+- Image from rad1-2612261530834-091: Image: Kashyap A et al. (2011), CC BY, via PubMed Central (PMC3109838). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3109838>. Published caption: "CT of thorax showing bilateral pleural and pericardial effusion"
+
+## step1-2612271422dd2b80-29
+- In acute pulmonary edema, crackles can be heard over both lungs on auscultation. Taming the Tiger: ultra high dose nitroglycerin in managing sympathetic crashing acute pulmonary edema <https://pubmed.ncbi.nlm.nih.gov/37002114/>
+- Image from rad1-26122701223de-070: Image: El ghadbane Abdedaim H et al. (2014), CC BY, via PubMed Central (PMC4214563). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4214563>. Published caption: "Chest radiograph showing bilateral opacities in favor of the presence of fluid in the alveoli"
+
+## step1-261227142202143b-01
+- Breathing a high concentration of oxygen speeds absorption of a pneumothorax. Chadha and Cohn, Noninvasive treatment of pneumothorax with oxygen inhalation, Respiration 1983 <https://pubmed.ncbi.nlm.nih.gov/6836190/>
+- Image from rad1-26122621262b3-089: Image: Vera Nieves B et al. (2021), CC BY, via PubMed Central (PMC8367390). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8367390>. Published caption: "Chest radiograph demonstrating a right-sided pneumothorax (red arrow), a right-sided apical cavitary lesion (yellow arrow), a chemotherapy port (blue arrow), and a PICC line (green arrow).PICC: peripherally inserted central catheter"
+
+## step1-261227142202143b-05
+- Hypoxic tumors raise VEGF production through hypoxia-inducible factor, and the resulting angiogenesis supports solid tumor growth and metastasis. Shahneh et al, Tumor angiogenesis and anti-angiogenic therapies <https://pubmed.ncbi.nlm.nih.gov/24284305/>
+- Image from rad1-261227002808b-048: Image: Kapoor N et al. (2014), CC BY, via PubMed Central (PMC4110079). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4110079>. Published caption: "Numerous, large lung metastases."
+
+## step1-261227142202143b-11
+- The parietal pleura has somatic nerve fibers and is very sensitive, while the visceral pleura has autonomic fibers and is mostly insensitive. StatPearls, anatomy of the pleura (NBK513353) <https://www.ncbi.nlm.nih.gov/books/NBK513353/>
+- Image from rad1-2612262125fd6-011: Image: Föh B et al. (2022), CC BY, via PubMed Central (PMC8857824). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857824>. Published caption: "Chest X-ray at admission. White arrows indicate pleural masses, initially interpreted as possible mesothelioma"
+
+## step1-261227142202143b-03
+- In lungs from people who died of COVID-19, SARS-CoV-2 infected type 2 pneumocytes in the alveoli and ciliated cells in the airways. Hou et al. SARS-CoV-2 Reverse Genetics Reveals a Variable Infection Gradient in the Respiratory Tract <https://pubmed.ncbi.nlm.nih.gov/32526206/>
+- Image from rad1-26122700136a0-069: Image: Sethi H et al. (2021), CC BY, via PubMed Central (PMC8258493). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8258493>. Published caption: "Axial HRCT shows peripherally arranged ground glass opacities with surrounding atelectatic changes in all the lobes of bilateral lungs (red box is one) features typical for COVID-19 with a CT severity score - 17/25"
+
+## step1-261227142202143b-04
+- Pleural fluid is produced by filtration from the capillaries of the parietal pleura. Agostoni and Zocchi, Pleural liquid and its exchanges, Respir Physiol Neurobiol 2007 <https://pubmed.ncbi.nlm.nih.gov/17884738/>
+- Image from rad1-26122620151fe-002: Image: Dvorak SN et al. (2019), CC BY, via PubMed Central (PMC6467352). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6467352>. Published caption: "Bilateral pleural effusions. CT scan showing bilateral pleural effusions (arrows).CT: computed tomography"
+
+## step1-261227142202143b-08
+- The right superior pulmonary vein drains the right upper and middle lobes of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-2612270110f8b-030: Image: Patel A et al. (2021), CC BY, via PubMed Central (PMC8648285). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8648285>. Published caption: "Focal right upper lobar opacity on chest X-ray"
+
+## step1-261227142288e6e3-04
+- By Boyle's law, gas in an enclosed space in the chest expands when the surrounding pressure falls, as in an aircraft cabin, and guidelines advise against flying with a pneumothorax. Hu et al., Air travel and pneumothorax, 2014 <https://pubmed.ncbi.nlm.nih.gov/24687705/>
+- Image from rad1-26122616158d9-005: Image: Ben Chaib R et al. (2021), CC BY, via PubMed Central (PMC8215879). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8215879>. Published caption: "Chest scan of the parenchymal window revealed a left spontaneous pneumothorax."
+
+## step1-261227142288e6e3-28
+- Alveolar macrophages clear apoptotic neutrophils, which is important in the resolution of lung inflammation. Liu et al., Apoptotic neutrophils undergoing secondary necrosis induce human lung epithelial cell detachment <https://pubmed.ncbi.nlm.nih.gov/14631114/>
+- Image from rad1-261226232471b-011: Image: Inafuku K et al. (2016), CC BY, via PubMed Central (PMC4969969). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4969969>. Published caption: "Computed tomography image. The chest computed tomography image shows an irregular mass in the S1 segment of the right lung"
+
+## step1-261227142288e6e3-13
+- Hassall corpuscles are concentric epithelial structures in the medulla of the thymus. Odaka et al., Hassall's Corpuscles, 2026 <https://pubmed.ncbi.nlm.nih.gov/43027710/>
+- Image from rad1-26122621269c7-071: Image: Macaron G et al. (2016), CC BY, via PubMed Central (PMC4877454). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4877454>. Published caption: "Chest CT showing anterior mediastinal mass with calcification and regional invasion consistent with athymic tumor."
+
+## step1-261227142288e6e3-00
+- Apixaban, an oral factor Xa inhibitor, treats acute venous thromboembolism, including pulmonary embolism. Agnelli et al., Oral apixaban for the treatment of acute venous thromboembolism, N Engl J Med 2013 <https://pubmed.ncbi.nlm.nih.gov/23808982/>
+- Apixaban is a first-line drug for pulmonary embolism. <https://pubmed.ncbi.nlm.nih.gov/36194215/>
+- Image from rad1-26122620291d5-089: Image: Mansour MM et al. (2022), CC BY, via PubMed Central (PMC8934036). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8934036>. Published caption: "Axial view of CTPA in the arterial phase showing filling defects (acute PE) involving the left and right main pulmonary arteries (arrows).CTPA: computed tomography pulmonary angiogram, PE: pulmonary embolism."
+
+## step1-261227142288e6e3-03
+- In the Macklin effect, alveoli rupture, air dissects along the bronchovascular sheaths, and it spreads into the mediastinum. Wintermark and Schnyder, The Macklin effect <https://pubmed.ncbi.nlm.nih.gov/11502656/>
+- Image from rad1-261226202563a-074: Image: Alam MDU et al. (2021), CC BY, via PubMed Central (PMC8233070). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8233070>. Published caption: "Computed tomography (CT) chest showing severe pneumomediastinum (red arrow) with diffuse pneumonitis."
+
+## step1-261227142288e6e3-29
+- The serratus anterior is a broad flat muscle that originates from the first nine ribs and inserts on the medial border of the scapula. Scapular winging: anatomical review, diagnosis, and treatments, PMC <https://pmc.ncbi.nlm.nih.gov/articles/PMC2684151/>
+- Image from rad1-2612262126cee-017: Image: Hussain SA et al. (2020), CC BY, via PubMed Central (PMC7495951). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7495951>. Published caption: "Coronal CT scan. The arrows show large mass along the right chest wall measuring 8.6 x 8 cm with adjacent conglomerate adenopathy. There is associated destruction of right ribs 2 and 3 with pathologic fractures. CT: computed tomography"
+
+## step1-261227142288e6e3-22
+- Mesothelial cells form the serosal membranes and secrete glycosaminoglycans and surfactant that let the parietal and visceral layers slide over each other. Mutsaers and Wilkosz, Structure and function of mesothelial cells, 2007 <https://pubmed.ncbi.nlm.nih.gov/17633044/>
+- Image from rad1-2612270042188-043: Image: Vajta Gomez JP et al. (2022), CC BY, via PubMed Central (PMC9499834). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499834>. Published caption: "Chest CT with intravenous contrast on readmission two weeks after initial discharge.Extensive enlargement of right pleural masses (orange arrows), consistent with progression of pleural malignancy."
+
+## step1-261227142288e6e3-02
+- The nsp14 exonuclease is the proofreading subunit of the SARS-CoV-2 replication complex, and proofreading is important for faithful copying of the RNA genome. Yin, SARS-CoV-2 replication fidelity (PubMed 36690070) <https://pubmed.ncbi.nlm.nih.gov/36690070/>
+- Image from rad1-2612261618136-024: Image: Nematihonar B et al. (2021), CC BY, via PubMed Central (PMC8300980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8300980>. Published caption: "The chest CT scan showing typical GGO features in COVID-19 pneumonia"
+
+## step1-261227142288e6e3-11
+- The azygos vein arches over the right principal bronchus to enter the superior vena cava. Chukwuemeka et al., CT anatomy of the mediastinal structures at the manubriosternal angle <https://pubmed.ncbi.nlm.nih.gov/9358971/>
+- Image from rad1-2612270148fb2-080: Image: Akanuma H et al. (2022), CC BY, via PubMed Central (PMC9440277). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9440277>. Published caption: "Full-body CT revealed a mass in the right hilar region."
+
+## step1-261227142288e6e3-12
+- Follicular dendritic cells are located in B-cell follicles, where they capture, retain and present antigens to surrounding B cells. Follicular dendritic cells and related sarcoma <https://pubmed.ncbi.nlm.nih.gov/27318412/>
+- Image from rad1-261227002243c-031: Image: Sethi AK et al. (2021), CC BY, via PubMed Central (PMC8235008). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8235008>. Published caption: "CT scan showing axillary mass/lymphadenopathy (red arrow)"
+
+## step1-261227142288e6e3-17
+- Necrosis is one of the mechanisms by which cavities form in lung tumors. Chen et al., malignancies presenting with multiple lung cavities <https://pubmed.ncbi.nlm.nih.gov/26879610/>
+- Liquefaction and necrosis lead to cavitation of the lung parenchyma. <https://pmc.ncbi.nlm.nih.gov/articles/PMC12468505/>
+- Image from rad1-2612270148433-038: Image: Thompson RJ et al. (2010), CC BY, via PubMed Central (PMC2823759). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2823759>. Published caption: "Computed tomography pulmonary angiogram demonstrating cavitating mass in right lung."
+
+## step1-261227142288e6e3-15
+- The middle lobe of the right lung has two segments, a lateral segment and a medial segment. Venous drainage of the middle lobe of the right lung in man (2004) <https://pubmed.ncbi.nlm.nih.gov/15478105/>
+- Image from rad1-26122701228ad-013: Image: Donato UM et al. (2022), CC BY, via PubMed Central (PMC9573803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9573803>. Published caption: "Chest CT findings of a 56-year-old female patient: axial non-contrast CT section through lung base1 cm diameter right middle lobe nodule"
+
+## step1-261227142288e6e3-23
+- In upright humans, both blood flow and ventilation are greater in the lower (caudal) regions of the lung than in horizontal postures, with the larger shift in blood flow. Petersson J et al. Regional lung blood flow and ventilation in upright humans studied with quantitative SPECT <https://pubmed.ncbi.nlm.nih.gov/19429519/>
+- Image from rad1-2612270110f8b-011: Image: Sousa Martins R et al. (2022), CC BY, via PubMed Central (PMC8844135). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8844135>. Published caption: "CT scan showing bilateral lower lobes ground glass opacities associated with intermixed interlobular lines in lower lobes (white arrows)."
+
+## step1-261227142288e6e3-27
+- Isoniazid inhibits mycolic acid biosynthesis in Mycobacterium tuberculosis, and InhA is its target. Schroeder, mycolic acid inhibitors (PubMed 12164478) <https://pubmed.ncbi.nlm.nih.gov/12164478/>
+- Image from rad1-2612262125fd6-051: Image: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "Miliary tuberculosis. A 65-year-old female with dyspnea was admitted as her pneumonia was not improving despite treatment. The CT was performed with a suspicion of pulmonary embolism. The images show multiple small cavitary nodules in the upper and lower lobes on both sides. Microbiology proved positive for tuberculosis."
+
+## step1-2612271422038f60-23
+- Alveolar type II cells secrete surfactant, which lowers surface tension, and serve as progenitors of type I cells. Ruaro et al, The History and Mystery of Alveolar Epithelial Type II Cells <https://pubmed.ncbi.nlm.nih.gov/33806395/>
+- Image from rad1-26122700286f3-031: Image: Sachdev Manjit Singh B et al. (2021), CC BY, via PubMed Central (PMC7901179). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7901179>. Published caption: "Sagittal computed tomography scan of the thorax demonstrates mass at the right lower lobe with associated surrounding satellite nodules (arrows)"
+
+## step1-2612271422038f60-06
+- The left inferior pulmonary vein drains the left lower lobe of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-2612270048fb6-005: Image: Younis M et al. (2018), CC BY, via PubMed Central (PMC6168055). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6168055>. Published caption: "Computed tomography (CT) of the chest demonstrating a left lower lobe infiltrate"
+
+## step1-2612271422038f60-28
+- The left superior pulmonary vein drains the left upper lobe of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-261227000374e-034: Image: Govindarajan M et al. (2008), CC BY, via PubMed Central (PMC2766894). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766894>. Published caption: "Plain CT scan shows a peripherally located left upper lobe mass with heterogeneous density, demonstrating a large area abutting the pleura (arrow), which is typically the preferred site for a biopsy"
+
+## step1-2612271422038f60-11
+- True random small nodules in the lungs are characteristic of infection spread through the blood or of miliary metastases. Shah et al, Interstitial Lung Diseases Presenting as Small Nodules, Semin Roentgenol 2026 <https://pubmed.ncbi.nlm.nih.gov/41513509/>
+- Image from rad1-261227014814c-005: Image: Jain BK et al. (2010), CC BY, via PubMed Central (PMC3056633). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056633>. Published caption: "HRCT of the lungs shows multiple randomly distributed nodules (arrows) of varying sizes"
+
+## step1-2612271422038f60-18
+- Germinal centers form in the B-cell follicles of secondary lymphoid organs, where B cells mature into memory cells and plasma cells that make high-affinity antibodies. Germinal center B-cells <https://pubmed.ncbi.nlm.nih.gov/22390182/>
+- Image from rad1-2612262355a03-049: Image: Gerogianni I et al. (2009), CC BY, via PubMed Central (PMC2803839). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2803839>. Published caption: "A computed tomography scan of the chest showing enlarged paratracheal lymph nodes over the superior anterior mediastinum."
+
+## step1-2612271422038f60-09
+- Osteocytes are the most abundant cells in bone and the only cells embedded in its mineral matrix. Towards quantitative 3D imaging of the osteocyte lacuno-canalicular network (PubMed 20691297) <https://pubmed.ncbi.nlm.nih.gov/20691297/>
+- Image from rad1-2612270021e10-027: Image: Wang CY et al. (2013), CC BY, via PubMed Central (PMC3835315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3835315>. Published caption: "Computed tomography with contrast showing the 2nd rib with bony destruction and a markedly enhanced mass."
+
+## step1-2612271422038f60-21
+- The ribs, like the vertebrae, develop from the sclerotome of the somites. Scaal. Early development of the vertebral column. Semin Cell Dev Biol 2016 <https://pubmed.ncbi.nlm.nih.gov/26564689/>
+- The lateral sclerotome gives rise to the laminae and pedicles of the neural arches and to the ribs. <https://pubmed.ncbi.nlm.nih.gov/10994991/>
+- Image from rad1-261227000371d-024: Image: Packard E et al. (2019), CC BY, via PubMed Central (PMC6663119). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6663119>. Published caption: "Non-contrast CT scan of the chest revealing an expansile lytic lesion involving the right rib with soft tissue involvement (red arrow) concerning for malignancy. CT: Computed tomography"
+
+## step1-2612271422038f60-04
+- Dullness to percussion makes a pleural effusion more likely, and effusion without reduced tactile fremitus is unlikely. Wong CL et al. Does this patient have a pleural effusion? JAMA 2009 <https://pubmed.ncbi.nlm.nih.gov/19155458/>
+- Image from rad1-2612262143ed4-093: Image: Aljehani Y et al. (2018), CC BY, via PubMed Central (PMC6230628). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6230628>. Published caption: "Mediastinal view of CT chest showing right‐sided pleural effusion"
+
+## step1-2612271422038f60-16
+- The lung develops by outpouching of the foregut endoderm as two lung buds into the surrounding splanchnic mesenchyme. Chinoy, Lung growth and development, Front Biosci 2003 <https://pubmed.ncbi.nlm.nih.gov/12456356/>
+- Image from rad1-261227001077c-001: Image: Lacout A et al. (2012), CC BY, via PubMed Central (PMC3396857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3396857>. Published caption: "First unenhanced CT scan, with axial reformations, showing a 33-mm spiculated mass of the apical segment of the lower right lobe (large arrow)"
+
+## step1-2612271422038f60-15
+- Breast tissue develops along the embryonic mammary ridge, and accessory breast tissue comes from incomplete regression of this ridge. Lewis et al., Beyond the normal breast anatomy, SAGE Open Med Case Rep 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12256733/>
+- Image from rad1-261227002808b-023: Image: Khoury R et al. (2022), CC BY, via PubMed Central (PMC9499442). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499442>. Published caption: "Axial CT-scan showing the breast nodule (arrow) and the lung lesion (arrowheads)."
+
+## step1-2612271422038f60-01
+- SARS-CoV-2 uses angiotensin-converting enzyme 2 (ACE2) as its receptor to enter cells, and the protease TMPRSS2 primes its spike protein. Hoffmann et al., SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2, Cell 2020 <https://pubmed.ncbi.nlm.nih.gov/32142651/>
+- Image from rad1-2612262126cee-056: Image: Patel L et al. (2021), CC BY, via PubMed Central (PMC8418556). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8418556>. Published caption: "CT angiography showed diffuse bilateral ground glass opacities consistent with COVID 19 pneumonia"
+
+## step1-2612271422038f60-19
+- The right inferior pulmonary vein drains the right lower lobe of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-2612270034181-014: Image: Poon E et al. (2011), CC BY, via PubMed Central (PMC3108321). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3108321>. Published caption: "Computed tomography (CT) coronal view of our patient's thorax and abdomen, showing a large right lower lobe lesion (arrow). As shown here, the kidneys were free of any lesions."
+
+## step1-2612271422038f60-02
+- A patient with a massive left pneumothorax had hyperresonance and diminished breath sounds over the left side of the chest. Sandeyl et al. Massive spontaneous pneumothorax with mediastinal shift. Int J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/40383059/>
+- In a hydropneumothorax, percussion was hyperresonant over the air and dull over the fluid. <https://pubmed.ncbi.nlm.nih.gov/43235430/>
+- Image from rad1-26122620151fe-079: Image: Hameed M et al. (2020), CC BY, via PubMed Central (PMC7576439). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7576439>. Published caption: "Right-sided pneumatocele/bullae seen with associated right lower lobe ground glass opacities; and left sided pneumothorax and pneumatocele."
+
+## step1-2612271422d5dfa2-02
+- On lung ultrasound, a pneumothorax is suspected when the normal sliding of the pleural line is absent. Lung ultrasound in children: What does it give us? <https://pubmed.ncbi.nlm.nih.gov/31679983/>
+- Image from rad1-2612262124fa1-074: Image: Harridine J et al. (2021), CC BY, via PubMed Central (PMC8437209). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8437209>. Published caption: "CT thorax demonstrating extensive surgical emphysema, bilateral subcutaneous chest drains, and a right-sided pneumothorax"
+
+## step1-2612271422d5dfa2-29
+- Chronic volume overload leads to eccentric hypertrophy, in which heart muscle cells grow longer by adding sarcomeres in series and the ventricular cavity enlarges. Kerckhoffs et al., growth law for concentric and eccentric cardiac growth <https://pubmed.ncbi.nlm.nih.gov/22639476/>
+- Image from rad1-261226212503b-011: Image: Sodhi P et al. (2020), CC BY, via PubMed Central (PMC7734701). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7734701>. Published caption: "CTA of the chest demonstrating mild-to-moderate R pleural effusion (green arrow), small left pleural effusion (blue arrow), pulmonary vascular congestion consistent with pulmonary edema (yellow arrow), and enlarged heart with dilated LV. Obstructive lung disease changes were not visualized.CTA, computed tomography angiography; LV, left ventricle"
+
+## step1-2612271422d5dfa2-17
+- The left upper lobe has an apicoposterior (B1/2), an anterior (B3), a superior lingular (B4) and an inferior lingular (B5) segment. CT-based lung segment parcellation, J Appl Clin Med Phys (PMC12284833), Table 1 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
+- Image from rad1-2612262156138-061: Image: Thambidurai L et al. (2017), CC BY, via PubMed Central (PMC6159249). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159249>. Published caption: "Case 2(d): Axial post-contrast CT image of the chest in mediastinal window shows cavitating consolidation (short arrow) in the left upper lobe with extension into the hilum and narrowing of the hilar structures (long arrow)."
+
+## step1-2612271422d5dfa2-00
+- Right ventricular strain patterns on the ECG, such as S1Q3T3, are well known in acute pulmonary embolism. Extrinsic pulmonary artery compression mimicking acute pulmonary embolism <https://pubmed.ncbi.nlm.nih.gov/29026551/>
+- Image from rad1-2612262157df4-008: Image: Shomaf M et al. (2014), CC BY, via PubMed Central (PMC4528857). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4528857>. Published caption: "Computed tomography scan of chest showing saddle-shaped filling defect in the main pulmonary trunk extending into the left main pulmonary artery and its segmental branches, and no pulmonary nodules or pleural effusion were present."
+
+## step1-2612271422d5dfa2-24
+- Alveolar type II cells secrete surfactant, which lowers surface tension, and serve as progenitors of type I cells. Ruaro et al, The History and Mystery of Alveolar Epithelial Type II Cells <https://pubmed.ncbi.nlm.nih.gov/33806395/>
+- Image from rad1-261226182173b-025: Image: Nagase T et al. (2021), CC BY, via PubMed Central (PMC8355724). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8355724>. Published caption: "Chest computed tomography on admission revealed consolidation and ground-glass opacity around the left lung."
+
+## step1-2612271422d5dfa2-20
+- The right lower lobe has five segments: superior (B6) and separate medial, anterior, lateral and posterior basal segments (B7 to B10). A multi-stage 3D convolutional neural network algorithm for CT-based lung segment parcellation, J Appl Clin Med Phys (table of lung segments) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
+- Image from rad1-2612262340ee7-017: Image: Nakano Y et al. (2022), CC BY, via PubMed Central (PMC9428367). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9428367>. Published caption: "Results of chest computed tomography (day 1) showing right lower lobe infiltration"
+
+## step1-2612271422d5dfa2-06
+- The myenteric plexus lies between the longitudinal and circular muscle layers of the gut wall and mainly controls gut motility. Vanden Berghe, enteric neuron review (PubMed 15641568) <https://pubmed.ncbi.nlm.nih.gov/15641568/>
+- Image from rad1-26122616158d9-042: Image: Kobayashi M et al. (2015), CC BY, via PubMed Central (PMC4560134). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4560134>. Published caption: "Computed tomography scan of thoracic esophageal tumor growing in the middle portion of the mediastinum at the time when the patient suffered from severe dysphagia"
+
+## step1-2612271422d5dfa2-04
+- The host serine protease TMPRSS2 primes the spike protein of SARS-CoV-2 so that the virus can enter cells. Hoffmann et al., SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2, Cell 2020 <https://pubmed.ncbi.nlm.nih.gov/32142651/>
+- Image from rad1-26122701488a3-052: Image: Sarkardeh M et al. (2022), CC BY, via PubMed Central (PMC8794570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8794570>. Published caption: "lung involvement with COVID-19"
+
+## step1-2612271422d5dfa2-08
+- The human trachea has uniform C-shaped cartilage, while the bronchi have cartilage plates. Kumar et al., Human trachea and bronchi: Structural adaptations in respiratory health, Bioinformation 2026 <https://pubmed.ncbi.nlm.nih.gov/42701747/>
+- Image from rad1-2612270003ea2-088: Image: Andolfi M et al. (2016), CC BY, via PubMed Central (PMC4939552). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4939552>. Published caption: "CT image demonstrating the tracheal lesion at presentation"
+
+## step1-2612271422d5dfa2-18
+- In a series of lung specimens with nontuberculous mycobacterial disease, most (76%) showed necrotizing granulomas; these organisms are acid-fast bacilli. Pathological characteristics of non-tuberculosis Mycobacterium lung disease, 2020 <https://pubmed.ncbi.nlm.nih.gov/32486533/>
+- Nontuberculous mycobacteria are acid-fast bacilli that trigger granuloma formation. <https://pubmed.ncbi.nlm.nih.gov/41586350/>
+- Image from rad1-261227011001a-043: Image: Parkar AP et al. (2016), CC BY, via PubMed Central (PMC6100641). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100641>. Published caption: "The patient returned with cough and malaise a year later. CT showed an increase in the size of the nodules as well as cavitation. Bronchial lavage produced acid-fast bacilli, later proved to be mycobacterium avium intracellulare."
+
+## step1-26122714227ca795-15
+- Velcro crackles were heard in 63% of patients studied for interstitial lung disease and in all who had a usual interstitial pneumonia pattern of fibrosis. Sellares et al. Auscultation of Velcro crackles. Medicine (Baltimore) 2016 <https://pubmed.ncbi.nlm.nih.gov/26844464/>
+- Most patients with recorded fine crackles had idiopathic pulmonary fibrosis. <https://pubmed.ncbi.nlm.nih.gov/8821985/>
+- Image from rad1-2612262156138-037: Image: Laporta Hernandez R et al. (2018), CC BY, via PubMed Central (PMC6164271). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6164271>. Published caption: "Tomography of a 67-year-old man that underwent left unilateral lung transplantation for pulmonary fibrosis. The native lung tends to collapse, and the graft expands freely. Eight years after transplantation a tumor in the native lung was found in a follow-up chest scan. Ultrasound-guided fine needle aspiration puncture diagnosis was squamous cell carcinoma."
+
+## step1-26122714227ca795-24
+- Germinal centers form in the B-cell follicles of secondary lymphoid organs, where B cells mature into memory cells and plasma cells that make high-affinity antibodies. Germinal center B-cells <https://pubmed.ncbi.nlm.nih.gov/22390182/>
+- Image from rad1-2612270148b85-034: Image: Dalal F et al. (2022), CC BY, via PubMed Central (PMC9392481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9392481>. Published caption: "PET-CT in coronal view of the mid-thoracic/axillary region showing approximately 2 cm axillary lymph nodes.PET-CT: positron emission tomography-computed tomography"
+
+## step1-26122714227ca795-29
+- The right inferior pulmonary vein drains the right lower lobe of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-26122700481b8-019: Image: Yang F et al. (2022), CC BY, via PubMed Central (PMC9238084). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9238084>. Published caption: "Plain chest CT image shows a ground glass opacity nodule (red arrow) in the right lower lobe of the lung"
+
+## step1-26122714227ca795-16
+- The left upper lobe has four segments: apicoposterior, anterior, superior lingular and inferior lingular. StatPearls: Anatomy, Thorax, Lungs <https://www.ncbi.nlm.nih.gov/sites/books/NBK470197/>
+- Image from rad1-2612262356905-035: Image: Schils R et al. (2021), CC BY, via PubMed Central (PMC8406023). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8406023>. Published caption: "Chest CT showing the condensation in the left upper lobe (red arrows). The bilateral ground glass opacities are not present on this section. (For interpretation of the references to colour in this figure legend, the reader is referred to the Web version of this article.)"
+
+## step1-26122714227ca795-18
+- Thin type I cells cover more than 95% of the internal surface of the lungs and form the short path for gas exchange. HTI56, an integral membrane protein specific to human alveolar type I cells <https://pubmed.ncbi.nlm.nih.gov/9889249/>
+- Image from rad1-261227014814c-065: Image: Valencia-Manrique JC et al. (2021), CC BY, via PubMed Central (PMC8451520). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8451520>. Published caption: "Computerized tomography of the chest without contrast, showing a mass abutting pleura in the apico-posterior segment of the left upper lobe (black arrow). Bilateral tiny reticulo-nodular densities can be seen as well."
+
+## step1-26122714227ca795-00
+- The lung recoils inward and the chest wall springs outward, and their balance sets the functional residual capacity. In a pneumothorax the negative pleural pressure that couples them is lost. Villars PS. Functional residual capacity: the human windbag <https://pubmed.ncbi.nlm.nih.gov/12425130/>
+- In pneumothorax the negative pleural pressure needed for inflation is lost and the lung collapses. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7125821/>
+- Image from rad1-26122616178d9-087: Image: Vien LP et al. (2020), CC BY, via PubMed Central (PMC7781711). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7781711>. Published caption: "Axial chest CT showed a sentinel pocket of gas adjacent to the right bronchial anastomotic site (black caret); an anterior pneumothorax (blue arrows) is also seen."
+
+## step1-26122714227ca795-19
+- The trachea is lined by ciliated pseudostratified columnar epithelium with goblet cells. StatPearls, Histology, Respiratory Epithelium <https://www.ncbi.nlm.nih.gov/books/NBK541061/>
+- Image from rad1-26122700570b5-063: Image: Nikandish R et al. (2015), CC BY, via PubMed Central (PMC4639692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4639692>. Published caption: "Axial contrast-enhanced CT image of trachea on lung windows showing nodular thickening of the tracheal wall"
+
+## step1-26122714227ca795-05
+- The thoracic sympathetic trunk mostly lies against the heads of the ribs, on each side of the spine. Kim et al., Topographical considerations in T3,4 sympathetic surgery, Eur J Cardiothorac Surg 2008 <https://pubmed.ncbi.nlm.nih.gov/18375139/>
+- Image from rad1-2612262356905-062: Image: Kopparthy P et al. (2021), CC BY, via PubMed Central (PMC8011980). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8011980>. Published caption: "Computed Tomography of the Thorax: Axial plane view demonstrating posterior paraspinal masses, particularly a large right posterior paraspinal mass."
+
+## step1-26122714227ca795-23
+- The thymus, which lies in the anterior mediastinum, is supplied mainly by the internal thoracic and inferior thyroid arteries. Raj and Pillay, Thymic artery: uncommon origin from proximal aortic arch or distal ascending aorta (2015) <https://pubmed.ncbi.nlm.nih.gov/27086417/>
+- Image from rad1-2612270129bb7-031: Image: Chango Azanza JJ et al. (2021), CC BY, via PubMed Central (PMC8242271). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8242271>. Published caption: "Computed tomography of the chest showing a large anterior mediastinal mass (yellow arrows) with compression of the superior vena cava."
+
+## step1-26122714227ca795-12
+- The oblique and horizontal fissures divide the right lung into upper, middle and lower lobes; the upper lobe lies above the horizontal fissure. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-2612262246b51-030: Image: Sethi A et al. (2021), CC BY, via PubMed Central (PMC8026086). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8026086>. Published caption: "CT chest with contrast. Irregular mass concerning for malignancy abutting the right mediastinum within this upper lobe measuring 2.3 x 3 cm.CT: computed tomography"
+
+## step1-26122714227ca795-27
+- In cadaver dissections the right phrenic nerve ran very close to the superior vena cava and the right superior pulmonary vein, on the right side of the heart. Sanchez-Quintana et al., How close are the phrenic nerves to cardiac structures? <https://pubmed.ncbi.nlm.nih.gov/15817092/>
+- Image from rad1-26122621262b3-058: Image: Sato M et al. (2020), CC BY, via PubMed Central (PMC7573191). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7573191>. Published caption: "Contrast-enhanced chest computed tomography scan confirmed the ultrasound findings and showed mass effect on the superior vena cava, which was significantly narrowed. The inside of the tumor could not be clearly visualized on contrast-enhanced imaging; neither fatty nor calcified components were observed."
+
+## step1-26122714227ca795-07
+- Over consolidated lung a spoken E sounds like an A, a sign called egophony. StatPearls, Egophony <https://www.statpearls.com/point-of-care/20933>
+- Image from rad1-2612270110f7f-032: Image: Vijapurapu R et al. (2014), CC BY, via PubMed Central (PMC4158169). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4158169>. Published caption: "Axial section CT image of the thorax. Bilateral consolidative change with air bronchogram, more extensive within the left lung."
+
+## step1-26122714227ca795-21
+- The ribs are supplied in front by the anterior intercostal arteries and behind by the posterior intercostal arteries. StatPearls chapter on the ribs (NBK538328) <https://www.ncbi.nlm.nih.gov/books/NBK538328/>
+- Image from rad1-2612270045296-076: Image: Wejih DM et al. (2019), CC BY, via PubMed Central (PMC6607269). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6607269>. Published caption: "Chest CT scan showing a heterogeneous mass localized in the 6th left rib"
+
+## step1-26122714227ca795-26
+- The vagus nerves lie in the connective tissue compartment around the thoracic esophagus. Weijs et al., J Thorac Dis 2017 <https://pubmed.ncbi.nlm.nih.gov/28815062/>
+- Image from rad1-2612270022437-045: Image: Ali S et al. (2018), CC BY, via PubMed Central (PMC6101459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101459>. Published caption: "Coronal contrast enhanced computed tomography (CT) chest (soft tissue window) demonstrating a solid heterogeneously enhancing esophageal mass (yellow circle)."
+
+## step1-2612271422e084f0-22
+- In adults, proliferating blood-forming marrow lies mostly in the central skeleton, which includes the sternum. Hayman et al., Distribution of proliferating bone marrow in adult cancer patients determined using FLT-PET imaging <https://pubmed.ncbi.nlm.nih.gov/20472367/>
+- Image from rad1-2612262355796-016: Image: Bethel N et al. (2022), CC BY, via PubMed Central (PMC9067889). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9067889>. Published caption: "Sagittal computed tomography view of the sternal mass"
+
+## step1-2612271422e084f0-03
+- Heparin works mainly by greatly raising the rate at which antithrombin inactivates thrombin and other clotting proteases. Wu et al., Defining the heparin-binding domain of antithrombin, Blood Coagul Fibrinolysis 1994 <https://pubmed.ncbi.nlm.nih.gov/8180343/>
+- Image from rad1-2612262124a08-041: Image: Taenaka H et al. (2017), CC BY, via PubMed Central (PMC5804640). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5804640>. Published caption: "Contrast-enhanced computed tomography of the chest on admission. Red arrows show thrombi occupying the pulmonary arteries bilaterally"
+
+## step1-2612271422e084f0-16
+- Gas exchange in the lung depends on close contact between the air in the alveoli and the blood in the alveolar capillaries. Weibel, Lung morphometry: the link between structure and function, Cell Tissue Res 2017 <https://pubmed.ncbi.nlm.nih.gov/27981379/>
+- Image from rad1-2612270011c2d-001: Image: Ding LY et al. (2016), CC BY, via PubMed Central (PMC5350003). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5350003>. Published caption: "CT scan showing the mass in the right lower lung"
+
+## step1-2612271422e084f0-14
+- The hilar nodes belong to the bronchopulmonary lymph nodes, which lie on the lymph drainage pathways from the lungs to the mediastinal nodes. Anatomical pathways of lymphatic flow between lung and mediastinum (1999) <https://pubmed.ncbi.nlm.nih.gov/10804662/>
+- Image from rad1-2612270110f8b-023: Image: Tasleem A et al. (2020), CC BY, via PubMed Central (PMC7535871). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7535871>. Published caption: "CT angiography chest transverse view showing extensively enlarged pathological hilar lymph nodes measuring 3.4 cm × 6.7 cm (dimensions marked in white)."
+
+## step1-2612271422e084f0-19
+- Lung cancer that narrows the pulmonary arteries can cause right ventricular pressure overload. Pulmonary artery stenosis due to lung carcinoma: a rare cause of dyspnea <https://pmc.ncbi.nlm.nih.gov/articles/PMC4286643/>
+- Image from rad1-26122700353e0-067: Image: Katakura H et al. (2017), CC BY, via PubMed Central (PMC5222768). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5222768>. Published caption: "Contrast chest CT shows a right hilar mass that has invaded and occluded the right pulmonary artery"
+
+## step1-2612271422e084f0-04
+- The active form of remdesivir is a nucleoside analog that acts on the viral RNA-dependent RNA polymerase of SARS-CoV-2. Shannon et al., Antiviral Res 2020 <https://pubmed.ncbi.nlm.nih.gov/32283108/>
+- Image from rad1-2612262041548-044: Image: Kolta M et al. (2020), CC BY, via PubMed Central (PMC7453128). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7453128>. Published caption: "Male patient, 35 years old, presented positive for COVID infection showing bilateral middle lung zones curvilinear subpleural atelectasis with peripheral consolidative patches"
+
+## step1-2612271422e084f0-21
+- A mediastinal mass that presses on the esophagus causes dysphagia. StatPearls, Anterior Mediastinal Mass (symptoms of compression) <https://www.statpearls.com/point-of-care/17651>
+- Image from rad1-261227004912c-062: Image: Asteriou C et al. (2009), CC BY, via PubMed Central (PMC2804581). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2804581>. Published caption: "Computed Tomography of the chest revealing a large mass originating from median esophagus (red arrows)."
+
+## step1-2612271422cdcb25-23
+- Intercostal nerves are mixed nerves with motor and sensory fibers, and nerve injury from chest surgery dulls touch on that side of the chest. Timmermans et al., Abdominal wall bulging after thoracic surgery, Hernia <https://pubmed.ncbi.nlm.nih.gov/22903650/>
+- After chest surgery, higher sensory thresholds on the operated side suggest nerve injury there. <https://pubmed.ncbi.nlm.nih.gov/21980121/>
+- Image from rad1-261226163458a-015: Image: Alandete S et al. (2016), CC BY, via PubMed Central (PMC6243308). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243308>. Published caption: "Chest X-ray showing a rounded subpleural mass in the upper left hemithorax (circle). No rib invasion is seen."
+
+## step1-2612271422cdcb25-24
+- Gas trapped behind closed airways is absorbed, which results in atelectasis; high inspired oxygen speeds this up. Hedenstierna G and Edmark L, Effects of anesthesia on the respiratory system <https://pubmed.ncbi.nlm.nih.gov/26643094/>
+- Image from rad1-2612270003ea2-046: Image: Mansour W et al. (2016), CC BY, via PubMed Central (PMC4886097). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4886097>. Published caption: "Portable chest radiograph obtained on postop day-2 showing left lung opacification with bronchial cutoff (black asterisk)."
+
+## step1-2612271422cdcb25-01
+- Breathing a high concentration of oxygen speeds absorption of a pneumothorax. Chadha and Cohn, Noninvasive treatment of pneumothorax with oxygen inhalation, Respiration 1983 <https://pubmed.ncbi.nlm.nih.gov/6836190/>
+- Image from rad1-26122617150d7-081: Image: Assaad M et al. (2022), CC BY, via PubMed Central (PMC9249078). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9249078>. Published caption: "Chest radiograph showing right-sided pneumothorax following removal of malpositioned chest tube"
+
+## step1-2612271422cdcb25-09
+- Superior sulcus (Pancoast) tumors can invade the lower part of the brachial plexus, and damage to C8 and T1 weakens hand grip. Marulli et al., Ann Transl Med 2016 <https://pubmed.ncbi.nlm.nih.gov/27429965/>
+- A patient with C8 and T1 radiculopathy had weak hand grip on the same side. <https://pubmed.ncbi.nlm.nih.gov/36324982/>
+- Image from rad1-2612270043fbd-005: Image: Liu H et al. (2022), CC BY, via PubMed Central (PMC9352143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9352143>. Published caption: "Chest X-ray Chest X-ray showing a right upper lung zone mass (asterisk) and leftward tracheal deviation (arrow)."
+
+## step1-261227142272bdbc-03
+- The prothrombin G20210A mutation and high plasma prothrombin activity are known risk factors for venous thrombosis. Chinthammitr et al., MEGA study, J Thromb Haemost 2006 <https://pubmed.ncbi.nlm.nih.gov/17059428/>
+- Image from rad1-261226182173b-006: Image: Aiura R et al. (2021), CC BY, via PubMed Central (PMC7798234). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7798234>. Published caption: "Chest contrast-enhanced computed tomography shows a giant thrombus in the pulmonary artery (arrow)"
+
+## step1-2612271422c49bda-04
+- Of eight bedside maneuvers, dullness to conventional percussion was the most accurate for diagnosing pleural effusion. Wong et al., JAMA 2009 <https://pubmed.ncbi.nlm.nih.gov/19155458/>
+- Image from rad1-2612261920338-001: Image: Mahajan A et al. (2021), CC BY, via PubMed Central (PMC8059777). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8059777>. Published caption: "Computed tomography of chest (axial section)CT chest demonstrates large bilateral pleural effusions (white asterisks)"
+
+## step1-2612271422c49bda-07
+- In cadavers the left phrenic nerve descended on the fibrous pericardium and often passed within a few millimeters of the tip of the left atrial appendage. Anatomic evaluation of the left phrenic nerve relevant to epicardial and endocardial catheter ablation <https://pubmed.ncbi.nlm.nih.gov/19427272/>
+- Image from rad1-2612270202110-007: Image: Shah FA et al. (2021), CC BY, via PubMed Central (PMC7904502). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7904502>. Published caption: "Chest CT scan illustrated a 5.6 X 5.2 X 4.2 cm mass abutting the left lateral pericardium adjacent to the left atrial appendage."
+
+## step1-2612271422c49bda-17
+- The right middle lobe has a lateral (B4) and a medial (B5) segment. CT-based lung segment parcellation, J Appl Clin Med Phys (PMC12284833), Table 1 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
+- Image from rad1-26122621262b3-031: Image: Reddy R et al. (2021), CC BY, via PubMed Central (PMC8169091). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8169091>. Published caption: "Chest CT depicting patchy airspace disease with air bronchograms (blue arrow) in the right middle lobe and a right infrahilar mass (red arrow) measuring 3.3 × 2.6 cm with encasement of the right middle lobe bronchi.CT: computed tomography"
+
+## step1-2612271422c49bda-11
+- In the left lower lobe the anterior and medial basal segments are joined as one anteromedial basal segment (B7/8), while the right lower lobe has them separate. CT-based lung segment parcellation, Table 1 (PMC12284833) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
+- Image from rad1-2612261815c73-020: Image: Salawati EM (2021), CC BY, via PubMed Central (PMC8455969). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8455969>. Published caption: "CT scan chest with contrast showed left lower lobe consolidation with air bronchogram"
+
+## step1-2612271422c49bda-13
+- A large intrathoracic tumor was reported with complete right lung collapse and tracheal deviation to the left. Tamura et al., Cureus 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12980658/>
+- Image from rad1-2612270049eeb-038: Image: Hayati F et al. (2016), CC BY, via PubMed Central (PMC5078647). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078647>. Published caption: "Coronal view of the CT scan showing that the mass occupies the whole of the left thoracic space with mediastinal shift to the right."
+
+## step1-2612271422c49bda-26
+- When only one lung is ventilated, the shunt fraction rises and oxygenation falls, because blood still passes through the lung that gets no air. Hypoxemia during one-lung ventilation: prediction, prevention, and treatment <https://pubmed.ncbi.nlm.nih.gov/19417615/>
+- Image from rad1-2612270148b85-066: Image: Cao D et al. (2011), CC BY, via PubMed Central (PMC3182831). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182831>. Published caption: "Axial CT showed hypodense mass in the right main bronchus."
+
+## step1-2612271422c49bda-03
+- Inward recoil of the lung is balanced by the outward pull of the chest wall; once air breaks the pleural seal, the chest wall moves out and the lung moves in. Villars PS. Functional residual capacity: the human windbag <https://pubmed.ncbi.nlm.nih.gov/12425130/>
+- Image from rad1-2612262125a3b-004: Image: Kawachi J et al. (2021), CC BY, via PubMed Central (PMC8641432). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8641432>. Published caption: "Computed tomography of pneumothorax in coronavirus disease 2019 (patient 7)."
+
+## step1-2612271422c49bda-27
+- The thoracodorsal nerve supplies the latissimus dorsi, the broad muscle over the back of the lower chest, and the muscle can still twitch after breast reconstruction if this nerve is left intact. Latissimus dorsi breast reconstruction: how much nerve resection is necessary to prevent postoperative muscle twitching? <https://pubmed.ncbi.nlm.nih.gov/25415082/>
+- The latissimus dorsi lies over the lower back part of the thorax. <https://pmc.ncbi.nlm.nih.gov/articles/PMC10339663/>
+- Image from rad1-2612262337178-007: Image: Kouritas VK et al. (2011), CC BY, via PubMed Central (PMC3243080). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3243080>. Published caption: "Computed Tomography of the patient showing the extrathoracic mass on the left posterior thoracic cage."
+
+## step1-2612271422c49bda-24
+- Diffuse interstitial lung disease severely reduces lung compliance, which adds to the work of breathing. Pathophysiology of dyspnea <https://pubmed.ncbi.nlm.nih.gov/2609130/>
+- Image from rad1-261227002243c-029: Image: Osman A et al. (2022), CC BY, via PubMed Central (PMC9203250). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9203250>. Published caption: "Initial chest CT scan showing dense bilateral basilar reticulations highlighted by the arrows"
+
+## step1-2612271422c49bda-02
+- SARS-CoV-2 infects ciliated cells in the airways, and in the nose the infection is stronger than deeper in the lung. Hou et al. SARS-CoV-2 Reverse Genetics Reveals a Variable Infection Gradient in the Respiratory Tract <https://pubmed.ncbi.nlm.nih.gov/32526206/>
+- Image from rad1-2612262237589-087: Image: Chams N et al. (2020), CC BY, via PubMed Central (PMC7403483). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7403483>. Published caption: "COVID-19 positive patient chest computed tomography (CT). This figure is original and illustrates the findings from (76). It demonstrates bilateral, predominately peripheral, patchy ground-glass opacities consistent with multi-lobar pneumonia."
+
+## step1-26122714223e430f-12
+- Lung cancers at the top of the chest (thoracic inlet) can grow into the subclavian artery, which may then need to be removed and rebuilt. Subclavian artery resection and reconstruction for thoracic inlet neoplasms <https://pubmed.ncbi.nlm.nih.gov/26730753/>
+- Image from rad1-2612270017c2a-012: Image: Shoji F et al. (2005), CC BY, via PubMed Central (PMC1173139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1173139>. Published caption: "Posterior-anterior view of a chest X-ray film demonstrated a huge mass shadow in the left upper lung field."
+
+## step1-26122714223e430f-02
+- In acute pulmonary embolism some lung units are ventilated more than they are perfused, which increases dead space. Elliott CG, Pulmonary physiology during pulmonary embolism <https://pubmed.ncbi.nlm.nih.gov/1555481/>
+- Image from rad1-2612262020e1a-002: Image: Allegrini D et al. (2017), CC BY, via PubMed Central (PMC5477346). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5477346>. Published caption: "Contrast-enhanced computed tomography pulmonary embolism protocol. Massive bilateral thrombosis in the main pulmonary arteries (arrows)"
+
+## step1-26122714223e430f-00
+- Inward recoil of the lung is balanced by the outward pull of the chest wall; once air breaks the pleural seal, the chest wall moves out and the lung moves in. Villars PS. Functional residual capacity: the human windbag <https://pubmed.ncbi.nlm.nih.gov/12425130/>
+- Image from rad1-26122622286c6-082: Image: Skedros JG et al. (2014), CC BY, via PubMed Central (PMC4166450). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4166450>. Published caption: "Chest radiograph taken in the recovery room after surgery. The arrows indicate the pneumothorax."
+
+## step1-26122714223e430f-07
+- The esophagus runs along the back of the left atrium, often less than 5 mm from its inner surface. Anatomic relations between the esophagus and left atrium and relevance for ablation of atrial fibrillation <https://pubmed.ncbi.nlm.nih.gov/16129790/>
+- Image from rad1-2612270013f13-032: Image: Tiwari MK et al. (2010), CC BY, via PubMed Central (PMC2893431). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893431>. Published caption: "Barium swallow shows large extrinsic compression (large arrow) anteriorly on mid-esophagus causing narrowing of the region (small arrow)"
+
+## step1-26122714223e430f-27
+- The hilum of the right lung holds the right pulmonary artery, along with the main bronchus and the pulmonary veins. Anatomical variations of the arrangement of structures at the pulmonary hilum: a cadaveric study <https://pubmed.ncbi.nlm.nih.gov/27338937/>
+- Image from rad1-261227014824b-073: Image: Mukherjee S et al. (2011), CC BY, via PubMed Central (PMC3099515). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3099515>. Published caption: "Chest x-ray showing right parahilar cavitary lesion"
+
+## step1-26122714223e430f-03
+- SARS-CoV-2 infects ciliated cells in the airways, and in the nose the infection is stronger than deeper in the lung. Hou et al. SARS-CoV-2 Reverse Genetics Reveals a Variable Infection Gradient in the Respiratory Tract <https://pubmed.ncbi.nlm.nih.gov/32526206/>
+- Image from rad1-2612261620373-059: Image: Borrelli M et al. (2021), CC BY, via PubMed Central (PMC8193095). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8193095>. Published caption: "Chest CT scan showing bilateral consolidations in a 17 year old boy affected by SARS-CoV-2."
+
+## step1-26122714223e430f-24
+- The hilum of the left lung holds the left pulmonary artery, along with the main bronchus and the pulmonary veins. Anatomical variations of the arrangement of structures at the pulmonary hilum: a cadaveric study <https://pubmed.ncbi.nlm.nih.gov/27338937/>
+- Image from rad1-26122700429ad-034: Image: Hussein M et al. (2021), CC BY, via PubMed Central (PMC8055601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8055601>. Published caption: "Chest x-ray showed airspace opacity is noted in the left perihilar region."
+
+## step1-26122714223e430f-10
+- The dome of the liver lies next to the base of the right lung, with only the diaphragm between them, and the air-filled lung blocks ultrasound of this part of the liver. Lesser et al., Flooded lung and transthoracic ultrasound of the liver <https://pubmed.ncbi.nlm.nih.gov/27766022/>
+- Image from rad1-26122700545a0-086: Image: Moslehi MA et al. (2016), CC BY, via PubMed Central (PMC5056300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5056300>. Published caption: "PA chest X-ray demonstrating right lower lobe opacity."
+
+## step1-26122714220de003-09
+- The esophagus is specified from the dorsal part of the anterior foregut, a step that depends on Sox2. Trisno SL et al., Esophageal Organoids from Human Pluripotent Stem Cells <https://pubmed.ncbi.nlm.nih.gov/30244869/>
+- Image from rad1-2612270013f13-030: Image: Ali S et al. (2018), CC BY, via PubMed Central (PMC6101459). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6101459>. Published caption: "Axial contrast enhanced computed tomography (CT) chest (soft tissue window) demonstrating a solid heterogeneously enhancing esophageal mass (yellow circle)."
+
+## step1-26122714220de003-27
+- The left main bronchus is 4 to 6 cm long and forms the upper lobe and lower lobe bronchi. StatPearls: bronchial anatomy chapter <https://www.statpearls.com/point-of-care/24390>
+- Image from rad1-2612262333cd6-034: Image: Ettl T et al. (2008), CC BY, via PubMed Central (PMC2515301). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2515301>. Published caption: "Chest: Left hilar mass (4.5 × 4.4 cm2). Local infiltration into mediastinum; additional mass on the left side."
+
+## step1-26122714220de003-07
+- The thymus and the parathyroid glands are derived from the endoderm of the third pharyngeal pouch. Gardiner et al., Development 2012 <https://pubmed.ncbi.nlm.nih.gov/22912418/>
+- Image from rad1-26122621239dc-045: Image: Amro L et al. (2017), CC BY, via PubMed Central (PMC5680998). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5680998>. Published caption: "Complex anterior mediastinal lymph-tumor necrotic, alveolar condensations accented right and right pleural effusion"
+
+## step1-26122714220de003-10
+- Lymph from the distal third of the esophagus drains to the gastric and celiac nodes. StatPearls: Anatomy, Thorax, Esophagus <https://www.ncbi.nlm.nih.gov/books/NBK482513/>
+- Image from rad1-26122701102e7-040: Image: Matsubara T et al. (2020), CC BY, via PubMed Central (PMC7550825). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7550825>. Published caption: "Contrast-enhanced computed tomography (CT) scans.The scan shows a 6-cm-long mass lesion with contrast enhancement in the lower thoracic esophagus (arrow)."
+
+## step1-26122714220de003-05
+- In a surgical series, the dominant lymph drainage of the left upper lobe went to the subaortic or para-aortic nodes. Ota et al., Kyobu Geka 2001 <https://pubmed.ncbi.nlm.nih.gov/11761888/>
+- Image from rad1-2612261620373-040: Image: Arya V et al. (2022), CC BY, via PubMed Central (PMC9012569). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012569>. Published caption: "Chest CT showing left upper lobe collapse consolidation along with cavitation."
+
+## step1-26122714220de003-21
+- The pectoralis major develops from mesoderm: the dermomyotome of the somites gives rise to this skeletal muscle. StatPearls: Anatomy, Thorax, Pectoralis Major <https://www.ncbi.nlm.nih.gov/books/NBK525991/>
+- Image from rad1-26122700274d4-019: Image: Muneeb A et al. (2018), CC BY, via PubMed Central (PMC6390888). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6390888>. Published caption: "Saggital CT of the chest (with contrast)Redemonstrated well-defined, rounded, soft tissue density (arrow) between the left pectoralis major and minor muscles.CT: computed tomography"
+
+## step1-26122714220de003-00
+- The mediastinum is the area between the lungs and holds the heart, large vessels, trachea, esophagus, thymus and lymph nodes. MedlinePlus, Mediastinitis <https://medlineplus.gov/ency/article/000081.htm>
+- Image from rad1-26122621269c7-027: Image: Runge E et al. (2021), CC BY, via PubMed Central (PMC8720238). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8720238>. Published caption: "Extensive pneumomediastinum which has progressed which appears to exert some mass effect on the right ventricle. Diffuse bilateral ground-glass and consolidative opacities consistent with a history of COVID pneumonia."
+
+## step1-26122714220de003-11
+- In a surgical series, the dominant lymph drainage of the middle and lower lobes of the lung went to the subcarinal nodes. Ota et al., Kyobu Geka 2001 <https://pubmed.ncbi.nlm.nih.gov/11761888/>
+- Image from rad1-2612261621f7b-036: Image: Yamada S et al. (2021), CC BY, via PubMed Central (PMC7791691). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7791691>. Published caption: "Chest computed tomography on admission showing consolidation in the right lower lobe"
+
+## step1-26122714220de003-13
+- The right main bronchus leads at its far end into the right upper lobe bronchus and the bronchus intermedius. Antonicelli et al., Robot-assisted distal right main bronchus sleeve resection, Multimed Man Cardiothorac Surg 2026 <https://pubmed.ncbi.nlm.nih.gov/43055432/>
+- Image from rad1-2612270049eeb-021: Image: Imperatori A et al. (2015), CC BY, via PubMed Central (PMC4522059). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4522059>. Published caption: "Chest Computed Tomography (CT). Chest CT scan coronal view showing 5-cm right hilar mass bulging into the main bronchus"
+
+## step1-26122714220de003-24
+- Bronchioles are lined by simple cuboidal epithelium with club cells and have no cartilage in their walls. StatPearls, Anatomy, Thorax, Bronchial <https://www.ncbi.nlm.nih.gov/sites/books/NBK537353/>
+- Image from rad1-26122701487e4-048: Image: Verlynde G et al. (2015), CC BY, via PubMed Central (PMC6032811). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032811>. Published caption: "Multiples areas of centrilobular nodules with a linear branching (tree-in-bud pattern) in the right inferior lobula and condensation with air bronchogram in the middle lobula."
+
+## step1-261227142295f065-04
+- The pulmonary arteries carry deoxygenated blood to the capillaries that line the alveoli. Clark and Tawhai, Pulmonary Vascular Dynamics, Compr Physiol <https://pubmed.ncbi.nlm.nih.gov/31187894/>
+- Image from rad1-261227011001a-009: Image: Chopra S et al. (2021), CC BY, via PubMed Central (PMC8173629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8173629>. Published caption: "Axial view of a pulmonary CTA of the chest showing a small eccentric filling defect at the bifurcation of the left main pulmonary artery (marked by a white arrow) and extension into the left lower lobar artery.CTA, computed tomography angiogram"
+
+## step1-261227142295f065-09
+- The left superior pulmonary vein drains the left upper lobe of the lung. Regina et al. Cadaveric study of lung fissures and pulmonary veins. Cureus 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11576063/>
+- Image from rad1-2612270110fdf-064: Image: Dessalegn N et al. (2022), CC BY, via PubMed Central (PMC8877732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8877732>. Published caption: "3.6 cm spiculated mass in the left upper lobe shown on CT scan of the lung (white arrow)"
+
+## step1-261227142295f065-21
+- A tumor at the apex of the lung can invade the lower part of the brachial plexus, the first ribs, the subclavian vessels or the stellate ganglion. Marulli et al., Superior sulcus tumors (Pancoast tumors), Ann Transl Med 2016 <https://pubmed.ncbi.nlm.nih.gov/27429965/>
+- Image from rad1-26122700136a0-038: Image: Munir M et al. (2021), CC BY, via PubMed Central (PMC7935245). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7935245>. Published caption: "Axial section CT chest without contrast. Red arrow pointing to apical mass."
+
+## step1-261227142295f065-02
+- In lungs from people who died of COVID-19, SARS-CoV-2 infected type 2 pneumocytes in the alveoli and ciliated cells in the airways. Hou et al. SARS-CoV-2 Reverse Genetics Reveals a Variable Infection Gradient in the Respiratory Tract <https://pubmed.ncbi.nlm.nih.gov/32526206/>
+- Image from rad1-2612261625c75-036: Image: Meirelles GSP (2020), CC BY, via PubMed Central (PMC7545737). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545737>. Published caption: "Chest CT scan of a 63-year-old male patient with a 7-day history of dyspnea and episodes of fever who tested positive for SARS-CoV-2 on RTPCR, showing bilateral peripheral pulmonary consolidations (arrows)."
+
+## step1-261227142295f065-14
+- The vagus nerves lie in the connective tissue compartment around the thoracic esophagus. Weijs et al., J Thorac Dis 2017 <https://pubmed.ncbi.nlm.nih.gov/28815062/>
+- Image from rad1-2612270042188-068: Image: Averbukh LD et al. (2019), CC BY, via PubMed Central (PMC6650182). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6650182>. Published caption: "CT thorax with contrast showing 7.5-cm mass at the GE Junction (between red arrows).GE: Gastroesophageal"
+
+## step1-261227142295f065-20
+- The anterior branches of the thoracic spinal nerves are the intercostal nerves. Fiber arrangements of nerves belonging to ventral and dorsal divisions in the proximal region of the brachial plexus <https://pubmed.ncbi.nlm.nih.gov/14872287/>
+- Dissection of the 1st to 11th posterior intercostal spaces of cadavers found an intercostal nerve in the bundle of each space. <https://pubmed.ncbi.nlm.nih.gov/40326085/>
+- Image from rad1-2612261625c75-014: Image: Allencherril J et al. (2017), CC BY, via PubMed Central (PMC5603107). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5603107>. Published caption: "CT of chest with contrast showing 10 × 13 cm soft tissue mass in the left anterior lower hemithorax, from the left anterior 6th rib to the EO muscle and left pericardium, inseparable from LV myocardium."
+
+## step1-261227142295f065-11
+- The right lower lobe has five segments: superior (B6) and separate medial, anterior, lateral and posterior basal segments (B7 to B10). A multi-stage 3D convolutional neural network algorithm for CT-based lung segment parcellation, J Appl Clin Med Phys (table of lung segments) <https://pmc.ncbi.nlm.nih.gov/articles/PMC12284833/>
+- Image from rad1-26122700592be-050: Image: Nso N et al. (2021), CC BY, via PubMed Central (PMC8483601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8483601>. Published caption: "Computerized tomography of the chest with contrast, sagittal view, showed an irregular, pleural-based mass at the right lower lobe with small air foci."
+
+## step1-261227142295f065-08
+- Severe pneumonia can cause ischemia, liquefaction and necrosis of the lung, which leads to cavitation. A Comprehensive Review of Pediatric Necrotizing Pneumonia <https://pmc.ncbi.nlm.nih.gov/articles/PMC12468505/>
+- Image from rad1-2612262237589-042: Image: Khurana S et al. (2022), CC BY, via PubMed Central (PMC9217678). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217678>. Published caption: "Chest CT (sagittal view) demonstrating two left lower lobe cavitary lesions."
+
+## step1-261227142295f065-05
+- Extramedullary hematopoiesis is the formation of blood cells outside the bone marrow, and it can appear as a posterior mediastinal mass. Nguyen et al., Nonanemic extramedullary hematopoiesis in the posterior mediastinum, Asian Cardiovasc Thorac Ann 2019 <https://pubmed.ncbi.nlm.nih.gov/30525868/>
+- Extramedullary hematopoietic masses are very vascular and are a rare cause of hemothorax. <https://pubmed.ncbi.nlm.nih.gov/22774413/>
+- Image from rad1-2612262037211-087: Image: Kudari M et al. (2016), CC BY, via PubMed Central (PMC6195914). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6195914>. Published caption: "CT pulmonary angiogram at presentation showed layering haemothorax (arrow) adjacent to a large extramedullary haematopoietic mass (arrowhead) within the posterior mediastinum."
+
+## step1-2612271422526b3c-16
+- Mammary glands, like teeth and hair follicles, develop from placodes formed by interactions between the surface ectoderm and the mesenchyme beneath it. Ahn, Curr Top Dev Biol 2015 <https://pubmed.ncbi.nlm.nih.gov/25662268/>
+- Image from rad1-26122701104e8-011: Image: Bak S et al. (2022), CC BY, via PubMed Central (PMC9239627). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9239627>. Published caption: "On preoperative chest CT scan, a 3.0 × 2.8 cm relatively well-defined homogeneously enhancing mass (arrowhead) is detected in the right breast. CT = computed tomography."
+
+## step1-2612271422526b3c-07
+- The left main bronchus is 4 to 6 cm long and forms the upper lobe and lower lobe bronchi. StatPearls: bronchial anatomy chapter <https://www.statpearls.com/point-of-care/24390>
+- Image from rad1-2612270033928-009: Image: Coba AJ et al. (2021), CC BY, via PubMed Central (PMC8705876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8705876>. Published caption: "Computerized tomograph of the chest showing a 1.7 cm × 2 cm × 1.9 cm cavitary lesion with layering internal fluid within the posterior left lower lobe. There was an additional smaller cavitary lesion within the right upper lobe measuring 5 mm and a 1 cm ground glass nodule in the left lower lobe."
+
+## step1-2612271422526b3c-00
+- A pleural effusion occurs when filtration of fluid into the pleural space exceeds the maximum flow of the pleural lymphatics. Miserocchi, Eur Respir J 1997 <https://pubmed.ncbi.nlm.nih.gov/9032518/>
+- Image from rad1-2612261925fa9-039: Image: Rajdev K et al. (2018), CC BY, via PubMed Central (PMC5922503). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5922503>. Published caption: "CT scan of chest showing left-sided pleural effusion.CT: Computed tomography"
+
+## step1-2612271422526b3c-29
+- Hypoxemia in pneumonia is caused mainly by increased intrapulmonary shunt with mild to moderate ventilation-perfusion mismatch. Rodriguez-Roisin and Roca, Semin Respir Infect 1996 <https://pubmed.ncbi.nlm.nih.gov/8885058/>
+- Image from rad1-2612261925fa9-022: Image: Yavuz S et al. (2022), CC BY, via PubMed Central (PMC9209344). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9209344>. Published caption: "CT chest showed bilateral consolidation (red arrows) with air bronchogram."
+
+## step1-2612271422526b3c-04
+- The pulmonary arteries carry deoxygenated blood to be oxygenated in the capillaries that line the walls of the alveoli. Pulmonary Vascular Dynamics <https://pubmed.ncbi.nlm.nih.gov/31187894/>
+- Image from rad1-26122617150d7-002: Image: Tian R et al. (2016), CC BY, via PubMed Central (PMC5370816). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5370816>. Published caption: "CTPA confirmed the diagnosis of PTE in the left superior and left inferior pulmonary arteries in case 2. CTPA = computed tomographic pulmonary angiography, PTE = pulmonary thromboembolism."
+
+## step1-2612271422526b3c-13
+- The bronchus intermedius gives off the middle lobe bronchus, which supplies the right middle lobe. StatPearls, Pulmonary Lobectomy <https://www.statpearls.com/point-of-care/24390>
+- Image from rad1-2612270011c2d-084: Image: Asif T et al. (2017), CC BY, via PubMed Central (PMC5510979). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5510979>. Published caption: "Computed tomography (CT) of the chest without contrast showing multifocal cavitary lesions seen throughout the lungs with largest cavitary lesion (read arrow) seen in the right middle lobe"
+
+## step1-2612271422526b3c-28
+- By Poiseuille's law, small changes in airway radius greatly change the resistance to airflow, so mild narrowing can cause marked obstruction. Acute infectious upper airway obstructions in children <https://pubmed.ncbi.nlm.nih.gov/16522499/>
+- Image from rad1-2612262355772-069: Image: Ferrari A et al. (2021), CC BY, via PubMed Central (PMC7985795). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7985795>. Published caption: "Chest computed tomography (CT) scan: axial lung image showing huge reduction (arrow) of the trachea lumen (2 mm) due to mediastinal pathological tissue."
+
+## step1-2612271422526b3c-03
+- Negative pressure in the pleural space keeps the lung expanded and maintains tight mechanical coupling between the lung and the chest wall. Pleural function and lymphatics (2013) <https://pubmed.ncbi.nlm.nih.gov/23009260/>
+- Image from rad1-2612262124a08-003: Image: Salah O et al. (2020), CC BY, via PubMed Central (PMC7544614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7544614>. Published caption: "Right-sided pneumothorax with midline shift toward the left side"
+
+## step1-2612271422526b3c-20
+- True random small nodules in the lungs are characteristic of infection spread through the blood or of miliary metastases. Shah et al, Interstitial Lung Diseases Presenting as Small Nodules, Semin Roentgenol 2026 <https://pubmed.ncbi.nlm.nih.gov/41513509/>
+- Image from rad1-261227002243c-062: Image: Rali P et al. (2016), CC BY, via PubMed Central (PMC4931074). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4931074>. Published caption: "Chest CT scan showing numerous randomly distributed nodules bilaterally in upper lobe consistent with miliary pattern of distribution."
+
+## step1-2612271422526b3c-02
+- Continuous fascial planes connect the soft tissues of the neck with the mediastinum and retroperitoneum, so stray air in one area can spread to the others. Subcutaneous and mediastinal emphysema. Pathophysiology, diagnosis, and management <https://pubmed.ncbi.nlm.nih.gov/6375617/>
+- Image from rad1-2612270122af5-064: Image: Nakamura M et al. (2022), CC BY, via PubMed Central (PMC9588097). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9588097>. Published caption: "Postoperative CT revealed mediastinal and subcutaneous emphysema without any evident tracheal injury"
+
+## step1-2612271422526b3c-01
+- SARS-CoV-2 uses angiotensin-converting enzyme 2 (ACE2) as its receptor to enter cells, and the protease TMPRSS2 primes its spike protein. Hoffmann et al., SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2, Cell 2020 <https://pubmed.ncbi.nlm.nih.gov/32142651/>
+- Image from rad1-26122621269c7-057: Image: Cömert RG et al. (2022), CC BY, via PubMed Central (PMC9536981). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9536981>. Published caption: "A 55-year-old male patient with COVID-19 pneumonia and known history of hypertension. “Typical” according to RSNA guidelines, and CORADS score given as 5. Bilateral widespread subpleural curvilinear opacities are demonstrated (black arrows)."
+
+## step1-26122714228fc48c-04
+- In most patients with pulmonary embolism the clot comes from a deep vein thrombosis of the leg. Ecklund, Optimizing the flow of care for prevention and treatment of deep vein thrombosis and pulmonary embolism, 1995 <https://pubmed.ncbi.nlm.nih.gov/7493262/>
+- Image from rad1-26122617256b0-094: Image: El Marraki Z et al. (2022), CC BY, via PubMed Central (PMC9577392). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9577392>. Published caption: "Thoracic angioscan showing bilateral proximal pulmonary embolism."
+
+## step1-26122714228fc48c-01
+- The lung recoils inward and the chest wall springs outward, and their balance sets the functional residual capacity. In a pneumothorax the negative pleural pressure that couples them is lost. Villars PS. Functional residual capacity: the human windbag <https://pubmed.ncbi.nlm.nih.gov/12425130/>
+- In pneumothorax the negative pleural pressure needed for inflation is lost and the lung collapses. <https://pmc.ncbi.nlm.nih.gov/articles/PMC7125821/>
+- Image from rad1-2612262009a3c-001: Image: Love J et al. (2022), CC BY, via PubMed Central (PMC9012587). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9012587>. Published caption: "Chest x-ray on arrival demonstrating large right pneumothorax with right lung atelectasis."
+
+## step1-26122714228fc48c-23
+- Mammary glands, like teeth and hair follicles, develop from placodes formed by interactions between the surface ectoderm and the mesenchyme beneath it. Ahn, Curr Top Dev Biol 2015 <https://pubmed.ncbi.nlm.nih.gov/25662268/>
+- Image from rad1-2612270002330-004: Image: Matsumoto RAEK et al. (2018), CC BY, via PubMed Central (PMC6290740). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6290740>. Published caption: "Mammogram of a 46-year-old woman with a palpable, high-density, oval, circumscribed, noncalcified mass in the lower inner quadrant of the right breast."
+
+## step1-26122714228fc48c-02
+- Continuous fascial planes connect the soft tissues of the neck with the mediastinum and retroperitoneum, so stray air in one area can spread to the others. Subcutaneous and mediastinal emphysema. Pathophysiology, diagnosis, and management <https://pubmed.ncbi.nlm.nih.gov/6375617/>
+- Image from rad1-26122616126cf-005: Image: Sharma M et al. (2020), CC BY, via PubMed Central (PMC7828748). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7828748>. Published caption: "Computed tomography chest showing pneumomediastinum (blue arrow), subcutaneous emphysema (red arrow), and diffuse bilateral airspace disease (green arrow)"

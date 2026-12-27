@@ -1,97 +1,121 @@
 {
  "run": "26122714220ca57d",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:47+00:00",
  "questions": {
   "rad1-2612262340ee7-018": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-020": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-088": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in many bones, kidneys and a pelvic mass, no diagnosis in the caption"
   },
   "rad1-2612262356905-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-047": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-031": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many bones and an adrenal, no cause or single site"
   },
   "rad1-26122701481a3-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several separate sites, no cause"
   },
   "rad1-26122700546c0-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "uptake in many bones, no cause"
   },
-  "rad1-2612270110f8b-090": {
-   "status": "claimed"
+  "rad1-2612270148932-060": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several sites in arm and nodes, no cause"
+  },
+  "rad1-2612262045e18-048": {
+   "status": "failed",
+   "note": "tester chose Gluteus maximus insertion; Fracture lies at the trochanteric/subtrochanteric junction, so both the gluteus maximus insertion and the distal iliofemoral ligament can be defended; text alone: right at 30% and 42%"
+  },
+  "rad1-2612270122205-070": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Bone matrix that lacks mineral; also defensible: Blood clot between broken bone ends; Multifocal uptake is nonspecific: metastases, pseudofractures of osteomalacia and healing fractures all fit this image"
+  },
+  "rad1-2612270122988-031": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Sclerotome of the somite; The focus sits at the skin surface behind the spinous process; the stem's 'abnormal structure' is unclear (skin versus dense vertebra/spinous process), so surface ectoderm and sclerotome can both be argued; Neural crest is a possible second right option: the caption does not say what the skin lesion is, and skin melanocytes (and melanoma) c"
+  },
+  "rad1-26122616190a6-048": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 33%; 'Torn bundles of type I collagen' is a second right option: the caption also reports a sternoclavicular dislocation, which tears ligaments made of type I collagen, and the explanation ignores the dislocation."
+  },
+  "rad1-2612262124a08-010": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 24%; 'Obturator internus' is a second right option: the stem asks which muscle attaches to the abnormal bone, that bone is the femur, and the muscle inserts on its greater trochanter, as the explanation itself says (PubMed 20798456, https://doi.org/10.1302/0301-620X.92B9.23893); the stem should ask about"
+  },
+  "rad1-2612262354cff-076": {
+   "status": "failed",
+   "note": "The caption says only 'various skeletal muscle' and names no muscle, while the key needs the marked nodule to be in the triceps, so the stated site goes beyond the caption and must be confirmed on the image."
+  },
+  "rad1-2612262120163-062": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; Arrow marks the fractured ilium well above the hip socket, where none of the listed structures attaches; the labrum attaches at the acetabular rim, not at the marked break"
+  },
+  "rad1-26122700136a0-033": {
+   "status": "failed",
+   "note": "also defensible: Spinal dorsal rami"
+  },
+  "rad1-2612262354cff-014": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 42%"
   },
   "rad1-261227012805a-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Short head of biceps femoris; Two right answers: the abnormal bone is the femur, and obturator internus inserts on the greater trochanter while the short head of biceps femoris arises from the linea aspera"
+  },
+  "rad1-26122621269c7-070": {
+   "status": "failed",
+   "note": "tester chose Distal iliofemoral ligament; Fracture runs from the lateral trochanteric region to below the lesser trochanter, so both the iliofemoral ligament line and the gluteus maximus insertion are defensible"
+  },
+  "rad1-2612270022437-021": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-15",
+   "fact": "bone-lesion-in-the-right-side-of-the-sac-e219d1"
+  },
+  "rad1-2612270148932-030": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-24",
+   "fact": "soft-tissue-metastasis-in-the-iliocostal-02f429"
+  },
+  "rad1-2612270122205-002": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-19",
+   "fact": "abnormal-bone-activity-in-the-left-femur-ab2401"
+  },
+  "rad1-2612270148148-034": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-26",
+   "fact": "anterior-shoulder-dislocation-e9eb07"
+  },
+  "rad1-2612270048b26-014": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-13",
+   "fact": "underdeveloped-lower-jaw-d85743"
+  },
+  "rad1-2612270110fdf-047": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-16",
+   "fact": "interosseous-artery-pseudoaneurysm-c91a00"
+  },
+  "rad1-2612262233d3e-088": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-11",
+   "fact": "achilles-tendon-tear-74beb2"
+  },
+  "rad1-26122621264f7-053": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-12",
+   "fact": "osteonecrosis-of-the-femoral-head-39b378"
+  },
+  "rad1-2612270110f8b-090": {
+   "status": "used",
+   "question": "step1-26122714220ca57d-28",
+   "fact": "absent-sacrum-57ec12"
   }
  }
 }

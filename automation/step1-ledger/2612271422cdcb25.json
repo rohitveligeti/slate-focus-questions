@@ -1,97 +1,137 @@
 {
  "run": "2612271422cdcb25",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:57+00:00",
  "questions": {
-  "rad1-261226215690a-090": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-008": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint retrocardiac opacity, hard to see on a small image"
   },
   "rad1-2612262045e18-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings, no cause"
   },
   "rad1-2612270110fdf-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities"
   },
   "rad1-2612270122205-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hilar enlargement plus infiltrates, no cause"
   },
   "rad1-261226182224c-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral consolidation, no cause"
   },
   "rad1-26122701223de-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities"
   },
   "rad1-2612270128199-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates"
   },
   "rad1-2612270148148-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right infiltrate, no lobe or cause"
   },
   "rad1-261227000374e-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates"
   },
   "rad1-26122616158d9-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral consolidation"
   },
   "rad1-26122622286c6-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "follow-up film, findings on both sides"
   },
   "rad1-261227000371d-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates"
   },
   "rad1-2612270028b94-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bibasilar infiltrates"
   },
   "rad1-2612270003e25-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates plus cavity, no cause"
   },
   "rad1-261227011001a-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left middle field mass, no lobe or structure"
   },
   "rad1-2612270055a38-084": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small nodule hidden by the diaphragm"
   },
   "rad1-2612270122d52-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities"
   },
   "rad1-2612270054d22-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in several places, no cause"
+  },
+  "rad1-2612262041548-060": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 50%"
+  },
+  "rad1-261226215690a-090": {
+   "status": "failed",
+   "note": "tester chose Gas is absorbed past a blocked airway; Right basal opacity can be read as effusion or as lobar collapse on this single film, so two answers are defensible"
+  },
+  "rad1-26122700484c0-056": {
+   "status": "failed",
+   "note": "also defensible: Blocks sodium uptake in Henle's loop"
+  },
+  "rad1-2612270028b94-060": {
+   "status": "failed",
+   "note": "confidence 50; finding not visible; The arrows mark nodular opacities; no definite cavity is visible, so the image does not clearly show any of the listed processes"
+  },
+  "rad1-26122700552ed-049": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible; text alone: right at 25% and 32%"
+  },
+  "rad1-261226163458a-015": {
+   "status": "used",
+   "question": "step1-2612271422cdcb25-23",
+   "fact": "subpleural-mass-in-the-upper-left-chest-17897f"
+  },
+  "rad1-2612270003ea2-046": {
+   "status": "used",
+   "question": "step1-2612271422cdcb25-24",
+   "fact": "complete-collapse-of-the-left-lung-23840d"
+  },
+  "rad1-26122617150d7-081": {
+   "status": "used",
+   "question": "step1-2612271422cdcb25-01",
+   "fact": "pneumothorax-04ff94"
+  },
+  "rad1-2612270043fbd-005": {
+   "status": "used",
+   "question": "step1-2612271422cdcb25-09",
+   "fact": "pancoast-tumor-ca7e7b"
   }
  }
 }

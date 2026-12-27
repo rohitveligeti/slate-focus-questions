@@ -1,97 +1,109 @@
 {
  "run": "2612271422500715",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:01+00:00",
  "questions": {
-  "rad1-26122701487e4-085": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-075": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-023": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-073": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-028": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-017": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-050": {
-   "status": "claimed"
+  "rad1-2612270035faf-006": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
   },
   "rad1-26122701102e7-060": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-057": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-047": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-055": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 25% and 36%"
   },
   "rad1-2612270004f09-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for 'Compact bone made of osteons' ('The finding is not a dense focus within the jaw bone') is left over from another question about a jaw lesion and does not address this sinus finding."
   },
   "rad1-26122619297a9-037": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 58%"
   },
   "rad1-261227002793e-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Mandibular nerve"
+  },
+  "rad1-2612261815c73-055": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 32%"
+  },
+  "rad1-261227012805a-050": {
+   "status": "failed",
+   "note": "The caption also reports an elongated right styloid process, which is bone, so 'Compact bone made of osteons' is a defensible second option; the stem does not say which finding is meant and the explanation never mentions the styloid."
+  },
+  "rad1-2612270027dcf-073": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 50%"
+  },
+  "rad1-261227011001a-083": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612270129bb7-084": {
+   "status": "failed",
+   "note": "tester chose The jaw lacks room for a tooth; Unclear whether the unerupted tooth is an impacted canine (lack of room) or a supernumerary (dental lamina), so two options are defensible"
+  },
+  "rad1-2612270122af5-055": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 55%"
+  },
+  "rad1-2612270021d9c-075": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Pressure-sensing nerve endings; finding not visible; Faint calcifications near the mandibular angle could be tonsilloliths or carotid plaque, and both sites are options"
+  },
+  "rad1-2612270148932-057": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 35%"
+  },
+  "rad1-26122700545a0-020": {
+   "status": "used",
+   "question": "step1-2612271422500715-01",
+   "fact": "mandible-fracture-15bc40"
+  },
+  "rad1-2612270035d77-017": {
+   "status": "used",
+   "question": "step1-2612271422500715-10",
+   "fact": "partly-opacified-maxillary-sinuses-baafaf"
+  },
+  "rad1-26122621577a8-012": {
+   "status": "used",
+   "question": "step1-2612271422500715-09",
+   "fact": "bone-loss-at-the-root-tip-of-a-lower-fir-9a4c31"
+  },
+  "rad1-2612270128199-024": {
+   "status": "used",
+   "question": "step1-2612271422500715-22",
+   "fact": "deviated-nasal-septum-8bb6cf"
+  },
+  "rad1-261227011001a-001": {
+   "status": "used",
+   "question": "step1-2612271422500715-18",
+   "fact": "foreign-body-on-the-posterior-wall-of-th-7ec850"
+  },
+  "rad1-261227014804b-094": {
+   "status": "used",
+   "question": "step1-2612271422500715-13",
+   "fact": "impacted-second-molar-d86a65"
+  },
+  "rad1-26122701105c1-075": {
+   "status": "used",
+   "question": "step1-2612271422500715-20",
+   "fact": "phthisical-right-eye-9e75b0"
+  },
+  "rad1-26122617256b0-026": {
+   "status": "used",
+   "question": "step1-2612271422500715-25",
+   "fact": "artery-dissection-in-the-upper-neck-0b8497"
+  },
+  "rad1-2612270003ea2-034": {
+   "status": "used",
+   "question": "step1-2612271422500715-23",
+   "fact": "retropharyngeal-abscess-d3fb33"
+  },
+  "rad1-26122701487e4-085": {
+   "status": "used",
+   "question": "step1-2612271422500715-00",
+   "fact": "dense-bone-island-in-the-mandible-0d67a0"
   }
  }
 }

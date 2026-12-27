@@ -1,97 +1,121 @@
 {
  "run": "26122714224cb443",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:41+00:00",
  "questions": {
-  "rad1-2612262224c4e-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-093": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-059": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-016": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-092": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-086": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-015": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-093": {
-   "status": "claimed"
-  },
   "rad1-2612270202110-039": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels only, no cause and two bowel parts"
   },
   "rad1-2612270116d5a-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-060": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass with no organ or cause named"
   },
   "rad1-2612270049603-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodes in two places, no cause, small on this slice"
   },
   "rad1-2612270122af5-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "inflammatory mass across two regions, no organ named"
+  },
+  "rad1-2612262041548-069": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Red cells and hemosiderin; also defensible: Pus with liquefied dead tissue; finding not visible; Contents cannot be told from this single unmarked MRI slice: biloma, abscess and hematoma are all defensible, and several bright structures compete as the abnormal area"
+  },
+  "rad1-26122616158d9-099": {
+   "status": "failed",
+   "note": "also defensible: Swallowed air and fluid pool in the gut"
+  },
+  "rad1-26122617295da-059": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Cells from a tumor in another organ"
+  },
+  "rad1-2612270148932-085": {
+   "status": "failed",
+   "note": "tester chose Pus with liquefied dead tissue; A target-like liver lesion on one slice in a 64-year-old, with no fever or history, could be a metastasis as well as an abscess, so two options can be defended."
+  },
+  "rad1-26122616126cf-092": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 31%"
+  },
+  "rad1-2612262020e1a-086": {
+   "status": "failed",
+   "note": "also defensible: Cells from a tumor in another organ; text alone: right at 26% and 34%"
+  },
+  "rad1-261226232471b-037": {
+   "status": "used",
+   "question": "step1-26122714224cb443-17",
+   "fact": "pneumoperitoneum-030ec3"
+  },
+  "rad1-2612262158f09-030": {
+   "status": "used",
+   "question": "step1-26122714224cb443-19",
+   "fact": "bile-duct-stone-ab6deb"
+  },
+  "rad1-2612262041548-015": {
+   "status": "used",
+   "question": "step1-26122714224cb443-09",
+   "fact": "gas-in-the-stomach-wall-a762cb"
+  },
+  "rad1-2612270021e10-013": {
+   "status": "used",
+   "question": "step1-26122714224cb443-22",
+   "fact": "enlarged-spleen-with-multiple-masses-1216dd"
+  },
+  "rad1-2612262337178-004": {
+   "status": "used",
+   "question": "step1-26122714224cb443-11",
+   "fact": "pneumoperitoneum-48785f"
+  },
+  "rad1-2612270128199-100": {
+   "status": "used",
+   "question": "step1-26122714224cb443-21",
+   "fact": "liver-metastases-5ec572"
+  },
+  "rad1-2612270148932-040": {
+   "status": "used",
+   "question": "step1-26122714224cb443-24",
+   "fact": "fluid-collection-at-the-tail-of-the-panc-64e314"
+  },
+  "rad1-2612262020e1a-087": {
+   "status": "used",
+   "question": "step1-26122714224cb443-12",
+   "fact": "splenomegaly-2a4448"
+  },
+  "rad1-2612262224c4e-087": {
+   "status": "used",
+   "question": "step1-26122714224cb443-00",
+   "fact": "splenic-infarct-7631b1"
+  },
+  "rad1-261227014804b-034": {
+   "status": "used",
+   "question": "step1-26122714224cb443-27",
+   "fact": "collection-behind-the-cecum-995f42"
+  },
+  "rad1-26122621150eb-056": {
+   "status": "used",
+   "question": "step1-26122714224cb443-08",
+   "fact": "ascites-f7e9cb"
+  },
+  "rad1-2612261618136-075": {
+   "status": "used",
+   "question": "step1-26122714224cb443-14",
+   "fact": "liver-metastases-614dc1"
+  },
+  "rad1-26122701481a3-060": {
+   "status": "used",
+   "question": "step1-26122714224cb443-26",
+   "fact": "rectal-mass-0c35f9"
+  },
+  "rad1-2612270055545-068": {
+   "status": "used",
+   "question": "step1-26122714224cb443-20",
+   "fact": "large-rectal-mass-57dcfa"
   }
  }
 }

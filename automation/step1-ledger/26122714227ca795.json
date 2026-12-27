@@ -1,97 +1,136 @@
 {
  "run": "26122714227ca795",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:56+00:00",
  "questions": {
-  "rad1-26122616178d9-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-050": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-062": {
-   "status": "claimed"
-  },
   "rad1-2612270049603-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse opacities in both lungs, no cause"
   },
   "rad1-2612262045e18-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity and fibrosis in both upper lobes, no cause"
   },
   "rad1-2612270110f7f-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse interstitial change, no cause"
   },
   "rad1-26122700484c0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mixed air and fluid in the mediastinum, no cause"
   },
   "rad1-26122700546c0-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause"
   },
   "rad1-2612270202110-050": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass nodules in both lungs, no cause"
   },
   "rad1-261226182173b-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fills the whole right hemithorax, no organ named"
   },
-  "rad1-2612270022437-045": {
-   "status": "claimed"
+  "rad1-2612270128199-016": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
   },
-  "rad1-26122621262b3-058": {
-   "status": "claimed"
+  "rad1-26122616126cf-089": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
-  "rad1-26122700571c6-058": {
-   "status": "claimed"
+  "rad1-2612262132f08-050": {
+   "status": "failed",
+   "note": "also defensible: Blood flows past poorly aired alveoli"
+  },
+  "rad1-2612262233d3e-038": {
+   "status": "failed",
+   "note": "The explanation states 'This is COVID-19 pneumonia', but the caption gives only ground-glass opacities and a crazy-paving pattern in a patient with HIV and names no cause; Pneumocystis pneumonia can look the same."
+  },
+  "rad1-2612270148474-040": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 36%"
+  },
+  "rad1-26122700571c6-019": {
+   "status": "failed",
+   "note": "tester chose It lies above the horizontal fissure; finding not visible; No fissure can be seen on this slice, so upper versus middle lobe cannot be settled and both options are defensible"
+  },
+  "rad1-2612262156138-037": {
+   "status": "used",
+   "question": "step1-26122714227ca795-15",
+   "fact": "pulmonary-fibrosis-e707ab"
+  },
+  "rad1-2612270148b85-034": {
+   "status": "used",
+   "question": "step1-26122714227ca795-24",
+   "fact": "axillary-lymph-node-3a9ad0"
   },
   "rad1-26122700481b8-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714227ca795-29",
+   "fact": "mass-in-the-right-lower-lobe-465591"
+  },
+  "rad1-2612262356905-035": {
+   "status": "used",
+   "question": "step1-26122714227ca795-16",
+   "fact": "left-upper-lobe-mass-380c37"
+  },
+  "rad1-261227014814c-065": {
+   "status": "used",
+   "question": "step1-26122714227ca795-18",
+   "fact": "lung-cavities-e5f0c7"
+  },
+  "rad1-26122616178d9-087": {
+   "status": "used",
+   "question": "step1-26122714227ca795-00",
+   "fact": "hemopneumothorax-74daf1"
+  },
+  "rad1-26122700570b5-063": {
+   "status": "used",
+   "question": "step1-26122714227ca795-19",
+   "fact": "tear-of-the-windpipe-with-air-in-the-sof-1bad35"
+  },
+  "rad1-2612262356905-062": {
+   "status": "used",
+   "question": "step1-26122714227ca795-05",
+   "fact": "masses-beside-the-thoracic-spine-bf2a75"
+  },
+  "rad1-2612270129bb7-031": {
+   "status": "used",
+   "question": "step1-26122714227ca795-23",
+   "fact": "anterior-mediastinal-mass-a70e91"
+  },
+  "rad1-2612262246b51-030": {
+   "status": "used",
+   "question": "step1-26122714227ca795-12",
+   "fact": "right-upper-lobe-nodule-8a017e"
+  },
+  "rad1-26122621262b3-058": {
+   "status": "used",
+   "question": "step1-26122714227ca795-27",
+   "fact": "large-right-mediastinal-mass-24a6d4"
+  },
+  "rad1-2612270110f7f-032": {
+   "status": "used",
+   "question": "step1-26122714227ca795-07",
+   "fact": "pneumonia-with-consolidation-b20749"
+  },
+  "rad1-2612270045296-076": {
+   "status": "used",
+   "question": "step1-26122714227ca795-21",
+   "fact": "rib-metastasis-2739db"
+  },
+  "rad1-2612270022437-045": {
+   "status": "used",
+   "question": "step1-26122714227ca795-26",
+   "fact": "thickened-wall-of-the-lower-esophagus-339a68"
   }
  }
 }

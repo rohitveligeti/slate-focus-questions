@@ -1,97 +1,144 @@
 {
  "run": "26122714223e430f",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:58+00:00",
  "questions": {
-  "rad1-26122622286c6-082": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-002": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-059": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-008": {
-   "status": "claimed"
-  },
   "rad1-2612270034f1f-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-26122701104e8-095": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-086": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-2612261920338-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-052": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-2612270013f13-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause or place"
   },
   "rad1-26122700571c6-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause or place"
   },
   "rad1-2612270110f8b-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-26122700216cd-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-2612270122205-080": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-261227000371d-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-2612270013f13-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse reticular opacities, no cause"
   },
   "rad1-2612261613755-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or single place"
   },
   "rad1-2612262356905-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavities and infiltrates in both lungs, no cause"
   },
-  "rad1-261227014824b-073": {
-   "status": "claimed"
+  "rad1-2612270003e25-011": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcified mass, caption gives no place or cause"
+  },
+  "rad1-2612270110f8b-002": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in two lobes, no cause"
   },
   "rad1-2612270148932-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in two lobes, no cause"
   },
   "rad1-2612270110f7f-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacity over two zones, no lobe or cause"
+  },
+  "rad1-261227012805a-008": {
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "crepitus, Hamman, Macklin and fascial plane facts are used up"
+  },
+  "rad1-261227002793e-072": {
+   "status": "failed",
+   "note": "tester chose Wide area of dullness over the heart; Left base opacity hides the left heart border and diaphragm, so effusion or consolidation cannot be told from a large heart; bronchial breath sounds at the left base is defensible"
+  },
+  "rad1-2612262139bb0-093": {
+   "status": "failed",
+   "note": "also defensible: Bronchial breath sounds at the left base"
+  },
+  "rad1-261226182224c-050": {
+   "status": "failed",
+   "note": "The explanation says a trachea pushed to the right 'needs a very large effusion or mass on the left', which is false: a left tension pneumothorax is a classic cause."
+  },
+  "rad1-2612270017c2a-012": {
+   "status": "used",
+   "question": "step1-26122714223e430f-12",
+   "fact": "large-mass-in-the-left-upper-lung-field-9cec6e"
+  },
+  "rad1-2612262020e1a-002": {
+   "status": "used",
+   "question": "step1-26122714223e430f-02",
+   "fact": "pulmonary-embolism-d8b535"
+  },
+  "rad1-26122622286c6-082": {
+   "status": "used",
+   "question": "step1-26122714223e430f-00",
+   "fact": "pneumothorax-bdd46c"
+  },
+  "rad1-2612270013f13-032": {
+   "status": "used",
+   "question": "step1-26122714223e430f-07",
+   "fact": "outside-mass-pressing-on-the-front-of-th-bcb8f1"
+  },
+  "rad1-261227014824b-073": {
+   "status": "used",
+   "question": "step1-26122714223e430f-27",
+   "fact": "right-parahilar-cavitary-lesion-26844b"
+  },
+  "rad1-2612261620373-059": {
+   "status": "used",
+   "question": "step1-26122714223e430f-03",
+   "fact": "covid-19-pneumonia-ac769d"
+  },
+  "rad1-26122700429ad-034": {
+   "status": "used",
+   "question": "step1-26122714223e430f-24",
+   "fact": "airspace-opacity-in-the-left-perihilar-r-5835ee"
+  },
+  "rad1-26122700545a0-086": {
+   "status": "used",
+   "question": "step1-26122714223e430f-10",
+   "fact": "right-lower-lobe-opacity-b10c7b"
   }
  }
 }

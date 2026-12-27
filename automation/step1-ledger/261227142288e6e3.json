@@ -1,97 +1,121 @@
 {
  "run": "261227142288e6e3",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:53+00:00",
  "questions": {
-  "rad1-26122620291d5-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-024": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-074": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-005": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse mixed pattern without cause"
   },
   "rad1-2612270022437-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-080": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-071": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-045": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-012": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-077": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several findings, no cause"
   },
   "rad1-2612270110f8b-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-023": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates in both lungs"
   },
   "rad1-26122700552ed-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses without a diagnosis or one place"
   },
-  "rad1-2612262125fd6-051": {
-   "status": "claimed"
+  "rad1-26122700429ad-023": {
+   "status": "failed",
+   "note": "tester chose The longer main bronchus enters here; Two right answers: the mass is in the left lung (longer main bronchus enters it) but also sits on the diaphragm (phrenic arteries supply it)"
+  },
+  "rad1-2612270045296-036": {
+   "status": "failed",
+   "note": "The caption says only 'hilar mass' with no side, yet the key and explanation depend on it being the left hilum; for a right hilar mass the azygos option would be right instead."
+  },
+  "rad1-2612262319dac-025": {
+   "status": "failed",
+   "note": "also defensible: The azygos vein arches over this hilum"
+  },
+  "rad1-2612261815c73-033": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-2612270129fbf-026": {
+   "status": "failed",
+   "note": "also defensible: It is a lobe with only two segments"
+  },
+  "rad1-2612261620373-012": {
+   "status": "failed",
+   "note": "withdrawn by the main chat after a writer's warning"
+  },
+  "rad1-26122616158d9-005": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-04",
+   "fact": "hydropneumothorax-913601"
   },
   "rad1-261226232471b-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227142288e6e3-28",
+   "fact": "multifocal-pneumonia-6d25f6"
+  },
+  "rad1-26122621269c7-071": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-13",
+   "fact": "thymoma-23281b"
+  },
+  "rad1-26122620291d5-089": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-00",
+   "fact": "pulmonary-embolism-026cd1"
+  },
+  "rad1-261226202563a-074": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-03",
+   "fact": "pneumomediastinum-68cf88"
   },
   "rad1-2612262126cee-017": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227142288e6e3-29",
+   "fact": "rib-fractures-1582f7"
+  },
+  "rad1-2612270042188-043": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-22",
+   "fact": "nodular-left-pleural-thickening-9f4318"
+  },
+  "rad1-2612261618136-024": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-02",
+   "fact": "covid-19-pneumonia-83809d"
+  },
+  "rad1-2612270148fb2-080": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-11",
+   "fact": "right-hilar-mass-0a1df9"
+  },
+  "rad1-261227002243c-031": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-12",
+   "fact": "abnormal-infraclavicular-lymph-nodes-f96647"
+  },
+  "rad1-2612270148433-038": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-17",
+   "fact": "cavitating-lung-mass-0911e5"
+  },
+  "rad1-26122701228ad-013": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-15",
+   "fact": "right-middle-lobe-mass-5535c2"
+  },
+  "rad1-2612270110f8b-011": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-23",
+   "fact": "bilateral-basal-lung-consolidation-f5463f"
+  },
+  "rad1-2612262125fd6-051": {
+   "status": "used",
+   "question": "step1-261227142288e6e3-27",
+   "fact": "tuberculosis-d6089d"
   }
  }
 }

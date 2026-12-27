@@ -1,97 +1,105 @@
 {
  "run": "26122714220de003",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:58+00:00",
  "questions": {
-  "rad1-26122621269c7-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-086": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-027": {
-   "status": "claimed"
-  },
   "rad1-2612260900aaa-011": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "clots are too small to see on this slice"
   },
   "rad1-2612262034a81-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says right effusion, image shows it on the left side"
   },
   "rad1-2612262355772-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-012": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-075": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung lesion with no lobe or side in the caption"
   },
   "rad1-2612270005409-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several patterns listed with no cause"
   },
   "rad1-2612270012e3a-066": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-017": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lower lungs with no cause"
   },
   "rad1-2612270122205-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-048": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates with no cause"
   },
   "rad1-2612262242a77-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption gives two lobes and the slice shows neither clearly"
   },
   "rad1-26122700429ad-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small nodules with no cause or place"
+  },
+  "rad1-26122616178d9-027": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 46%"
+  },
+  "rad1-261227004211d-017": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Right main bronchus; The only right-sided central airway on the slice is the right main bronchus/bronchus intermedius, so \"nearest airway\" is also defensible as right main bronchus"
+  },
+  "rad1-2612270013f13-030": {
+   "status": "used",
+   "question": "step1-26122714220de003-09",
+   "fact": "thickened-wall-of-the-lower-esophagus-4efda9"
+  },
+  "rad1-2612262333cd6-034": {
+   "status": "used",
+   "question": "step1-26122714220de003-27",
+   "fact": "mass-inside-the-left-main-bronchus-cfc9cd"
+  },
+  "rad1-26122621239dc-045": {
+   "status": "used",
+   "question": "step1-26122714220de003-07",
+   "fact": "thymic-mass-738e2f"
+  },
+  "rad1-26122701102e7-040": {
+   "status": "used",
+   "question": "step1-26122714220de003-10",
+   "fact": "tumor-of-the-esophagus-0e6e62"
+  },
+  "rad1-2612261620373-040": {
+   "status": "used",
+   "question": "step1-26122714220de003-05",
+   "fact": "lung-cancer-in-the-left-upper-lobe-71c9a9"
+  },
+  "rad1-26122700274d4-019": {
+   "status": "used",
+   "question": "step1-26122714220de003-21",
+   "fact": "uptake-in-both-pectoralis-major-muscles-c401d4"
+  },
+  "rad1-26122621269c7-027": {
+   "status": "used",
+   "question": "step1-26122714220de003-00",
+   "fact": "pneumomediastinum-e45c85"
+  },
+  "rad1-2612261621f7b-036": {
+   "status": "used",
+   "question": "step1-26122714220de003-11",
+   "fact": "right-lower-lobe-nodule-d2f12d"
+  },
+  "rad1-2612270049eeb-021": {
+   "status": "used",
+   "question": "step1-26122714220de003-13",
+   "fact": "right-hilar-mass-e14d3c"
+  },
+  "rad1-26122701487e4-048": {
+   "status": "used",
+   "question": "step1-26122714220de003-24",
+   "fact": "tree-in-bud-pattern-3eb736"
   }
  }
 }

@@ -1,97 +1,138 @@
 {
  "run": "2612271422c7f2fc",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:49+00:00",
  "questions": {
   "rad1-26122700552ed-098": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-090": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin 6 mm collection is barely visible on a small image"
   },
   "rad1-26122701481a3-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-073": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-048": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "atrophy and hydrocephalus together, no cause and two findings"
   },
   "rad1-2612262355530-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ventricles only slightly large on this single slice"
   },
   "rad1-2612262246b51-029": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection without a stated layer or cause, and other enhancing lesions on the slice"
   },
   "rad1-2612262333cd6-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives neither the site nor the nature of the lesion"
   },
   "rad1-2612270110fdf-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says temporal, but the mass on this slice lies in the frontal region"
   },
-  "rad1-261226215690a-003": {
-   "status": "claimed"
+  "rad1-2612270013fb3-004": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
   },
-  "rad1-2612270148148-035": {
-   "status": "claimed"
+  "rad1-26122621577a8-073": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 31%"
   },
-  "rad1-2612270129bb7-069": {
-   "status": "claimed"
+  "rad1-261227012805a-009": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
   },
-  "rad1-2612270049eeb-003": {
-   "status": "claimed"
+  "rad1-26122700136a0-048": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-261227001218c-014": {
-   "status": "claimed"
+  "rad1-2612270013fb3-001": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-17",
+   "fact": "right-cerebellar-lesion-b9f8be"
   },
-  "rad1-2612270048fb6-039": {
-   "status": "claimed"
+  "rad1-2612262354cff-004": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-06",
+   "fact": "abnormal-lesion-in-the-pons-f962ab"
+  },
+  "rad1-261227014804b-018": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-08",
+   "fact": "right-occipital-lobe-infarct-cf1365"
+  },
+  "rad1-2612261513248-057": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-09",
+   "fact": "pineal-gland-tumor-10cc71"
+  },
+  "rad1-26122701488a3-005": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-11",
+   "fact": "lesion-in-the-splenium-of-the-corpus-cal-63e294"
+  },
+  "rad1-2612270025f03-003": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-16",
+   "fact": "dense-lesion-in-the-right-posterior-pari-1b628c"
   },
   "rad1-2612270148433-001": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-28",
+   "fact": "abnormal-signal-in-both-medial-temporal-5e8b4e"
   },
-  "rad1-2612262030e14-010": {
-   "status": "claimed"
+  "rad1-2612270049eeb-003": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-25",
+   "fact": "abnormal-signal-in-both-thalami-d78738"
+  },
+  "rad1-261227001218c-014": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-26",
+   "fact": "right-parietal-lobe-mass-0ac1eb"
+  },
+  "rad1-2612270129bb7-069": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-24",
+   "fact": "skull-mass-growing-into-the-head-e54afd"
+  },
+  "rad1-26122700211e5-018": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-15",
+   "fact": "thalamic-infarct-7dccb7"
+  },
+  "rad1-2612270148148-035": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-23",
+   "fact": "enlarged-ventricles-b869df"
+  },
+  "rad1-2612270034f1f-050": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-03",
+   "fact": "lesions-in-both-middle-cerebellar-pedunc-eea357"
+  },
+  "rad1-26122701481a3-009": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-02",
+   "fact": "ischemic-stroke-eca8ae"
+  },
+  "rad1-2612270048fb6-039": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-27",
+   "fact": "white-matter-hyperintensities-cc9c29"
+  },
+  "rad1-2612270110fdf-050": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-12",
+   "fact": "mass-of-the-clivus-116912"
+  },
+  "rad1-26122700274d4-011": {
+   "status": "used",
+   "question": "step1-2612271422c7f2fc-14",
+   "fact": "abnormal-bright-signal-in-the-midbrain-475947"
   }
  }
 }

@@ -1,97 +1,131 @@
 {
  "run": "26122714223517b2",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:05+00:00",
  "questions": {
-  "rad1-2612270033928-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-029": {
-   "status": "claimed"
-  },
   "rad1-2612270003e25-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-044": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-006": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck mass, organ not stated"
   },
   "rad1-2612262037211-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic neck mass, no organ or cause stated"
   },
   "rad1-261227002808b-029": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-066": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-053": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says neck, arrow points to the cheek in front of the ear"
   },
   "rad1-261227014824b-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroclavicular mass, organ not stated and hard to place"
   },
   "rad1-26122700545a0-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very low contrast image, gland cannot be made out"
   },
-  "rad1-26122700484c0-014": {
-   "status": "claimed"
+  "rad1-2612270013fb3-006": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 48%"
   },
-  "rad1-2612270148bae-012": {
-   "status": "claimed"
+  "rad1-26122700552ed-100": {
+   "status": "failed",
+   "note": "confidence 68"
   },
-  "rad1-2612261621f7b-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-022": {
-   "status": "claimed"
+  "rad1-26122701102e7-053": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Internal laryngeal nerve; The mass is in the tongue base, where feeling is mainly from the glossopharyngeal nerve, which is not offered; lingual nerve covers only the front two thirds and internal laryngeal nerve only the area near the epiglottis"
   },
   "rad1-2612270043fbd-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Hypoglossal nerve"
   },
-  "rad1-2612262355530-063": {
-   "status": "claimed"
+  "rad1-2612270148bae-012": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 45%"
+  },
+  "rad1-26122616126cf-080": {
+   "status": "failed",
+   "note": "also defensible: An outpouching of the nasal mucosa"
+  },
+  "rad1-2612261915812-028": {
+   "status": "used",
+   "question": "step1-26122714223517b2-14",
+   "fact": "left-thyroid-mass-6da110"
+  },
+  "rad1-2612262354373-032": {
+   "status": "used",
+   "question": "step1-26122714223517b2-22",
+   "fact": "right-thyroid-mass-b45077"
+  },
+  "rad1-2612270034f1f-012": {
+   "status": "used",
+   "question": "step1-26122714223517b2-19",
+   "fact": "right-ethmoid-sinus-and-nasal-cavity-mas-aa238c"
+  },
+  "rad1-2612270034f1f-029": {
+   "status": "used",
+   "question": "step1-26122714223517b2-01",
+   "fact": "papillary-thyroid-carcinoma-359389"
+  },
+  "rad1-2612270033928-008": {
+   "status": "used",
+   "question": "step1-26122714223517b2-00",
+   "fact": "expansile-lesion-of-the-right-jaw-condyl-d417b2"
+  },
+  "rad1-2612270122ba6-008": {
+   "status": "used",
+   "question": "step1-26122714223517b2-03",
+   "fact": "left-parotid-mass-fdfe04"
+  },
+  "rad1-2612270055a38-006": {
+   "status": "used",
+   "question": "step1-26122714223517b2-08",
+   "fact": "left-orbital-mass-f560f1"
+  },
+  "rad1-2612261621f7b-023": {
+   "status": "used",
+   "question": "step1-26122714223517b2-26",
+   "fact": "right-thyroid-tumor-be042e"
+  },
+  "rad1-2612270122d52-026": {
+   "status": "used",
+   "question": "step1-26122714223517b2-09",
+   "fact": "fistula-opening-into-the-external-audito-1d3cd1"
+  },
+  "rad1-2612270049603-066": {
+   "status": "used",
+   "question": "step1-26122714223517b2-15",
+   "fact": "thickening-of-the-medial-rectus-muscles-5ba26e"
+  },
+  "rad1-26122622286c6-010": {
+   "status": "used",
+   "question": "step1-26122714223517b2-13",
+   "fact": "aplasia-of-the-maxillary-sinuses-24982a"
+  },
+  "rad1-26122701228ad-044": {
+   "status": "used",
+   "question": "step1-26122714223517b2-04",
+   "fact": "destructive-left-sinus-mass-2e783e"
+  },
+  "rad1-2612270034181-042": {
+   "status": "used",
+   "question": "step1-26122714223517b2-10",
+   "fact": "supraglottic-mass-6245fc"
+  },
+  "rad1-26122621582d0-011": {
+   "status": "used",
+   "question": "step1-26122714223517b2-20",
+   "fact": "lesion-of-the-mandible-9c7876"
+  },
+  "rad1-26122701224d4-048": {
+   "status": "used",
+   "question": "step1-26122714223517b2-18",
+   "fact": "enlarged-right-cervical-lymph-node-84b613"
   }
  }
 }

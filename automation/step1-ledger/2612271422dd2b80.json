@@ -1,97 +1,147 @@
 {
  "run": "2612271422dd2b80",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:53+00:00",
  "questions": {
-  "rad1-26122621239dc-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-004": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-049": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-024": {
-   "status": "claimed"
-  },
   "rad1-26122701224d4-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities, no cause"
   },
   "rad1-261227014824b-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial opacities, no cause"
   },
   "rad1-2612270004f09-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticulonodular opacities, no cause"
   },
   "rad1-26122701223de-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide mediastinum and heart, no cause or single place"
   },
   "rad1-261227012805a-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "reticular and nodular shadows, no cause"
   },
   "rad1-2612270013f13-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluffy opacities, no cause"
   },
   "rad1-26122700353e0-017": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "upper lung opacities, no cause"
   },
   "rad1-2612270013fb3-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates, no cause"
   },
   "rad1-261226232956d-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large opacities, no cause"
   },
   "rad1-2612270021e10-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings, no cause"
   },
   "rad1-2612270029119-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hila and lower lobes both abnormal, no cause"
   },
   "rad1-2612270021d9c-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "interstitial infiltrates, no cause"
   },
   "rad1-26122701105c1-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates, no cause"
   },
   "rad1-2612270029119-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass, segment not stated"
   },
   "rad1-2612262355a03-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates and large heart, no cause"
+  },
+  "rad1-2612270148148-096": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "mass looks hilar on this one view, place beside the spine is not clear"
+  },
+  "rad1-2612270012e3a-047": {
+   "status": "failed",
+   "note": "also defensible: Its vessels turn angiotensin I into II"
+  },
+  "rad1-26122701224d4-060": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Left lower lobe bronchus"
+  },
+  "rad1-26122616158d9-024": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-26122620291d5-090": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%; The caption says only 'left-sided pleural effusion'; the key (heart pushed away) and the explanation ('large', heart bulging into the right chest) need a large effusion with mediastinal shift that the caption does not state."
+  },
+  "rad1-26122622286c6-067": {
+   "status": "failed",
+   "note": "tester chose Bronchus intermedius; The haze also reaches the right upper zone, so right main bronchus is equally defensible"
+  },
+  "rad1-2612270012386-043": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-23",
+   "fact": "foreign-body-in-the-esophagus-b38607"
+  },
+  "rad1-2612262024b44-004": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-01",
+   "fact": "left-pneumothorax-a76af9"
+  },
+  "rad1-2612270013f13-049": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-06",
+   "fact": "lung-metastases-31102a"
+  },
+  "rad1-26122621239dc-059": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-00",
+   "fact": "lung-metastases-b2ac8c"
+  },
+  "rad1-26122701049c3-067": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-09",
+   "fact": "ground-glass-opacities-in-the-right-lowe-423cab"
+  },
+  "rad1-2612261620373-079": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-05",
+   "fact": "pneumomediastinum-613386"
+  },
+  "rad1-2612261530834-091": {
+   "status": "used",
+   "question": "step1-2612271422dd2b80-03",
+   "fact": "bilateral-pleural-effusions-762100"
   },
   "rad1-26122701223de-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422dd2b80-29",
+   "fact": "pulmonary-edema-ab02b1"
   }
  }
 }

@@ -1,97 +1,115 @@
 {
  "run": "261227142282e427",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:03+00:00",
  "questions": {
-  "rad1-261227011003d-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-060": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-031": {
-   "status": "claimed"
-  },
   "rad1-26122701481a3-030": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-013": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with a calcified rim, caption gives no place"
   },
   "rad1-2612270033928-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-015": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with nonenhancing areas, caption gives no place"
   },
   "rad1-2612262355796-073": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-021": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airway mass, caption gives no level"
   },
   "rad1-26122701049c3-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "airway pushed aside, caption gives no place for the mass"
   },
-  "rad1-2612270017c2a-049": {
-   "status": "claimed"
+  "rad1-2612262356905-064": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "parotid swelling is too subtle on this bone window image"
   },
-  "rad1-2612261618136-067": {
-   "status": "claimed"
+  "rad1-2612270012e3a-002": {
+   "status": "failed",
+   "note": "The abducens explanation is false: the nerve does not 'stay in the orbit' but runs from the brainstem through Dorello's canal and the cavernous sinus before it enters the orbit."
   },
-  "rad1-2612270122205-072": {
-   "status": "claimed"
+  "rad1-2612270012386-031": {
+   "status": "failed",
+   "note": "also defensible: Turning the eye outward"
   },
   "rad1-26122700552ed-074": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; finding not visible; The finding is unclear: two small measured soft tissue foci in the lateral orbits on a hard-windowed CT, with no arrow and callouts covering them; which structure is abnormal, and so which nerve is nearest, cannot be told with confidence."
+  },
+  "rad1-2612270148d27-018": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 52%"
+  },
+  "rad1-2612270122af5-015": {
+   "status": "failed",
+   "note": "'Large venous sinusoids' is a defensible second option: the anterior septum has a swell body rich in venous sinusoids (37% of its tissue in Costa 2010, PMID 21079165; also Wexler 2006, PMID 16564379), while the explanation places them only in the inferior turbinates."
+  },
+  "rad1-2612270003e25-012": {
+   "status": "failed",
+   "note": "The explanation says the abducens nerve 'stays in the orbit', which is false: it runs from the pons through the subarachnoid space and cavernous sinus before it enters the orbit (see PMID 31904746)."
+  },
+  "rad1-26122700211e5-020": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 46%; The caption places the mass only in the cheek, touching the zygomatic bone, and the buccal branch of the mandibular nerve supplies cheek skin and mucosa, so 'Mandibular nerve' is an arguable second answer, and its rebuttal lists only the lower jaw, lower lip and tongue; ask about the skin over the z"
+  },
+  "rad1-261227001218c-021": {
+   "status": "used",
+   "question": "step1-261227142282e427-22",
+   "fact": "lesion-extending-into-the-left-sphenoid-b57d75"
+  },
+  "rad1-26122700216cd-060": {
+   "status": "used",
+   "question": "step1-261227142282e427-03",
+   "fact": "nodular-masses-in-both-parotid-glands-adcefc"
+  },
+  "rad1-2612270004f09-013": {
+   "status": "used",
+   "question": "step1-261227142282e427-09",
+   "fact": "mass-in-the-outer-orbit-ae8226"
+  },
+  "rad1-2612262237589-038": {
+   "status": "used",
+   "question": "step1-261227142282e427-13",
+   "fact": "enlarged-parotid-glands-630ead"
+  },
+  "rad1-2612261618136-067": {
+   "status": "used",
+   "question": "step1-261227142282e427-27",
+   "fact": "cystic-mass-in-the-upper-left-orbit-1a2df0"
+  },
+  "rad1-26122701105c1-065": {
+   "status": "used",
+   "question": "step1-261227142282e427-04",
+   "fact": "left-supraclavicular-adenopathy-5a53db"
+  },
+  "rad1-2612270025f03-044": {
+   "status": "used",
+   "question": "step1-261227142282e427-01",
+   "fact": "pyriform-sinus-mass-d58a89"
+  },
+  "rad1-261227001077c-052": {
+   "status": "used",
+   "question": "step1-261227142282e427-07",
+   "fact": "increased-tracer-uptake-in-the-trapezius-8ae509"
+  },
+  "rad1-261227002243c-044": {
+   "status": "used",
+   "question": "step1-261227142282e427-10",
+   "fact": "soft-tissue-mass-in-the-left-external-au-7d6329"
+  },
+  "rad1-2612270017c2a-049": {
+   "status": "used",
+   "question": "step1-261227142282e427-26",
+   "fact": "submandibular-sialadenitis-6f312b"
+  },
+  "rad1-2612270122205-072": {
+   "status": "used",
+   "question": "step1-261227142282e427-28",
+   "fact": "concha-bullosa-of-the-left-inferior-turb-909127"
   }
  }
 }

@@ -1,97 +1,84 @@
 {
  "run": "26122714226e24c5",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:07+00:00",
  "questions": {
   "rad1-2612262003b9f-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-097": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the clot is a thin layer that a student could not make out"
   },
   "rad1-2612270207a5d-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "unlabelled view, the site cannot be named from this image"
   },
   "rad1-2612270003e25-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "side-reversed view with tiny masses"
   },
   "rad1-26122701223de-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the artery is too small to recognize on this image"
   },
   "rad1-26122701102e7-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-033": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass blends with the wall and the chamber is not labelled"
   },
   "rad1-261227014824b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "poor image with labels in another language"
   },
   "rad1-261227000374e-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in two chambers, so no single place"
   },
-  "rad1-261227014814c-097": {
-   "status": "claimed"
+  "rad1-2612270011c2d-055": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-26122700353e0-023": {
+   "status": "failed",
+   "note": "also defensible: Posteromedial papillary muscle"
+  },
+  "rad1-26122701102e7-045": {
+   "status": "failed",
+   "note": "tester chose Second right intercostal space"
+  },
+  "rad1-26122701224d4-072": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-25",
+   "fact": "large-mass-in-the-right-atrium-7de18c"
+  },
+  "rad1-2612262224c4e-003": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-04",
+   "fact": "pulmonary-embolism-fba8da"
+  },
+  "rad1-2612262020e1a-071": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-07",
+   "fact": "coronary-artery-stenosis-c11de3"
+  },
+  "rad1-2612262356905-033": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-24",
+   "fact": "aortic-valve-vegetation-ff5b21"
+  },
+  "rad1-2612262020e1a-036": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-01",
+   "fact": "pericardial-effusion-e6b17d"
+  },
+  "rad1-2612270110fdf-058": {
+   "status": "used",
+   "question": "step1-26122714226e24c5-16",
+   "fact": "mitral-valve-vegetation-98e308"
   }
  }
 }

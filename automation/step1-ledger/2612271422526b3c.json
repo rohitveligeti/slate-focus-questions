@@ -1,97 +1,136 @@
 {
  "run": "2612271422526b3c",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:00+00:00",
  "questions": {
-  "rad1-2612261925fa9-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-002": {
-   "status": "claimed"
-  },
   "rad1-2612270012e3a-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "nodes on both sides of the trachea, no single place to test"
   },
   "rad1-2612262355796-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both lungs, no cause or place"
   },
   "rad1-2612270055545-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tiny nodule, lobe not stated"
   },
   "rad1-2612270042f42-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "labels printed on the image name the node groups"
   },
   "rad1-2612270049eeb-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-084": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-051": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-019": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass in both lungs, no cause or place"
   },
   "rad1-261227011001a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule beside the hilum, lobe not stated"
   },
   "rad1-26122701223de-045": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-003": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the marked change is too faint on one small image"
   },
   "rad1-2612270207a5d-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mediastinal mass with no clear compartment"
   },
   "rad1-2612270035faf-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-004": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs, no cause or place"
   },
   "rad1-2612262126cee-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung masses with no cause, plus a pneumothorax and a drain"
   },
-  "rad1-2612262355772-069": {
-   "status": "claimed"
+  "rad1-2612270035faf-035": {
+   "status": "failed",
+   "note": "also defensible: Bronchus intermedius"
+  },
+  "rad1-26122701049c3-054": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Left recurrent laryngeal nerve; also defensible: Stellate ganglion; The mass lies at the left root of the neck, where the thoracic duct, left recurrent laryngeal nerve and stellate ganglion are all nearby, so more than one option can be defended"
+  },
+  "rad1-2612262354373-004": {
+   "status": "failed",
+   "note": "also defensible: Left recurrent laryngeal nerve"
+  },
+  "rad1-2612262355772-003": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 44%"
+  },
+  "rad1-261227014824b-051": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-2612270013fb3-015": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Surface ectoderm; finding not visible; Unclear which structure is meant: arrows mark presternal and chest wall soft tissue, so breast (surface ectoderm) and rib or muscle (paraxial mesoderm) both fit"
+  },
+  "rad1-26122701104e8-011": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-16",
+   "fact": "large-left-breast-mass-16829b"
+  },
+  "rad1-2612270033928-009": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-07",
+   "fact": "mass-inside-the-left-main-bronchus-cfc9cd"
+  },
+  "rad1-2612261925fa9-039": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-00",
+   "fact": "pleural-effusion-22a5ad"
   },
   "rad1-2612261925fa9-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422526b3c-29",
+   "fact": "pneumonia-with-consolidation-c92cc0"
+  },
+  "rad1-26122617150d7-002": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-04",
+   "fact": "pulmonary-embolism-c5d23b"
+  },
+  "rad1-2612270011c2d-084": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-13",
+   "fact": "lesion-in-the-right-middle-lobe-d539ac"
+  },
+  "rad1-2612262355772-069": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-28",
+   "fact": "severely-narrowed-upper-airway-93824a"
+  },
+  "rad1-2612262124a08-003": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-03",
+   "fact": "bilateral-pleural-effusions-f1c4d3"
+  },
+  "rad1-261227002243c-062": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-20",
+   "fact": "miliary-lung-disease-8f6fd3"
+  },
+  "rad1-2612270122af5-064": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-02",
+   "fact": "pneumomediastinum-with-subcutaneous-emph-df7a29"
+  },
+  "rad1-26122621269c7-057": {
+   "status": "used",
+   "question": "step1-2612271422526b3c-01",
+   "fact": "covid-19-pneumonia-158d41"
   }
  }
 }

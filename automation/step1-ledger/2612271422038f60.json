@@ -1,97 +1,119 @@
 {
  "run": "2612271422038f60",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:54+00:00",
  "questions": {
   "rad1-2612270148bae-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-056": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Hamman sign, crepitus and Macklin effect facts are all at the limit"
   },
   "rad1-2612262124a08-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-029": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral ground-glass opacity and consolidation with no cause or single place"
   },
   "rad1-2612270128199-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates with no cause"
   },
   "rad1-2612270034e74-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities with no cause"
   },
   "rad1-2612270021c89-006": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-023": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule in the right lung, no lobe or cause given"
   },
   "rad1-2612270022437-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-029": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-024": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-031": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-028": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two different findings with no cause"
   },
   "rad1-2612270013f13-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacities with no cause"
   },
-  "rad1-2612262242a77-027": {
-   "status": "claimed"
+  "rad1-2612262125a3b-029": {
+   "status": "failed",
+   "note": "also defensible: Bronchioles filled with exudate"
+  },
+  "rad1-2612262356905-029": {
+   "status": "failed",
+   "note": "also defensible: Seeding through the bloodstream"
+  },
+  "rad1-2612261925fa9-002": {
+   "status": "failed",
+   "note": "also defensible: Dullness with weak vibration on speech"
+  },
+  "rad1-26122700286f3-031": {
+   "status": "used",
+   "question": "step1-2612271422038f60-23",
+   "fact": "lung-consolidation-68bf95"
+  },
+  "rad1-2612270048fb6-005": {
+   "status": "used",
+   "question": "step1-2612271422038f60-06",
+   "fact": "left-lower-lung-lesion-923bfa"
   },
   "rad1-261227000374e-034": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422038f60-28",
+   "fact": "necrotizing-lesion-of-the-left-upper-lob-95987f"
   },
-  "rad1-26122621269c7-026": {
-   "status": "claimed"
+  "rad1-261227014814c-005": {
+   "status": "used",
+   "question": "step1-2612271422038f60-11",
+   "fact": "miliary-lung-disease-8f6fd3"
+  },
+  "rad1-2612262355a03-049": {
+   "status": "used",
+   "question": "step1-2612271422038f60-18",
+   "fact": "axillary-lymph-node-3a9ad0"
+  },
+  "rad1-2612270021e10-027": {
+   "status": "used",
+   "question": "step1-2612271422038f60-09",
+   "fact": "abnormal-bone-of-the-maxilla-f2d08d"
+  },
+  "rad1-261227000371d-024": {
+   "status": "used",
+   "question": "step1-2612271422038f60-21",
+   "fact": "rib-lesion-bf2107"
+  },
+  "rad1-2612262143ed4-093": {
+   "status": "used",
+   "question": "step1-2612271422038f60-04",
+   "fact": "pleural-effusion-98f3dc"
+  },
+  "rad1-261227001077c-001": {
+   "status": "used",
+   "question": "step1-2612271422038f60-16",
+   "fact": "right-lower-lobe-lung-nodule-48e547"
+  },
+  "rad1-261227002808b-023": {
+   "status": "used",
+   "question": "step1-2612271422038f60-15",
+   "fact": "right-breast-mass-6121cc"
+  },
+  "rad1-2612262126cee-056": {
+   "status": "used",
+   "question": "step1-2612271422038f60-01",
+   "fact": "covid-19-pneumonia-158d41"
+  },
+  "rad1-2612270034181-014": {
+   "status": "used",
+   "question": "step1-2612271422038f60-19",
+   "fact": "mass-in-the-right-lower-lobe-465591"
+  },
+  "rad1-26122620151fe-079": {
+   "status": "used",
+   "question": "step1-2612271422038f60-02",
+   "fact": "left-pneumothorax-a76af9"
   }
  }
 }

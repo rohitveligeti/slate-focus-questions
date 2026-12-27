@@ -1,97 +1,125 @@
 {
  "run": "2612271422883f27",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:49+00:00",
  "questions": {
-  "rad1-2612262237589-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-001": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-041": {
-   "status": "claimed"
-  },
   "rad1-261227002793e-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many ring lesions in several regions, no cause given"
   },
   "rad1-26122700286f3-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one tiny spot, and its lobe cannot be named from this slice"
   },
   "rad1-26122700211e5-031": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered small lesions, no single place or cause"
   },
   "rad1-2612270129fbf-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only multiple brain lesions"
   },
   "rad1-2612270035faf-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says dark on T1, but the image is T2-like and the lesion is bright"
   },
   "rad1-261227000374e-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "one tiny spot"
   },
   "rad1-261227012805a-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny spot, with drawn outlines over the slice"
   },
   "rad1-2612270129bb7-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several regions at once, no cause given"
   },
   "rad1-2612270035faf-025": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
+  },
+  "rad1-2612270025f03-021": {
+   "status": "failed",
+   "note": "The caption gives no level behind the clivus, but the key and explanation depend on the mass being at the medulla; a retroclival mass at the pons would make the facial nerve option fit instead, so the answer goes beyond the caption."
+  },
+  "rad1-2612270005409-008": {
+   "status": "used",
+   "question": "step1-2612271422883f27-23",
+   "fact": "symmetric-basal-ganglia-lesions-b666cc"
+  },
+  "rad1-26122700211e5-001": {
+   "status": "used",
+   "question": "step1-2612271422883f27-02",
+   "fact": "ring-enhancing-cerebellar-lesion-b87d03"
+  },
+  "rad1-2612262337178-040": {
+   "status": "used",
+   "question": "step1-2612271422883f27-28",
+   "fact": "lesion-below-the-hypothalamus-1ee337"
+  },
+  "rad1-2612262355796-009": {
+   "status": "used",
+   "question": "step1-2612271422883f27-14",
+   "fact": "enhancing-lesion-in-the-pons-844529"
+  },
+  "rad1-2612270148b85-067": {
+   "status": "used",
+   "question": "step1-2612271422883f27-20",
+   "fact": "shrunken-hippocampi-with-abnormal-signal-788deb"
+  },
+  "rad1-26122700274d4-041": {
+   "status": "used",
+   "question": "step1-2612271422883f27-03",
+   "fact": "cerebellar-atrophy-10b972"
+  },
+  "rad1-2612270129bb7-026": {
+   "status": "used",
+   "question": "step1-2612271422883f27-11",
+   "fact": "abnormal-signal-in-the-left-caudate-head-26703a"
+  },
+  "rad1-26122700592be-040": {
+   "status": "used",
+   "question": "step1-2612271422883f27-13",
+   "fact": "enhancing-lesion-in-both-cavernous-sinus-3b7e26"
+  },
+  "rad1-2612270110f8b-008": {
+   "status": "used",
+   "question": "step1-2612271422883f27-25",
+   "fact": "left-parieto-occipital-brain-lesion-e215f4"
+  },
+  "rad1-2612270034f1f-025": {
+   "status": "used",
+   "question": "step1-2612271422883f27-12",
+   "fact": "abnormal-signal-in-both-medial-thalami-a5d187"
+  },
+  "rad1-261227004912c-005": {
+   "status": "used",
+   "question": "step1-2612271422883f27-08",
+   "fact": "abnormal-signal-in-the-right-pons-and-ce-5fe402"
+  },
+  "rad1-2612270003ea2-019": {
+   "status": "used",
+   "question": "step1-2612271422883f27-27",
+   "fact": "left-medial-thalamic-infarct-558363"
+  },
+  "rad1-2612270148148-093": {
+   "status": "used",
+   "question": "step1-2612271422883f27-26",
+   "fact": "pineal-gland-mass-7ec4d5"
+  },
+  "rad1-2612270055545-017": {
+   "status": "used",
+   "question": "step1-2612271422883f27-06",
+   "fact": "stroke-in-the-thalamus-8dcad6"
   }
  }
 }

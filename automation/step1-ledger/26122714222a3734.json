@@ -1,97 +1,128 @@
 {
  "run": "26122714222a3734",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:43+00:00",
  "questions": {
-  "rad1-26122617295da-030": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-088": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-001": {
-   "status": "claimed"
-  },
   "rad1-2612270116d5a-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left abdominal mass, no organ named"
   },
   "rad1-261227004912c-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-063": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint fluid that is hard to see on this small slice"
   },
   "rad1-26122700571c6-017": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-036": {
-   "status": "claimed"
-  },
-  "rad1-261227002243c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings, and the mass has no named organ"
   },
   "rad1-261226232956d-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left upper abdominal mass, no organ named"
   },
   "rad1-261227011003d-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass pressing on the vena cava, no organ named"
   },
   "rad1-261227014804b-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "duct and small collection cannot be told apart by a student"
   },
   "rad1-26122700546c0-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "low liver density with no cause given, and subtle"
   },
   "rad1-261226182996d-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two enlarged organs, no cause given"
   },
   "rad1-26122700136a0-095": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "cannot be told from a cyst or bladder on this pelvic slice"
   },
   "rad1-2612270148433-067": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny, low-quality image with several findings"
+  },
+  "rad1-2612262020e1a-098": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Regular use of ibuprofen; finding not visible; Short web-like narrowings between dilated loops also fit NSAID diaphragm disease, so two answers can be defended"
+  },
+  "rad1-26122701104e8-062": {
+   "status": "failed",
+   "note": "The caption's arrows mark enlarged inguinal nodes, and the femoral nerve enters the thigh in the inguinal region, so 'Femoral nerve' is defensible and the statement that it runs away from the abnormal area is wrong for the marked nodes."
+  },
+  "rad1-2612262157df4-014": {
+   "status": "failed",
+   "note": "also defensible: It climbs from the pelvis to the flank; 'The abnormal organ' is ambiguous because the caption also describes stomach, small intestine and spleen herniated into the left chest; the fetal spleen also makes red cells and the small bowel comes from the midgut loop, so two distractors can be defended; the stem must point to the fatty right-sid"
+  },
+  "rad1-2612262355772-001": {
+   "status": "failed",
+   "note": "also defensible: Flask-shaped ulcers in the colon"
+  },
+  "rad1-2612270116d5a-063": {
+   "status": "used",
+   "question": "step1-26122714222a3734-11",
+   "fact": "lymph-node-with-high-tracer-uptake-f91df6"
+  },
+  "rad1-26122617295da-030": {
+   "status": "used",
+   "question": "step1-26122714222a3734-00",
+   "fact": "walled-off-pancreatic-necrosis-4e7e7b"
+  },
+  "rad1-2612270122d52-019": {
+   "status": "used",
+   "question": "step1-26122714222a3734-24",
+   "fact": "psoas-abscess-80dd38"
+  },
+  "rad1-2612262356905-031": {
+   "status": "used",
+   "question": "step1-26122714222a3734-20",
+   "fact": "dilated-thick-walled-appendix-e5ad96"
+  },
+  "rad1-2612270148932-036": {
+   "status": "used",
+   "question": "step1-26122714222a3734-18",
+   "fact": "bowel-obstruction-at-the-rectus-abdomini-c953e7"
+  },
+  "rad1-2612270116d5a-083": {
+   "status": "used",
+   "question": "step1-26122714222a3734-05",
+   "fact": "liver-metastases-fbbb6a"
+  },
+  "rad1-2612270034181-029": {
+   "status": "used",
+   "question": "step1-26122714222a3734-09",
+   "fact": "masses-in-the-liver-4ce8da"
+  },
+  "rad1-2612261530834-077": {
+   "status": "used",
+   "question": "step1-26122714222a3734-04",
+   "fact": "amebic-liver-abscess-070355"
+  },
+  "rad1-2612262034a81-028": {
+   "status": "used",
+   "question": "step1-26122714222a3734-15",
+   "fact": "liver-tumors-022c24"
+  },
+  "rad1-26122621577a8-021": {
+   "status": "used",
+   "question": "step1-26122714222a3734-01",
+   "fact": "small-bowel-obstruction-0cae70"
+  },
+  "rad1-261227014804b-019": {
+   "status": "used",
+   "question": "step1-26122714222a3734-17",
+   "fact": "fatty-infiltration-of-the-face-dfa1cf"
   }
  }
 }

@@ -1,97 +1,122 @@
 {
  "run": "2612271422da6ad7",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:02+00:00",
  "questions": {
-  "rad1-26122700274d4-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-085": {
-   "status": "claimed"
-  },
   "rad1-26122701102e7-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-052": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-009": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lateral neck lesion with no named space or structure"
   },
   "rad1-2612270110f8b-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only the subcutaneous plane, no site"
   },
   "rad1-26122700274d4-026": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-052": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-074": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "neck mass with no stated site"
   },
   "rad1-2612270122988-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name the bone or side"
   },
-  "rad1-2612270013f13-016": {
-   "status": "claimed"
+  "rad1-2612270116d5a-012": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
   },
   "rad1-26122700552ed-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
+  },
+  "rad1-2612270148148-033": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 48%; The ophthalmic artery is dismissed as supplying only the orbit, but its anterior and posterior ethmoidal branches supply the nasal septum and lateral wall (the question's own source, PMID 27568352, https://doi.org/10.1007/s00405-016-4281-1, lists the anterior ethmoidal), so the reason is wrong and i"
+  },
+  "rad1-2612262337178-081": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Weak chewing muscles; also defensible: Numb chin and lower lip; The mass lies in front of the internal carotid artery, close to V3 as well as the hypoglossal nerve, so weak chewing muscles or a numb chin can also be defended; the nearest nerve is not settled by the image."
+  },
+  "rad1-2612270013f13-016": {
+   "status": "failed",
+   "note": "also defensible: Moving the jaw forward"
   },
   "rad1-2612270028b94-069": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422da6ad7-25",
+   "fact": "calcified-lateral-pterygoid-muscle-dbf56b"
   },
   "rad1-261227012805a-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422da6ad7-26",
+   "fact": "left-thyroid-mass-6da110"
   },
   "rad1-2612261616ac3-010": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422da6ad7-28",
+   "fact": "expansile-lesion-of-the-mandible-fc6989"
+  },
+  "rad1-26122700484c0-009": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-06",
+   "fact": "opacity-in-the-upper-right-nasal-cavity-ee6075"
   },
   "rad1-2612270028b94-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422da6ad7-29",
+   "fact": "retropharyngeal-abscess-d3fb33"
+  },
+  "rad1-2612270012860-021": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-16",
+   "fact": "expansile-lesion-of-the-right-mandible-22681f"
+  },
+  "rad1-2612270049603-085": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-03",
+   "fact": "infraorbital-rim-fracture-0eb2fc"
+  },
+  "rad1-26122700592be-077": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-07",
+   "fact": "opacified-right-maxillary-sinus-with-pal-02ce40"
+  },
+  "rad1-26122700274d4-009": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-17",
+   "fact": "soft-tissue-mass-invading-the-mandible-a98b8b"
+  },
+  "rad1-26122701223de-014": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-11",
+   "fact": "swelling-of-the-posterior-pharyngeal-wal-2f86d9"
+  },
+  "rad1-26122621274b9-049": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-27",
+   "fact": "right-thyroid-mass-b45077"
+  },
+  "rad1-26122700274d4-014": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-00",
+   "fact": "deviated-nasal-septum-8bb6cf"
+  },
+  "rad1-261227014814c-074": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-21",
+   "fact": "bezold-abscess-67c30d"
+  },
+  "rad1-2612270034181-052": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-20",
+   "fact": "swollen-brachial-plexus-b150e3"
+  },
+  "rad1-2612262356905-024": {
+   "status": "used",
+   "question": "step1-2612271422da6ad7-15",
+   "fact": "thickened-eye-muscles-d05343"
   }
  }
 }

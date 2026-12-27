@@ -1,97 +1,109 @@
 {
  "run": "26122713523674bf",
- "state": "working",
- "started": "2026-12-27T13:52:22+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:40+00:00",
  "questions": {
-  "rad1-26122615209e0-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-006": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-089": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-033": {
-   "status": "claimed"
-  },
   "rad1-26122620151fe-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "only an enlarged heart shadow, no chamber or cause in the caption"
   },
   "rad1-26122700570b5-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid collection behind the heart with no stated cause"
   },
   "rad1-2612262333cd6-028": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "suspected mass across two right heart chambers"
   },
   "rad1-26122700211e5-023": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-062": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings with no single cause"
   },
   "rad1-2612261815c73-029": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two findings, mass and effusion, with no stated cause"
   },
   "rad1-2612270011c2d-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small unmarked vessels beside the sternum"
+  },
+  "rad1-26122701102e7-015": {
+   "status": "failed",
+   "note": "tester chose Azygos vein"
+  },
+  "rad1-2612261613755-027": {
+   "status": "failed",
+   "note": "also defensible: Superior vena cava"
+  },
+  "rad1-261227011003d-014": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 54%"
+  },
+  "rad1-26122615209e0-002": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 42%"
+  },
+  "rad1-26122616126cf-003": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Gonads; Affected vessel is the aorta; the gonadal arteries are also direct branches of the aorta (more literally so than the arm supply), so two options are right unless the stem specifies the arch; The vessel affected is the aorta and the stem does not limit it to the arch, so 'Gonads' (gonadal arteries are direct aortic branches) and 'Sinoatrial node' (usually fed"
+  },
+  "rad1-2612270003e25-008": {
+   "status": "failed",
+   "note": "Printed label LAD names the vessel the student is asked to identify from the image"
+  },
+  "rad1-2612270025f03-062": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612270012e3a-035": {
+   "status": "failed",
+   "note": "The caption says only 'telangiectatic superficial veins' and gives no body site, so 'veins of the arm', on which the key axillary vein fully depends, goes beyond the caption; in the leg or lower abdominal wall the great saphenous vein would be right."
+  },
+  "rad1-2612262139bb0-006": {
+   "status": "used",
+   "question": "step1-26122713523674bf-01",
+   "fact": "right-heart-strain-from-pulmonary-emboli-29b947"
+  },
+  "rad1-2612270148d27-021": {
+   "status": "used",
+   "question": "step1-26122713523674bf-21",
+   "fact": "coronary-artery-between-the-aorta-and-pu-6734d8"
+  },
+  "rad1-261227001077c-008": {
+   "status": "used",
+   "question": "step1-26122713523674bf-13",
+   "fact": "right-coronary-artery-aneurysm-449e85"
+  },
+  "rad1-2612270028b94-029": {
+   "status": "used",
+   "question": "step1-26122713523674bf-15",
+   "fact": "mass-in-the-right-atrium-172b3d"
   },
   "rad1-261227001077c-012": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122713523674bf-28",
+   "fact": "enlarged-azygos-vein-f0de39"
   },
-  "rad1-26122701105c1-059": {
-   "status": "claimed"
+  "rad1-26122700545a0-049": {
+   "status": "used",
+   "question": "step1-26122713523674bf-24",
+   "fact": "dilated-sinus-of-valsalva-bfbbc9"
+  },
+  "rad1-2612270148148-084": {
+   "status": "used",
+   "question": "step1-26122713523674bf-25",
+   "fact": "left-atrial-mass-ae2719"
+  },
+  "rad1-2612262355796-011": {
+   "status": "used",
+   "question": "step1-26122713523674bf-20",
+   "fact": "abnormal-aortic-branches-feeding-the-lun-d94625"
   }
  }
 }

@@ -1,97 +1,117 @@
 {
  "run": "261227142272bdbc",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:57+00:00",
  "questions": {
-  "rad1-26122617150d7-084": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-091": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-090": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-006": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-038": {
-   "status": "claimed"
-  },
   "rad1-2612262354cff-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse lower zone opacities"
   },
   "rad1-2612270021c89-024": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse reticulonodular opacities"
   },
   "rad1-26122701224d4-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lines in both lungs plus wide mediastinum"
   },
   "rad1-2612262319dac-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates"
   },
   "rad1-2612270128a91-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "follow-up film, bilateral opacities"
   },
   "rad1-2612270027dcf-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left mid and lower zone opacities, no lobe or cause"
   },
   "rad1-2612270025f03-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates plus air under the skin"
   },
   "rad1-2612262355796-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrate plus bullae, no cause"
   },
   "rad1-2612270035faf-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral patches"
   },
   "rad1-26122700353e0-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "follow-up film, bilateral infiltrates"
   },
   "rad1-26122700286f3-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse infiltrates"
   },
   "rad1-2612270025f03-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities"
   },
   "rad1-2612270042188-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hilar nodes plus infiltrates, no cause"
   },
   "rad1-26122701224d4-068": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "left lower field mass, no lobe or structure"
   },
   "rad1-2612270035faf-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral infiltrates"
   },
   "rad1-2612270043fbd-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities"
+  },
+  "rad1-2612270148932-045": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very faint infiltrate"
+  },
+  "rad1-2612270055a38-080": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%; The caption gives only a left upper lobe lesion, not a site beside the aortic arch, so 'Small left pupil' (Horner syndrome from an apical left upper lobe lesion) is also defensible and the key rests on a location beyond the caption."
+  },
+  "rad1-2612262158f09-036": {
+   "status": "failed",
+   "note": "tester chose Prothrombin; finding not visible; Hilar enlargement plus a peripheral opacity fits both pulmonary embolism and lung cancer, so two answers can be defended"
+  },
+  "rad1-26122617150d7-084": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 45% and 36%"
+  },
+  "rad1-2612270129fbf-030": {
+   "status": "failed",
+   "note": "The caption says only a well-limited homogeneous right opacity; the key (intercostal nerve) depends on the opacity lying against the lateral chest wall, which the caption does not state, and a medial or apical opacity would make the phrenic nerve or brachial plexus option right."
+  },
+  "rad1-26122701224d4-010": {
+   "status": "failed",
+   "note": "also defensible: Hoarse voice"
+  },
+  "rad1-261226182173b-006": {
+   "status": "used",
+   "question": "step1-261227142272bdbc-03",
+   "fact": "pulmonary-embolism-00bca2"
   }
  }
 }

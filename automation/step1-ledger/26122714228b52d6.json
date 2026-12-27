@@ -1,97 +1,124 @@
 {
  "run": "26122714228b52d6",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:46+00:00",
  "questions": {
-  "rad1-26122621565ef-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-070": {
-   "status": "claimed"
-  },
   "rad1-2612262354373-071": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thickened peritoneum looks like simple fluid"
   },
   "rad1-26122701049c3-098": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-071": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint small lesions of mixed brightness"
   },
   "rad1-2612270110410-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "collection in the left upper abdomen, no organ named"
   },
   "rad1-26122700571c6-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "hilar lesion barely seen without contrast"
   },
   "rad1-2612270122988-010": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "epigastric mass with no organ named"
   },
   "rad1-26122700571c6-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retroperitoneal mass with no clear structure, kidney swelling also present"
   },
   "rad1-2612270110f7f-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-087": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives no site for the mass"
   },
   "rad1-2612262246b51-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pelvic lesion with no organ named"
   },
   "rad1-26122700546c0-002": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass with no site or cause in the caption"
+  },
+  "rad1-2612270110f7f-016": {
+   "status": "failed",
+   "note": "'Bile acids are taken back up' is a second right option: hepatocytes take bile acids back up from portal blood (sodium-taurocholate cotransporter, NTCP), so the explanation that reuptake is in the ileum, not the liver, is incomplete and misleading."
   },
   "rad1-2612262354373-017": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612270122205-087": {
+   "status": "failed",
+   "note": "also defensible: Cranial limb of the midgut loop"
+  },
+  "rad1-2612270012860-033": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-21",
+   "fact": "pancreatic-tumor-4a85d6"
+  },
+  "rad1-26122700274d4-039": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-19",
+   "fact": "liver-metastases-a82db2"
   },
   "rad1-26122700216cd-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714228b52d6-26",
+   "fact": "paracaval-lymph-node-metastasis-a25f8c"
   },
-  "rad1-2612262333cd6-026": {
-   "status": "claimed"
+  "rad1-2612262009a3c-070": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-03",
+   "fact": "small-bowel-obstruction-24e94e"
+  },
+  "rad1-26122700216cd-030": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-18",
+   "fact": "low-density-areas-in-the-right-lobe-of-t-e55d26"
   },
   "rad1-26122621588e7-040": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714228b52d6-28",
+   "fact": "cystic-lymphangioma-07ff7c"
+  },
+  "rad1-2612261614554-029": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-01",
+   "fact": "acute-pancreatitis-2ca12c"
+  },
+  "rad1-2612270042f42-016": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-20",
+   "fact": "mass-in-the-central-mesentery-275dfb"
   },
   "rad1-2612270004f09-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714228b52d6-29",
+   "fact": "massively-dilated-colon-67de69"
+  },
+  "rad1-2612262333cd6-026": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-27",
+   "fact": "narrowed-terminal-ileum-e165ab"
+  },
+  "rad1-2612270148474-076": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-09",
+   "fact": "cystic-mass-in-the-gastric-antrum-cb0e73"
+  },
+  "rad1-26122701481a3-071": {
+   "status": "used",
+   "question": "step1-26122714228b52d6-07",
+   "fact": "intestinal-lipoma-56528e"
   }
  }
 }

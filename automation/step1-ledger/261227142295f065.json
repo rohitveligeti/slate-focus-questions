@@ -1,97 +1,140 @@
 {
  "run": "261227142295f065",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:59+00:00",
  "questions": {
-  "rad1-2612261513248-030": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-015": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-036": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-083": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-092": {
-   "status": "claimed"
-  },
   "rad1-2612270055a38-083": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy patches in both bases with no cause"
   },
   "rad1-2612262215b45-006": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-055": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings on the two sides, no cause"
   },
   "rad1-2612270122af5-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "consolidation in both lower lobes with no cause"
   },
   "rad1-261227004912c-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "thin area at the lung edge is covered by measuring marks"
   },
   "rad1-261227002793e-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "large mass with no place in the caption"
   },
   "rad1-26122621254a9-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-014": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a tumor after treatment, no place"
   },
   "rad1-26122621254a9-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption is about contouring and gives no place"
   },
   "rad1-2612270017c2a-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy infiltrates in both lungs with no cause"
   },
   "rad1-26122701049c3-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hazy patches in both lungs with no cause"
   },
   "rad1-2612270048fb6-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "opacities in both lungs with no cause"
   },
   "rad1-2612270034181-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "widened airways are too subtle on this slice"
   },
   "rad1-26122700353e0-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very faint hazy patch"
+  },
+  "rad1-2612270148932-007": {
+   "status": "failed",
+   "note": "also defensible: Apical, posterior, anterior"
+  },
+  "rad1-2612270003ea2-079": {
+   "status": "failed",
+   "note": "tester chose Clots lodge in the pulmonary arteries"
+  },
+  "rad1-2612270116d5a-055": {
+   "status": "failed",
+   "note": "also defensible: Superior, four separate basal; text alone: right at 25% and 28%"
+  },
+  "rad1-2612270003e25-016": {
+   "status": "failed",
+   "note": "The caption says only 'right mass with lysed costal lesion', not a chest wall mass; if it is a lung mass that invades the rib, a right pulmonary vein would be right, so the key rests on a site the caption does not state."
+  },
+  "rad1-26122617209fb-083": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
+  },
+  "rad1-261227014804b-004": {
+   "status": "failed",
+   "note": "also defensible: Right inferior pulmonary vein; text alone: right at 24% and 32%"
+  },
+  "rad1-26122701487e4-092": {
+   "status": "failed",
+   "note": "also defensible: Lower brachial plexus; 'Lower brachial plexus' is a second defensible option, because the cords and terminal branches of the brachial plexus run through the axilla around the axillary vessels beside the axillary nodes, and the reason given (it lies just above the top of the lung) covers only the roots and trunks."
+  },
+  "rad1-261227011001a-009": {
+   "status": "used",
+   "question": "step1-261227142295f065-04",
+   "fact": "pulmonary-embolism-27bfe2"
+  },
+  "rad1-2612270110fdf-064": {
+   "status": "used",
+   "question": "step1-261227142295f065-09",
+   "fact": "necrotizing-lesion-of-the-left-upper-lob-95987f"
+  },
+  "rad1-26122700136a0-038": {
+   "status": "used",
+   "question": "step1-261227142295f065-21",
+   "fact": "mass-at-the-apex-of-the-left-lung-11aa16"
+  },
+  "rad1-2612261625c75-036": {
+   "status": "used",
+   "question": "step1-261227142295f065-02",
+   "fact": "covid-19-pneumonia-b8908c"
+  },
+  "rad1-2612270042188-068": {
+   "status": "used",
+   "question": "step1-261227142295f065-14",
+   "fact": "thickened-wall-of-the-lower-esophagus-339a68"
+  },
+  "rad1-2612261625c75-014": {
+   "status": "used",
+   "question": "step1-261227142295f065-20",
+   "fact": "thoracic-vertebral-fracture-11ae1d"
+  },
+  "rad1-26122700592be-050": {
+   "status": "used",
+   "question": "step1-261227142295f065-11",
+   "fact": "ground-glass-infiltrate-in-the-right-low-5955c2"
+  },
+  "rad1-2612262237589-042": {
+   "status": "used",
+   "question": "step1-261227142295f065-08",
+   "fact": "cavitating-pneumonia-7dca8b"
+  },
+  "rad1-2612262037211-087": {
+   "status": "used",
+   "question": "step1-261227142295f065-05",
+   "fact": "extramedullary-hematopoiesis-a850d9"
   }
  }
 }

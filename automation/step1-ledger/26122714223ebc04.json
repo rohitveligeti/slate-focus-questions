@@ -1,97 +1,129 @@
 {
  "run": "26122714223ebc04",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:42+00:00",
  "questions": {
-  "rad1-2612262155a7d-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-091": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-073": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-036": {
-   "status": "claimed"
-  },
   "rad1-2612270148b85-070": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-071": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-085": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-040": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-098": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-060": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge abdominal mass with no organ or space named"
   },
   "rad1-26122701481a3-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass on top of the bladder with no organ of origin named"
+  },
+  "rad1-26122621254a9-078": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262246b51-033": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Space of Disse beside the sinusoids; finding not visible"
+  },
+  "rad1-2612270055a38-045": {
+   "status": "failed",
+   "note": "The caption never names the organ (only 'no arterial enhancement shown within the lesion'), so the explanation's 'lesion in the liver', on which the key fully depends, goes beyond the caption and must be confirmed on the image or in the source article."
+  },
+  "rad1-2612262024b44-002": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-07",
+   "fact": "pneumoperitoneum-030ec3"
+  },
+  "rad1-26122701049c3-063": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-08",
+   "fact": "enlarged-spleen-with-multiple-masses-1216dd"
+  },
+  "rad1-2612270027dcf-055": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-13",
+   "fact": "liver-abscess-f7b939"
+  },
+  "rad1-2612270003e25-091": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-03",
+   "fact": "free-air-in-the-abdomen-aeac6a"
+  },
+  "rad1-2612270012e3a-063": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-15",
+   "fact": "liver-metastases-4a91db"
+  },
+  "rad1-261227014814c-085": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-19",
+   "fact": "dilated-portal-vein-a4b1ea"
+  },
+  "rad1-2612270128199-013": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-27",
+   "fact": "liver-metastases-614dc1"
+  },
+  "rad1-2612270004f09-023": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-11",
+   "fact": "bile-duct-mass-with-dilated-ducts-688563"
+  },
+  "rad1-2612270122d52-082": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-14",
+   "fact": "foreign-body-in-the-rectum-963a9e"
+  },
+  "rad1-2612262020e1a-094": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-01",
+   "fact": "preseptal-abscess-ce92bb"
+  },
+  "rad1-261226232956d-067": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-22",
+   "fact": "mass-in-the-front-abdominal-wall-693e11"
+  },
+  "rad1-2612262354cff-060": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-25",
+   "fact": "leak-from-the-pancreatic-duct-into-the-c-8e4e42"
+  },
+  "rad1-2612270110f8b-036": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-16",
+   "fact": "rectal-cancer-de75f1"
+  },
+  "rad1-2612261525fd4-073": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-05",
+   "fact": "acute-pancreatitis-5c6c32"
+  },
+  "rad1-261227011003d-071": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-18",
+   "fact": "rectal-cancer-046b17"
+  },
+  "rad1-261226232956d-098": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-21",
+   "fact": "ovarian-artery-aneurysm-e471b7"
+  },
+  "rad1-2612270034f1f-041": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-24",
+   "fact": "papillary-stenosis-3e1937"
+  },
+  "rad1-2612270021e10-052": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-09",
+   "fact": "liver-laceration-1e6992"
+  },
+  "rad1-2612270021c89-048": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-12",
+   "fact": "mass-in-the-mesentery-d3b63e"
+  },
+  "rad1-2612262143ed4-096": {
+   "status": "used",
+   "question": "step1-26122714223ebc04-02",
+   "fact": "small-bowel-obstruction-96aa4e"
   }
  }
 }

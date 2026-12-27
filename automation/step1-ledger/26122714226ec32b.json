@@ -1,97 +1,133 @@
 {
  "run": "26122714226ec32b",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:48+00:00",
  "questions": {
-  "rad1-26122617295da-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-004": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-087": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-059": {
-   "status": "claimed"
-  },
   "rad1-2612270029119-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one calcification at the knee, exact place not stated"
   },
   "rad1-2612270148d27-049": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many bones, no cause"
   },
   "rad1-2612270129bb7-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "faint lesion of the outer clavicle"
   },
   "rad1-2612270011c2d-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-054": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesions in many bones, no cause"
   },
   "rad1-2612270122ba6-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse swelling, no cause"
   },
   "rad1-2612270029119-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-011": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense bones, no cause in the caption"
   },
   "rad1-2612270034181-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small cortical bump, no cause in the caption"
   },
-  "rad1-2612262340ee7-052": {
-   "status": "claimed"
+  "rad1-2612262020e1a-090": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-2612270122ba6-059": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 26%"
+  },
+  "rad1-2612270148d27-079": {
+   "status": "failed",
+   "note": "also defensible: Trapezius"
+  },
+  "rad1-261227004211d-009": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 34%"
+  },
+  "rad1-2612270021d9c-004": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-04",
+   "fact": "soft-tissue-mass-with-small-vein-stones-dee8ee"
+  },
+  "rad1-26122617295da-031": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-00",
+   "fact": "clavicle-fracture-50b812"
+  },
+  "rad1-2612270013f13-012": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-19",
+   "fact": "plantar-heel-spur-d05b94"
+  },
+  "rad1-2612261614554-039": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-05",
+   "fact": "posterior-shoulder-dislocation-209874"
+  },
+  "rad1-2612270012e3a-020": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-18",
+   "fact": "bone-destroying-lytic-lesion-of-the-pate-99e19d"
+  },
+  "rad1-2612270025f03-010": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-25",
+   "fact": "fractures-of-the-tibia-and-fibula-53c8ae"
+  },
+  "rad1-2612270012386-014": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-16",
+   "fact": "expansile-lytic-lesion-of-the-first-meta-09c1b1"
+  },
+  "rad1-2612270148932-070": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-03",
+   "fact": "multiple-lytic-skull-lesions-c6d6b5"
+  },
+  "rad1-261227011001a-055": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-14",
+   "fact": "destructive-lesion-of-the-humerus-02dbc5"
+  },
+  "rad1-2612270027dcf-087": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-07",
+   "fact": "lytic-lesion-of-the-clavicle-f5859d"
+  },
+  "rad1-2612262224c4e-015": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-09",
+   "fact": "pathological-fracture-through-a-bone-les-bfda1a"
+  },
+  "rad1-2612270048fb6-060": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-10",
+   "fact": "superior-patellar-dislocation-e32cf3"
+  },
+  "rad1-26122701487e4-054": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-20",
+   "fact": "fourth-toe-bone-lesion-with-a-nidus-c78feb"
+  },
+  "rad1-261227004912c-049": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-27",
+   "fact": "bone-destroying-lesion-of-the-left-ilium-08fde4"
+  },
+  "rad1-2612270045296-015": {
+   "status": "used",
+   "question": "step1-26122714226ec32b-22",
+   "fact": "soft-tissue-calcification-near-the-later-ffb915"
   }
  }
 }

@@ -1,97 +1,115 @@
 {
  "run": "26122714222a6262",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:41+00:00",
  "questions": {
-  "rad1-261227002808b-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-055": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-091": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-013": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-021": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-002": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-047": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide bowel with no segment named"
   },
   "rad1-2612270021e10-002": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "scattered calcifications with no organ or cause"
   },
   "rad1-2612262356905-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-021": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass in a region with no organ named"
   },
   "rad1-2612262354cff-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide gut loops with no segment named"
   },
   "rad1-2612270110f8b-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-032": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no organ named, only stomach displacement"
   },
   "rad1-2612270035faf-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "calcifications above the pubis with no organ named"
+  },
+  "rad1-2612262215b45-091": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 36%"
+  },
+  "rad1-2612270029119-047": {
+   "status": "failed",
+   "note": "also defensible: Mucus-rich crypts without villi"
   },
   "rad1-261227000374e-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "Stem says a 37-year-old woman, but the X-ray shows a child: open femoral head growth plates, unfused greater trochanter apophyses and triradiate cartilage"
+  },
+  "rad1-261226212896b-021": {
+   "status": "failed",
+   "note": "The distractor sentence 'Reflux into the bile duct needs an abnormal duct junction' is false: pancreaticobiliary reflux is also described with a normal junction, probably from sphincter of Oddi dysfunction (Beltran 2011, PMID 21448346, https://doi.org/10.3748/wjg.v17.i8.953)."
+  },
+  "rad1-2612270042188-055": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 34%"
+  },
+  "rad1-2612270034f1f-045": {
+   "status": "failed",
+   "note": "also defensible: Absorbs sodium when aldosterone rises"
+  },
+  "rad1-26122700592be-002": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 52%"
+  },
+  "rad1-26122701223d8-090": {
+   "status": "used",
+   "question": "step1-26122714222a6262-09",
+   "fact": "dilated-common-bile-duct-6dc29a"
+  },
+  "rad1-26122617295da-013": {
+   "status": "used",
+   "question": "step1-26122714222a6262-04",
+   "fact": "liver-metastasis-ea28f6"
+  },
+  "rad1-2612270011c2d-031": {
+   "status": "used",
+   "question": "step1-26122714222a6262-08",
+   "fact": "distended-colon-fdf934"
+  },
+  "rad1-2612270122d52-042": {
+   "status": "used",
+   "question": "step1-26122714222a6262-18",
+   "fact": "irregular-dilated-and-narrowed-pancreati-0a679c"
+  },
+  "rad1-26122617209fb-081": {
+   "status": "used",
+   "question": "step1-26122714222a6262-07",
+   "fact": "intussusception-1af94a"
+  },
+  "rad1-2612270129fbf-070": {
+   "status": "used",
+   "question": "step1-26122714222a6262-22",
+   "fact": "dilated-bile-ducts-in-the-liver-0bd1b7"
+  },
+  "rad1-2612270148474-052": {
+   "status": "used",
+   "question": "step1-26122714222a6262-17",
+   "fact": "massively-enlarged-stomach-75ef9d"
+  },
+  "rad1-26122621150eb-055": {
+   "status": "used",
+   "question": "step1-26122714222a6262-01",
+   "fact": "small-bowel-obstruction-3f7c9c"
+  },
+  "rad1-2612262126cee-079": {
+   "status": "used",
+   "question": "step1-26122714222a6262-10",
+   "fact": "choledochal-cyst-59e09e"
+  },
+  "rad1-2612270012e3a-021": {
+   "status": "used",
+   "question": "step1-26122714222a6262-20",
+   "fact": "dilated-colon-583b47"
   }
  }
 }

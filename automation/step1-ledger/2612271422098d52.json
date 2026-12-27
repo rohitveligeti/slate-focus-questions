@@ -1,97 +1,124 @@
 {
  "run": "2612271422098d52",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:46+00:00",
  "questions": {
-  "rad1-2612262215b45-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-096": {
-   "status": "claimed"
-  },
   "rad1-2612270148932-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-016": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "diffuse bowel wall thickening with no segment or cause given"
   },
   "rad1-2612270128199-055": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "huge intra-abdominal mass with no organ or cause given"
   },
   "rad1-2612270025f03-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-094": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-020": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "pancreatic lesions are tiny on a very small image"
   },
   "rad1-26122621262b3-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass between liver and kidney with no organ of origin given"
   },
   "rad1-2612270148fb2-022": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "walled-off abdominal fluid with no cause or organ given"
   },
   "rad1-261227014824b-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "10 mm liver lesion is barely seen on a very small image"
+  },
+  "rad1-2612270034f1f-035": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612261915812-090": {
+   "status": "failed",
+   "note": "also defensible: Neutrophils drawn in by interleukin-8; text alone: right at 27% and 29%; The explanation says the arrow marks the swollen pancreas, so the tissue at the arrow is not the 'fat broken down by leaked lipase' in the key; neutrophil infiltration also occurs in acute pancreatitis, so dismissing that option as describing an abscess is unsound."
+  },
+  "rad1-2612270110fdf-094": {
+   "status": "failed",
+   "note": "tester chose Superior mesenteric nodes"
+  },
+  "rad1-2612270110410-007": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
+  },
+  "rad1-2612270045296-050": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-26122700571c6-051": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: T cells around small arterioles; finding not visible; \"Cells that store vitamin A\" is a second right option: quiescent pancreatic stellate cells normally store retinoids in the pancreas (Brun et al. 2016, PMID 26904552, doi:10.3978/j.issn.2304-3881.2015.09.03), so the explanation is wrong to place such cells only in the liver."
+  },
+  "rad1-2612270013fb3-027": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 37%"
+  },
+  "rad1-26122700355ad-037": {
+   "status": "failed",
+   "note": "also defensible: Superficial inguinal nodes; The key depends on the mass lying above the navel, but the caption says only 'abdominal wall along the VP shunt'; if it lies below the navel, superficial inguinal nodes is right, so the level must be confirmed on the image."
+  },
+  "rad1-2612270034e74-016": {
+   "status": "used",
+   "question": "step1-2612271422098d52-08",
+   "fact": "recurrent-cystic-liver-tumor-03cc85"
+  },
+  "rad1-261227002793e-020": {
+   "status": "used",
+   "question": "step1-2612271422098d52-18",
+   "fact": "low-density-mass-in-the-spleen-4edac7"
+  },
+  "rad1-2612262337178-034": {
+   "status": "used",
+   "question": "step1-2612271422098d52-10",
+   "fact": "dilated-stomach-and-duodenum-2a9b92"
+  },
+  "rad1-2612270048fb6-001": {
+   "status": "used",
+   "question": "step1-2612271422098d52-24",
+   "fact": "fatty-infiltration-of-the-face-dfa1cf"
+  },
+  "rad1-2612262215b45-086": {
+   "status": "used",
+   "question": "step1-2612271422098d52-00",
+   "fact": "small-bowel-obstruction-7c8209"
+  },
+  "rad1-2612262242a77-031": {
+   "status": "used",
+   "question": "step1-2612271422098d52-14",
+   "fact": "large-mass-in-the-spleen-3d4837"
+  },
+  "rad1-26122700355ad-058": {
+   "status": "used",
+   "question": "step1-2612271422098d52-27",
+   "fact": "swollen-gallbladder-and-wide-bile-duct-5b3f3a"
+  },
+  "rad1-2612261915812-046": {
+   "status": "used",
+   "question": "step1-2612271422098d52-03",
+   "fact": "liver-abscess-bb7dd9"
+  },
+  "rad1-2612270035faf-063": {
+   "status": "used",
+   "question": "step1-2612271422098d52-23",
+   "fact": "nodule-in-the-head-of-the-pancreas-93a03a"
+  },
+  "rad1-2612270128199-062": {
+   "status": "used",
+   "question": "step1-2612271422098d52-26",
+   "fact": "misty-mesentery-ef803d"
+  },
+  "rad1-26122700136a0-078": {
+   "status": "used",
+   "question": "step1-2612271422098d52-19",
+   "fact": "paracaval-lymph-node-metastasis-a25f8c"
   }
  }
 }

@@ -1,97 +1,91 @@
 {
  "run": "26122714228b8f36",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:04+00:00",
  "questions": {
-  "rad1-261227002808b-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-027": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-015": {
-   "status": "claimed"
-  },
   "rad1-26122701104e8-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "soft tissue fluid and gas, no body site or cause in the caption"
   },
   "rad1-2612270043fbd-030": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only a calcified nodule, no organ"
   },
   "rad1-2612270035faf-072": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-014": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-025": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-012": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names only a very dark nodule, no organ"
   },
   "rad1-26122701105c1-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption names no organ, and the nodule is faint"
+  },
+  "rad1-2612270042188-038": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "small bright nodule is hard to tell from the uneven gland"
+  },
+  "rad1-2612270021c89-012": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "two tiny nodules, too subtle on a small image"
+  },
+  "rad1-2612270025f03-027": {
+   "status": "failed",
+   "note": "Printed labels name the thyroid isthmus and both thyroid lobes, which gives away the answer; text alone: right at 26% and 26%; 'Senses the level of blood calcium' is a second right option: parafollicular C cells of the thyroid carry the same calcium-sensing receptor as the parathyroid and release calcitonin when calcium rises (Garrett 1995, PMID 7588259), so the explanation giving this job to the "
+  },
+  "rad1-26122700286f3-077": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: The blood supply of the outer retina; Scan shows both vitreous membranes and a detached layer near the wall; the site asked about is not marked, so vitreous and choroid can both be argued"
+  },
+  "rad1-2612270012860-098": {
+   "status": "failed",
+   "note": "tester chose Belongs to the main blood reservoir; also defensible: Makes saliva rich in amylase; finding not visible; No arrow or label: the large superficial oval looks like the lesion, and the thrombosed vein beneath it cannot be recognized reliably, so the affected structure is ambiguous"
+  },
+  "rad1-26122701223d8-054": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible"
+  },
+  "rad1-2612270034f1f-080": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: The blood supply of the outer retina; finding not visible; Site cannot be told from the image: the wall mass could arise from ciliary body or choroid, and both are options"
+  },
+  "rad1-2612270042f42-053": {
+   "status": "failed",
+   "note": "tester chose Senses the level of blood calcium; also defensible: Stores iodine-rich protein in colloid; finding not visible"
   },
   "rad1-2612270011c2d-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714228b8f36-27",
+   "fact": "nodule-in-the-left-upper-pole-of-the-thy-a3238f"
   },
   "rad1-2612270003e25-005": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122714228b8f36-29",
+   "fact": "radiolucency-on-the-left-side-of-the-man-16ce58"
+  },
+  "rad1-2612262354cff-050": {
+   "status": "used",
+   "question": "step1-26122714228b8f36-12",
+   "fact": "enlarged-right-inferior-parathyroid-glan-1f1790"
+  },
+  "rad1-261227001077c-025": {
+   "status": "used",
+   "question": "step1-26122714228b8f36-17",
+   "fact": "enlarged-left-cervical-lymph-nodes-b292eb"
+  },
+  "rad1-2612270045296-086": {
+   "status": "used",
+   "question": "step1-26122714228b8f36-21",
+   "fact": "choroidal-mass-with-retinal-detachment-ad1818"
+  },
+  "rad1-2612270148932-039": {
+   "status": "used",
+   "question": "step1-26122714228b8f36-02",
+   "fact": "left-parotid-mass-fdfe04"
   }
  }
 }

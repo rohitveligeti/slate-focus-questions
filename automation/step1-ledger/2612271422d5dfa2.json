@@ -1,97 +1,126 @@
 {
  "run": "2612271422d5dfa2",
- "state": "working",
- "started": "2026-12-27T14:22:05+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:53:55+00:00",
  "questions": {
-  "rad1-2612262157df4-008": {
-   "status": "claimed"
-  },
   "rad1-2612270004f09-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-074": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-010": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "repeat-limit",
+   "note": "Hamman sign, crepitus and Macklin effect facts are all at the limit"
   },
   "rad1-2612270049603-031": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ground-glass opacity with septal thickening and no cause"
   },
   "rad1-26122700481b8-009": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-086": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral consolidation and ground-glass change with no cause"
   },
   "rad1-2612270122d52-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "infiltrates in two lobes with no cause"
   },
   "rad1-2612270013fb3-050": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-061": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral basal infiltrates, cause only suggested"
   },
   "rad1-261227001077c-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-017": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says upper lobes, the arrows lie in the lower lobes"
   },
   "rad1-2612270035d77-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says coronal, the image is an axial slice"
   },
   "rad1-26122702027e8-038": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mild opacities in the right lung with no lobe or cause"
   },
   "rad1-261226232956d-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bilateral opacities with no cause"
   },
-  "rad1-261227014814c-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-019": {
-   "status": "claimed"
+  "rad1-261227004912c-070": {
+   "status": "failed",
+   "note": "The arrow marks a mass centered on the chest wall/pleura rather than a lobe, so 'the abnormal lobe' does not match the marked finding; text alone: right at 25% and 29%"
   },
   "rad1-26122700571c6-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Apicoposterior, anterior, two lingular"
+  },
+  "rad1-261227014814c-036": {
+   "status": "failed",
+   "note": "'Intercostal nerve' is a defensible second answer: the intercostobrachial nerve, the lateral branch of the second intercostal nerve, crosses the axilla and is injured more often than the long thoracic nerve in axillary node removal, so the statement that the intercostal nerve is not near the abnorma"
+  },
+  "rad1-26122617209fb-010": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 45%"
+  },
+  "rad1-261226212503b-033": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Recurrent laryngeal nerve; finding not visible; Three different marks (curved arrow, black arrow, asterisk) with no word on which is the abnormal tissue; the lung mass and the pleural deposit give different nerves, and the scan is shown with the spine at the top"
+  },
+  "rad1-2612270027dcf-070": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 42%"
+  },
+  "rad1-2612262124fa1-074": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-02",
+   "fact": "right-pneumothorax-704eb0"
   },
   "rad1-261226212503b-011": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-29",
+   "fact": "dilation-of-all-four-heart-chambers-01e0af"
+  },
+  "rad1-2612262156138-061": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-17",
+   "fact": "left-upper-lobe-lesion-73f679"
+  },
+  "rad1-2612262157df4-008": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-00",
+   "fact": "pulmonary-embolism-e6fc2d"
+  },
+  "rad1-261226182173b-025": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-24",
+   "fact": "lung-consolidation-68bf95"
+  },
+  "rad1-2612262340ee7-017": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-20",
+   "fact": "ground-glass-infiltrate-in-the-right-low-5955c2"
+  },
+  "rad1-26122616158d9-042": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-06",
+   "fact": "diaphragmatic-hernia-285d5d"
+  },
+  "rad1-26122701488a3-052": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-04",
+   "fact": "covid-19-pneumonia-8cae4c"
+  },
+  "rad1-2612270003ea2-088": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-08",
+   "fact": "tracheobronchomegaly-5e6dde"
+  },
+  "rad1-261227011001a-043": {
+   "status": "used",
+   "question": "step1-2612271422d5dfa2-18",
+   "fact": "nontuberculous-mycobacterial-lung-diseas-6354f9"
   }
  }
 }

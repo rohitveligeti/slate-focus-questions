@@ -1,97 +1,105 @@
 {
  "run": "2612271422a97a4a",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:08+00:00",
  "questions": {
-  "rad1-2612262027b41-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-092": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-063": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-070": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny arteries near the spine, and the aorta they arise from is not in the picture"
   },
   "rad1-261227004211d-027": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only atrium, without the side"
   },
   "rad1-2612270148d27-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-063": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the mass cannot be told from nearby tissue on this view"
   },
   "rad1-26122701104e8-099": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-036": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "zoomed view on which the valve cannot be named"
   },
   "rad1-2612270012386-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-036": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no chamber or site in the caption"
   },
   "rad1-2612270028b94-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "masses in a ventricle, side not stated"
+  },
+  "rad1-2612270110410-001": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 33%"
+  },
+  "rad1-2612262027b41-072": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 55%"
+  },
+  "rad1-26122621150eb-092": {
+   "status": "failed",
+   "note": "Bronchial arteries are a second right option: they also supply the pericardium (Viamonte 1989, PMID 2588098; Shvetsov 1966, PMID 5225106), the stem does not ask for the main supply, and the explanation wrongly says they supply only airways and lung tissue."
+  },
+  "rad1-2612270005409-057": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Sinoatrial node"
+  },
+  "rad1-261227002820a-025": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 34%; The caption does not say which part of the septum holds the mass, and the right coronary artery usually supplies the posterior (inferior) third through the posterior descending artery, so 'Right coronary artery' is partly right and its rebuttal, which mentions only the right ventricular free wall, i"
+  },
+  "rad1-2612262315cd8-057": {
+   "status": "failed",
+   "note": "also defensible: About 120/8 mm Hg"
+  },
+  "rad1-26122701223de-036": {
+   "status": "failed",
+   "note": "also defensible: Right ventricular pressure"
+  },
+  "rad1-261227014824b-034": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-10",
+   "fact": "abdominal-aortic-aneurysm-with-an-aortoe-df89dc"
+  },
+  "rad1-2612270012386-056": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-15",
+   "fact": "chest-tumor-growing-into-the-left-atrium-0f2b63"
+  },
+  "rad1-26122700353e0-040": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-16",
+   "fact": "calcified-mass-in-the-right-ventricle-629788"
+  },
+  "rad1-2612261621f7b-066": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-07",
+   "fact": "large-mass-in-the-right-atrium-c4790f"
+  },
+  "rad1-2612270013fb3-063": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-17",
+   "fact": "coronary-sinus-defect-c9832e"
+  },
+  "rad1-26122621262b3-072": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-18",
+   "fact": "left-atrial-hematoma-ffe569"
+  },
+  "rad1-2612270017c2a-082": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-08",
+   "fact": "large-mass-in-the-left-atrium-1acd14"
+  },
+  "rad1-2612270021c89-036": {
+   "status": "used",
+   "question": "step1-2612271422a97a4a-26",
+   "fact": "left-ventricular-thrombus-a656db"
   }
  }
 }

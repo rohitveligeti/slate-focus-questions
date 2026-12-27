@@ -1,97 +1,129 @@
 {
  "run": "26122714225cc789",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:10+00:00",
  "questions": {
-  "rad1-2612261925fa9-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-077": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-032": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-007": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-027": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-083": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-054": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-013": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "ureter cannot be named by a student from this single slice"
   },
   "rad1-2612270035faf-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "extratesticular lesion without a named structure"
   },
   "rad1-2612270045296-019": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lesion outside the prostate without a named structure"
   },
   "rad1-26122700216cd-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270207a5d-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-072": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-034": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "right adrenal origin cannot be told from a liver mass on this slice"
   },
   "rad1-2612270034181-022": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "huge mass, kidney origin cannot be seen on this slice"
+  },
+  "rad1-2612270207a5d-023": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Inhibin B; finding not visible; The organ cannot be identified with confidence; looks like a bladder mass, and the bladder makes none of the listed substances"
   },
   "rad1-2612270012386-094": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 28%"
   },
-  "rad1-26122702027e8-024": {
-   "status": "claimed"
+  "rad1-26122700355ad-061": {
+   "status": "failed",
+   "note": "The word Bexiga (bladder) is printed on the image and names the organ the question asks about"
+  },
+  "rad1-2612270128199-096": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Secretin; finding not visible; The organ cannot be identified with confidence from this unlabelled ultrasound view, and the question depends entirely on naming the organ; text alone: right at 32% and 42%"
+  },
+  "rad1-26122700570b5-013": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 36%"
+  },
+  "rad1-26122701223d8-040": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
+  },
+  "rad1-2612261925fa9-099": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 40%"
+  },
+  "rad1-2612270029119-049": {
+   "status": "failed",
+   "note": "also defensible: Schistosoma haematobium"
+  },
+  "rad1-2612270148b85-020": {
+   "status": "used",
+   "question": "step1-26122714225cc789-15",
+   "fact": "hydrocele-14dec1"
+  },
+  "rad1-261227014814c-013": {
+   "status": "used",
+   "question": "step1-26122714225cc789-11",
+   "fact": "testicular-lesion-06bb0a"
+  },
+  "rad1-2612270021e10-054": {
+   "status": "used",
+   "question": "step1-26122714225cc789-10",
+   "fact": "mass-in-the-left-testis-35a020"
+  },
+  "rad1-2612262356905-034": {
+   "status": "used",
+   "question": "step1-26122714225cc789-23",
+   "fact": "calcification-on-the-front-wall-of-the-b-ab01d1"
+  },
+  "rad1-26122700286f3-045": {
+   "status": "used",
+   "question": "step1-26122714225cc789-26",
+   "fact": "right-adrenal-tumor-9a7b21"
+  },
+  "rad1-2612270034181-032": {
+   "status": "used",
+   "question": "step1-26122714225cc789-05",
+   "fact": "testicular-masses-8975ac"
+  },
+  "rad1-2612262156138-077": {
+   "status": "used",
+   "question": "step1-26122714225cc789-01",
+   "fact": "prostate-cancer-a2e550"
+  },
+  "rad1-2612270148433-043": {
+   "status": "used",
+   "question": "step1-26122714225cc789-25",
+   "fact": "left-testicular-mass-f8f914"
+  },
+  "rad1-26122700570b5-016": {
+   "status": "used",
+   "question": "step1-26122714225cc789-21",
+   "fact": "left-kidney-mass-with-enlarged-lymph-nod-85575d"
+  },
+  "rad1-2612270012386-074": {
+   "status": "used",
+   "question": "step1-26122714225cc789-03",
+   "fact": "prostate-calcifications-1b118c"
+  },
+  "rad1-2612270148d27-036": {
+   "status": "used",
+   "question": "step1-26122714225cc789-20",
+   "fact": "large-solid-left-kidney-mass-with-enlarg-04bd5f"
+  },
+  "rad1-261227002808b-073": {
+   "status": "used",
+   "question": "step1-26122714225cc789-14",
+   "fact": "bladder-mass-8a929b"
+  },
+  "rad1-2612262333cd6-072": {
+   "status": "used",
+   "question": "step1-26122714225cc789-18",
+   "fact": "testicular-tumor-b5a799"
   }
  }
 }

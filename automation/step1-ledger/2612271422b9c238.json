@@ -1,97 +1,132 @@
 {
  "run": "2612271422b9c238",
- "state": "working",
- "started": "2026-12-27T14:22:06+00:00",
+ "state": "done",
+ "finished": "2026-12-27T14:54:09+00:00",
  "questions": {
-  "rad1-2612262120163-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-064": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-022": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-076": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-081": {
-   "status": "claimed"
-  },
   "rad1-261226232471b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-002": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-088": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the adrenal masses blend with the pancreas and vessels on this slice"
   },
   "rad1-26122621262b3-067": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-062": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-021": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-088": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-003": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the huge mass looks like a liver mass on this slice; its adrenal origin cannot be seen"
   },
   "rad1-26122700136a0-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "fluid beside a pelvic kidney; no cause given, two abnormal places in view"
   },
   "rad1-26122700571c6-080": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "letters of a name are printed at the edge of the scan"
+  },
+  "rad1-261226215690a-063": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 48%"
+  },
+  "rad1-261227001077c-044": {
+   "status": "failed",
+   "note": "also defensible: Muscarinic M3 receptor"
+  },
+  "rad1-2612262337178-091": {
+   "status": "failed",
+   "note": "also defensible: Splenic vein"
+  },
+  "rad1-2612261915812-078": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Paramesonephric ducts"
+  },
+  "rad1-2612270033928-088": {
+   "status": "failed",
+   "note": "also defensible: Steroid cells with lipid droplets"
+  },
+  "rad1-2612262024b44-010": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-06",
+   "fact": "renal-artery-stenosis-62a9b4"
+  },
+  "rad1-2612262354373-012": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-18",
+   "fact": "masses-in-both-adrenal-glands-9a67db"
+  },
+  "rad1-2612262135cc8-057": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-05",
+   "fact": "prostate-cancer-a2e550"
+  },
+  "rad1-2612261513248-022": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-03",
+   "fact": "kidney-stone-220ac6"
+  },
+  "rad1-261227001077c-021": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-21",
+   "fact": "right-renal-mass-aa1650"
+  },
+  "rad1-261226182996d-025": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-22",
+   "fact": "mass-in-the-sella-2bc278"
+  },
+  "rad1-2612261625c75-018": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-04",
+   "fact": "mass-in-a-hydronephrotic-left-kidney-0e1933"
+  },
+  "rad1-261227011001a-003": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-24",
+   "fact": "kidney-cancer-d3c0a4"
   },
   "rad1-2612262355a03-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612271422b9c238-29",
+   "fact": "bladder-wall-mass-4f6c67"
+  },
+  "rad1-2612270148474-069": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-26",
+   "fact": "pneumoscrotum-731cfc"
+  },
+  "rad1-261227001218c-062": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-20",
+   "fact": "right-adrenal-mass-68971e"
+  },
+  "rad1-26122617295da-064": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-25",
+   "fact": "masses-in-both-adrenal-glands-b020c6"
+  },
+  "rad1-2612262120163-064": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-02",
+   "fact": "kidney-stone-b85da6"
+  },
+  "rad1-2612262003b9f-076": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-08",
+   "fact": "urethral-stricture-bf24b9"
+  },
+  "rad1-2612270043fbd-064": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-07",
+   "fact": "ureteral-stricture-a9fea1"
+  },
+  "rad1-2612262319dac-081": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-11",
+   "fact": "ureteral-stricture-d21330"
+  },
+  "rad1-261227014814c-088": {
+   "status": "used",
+   "question": "step1-2612271422b9c238-14",
+   "fact": "contrast-leaking-from-the-bladder-7662bd"
   }
  }
 }
