@@ -1,67 +1,79 @@
 {
  "run": "2612270401b9d929",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-26122619297a9-079": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-040": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-023": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-052": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-036": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-018": {
-   "status": "claimed"
+  "rad1-2612261630c29-055": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "absorbed femoral head, no cause in the caption"
   },
   "rad1-26122621254a9-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "severe knee arthritis, type not stated"
   },
-  "rad1-2612261630c29-055": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-001": {
-   "status": "claimed"
+  "rad1-2612262139bb0-085": {
+   "status": "failed",
+   "note": "finding not visible; text alone: right at 25% and 26%"
   },
   "rad1-261227014814c-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Death of the femoral head"
+  },
+  "rad1-2612262125fd6-052": {
+   "status": "failed",
+   "note": "The published caption names no bone, only 'the fracture site', so the diagnosis of a proximal fibula fracture, on which the key fibularis longus wholly depends, goes beyond the caption."
+  },
+  "rad1-2612261513248-038": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-09",
+   "fact": "ischial-tuberosity-avulsion-fracture-65578c"
+  },
+  "rad1-26122700570b5-018": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-15",
+   "fact": "overgrowth-of-the-first-three-toes-macro-962f82"
+  },
+  "rad1-2612270122af5-009": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-10",
+   "fact": "zebra-lines-4b257c"
+  },
+  "rad1-26122700216cd-007": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-05",
+   "fact": "avulsion-fracture-of-the-ischial-tuberos-b7866e"
+  },
+  "rad1-26122621150eb-023": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-03",
+   "fact": "trapezium-fracture-c95a9e"
+  },
+  "rad1-2612270148433-036": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-14",
+   "fact": "bony-outgrowth-from-the-tip-of-the-scapu-bf4dc3"
+  },
+  "rad1-261226215676c-040": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-01",
+   "fact": "pelvic-fractures-35fe4e"
+  },
+  "rad1-26122620151fe-036": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-04",
+   "fact": "hip-osteoarthritis-0e4a21"
+  },
+  "rad1-2612262003b9f-040": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-12",
+   "fact": "displaced-femoral-neck-fractures-4f75fe"
+  },
+  "rad1-2612262242a77-035": {
+   "status": "used",
+   "question": "step1-2612270401b9d929-13",
+   "fact": "chondrosarcoma-of-the-clavicle-4be20d"
   }
  }
 }

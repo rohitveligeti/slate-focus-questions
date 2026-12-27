@@ -1,67 +1,70 @@
 {
  "run": "2612270401915ffa",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-2612270035d77-059": {
-   "status": "claimed"
-  },
   "rad1-2612261530834-058": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-086": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-069": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-069": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-053": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "simple adnexal cyst, no type given"
   },
   "rad1-2612270055545-086": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-056": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "testis nodule with no cause given"
   },
   "rad1-261226163458a-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst in the uterine wall, no cause given"
   },
   "rad1-2612270012e3a-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270017c2a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-037": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "penile nodules with no cause given"
   },
   "rad1-2612270148fb2-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fistula tract is hard to see"
   },
-  "rad1-2612262337178-062": {
-   "status": "claimed"
+  "rad1-2612262126cee-069": {
+   "status": "failed",
+   "note": "Two distractor reasons are untrue and look carried over from other questions: a normal vagina is a collapsed canal, not 'a fluid-filled space just below the uterus' (that is hydro/hematocolpos), and a normal fallopian tube is not 'a fluid-filled, twisted tube' (that is tubal torsion)."
+  },
+  "rad1-2612270013f13-042": {
+   "status": "failed",
+   "note": "The explanation says the distended vagina squeezes the bladder, but the caption says the bladder is compressed by the enlarged uterus."
+  },
+  "rad1-26122620151fe-051": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-261227004211d-037": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Crossing bundles of smooth muscle; finding not visible; Two structures are labelled and the main abnormal one is unclear: a deviated banana-shaped uterus could be the finding, which makes smooth muscle defensible"
+  },
+  "rad1-2612261630c29-053": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Flow out of the vagina is blocked; Blood-filled uterus and tube also suggest outflow obstruction, so two answers are arguable; text alone: right at 28% and 38%"
+  },
+  "rad1-26122700274d4-056": {
+   "status": "failed",
+   "note": "confidence 68; text alone: right at 35% and 36%"
+  },
+  "rad1-2612270017c2a-050": {
+   "status": "failed",
+   "note": "text alone: right at 34% and 48%"
+  },
+  "rad1-26122700136a0-004": {
+   "status": "used",
+   "question": "step1-2612270401915ffa-03",
+   "fact": "uterocutaneous-fistula-493f6d"
+  },
+  "rad1-26122702027e8-086": {
+   "status": "used",
+   "question": "step1-2612270401915ffa-02",
+   "fact": "isolated-fallopian-tube-torsion-e55a73"
   }
  }
 }

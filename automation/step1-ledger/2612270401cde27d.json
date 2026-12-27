@@ -1,67 +1,73 @@
 {
  "run": "2612270401cde27d",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-26122700355ad-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-079": {
-   "status": "claimed"
+  "rad1-2612270055545-064": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Rectal compression with no cause in the caption"
   },
   "rad1-2612262135cc8-008": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 37%"
   },
   "rad1-261227002808b-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-027": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-065": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-064": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-003": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-082": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-029": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Swallowed food is not pushed along well"
   },
   "rad1-2612270129bb7-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 48%"
+  },
+  "rad1-2612270012e3a-081": {
+   "status": "failed",
+   "note": "tester chose Swallowed food is not pushed along well; finding not visible; Arrow marks a looped tube, not the distended stomach, so the intended finding is unclear; gastric volvulus or dilatation with ischemia is also arguable"
+  },
+  "rad1-2612270148bae-001": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-06",
+   "fact": "metal-nails-in-the-stomach-ea2d0d"
+  },
+  "rad1-2612270045296-004": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-18",
+   "fact": "rectal-perforation-7a7646"
+  },
+  "rad1-261226215690a-029": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-15",
+   "fact": "subcapsular-biloma-of-the-liver-34439f"
+  },
+  "rad1-26122700355ad-071": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-00",
+   "fact": "corkscrew-esophagus-4518f0"
+  },
+  "rad1-26122621239dc-069": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-01",
+   "fact": "narrowed-bile-duct-stricture-a1e6e6"
+  },
+  "rad1-26122701223d8-061": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-13",
+   "fact": "situs-inversus-08c275"
+  },
+  "rad1-2612262017f26-027": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-07",
+   "fact": "colonic-ptosis-eb3ef9"
+  },
+  "rad1-2612270148fb2-067": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-09",
+   "fact": "thickened-appendix-8a9af9"
+  },
+  "rad1-2612270048fb6-066": {
+   "status": "used",
+   "question": "step1-2612270401cde27d-17",
+   "fact": "fasciola-infection-of-the-bile-duct-0b3104"
   }
  }
 }

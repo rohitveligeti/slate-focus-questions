@@ -1,67 +1,64 @@
 {
  "run": "2612270401196d92",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612261815c73-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-059": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-031": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-046": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-067": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-039": {
-   "status": "claimed"
+  "rad1-261227012805a-057": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a thick aortic wall, with no cause"
   },
   "rad1-26122621264f7-003": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 42% and 33%"
   },
-  "rad1-261227004912c-060": {
-   "status": "claimed"
+  "rad1-2612270122d52-094": {
+   "status": "failed",
+   "note": "confidence 48; finding not visible; The slice shows only mild right heart prominence with no visible embolus or other clear lesion, so the main finding cannot be identified"
   },
-  "rad1-261227012805a-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-064": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-070": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-057": {
-   "status": "claimed"
+  "rad1-2612270048fb6-080": {
+   "status": "failed",
+   "note": "also defensible: Pulsus paradoxus"
   },
   "rad1-2612261621f7b-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401196d92-15",
+   "fact": "lipoma-of-the-hand-9d5a06"
   },
-  "rad1-26122617209fb-042": {
-   "status": "claimed"
+  "rad1-261227012805a-006": {
+   "status": "used",
+   "question": "step1-2612270401196d92-11",
+   "fact": "calcified-coronary-artery-plaques-6b7fcd"
+  },
+  "rad1-2612261815c73-039": {
+   "status": "used",
+   "question": "step1-2612270401196d92-00",
+   "fact": "inferior-vena-cava-thrombus-46e446"
+  },
+  "rad1-2612262237589-031": {
+   "status": "used",
+   "question": "step1-2612270401196d92-03",
+   "fact": "cardiac-tamponade-b56967"
   },
   "rad1-2612261525fd4-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401196d92-17",
+   "fact": "aortic-arch-aneurysm-e87c12"
   },
-  "rad1-2612261920338-071": {
-   "status": "claimed"
+  "rad1-26122621274b9-067": {
+   "status": "used",
+   "question": "step1-2612270401196d92-06",
+   "fact": "right-ovarian-vein-thrombosis-802218"
   },
-  "rad1-261227004912c-045": {
-   "status": "claimed"
+  "rad1-26122617209fb-042": {
+   "status": "used",
+   "question": "step1-2612270401196d92-16",
+   "fact": "superior-mesenteric-artery-thrombosis-9c3abb"
+  },
+  "rad1-2612262125a3b-064": {
+   "status": "used",
+   "question": "step1-2612270401196d92-12",
+   "fact": "ectopia-cordis-888912"
   }
  }
 }

@@ -1,67 +1,92 @@
 {
  "run": "26122704012496c0",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-dx-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-063": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-062": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-050": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-056": {
-   "status": "claimed"
+  "rad1-2612270011c2d-083": {
+   "status": "failed",
+   "note": "confidence 60; The mass looks like a typical meningioma, which is not offered; dural metastasis is only reached by elimination and cannot be told apart on this image."
   },
   "rad1-26122701223de-004": {
-   "status": "claimed"
-  },
-  "rad1-dx-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
   },
   "rad1-2612261613755-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Gland cells with broken reticulin fibers; finding not visible; Single T2 image: a very dark sellar lesion could be an aneurysm flow void or a T2-dark adenoma, and macrophage invasion is not a defining finding of aneurysm"
+  },
+  "rad1-26122621274b9-052": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-261226212503b-062": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Tumor cells seeded from another site; Several T2-bright lesions with no diffusion or contrast images: metastases with edema could be defended against lenticulostriate infarction"
   },
   "rad1-26122700211e5-012": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-005": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270011c2d-083": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704012496c0-13",
+   "fact": "meningioma-29d8e5"
   },
   "rad1-2612262155a7d-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704012496c0-17",
+   "fact": "bilateral-posterior-cerebral-artery-infa-aacb7e"
+  },
+  "rad1-2612262315cd8-032": {
+   "status": "used",
+   "question": "step1-26122704012496c0-11",
+   "fact": "midbrain-atrophy-d17226"
+  },
+  "rad1-26122621565ef-005": {
+   "status": "used",
+   "question": "step1-26122704012496c0-14",
+   "fact": "chronic-subdural-hematoma-441cb6"
+  },
+  "rad1-2612262017f26-063": {
+   "status": "used",
+   "question": "step1-26122704012496c0-02",
+   "fact": "acute-to-subacute-cortical-infarct-76770e"
+  },
+  "rad1-2612270148b85-052": {
+   "status": "used",
+   "question": "step1-26122704012496c0-01",
+   "fact": "metal-pellet-in-the-left-middle-cerebral-ecad62"
+  },
+  "rad1-dx-007": {
+   "status": "used",
+   "question": "step1-26122704012496c0-00",
+   "fact": "pituitary-macroadenoma-abd589"
+  },
+  "rad1-2612262155a7d-084": {
+   "status": "used",
+   "question": "step1-26122704012496c0-09",
+   "fact": "partial-agenesis-of-the-corpus-callosum-1fdfcd"
+  },
+  "rad1-2612261925fa9-050": {
+   "status": "used",
+   "question": "step1-26122704012496c0-04",
+   "fact": "intracerebral-hemorrhage-0b3199"
+  },
+  "rad1-2612270148fb2-056": {
+   "status": "used",
+   "question": "step1-26122704012496c0-06",
+   "fact": "calcium-deposits-in-the-globus-pallidus-51a04f"
+  },
+  "rad1-dx-020": {
+   "status": "used",
+   "question": "step1-26122704012496c0-08",
+   "fact": "arachnoid-cyst-80a503"
+  },
+  "rad1-26122701105c1-038": {
+   "status": "used",
+   "question": "step1-26122704012496c0-15",
+   "fact": "age-related-brain-shrinkage-855dd9"
   },
   "rad1-2612262156138-068": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-060": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704012496c0-18",
+   "fact": "cryptococcoma-1ee92a"
   }
  }
 }

@@ -1,67 +1,85 @@
 {
  "run": "2612270401d95059",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
   "rad1-2612270012860-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "bullet fragment only"
   },
   "rad1-2612270148433-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick ileal wall with no cause"
   },
   "rad1-2612262157ca5-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated stent"
   },
   "rad1-26122701049c3-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "one node with a dark center, no cause"
   },
   "rad1-261227002243c-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-093": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-015": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fat stranding with no cause"
   },
   "rad1-2612270110f8b-014": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "retained contrast"
   },
   "rad1-2612270128a91-078": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tiny gas bubbles"
   },
   "rad1-2612262125a3b-028": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 26% and 36%"
   },
   "rad1-2612262037211-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
-  "rad1-261226215690a-016": {
-   "status": "claimed"
+  "rad1-2612270148474-015": {
+   "status": "used",
+   "question": "step1-2612270401d95059-09",
+   "fact": "narrow-superior-mesenteric-artery-angle-9b7bc8"
+  },
+  "rad1-261227001218c-040": {
+   "status": "used",
+   "question": "step1-2612270401d95059-07",
+   "fact": "fournier-gangrene-52909f"
+  },
+  "rad1-2612270055a38-017": {
+   "status": "used",
+   "question": "step1-2612270401d95059-01",
+   "fact": "ectopic-wandering-spleen-5137bf"
+  },
+  "rad1-261226161402e-060": {
+   "status": "used",
+   "question": "step1-2612270401d95059-11",
+   "fact": "gallstone-in-the-duodenum-41209d"
+  },
+  "rad1-2612262157ca5-093": {
+   "status": "used",
+   "question": "step1-2612270401d95059-06",
+   "fact": "liver-injury-with-a-pseudoaneurysm-7f2c71"
+  },
+  "rad1-2612270148fb2-048": {
+   "status": "used",
+   "question": "step1-2612270401d95059-14",
+   "fact": "hydropic-gallbladder-d68537"
+  },
+  "rad1-2612261925fa9-082": {
+   "status": "used",
+   "question": "step1-2612270401d95059-12",
+   "fact": "small-bowel-obstruction-1e721f"
   }
  }
 }

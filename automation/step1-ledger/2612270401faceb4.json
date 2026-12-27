@@ -1,67 +1,86 @@
 {
  "run": "2612270401faceb4",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-2612262224c4e-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-040": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-088": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-049": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-061": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-060": {
-   "status": "claimed"
-  },
   "rad1-2612262157ca5-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only a cyst, no type"
   },
-  "rad1-2612262337178-065": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-051": {
-   "status": "claimed"
+  "rad1-2612262224c4e-019": {
+   "status": "failed",
+   "note": "tester chose Bronchial walls lose their elastin; also defensible: DICER1 loss drives a lung tumor; also defensible: An aortic branch feeds extra lung tissue; finding not visible; Image does not clearly separate bronchiectasis from a cystic lung tumor or infected sequestration, and white arrows mark an unrelated pericardial effusion"
   },
   "rad1-2612270048b26-075": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 64; also defensible: Airways branch abnormally before birth; Cystic and tubular right lung air can also be read as a congenital airway malformation (option 2), and the stem gives no history of prematurity or ventilation to decide"
   },
-  "rad1-26122622286c6-053": {
-   "status": "claimed"
+  "rad1-2612261613755-088": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 33%"
   },
-  "rad1-26122701228ad-036": {
-   "status": "claimed"
+  "rad1-26122616190a6-021": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-2612262237589-041": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612262041548-051": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Air enters a lobe but cannot leave; Type I pleuropulmonary blastoma cannot be told from a benign cystic malformation on CT, and lobar overinflation is arguable"
+  },
+  "rad1-26122700429ad-027": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-07",
+   "fact": "narrow-front-opening-of-the-nose-1bdcc2"
+  },
+  "rad1-2612270033928-063": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-10",
+   "fact": "fetus-in-fetu-1a800c"
+  },
+  "rad1-2612262132f08-023": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-03",
+   "fact": "pulmonary-tuberculosis-d0b189"
+  },
+  "rad1-2612262337178-065": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-13",
+   "fact": "left-pulmonary-artery-sling-80caaa"
+  },
+  "rad1-2612262030e14-049": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-04",
+   "fact": "cystic-hygroma-19dae8"
+  },
+  "rad1-2612270013f13-045": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-06",
+   "fact": "lactobezoar-1107d2"
   },
   "rad1-26122616190a6-061": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401faceb4-19",
+   "fact": "bronchiectasis-d47f72"
+  },
+  "rad1-2612270049603-040": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-01",
+   "fact": "congenital-lobar-overinflation-57e97b"
+  },
+  "rad1-2612261616ac3-060": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-11",
+   "fact": "neuroblastoma-e3a5fe"
+  },
+  "rad1-26122622286c6-053": {
+   "status": "used",
+   "question": "step1-2612270401faceb4-17",
+   "fact": "empyema-fbbce3"
   }
  }
 }

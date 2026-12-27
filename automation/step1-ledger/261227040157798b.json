@@ -1,67 +1,52 @@
 {
  "run": "261227040157798b",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-26122701104e8-079": {
-   "status": "claimed"
-  },
   "rad1-2612261614554-078": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-074": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only aneurysm, without naming the vessel"
   },
   "rad1-2612261630c29-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes a mass with hemorrhage and never says aneurysm"
   },
   "rad1-26122700552ed-089": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Collagen replaced dead heart muscle; finding not visible"
   },
-  "rad1-26122701481a3-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-077": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-032": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-096": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-009": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-065": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-061": {
-   "status": "claimed"
+  "rad1-261226182224c-090": {
+   "status": "failed",
+   "note": "also defensible: Ischemia of the spinal cord"
   },
   "rad1-26122621269c7-049": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-26122701224d4-089": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Collagen replaced dead heart muscle"
+  },
+  "rad1-2612270022437-065": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700570b5-009": {
+   "status": "used",
+   "question": "step1-261227040157798b-15",
+   "fact": "aortic-dissection-340f71"
+  },
+  "rad1-26122621582d0-012": {
+   "status": "used",
+   "question": "step1-261227040157798b-02",
+   "fact": "venous-malformation-0f19b2"
+  },
+  "rad1-26122620291d5-053": {
+   "status": "used",
+   "question": "step1-261227040157798b-11",
+   "fact": "myocardial-scar-from-a-heart-attack-ba7187"
   }
  }
 }

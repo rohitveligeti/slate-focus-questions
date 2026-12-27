@@ -1,67 +1,76 @@
 {
  "run": "26122704014f6bf6",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612270013fb3-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-078": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-016": {
-   "status": "claimed"
-  },
   "rad1-2612270148433-100": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-039": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-096": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-063": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "filling defect in the renal vein with no cause in the caption"
   },
   "rad1-261227000371d-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dilated, tortuous ureter with no cause in the caption"
+  },
+  "rad1-2612262319dac-085": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say how the catheter left the bladder"
+  },
+  "rad1-2612262157ca5-075": {
+   "status": "failed",
+   "note": "also defensible: Pressure drops beyond a tight narrowing"
+  },
+  "rad1-2612270004f09-096": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibrous tissue overgrows the media; A single aortogram showing no right renal artery cannot separate renal agenesis from an occluded renal artery, and fibromuscular dysplasia is an offered option in a hypertensive 31-year-old woman"
+  },
+  "rad1-2612270013fb3-078": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612262135cc8-049": {
+   "status": "failed",
+   "note": "tester chose Fibrous tissue overgrows the media"
+  },
+  "rad1-2612262027b41-040": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 31%"
+  },
+  "rad1-2612262125fd6-078": {
+   "status": "failed",
+   "note": "also defensible: Blood splits the wall through a tear; text alone: right at 30% and 42%"
+  },
+  "rad1-2612270049603-036": {
+   "status": "used",
+   "question": "step1-26122704014f6bf6-15",
+   "fact": "foreign-body-in-the-urethra-249165"
+  },
+  "rad1-26122616126cf-014": {
+   "status": "used",
+   "question": "step1-26122704014f6bf6-11",
+   "fact": "pseudoaneurysm-9d40bc"
+  },
+  "rad1-2612262045e18-081": {
+   "status": "used",
+   "question": "step1-26122704014f6bf6-05",
+   "fact": "aortic-dissection-narrowing-a-renal-arte-b006f6"
+  },
+  "rad1-2612270122205-039": {
+   "status": "used",
+   "question": "step1-26122704014f6bf6-08",
+   "fact": "renal-arteriovenous-fistula-cff640"
+  },
+  "rad1-26122622286c6-055": {
+   "status": "used",
+   "question": "step1-26122704014f6bf6-09",
+   "fact": "angiomyolipoma-aa0946"
   },
   "rad1-2612270054d22-093": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704014f6bf6-19",
+   "fact": "crossed-fused-renal-ectopia-e3aae4"
   }
  }
 }

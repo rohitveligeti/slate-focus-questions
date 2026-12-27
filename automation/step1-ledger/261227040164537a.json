@@ -1,67 +1,50 @@
 {
  "run": "261227040164537a",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-26122700592be-021": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-072": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-070": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-042": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-059": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-057": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-068": {
-   "status": "claimed"
-  },
   "rad1-2612262354cff-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Dorsal aorta; Second right option: 'Dorsal aorta' is also correct, because the proximal part of an aberrant right subclavian artery forms from the persistent distal right dorsal aorta, with the seventh intersegmental artery forming the rest; the explanation wrongly says the dorsal aorta forms only the descending "
   },
   "rad1-2612261525fd4-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Blood loss into the peritoneal cavity; Bleeding into the urine is not the main danger of a renal artery aneurysm: rupture typically bleeds into the retroperitoneum/perirenal space and can reach the peritoneal cavity (so \"Blood loss into the peritoneal cavity\" is a defensible second answer), while the question's own source (PMC3020282) ca"
   },
-  "rad1-2612270035d77-014": {
-   "status": "claimed"
+  "rad1-2612262158f09-026": {
+   "status": "used",
+   "question": "step1-261227040164537a-09",
+   "fact": "superior-vena-cava-thrombosis-994a9e"
   },
-  "rad1-2612262125fd6-037": {
-   "status": "claimed"
+  "rad1-26122700211e5-011": {
+   "status": "used",
+   "question": "step1-261227040164537a-07",
+   "fact": "clot-in-the-abdominal-aorta-3d95bb"
+  },
+  "rad1-2612262155a7d-064": {
+   "status": "used",
+   "question": "step1-261227040164537a-08",
+   "fact": "hepatic-artery-pseudoaneurysm-063829"
   },
   "rad1-2612262157df4-088": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040164537a-19",
+   "fact": "intramural-hematoma-of-the-aorta-fa2234"
+  },
+  "rad1-2612262125a3b-072": {
+   "status": "used",
+   "question": "step1-261227040164537a-15",
+   "fact": "active-bleeding-from-the-aortic-root-20988e"
+  },
+  "rad1-26122617150d7-035": {
+   "status": "used",
+   "question": "step1-261227040164537a-06",
+   "fact": "air-embolism-167cf3"
+  },
+  "rad1-2612261815c73-070": {
+   "status": "used",
+   "question": "step1-261227040164537a-02",
+   "fact": "left-ventricular-aneurysm-5919ab"
   }
  }
 }

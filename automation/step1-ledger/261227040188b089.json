@@ -1,67 +1,87 @@
 {
  "run": "261227040188b089",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:30+00:00",
  "questions": {
-  "rad1-2612261621f7b-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-009": {
-   "status": "claimed"
-  },
   "rad1-2612270012386-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "peripancreatic stranding, caption gives no diagnosis"
   },
   "rad1-2612270148b85-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-044": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-011": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-060": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-097": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "ascites and thick bowel, caption gives no cause"
   },
   "rad1-2612261620373-098": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 26%"
   },
-  "rad1-2612262045e18-084": {
-   "status": "claimed"
+  "rad1-261226215690a-047": {
+   "status": "failed",
+   "note": "tester chose Cells like a tumor of another organ; also defensible: Malignant B lymphocytes; A noncontrast solid muscle mass does not separate metastasis from lymphoma, so two options are defensible"
   },
-  "rad1-26122617295da-036": {
-   "status": "claimed"
+  "rad1-26122621588e7-011": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-26122621239dc-097": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Cells like a tumor of another organ; Imaging is nonspecific: lymphoma, metastasis, carcinoma and IgG4/inflammatory disease can all look like this, so the stem and one CT slice do not settle the histology"
+  },
+  "rad1-2612262030e14-009": {
+   "status": "failed",
+   "note": "The explanation diagnoses polycystic liver disease, but the caption says only that there is enhancement around specific liver cysts indicating inflammation; it names neither polycystic liver disease nor an inherited cyst disorder."
   },
   "rad1-26122616190a6-015": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040188b089-18",
+   "fact": "splenic-hematoma-bf0178"
+  },
+  "rad1-2612261620373-044": {
+   "status": "used",
+   "question": "step1-261227040188b089-05",
+   "fact": "hiatal-hernia-a82dc6"
+  },
+  "rad1-261226182996d-095": {
+   "status": "used",
+   "question": "step1-261227040188b089-11",
+   "fact": "diaphragmatic-hernia-containing-stomach-eb5437"
+  },
+  "rad1-261226215690a-013": {
+   "status": "used",
+   "question": "step1-261227040188b089-06",
+   "fact": "tumor-thrombus-at-the-splenic-and-superi-639714"
+  },
+  "rad1-2612261920338-009": {
+   "status": "used",
+   "question": "step1-261227040188b089-13",
+   "fact": "varices-from-cirrhosis-e8d0d4"
+  },
+  "rad1-26122617295da-036": {
+   "status": "used",
+   "question": "step1-261227040188b089-17",
+   "fact": "inguinal-hernia-containing-the-appendix-809965"
+  },
+  "rad1-2612261621f7b-093": {
+   "status": "used",
+   "question": "step1-261227040188b089-00",
+   "fact": "ventral-hernia-bd9faf"
   },
   "rad1-2612261815c73-036": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040188b089-19",
+   "fact": "gas-in-the-wall-of-the-colon-0f795e"
+  },
+  "rad1-2612270021e10-060": {
+   "status": "used",
+   "question": "step1-261227040188b089-10",
+   "fact": "inflamed-round-ligament-of-the-liver-43b19a"
+  },
+  "rad1-2612262045e18-084": {
+   "status": "used",
+   "question": "step1-261227040188b089-16",
+   "fact": "duplication-cyst-of-the-gut-4077fa"
   }
  }
 }

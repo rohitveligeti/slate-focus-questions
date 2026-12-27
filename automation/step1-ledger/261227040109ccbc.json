@@ -1,67 +1,77 @@
 {
  "run": "261227040109ccbc",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612262157ca5-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-018": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-001": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-065": {
-   "status": "claimed"
-  },
   "rad1-2612262024b44-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense bones, cause not named in the caption"
   },
   "rad1-26122701223d8-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-001": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-001": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-009": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sclerotic hip bone, no cause given"
   },
   "rad1-2612270122d52-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "new bone on the radius, no diagnosis in the caption"
+  },
+  "rad1-2612270022437-019": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "measurement lines for socket version"
+  },
+  "rad1-2612262125a3b-094": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "broken nail and nonunion"
+  },
+  "rad1-2612261621f7b-086": {
+   "status": "failed",
+   "note": "The explanation places the necrosis in the right femoral head, but the caption says only 'right-sided AVN' and names no bone; the key is unaffected, but the site needs confirming from the source."
+  },
+  "rad1-2612262333cd6-042": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-2612262157ca5-043": {
+   "status": "failed",
+   "note": "also defensible: Lost blood flow kills bone cells; The explanation repeatedly says the shaft is 'snapped straight across', but the caption describes a stress fracture with a transverse fracture line on the lateral side and does not report a complete break."
+  },
+  "rad1-2612261613755-034": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122621274b9-093": {
+   "status": "failed",
+   "note": "also defensible: Lost blood flow kills bone cells"
+  },
+  "rad1-2612270122af5-018": {
+   "status": "used",
+   "question": "step1-261227040109ccbc-03",
+   "fact": "giant-cell-tumor-of-bone-acd529"
+  },
+  "rad1-2612262355772-015": {
+   "status": "used",
+   "question": "step1-261227040109ccbc-16",
+   "fact": "accessory-navicular-bone-e260c8"
+  },
+  "rad1-2612261621f7b-065": {
+   "status": "used",
+   "question": "step1-261227040109ccbc-08",
+   "fact": "proximal-femur-fracture-reaching-the-sha-e3d796"
   },
   "rad1-2612270045296-038": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040109ccbc-19",
+   "fact": "calcified-arteries-f83402"
+  },
+  "rad1-2612261620373-086": {
+   "status": "used",
+   "question": "step1-261227040109ccbc-07",
+   "fact": "coronoid-process-fracture-9d80d5"
   }
  }
 }

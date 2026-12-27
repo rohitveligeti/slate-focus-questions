@@ -1,67 +1,67 @@
 {
  "run": "2612270401072e04",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612261630c29-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-064": {
-   "status": "claimed"
+  "rad1-2612270110fdf-038": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Nodules in several organs with no diagnosis in the caption"
   },
   "rad1-26122621274b9-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Cancer glands in dense fibrous tissue"
   },
-  "rad1-2612261621f7b-084": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270029119-044": {
-   "status": "claimed"
+  "rad1-2612261630c29-063": {
+   "status": "failed",
+   "note": "tester chose A benign growth of blood vessels; finding not visible"
   },
   "rad1-261227004912c-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-044": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-045": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-088": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-056": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-085": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-029": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: A benign growth of blood vessels"
   },
   "rad1-2612262125a3b-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: A blocked sac fills with mucus; The scan shows a septated mesenteric cyst that looks like a lymphatic malformation, but no option states that; leakage from cut vessels needs a surgical history that the stem omits"
+  },
+  "rad1-2612261621f7b-084": {
+   "status": "failed",
+   "note": "confidence 68; text alone: right at 30% and 35%"
+  },
+  "rad1-2612270027dcf-030": {
+   "status": "used",
+   "question": "step1-2612270401072e04-07",
+   "fact": "cystic-tumor-of-the-pancreas-dfe1a6"
+  },
+  "rad1-2612262354373-029": {
+   "status": "used",
+   "question": "step1-2612270401072e04-16",
+   "fact": "mesorectal-lymph-node-47b030"
+  },
+  "rad1-2612262143ed4-056": {
+   "status": "used",
+   "question": "step1-2612270401072e04-12",
+   "fact": "congenital-hepatic-fibrosis-84ef63"
+  },
+  "rad1-2612262340ee7-064": {
+   "status": "used",
+   "question": "step1-2612270401072e04-01",
+   "fact": "nodules-under-the-skin-of-the-abdomen-0aa64d"
+  },
+  "rad1-26122617295da-088": {
+   "status": "used",
+   "question": "step1-2612270401072e04-10",
+   "fact": "subacute-hematoma-33a890"
   },
   "rad1-26122621565ef-075": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401072e04-19",
+   "fact": "signet-ring-cell-gastric-cancer-cd04ba"
+  },
+  "rad1-26122621239dc-072": {
+   "status": "used",
+   "question": "step1-2612270401072e04-04",
+   "fact": "esophageal-hemangioma-346132"
   }
  }
 }

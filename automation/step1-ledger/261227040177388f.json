@@ -1,67 +1,85 @@
 {
  "run": "261227040177388f",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612262237589-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-033": {
-   "status": "claimed"
-  },
   "rad1-2612262017f26-047": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-018": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-009": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-038": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-093": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-024": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-066": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "tear is not visible, only wall clot"
   },
   "rad1-26122701104e8-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "very small pocket of air"
+  },
+  "rad1-2612270033928-018": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "tiny filter fragment"
+  },
+  "rad1-2612270042188-024": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 31%"
+  },
+  "rad1-2612262125fd6-009": {
+   "status": "failed",
+   "note": "The distractor \"Extra low-pitched sound in diastole\" also describes an S3, which can occur with the left ventricular volume overload of a septal rupture, so it is partly right here, and the reason given (that this sound is the tumor plop of a myxoma) is incomplete; reword the option to \"Tumor plop i"
+  },
+  "rad1-2612270148d27-019": {
+   "status": "used",
+   "question": "step1-261227040177388f-02",
+   "fact": "aortoenteric-fistula-bfba83"
+  },
+  "rad1-2612262237589-060": {
+   "status": "used",
+   "question": "step1-261227040177388f-00",
+   "fact": "superior-vena-cava-thrombosis-994a9e"
+  },
+  "rad1-2612262124fa1-033": {
+   "status": "used",
+   "question": "step1-261227040177388f-03",
+   "fact": "left-atrial-myxoma-2f460d"
+  },
+  "rad1-26122700353e0-035": {
+   "status": "used",
+   "question": "step1-261227040177388f-06",
+   "fact": "right-sided-aorta-6910b1"
+  },
+  "rad1-26122701049c3-013": {
+   "status": "used",
+   "question": "step1-261227040177388f-11",
+   "fact": "calcified-atherosclerosis-of-the-iliac-a-221288"
+  },
+  "rad1-26122616178d9-026": {
+   "status": "used",
+   "question": "step1-261227040177388f-08",
+   "fact": "aortic-thrombus-3dea72"
   },
   "rad1-2612262315cd8-054": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040177388f-19",
+   "fact": "nutcracker-syndrome-c74337"
+  },
+  "rad1-2612262156138-012": {
+   "status": "used",
+   "question": "step1-261227040177388f-14",
+   "fact": "descending-thoracic-aortic-aneurysm-bc1080"
+  },
+  "rad1-2612261815c73-066": {
+   "status": "used",
+   "question": "step1-261227040177388f-17",
+   "fact": "mediastinal-mass-compressing-the-superio-05de2c"
+  },
+  "rad1-2612270003e25-040": {
+   "status": "used",
+   "question": "step1-261227040177388f-01",
+   "fact": "cardiomegaly-cf15d9"
+  },
+  "rad1-2612261625c75-043": {
+   "status": "used",
+   "question": "step1-261227040177388f-05",
+   "fact": "pseudoaneurysm-of-the-thoracic-aorta-38a44e"
   }
  }
 }

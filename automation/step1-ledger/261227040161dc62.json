@@ -1,67 +1,55 @@
 {
  "run": "261227040161dc62",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
   "rad1-2612270012386-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-092": {
-   "status": "claimed"
-  },
-  "rad1-261227002820a-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-092": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-021": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-050": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity in the right upper lobe, cause not in the caption"
   },
   "rad1-26122700545a0-043": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-023": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick esophageal wall, cause not in the caption"
   },
   "rad1-2612261513248-052": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 52%"
+  },
+  "rad1-26122615209e0-023": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-2612262041548-007": {
+   "status": "used",
+   "question": "step1-261227040161dc62-14",
+   "fact": "pulmonary-alveolar-microlithiasis-716a89"
+  },
+  "rad1-26122700481b8-038": {
+   "status": "used",
+   "question": "step1-261227040161dc62-02",
+   "fact": "pneumothorax-04ff94"
+  },
+  "rad1-2612262020e1a-064": {
+   "status": "used",
+   "question": "step1-261227040161dc62-13",
+   "fact": "pulmonary-fibrosis-080040"
+  },
+  "rad1-261227002793e-050": {
+   "status": "used",
+   "question": "step1-261227040161dc62-10",
+   "fact": "fistula-between-the-esophagus-and-lung-9bf301"
   },
   "rad1-2612262155a7d-091": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040161dc62-19",
+   "fact": "tongue-abscess-e55514"
+  },
+  "rad1-2612270148148-030": {
+   "status": "used",
+   "question": "step1-261227040161dc62-03",
+   "fact": "tree-in-bud-pattern-95677d"
   }
  }
 }

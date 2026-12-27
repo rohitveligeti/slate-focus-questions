@@ -1,67 +1,77 @@
 {
  "run": "2612270401db1cfd",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612270128a91-010": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-023": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-064": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-063": {
-   "status": "claimed"
-  },
   "rad1-26122701049c3-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%"
   },
   "rad1-2612270055a38-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Mandibular process of the first arch"
   },
-  "rad1-2612262156138-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-080": {
-   "status": "claimed"
+  "rad1-2612261616ac3-068": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Living and dead neutrophils"
   },
   "rad1-26122621254a9-009": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 42% and 38%"
+  },
+  "rad1-2612262156138-075": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
+  },
+  "rad1-2612270013fb3-005": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-07",
+   "fact": "elongated-styloid-processes-2bfc82"
   },
   "rad1-2612262158f09-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401db1cfd-18",
+   "fact": "tongue-abscess-e55514"
+  },
+  "rad1-2612262246b51-001": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-05",
+   "fact": "cervicofacial-subcutaneous-emphysema-c433da"
+  },
+  "rad1-26122700136a0-082": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-15",
+   "fact": "tumor-spread-along-the-mandibular-nerve-6c0be9"
   },
   "rad1-2612262337178-039": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401db1cfd-19",
+   "fact": "tonsillar-swelling-552e05"
+  },
+  "rad1-2612261530834-023": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-01",
+   "fact": "tooth-fragments-in-the-lip-2a4104"
+  },
+  "rad1-2612262224c4e-100": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-06",
+   "fact": "mandibular-angle-fracture-ffeb0f"
+  },
+  "rad1-2612270128a91-010": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-00",
+   "fact": "aplasia-of-the-maxillary-sinuses-24982a"
+  },
+  "rad1-2612270033928-080": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-16",
+   "fact": "optic-nerve-atrophy-6a0ff2"
+  },
+  "rad1-2612270148fb2-063": {
+   "status": "used",
+   "question": "step1-2612270401db1cfd-10",
+   "fact": "defect-in-the-cribriform-plate-7db5aa"
   }
  }
 }

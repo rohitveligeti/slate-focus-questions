@@ -1,67 +1,101 @@
 {
  "run": "261227040162360a",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612262155a7d-095": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-053": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-025": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-062": {
-   "status": "claimed"
+  "rad1-2612262126cee-003": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass with no tumor type in the caption"
   },
   "rad1-2612262030e14-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-003": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-066": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause"
   },
   "rad1-2612262126cee-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause"
   },
-  "rad1-2612261920338-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-090": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-074": {
-   "status": "claimed"
+  "rad1-26122700570b5-078": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sinus tract with no cause in the caption"
   },
   "rad1-26122621239dc-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst type not stated"
+  },
+  "rad1-2612270034181-060": {
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "valgus deformity with no cause"
+  },
+  "rad1-2612261620821-095": {
+   "status": "failed",
+   "note": "also defensible: HLA-B27 antigen"
+  },
+  "rad1-2612262155a7d-053": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 37%"
   },
   "rad1-2612262041548-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Lipoblasts among malignant cells; finding not visible; A single T1 image of a fatty infiltrating mass cannot separate vascular malformation from liposarcoma, so the lipoblast option is defensible"
+  },
+  "rad1-2612261620821-077": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Dilated veins with few support cells; Image is not specific for liposarcoma; an enhancing vascular lesion is also possible"
+  },
+  "rad1-2612261920338-036": {
+   "status": "failed",
+   "note": "'Bone lacunae without osteocytes' is also true of osteomyelitis, since its necrotic bone has empty osteocyte lacunae (Marx and Tursun 2012, doi 10.1016/j.ijom.2011.12.016), so it overlaps with the key 'Dead bone with inflammatory cells' and is a second defensible option."
+  },
+  "rad1-261227014824b-062": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-26122700211e5-035": {
+   "status": "used",
+   "question": "step1-261227040162360a-10",
+   "fact": "fluid-around-the-posterior-tibial-tendon-98567f"
+  },
+  "rad1-261227000371d-025": {
+   "status": "used",
+   "question": "step1-261227040162360a-03",
+   "fact": "synovitis-of-the-hand-and-wrist-170000"
+  },
+  "rad1-2612270049eeb-066": {
+   "status": "used",
+   "question": "step1-261227040162360a-11",
+   "fact": "obturator-internus-muscle-strain-253c94"
+  },
+  "rad1-2612262156138-074": {
+   "status": "used",
+   "question": "step1-261227040162360a-17",
+   "fact": "thickened-patellar-tendon-450ced"
+  },
+  "rad1-26122620151fe-047": {
+   "status": "used",
+   "question": "step1-261227040162360a-01",
+   "fact": "chondrosarcoma-a9e6e6"
+  },
+  "rad1-2612262041548-090": {
+   "status": "used",
+   "question": "step1-261227040162360a-15",
+   "fact": "hip-osteoarthritis-0e4a21"
+  },
+  "rad1-26122621582d0-059": {
+   "status": "used",
+   "question": "step1-261227040162360a-08",
+   "fact": "patella-fracture-631315"
+  },
+  "rad1-2612262155a7d-095": {
+   "status": "used",
+   "question": "step1-261227040162360a-00",
+   "fact": "fabella-fracture-1f5226"
   }
  }
 }

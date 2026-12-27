@@ -1,67 +1,75 @@
 {
  "run": "2612270401d57f6b",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612270110fdf-010": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-067": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-059": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-025": {
-   "status": "claimed"
-  },
-  "rad1-26122701224d4-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-058": {
-   "status": "claimed"
-  },
   "rad1-2612270013f13-083": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-073": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-048": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-070": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Bile duct wall thickening without a cause"
   },
   "rad1-2612270129bb7-090": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Cecal wall thickening without a cause"
   },
-  "rad1-26122700545a0-091": {
-   "status": "claimed"
+  "rad1-2612270110fdf-010": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
+  },
+  "rad1-2612261630c29-059": {
+   "status": "failed",
+   "note": "confidence 65; text alone: right at 25% and 28%"
+  },
+  "rad1-2612270012386-029": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-10",
+   "fact": "ascites-c17074"
+  },
+  "rad1-26122700429ad-069": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-14",
+   "fact": "compressed-left-renal-vein-nutcracker-8a2fc9"
   },
   "rad1-2612262220634-046": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d57f6b-18",
+   "fact": "inguinal-hernia-with-the-appendix-inside-1efca2"
+  },
+  "rad1-2612262355772-090": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-15",
+   "fact": "portal-venous-gas-40d3e5"
+  },
+  "rad1-2612261630c29-025": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-03",
+   "fact": "gallstone-4185cc"
+  },
+  "rad1-2612262027b41-048": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-11",
+   "fact": "sickle-cell-disease-of-the-spleen-4704ef"
+  },
+  "rad1-2612262337178-073": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-09",
+   "fact": "buried-bumper-of-a-feeding-tube-f614f7"
+  },
+  "rad1-26122617150d7-076": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-12",
+   "fact": "gallstone-ileus-f9beb2"
+  },
+  "rad1-2612262024b44-070": {
+   "status": "used",
+   "question": "step1-2612270401d57f6b-13",
+   "fact": "diverticular-abscess-a32334"
   },
   "rad1-2612261920338-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d57f6b-19",
+   "fact": "splenic-rupture-e3bc31"
   }
  }
 }

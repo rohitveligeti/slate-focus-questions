@@ -1,67 +1,97 @@
 {
  "run": "261227040114a8d1",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-26122700353e0-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-065": {
-   "status": "claimed"
-  },
   "rad1-261227011001a-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-043": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-010": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-035": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "gives-away",
+   "note": "the tendons are labelled on the image"
   },
   "rad1-2612270128a91-098": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "injury type not stated and hard to see"
   },
   "rad1-2612270202110-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-055": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "marrow edema with no cause"
   },
   "rad1-2612262242a77-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "effusion with no cause"
   },
-  "rad1-26122621262b3-088": {
-   "status": "claimed"
+  "rad1-26122700353e0-072": {
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "shoulder is very small and no cause is given"
   },
-  "rad1-2612270116d5a-015": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270028b94-088": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-075": {
-   "status": "claimed"
+  "rad1-26122621588e7-098": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 34%"
   },
   "rad1-26122616158d9-037": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Spreads load across the knee"
+  },
+  "rad1-26122701049c3-010": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 50%"
+  },
+  "rad1-2612270110fdf-028": {
+   "status": "failed",
+   "note": "text alone: right at 55% and 42%"
+  },
+  "rad1-26122617295da-035": {
+   "status": "failed",
+   "note": "The key and explanation depend on a medial patellofemoral ligament tear, but the caption says only 'a tear at the patellar attachment' and never names the ligament or the medial side."
+  },
+  "rad1-2612261530834-012": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-11",
+   "fact": "sacroiliitis-in-juvenile-spondyloarthrit-a82146"
+  },
+  "rad1-2612262120163-043": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-03",
+   "fact": "trochlear-dysplasia-c67d54"
+  },
+  "rad1-2612270116d5a-015": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-15",
+   "fact": "bone-contusions-of-the-femur-and-tibia-cc90b0"
+  },
+  "rad1-26122621262b3-088": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-14",
+   "fact": "glenoid-labral-tear-with-a-paralabral-cy-942360"
+  },
+  "rad1-2612270110410-065": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-01",
+   "fact": "displaced-tibialis-posterior-tendon-bc283f"
+  },
+  "rad1-26122621269c7-045": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-16",
+   "fact": "osteosarcoma-ed4e30"
+  },
+  "rad1-2612262233d3e-055": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-10",
+   "fact": "synovitis-and-bursitis-with-rice-bodies-6079f0"
+  },
+  "rad1-2612270003ea2-040": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-09",
+   "fact": "displaced-fibular-head-48d4a4"
+  },
+  "rad1-2612270028b94-088": {
+   "status": "used",
+   "question": "step1-261227040114a8d1-17",
+   "fact": "coalition-of-the-foot-bones-17af83"
   }
  }
 }

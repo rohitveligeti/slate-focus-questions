@@ -1,67 +1,90 @@
 {
  "run": "261227040186e4e2",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
   "rad1-26122701228ad-079": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-056": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption lists missing brain parts but no diagnosis"
   },
   "rad1-2612262155a7d-038": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "multilocular cyst with no cause"
   },
   "rad1-2612261826e3b-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-045": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst within a cyst, no cause given"
   },
   "rad1-26122701223d8-098": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-016": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-067": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fetal ascites with a shunt, no cause given"
   },
   "rad1-2612261920338-043": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "complex cyst, no type given"
   },
   "rad1-26122700571c6-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "polyp is tiny and blends with the lining"
   },
   "rad1-2612262155a7d-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "simple cyst, no origin given"
+  },
+  "rad1-26122700546c0-024": {
+   "status": "failed",
+   "note": "also defensible: Part of the neural tube fails to close; Neural tube defects such as anencephaly are a classic cause of polyhydramnios, so option 0 is also closely linked to the finding.; 'Part of the neural tube fails to close' is a second defensible answer, because open neural tube defects (classically anencephaly) are a well-known association of polyhydramnios through poor swallowing, and the e"
+  },
+  "rad1-2612262157ca5-088": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-261227002808b-018": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-13",
+   "fact": "vasa-previa-f6ab49"
   },
   "rad1-26122700429ad-042": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040186e4e2-19",
+   "fact": "lemon-sign-of-open-spina-bifida-e33cbc"
+  },
+  "rad1-26122701228ad-016": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-11",
+   "fact": "complete-hydatidiform-mole-a8fdfa"
+  },
+  "rad1-26122621588e7-067": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-12",
+   "fact": "paraovarian-cyst-0d29b1"
+  },
+  "rad1-2612270034181-069": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-08",
+   "fact": "polycystic-ovary-5adb0f"
+  },
+  "rad1-2612270033928-079": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-07",
+   "fact": "ectopic-pregnancy-0e9929"
+  },
+  "rad1-2612261620821-039": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-14",
+   "fact": "splenic-artery-pseudoaneurysm-3cd6c3"
+  },
+  "rad1-26122621577a8-083": {
+   "status": "used",
+   "question": "step1-261227040186e4e2-04",
+   "fact": "hydrops-fetalis-f60a88"
   }
  }
 }

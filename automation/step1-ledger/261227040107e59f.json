@@ -1,67 +1,83 @@
 {
  "run": "261227040107e59f",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-26122700481b8-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270043fbd-067": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-007": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-065": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-081": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-083": {
-   "status": "claimed"
-  },
   "rad1-2612270005409-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "beaking with no cause in the caption"
   },
   "rad1-261226215676c-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-013": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-045": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-025": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-034": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Failed segmentation of somites; Multiple wedge fractures in thin bone are not specific for myeloma, and the narrowed anterior discs could be read as congenital or acquired anterior fusion; no single option is secured by the image; text alone: right at 32% and 28%"
   },
   "rad1-2612270021e10-044": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Anterior longitudinal ligament; The arrows point at anterior osteophytes, where the anterior longitudinal ligament attaches, so that ligament is as defensible as the nucleus pulposus"
+  },
+  "rad1-2612261915812-065": {
+   "status": "failed",
+   "note": "tester chose The Hox gene boundary is shifted"
+  },
+  "rad1-2612262156138-013": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
+  },
+  "rad1-261227001218c-083": {
+   "status": "failed",
+   "note": "also defensible: Extra strain on discs next to it"
+  },
+  "rad1-2612270042188-070": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122700481b8-035": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-2612270035faf-055": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 33%"
+  },
+  "rad1-26122701487e4-007": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible; Scout image shows a mild curve but no clearly visible segmentation anomaly, so the congenital cause cannot be confirmed by a student"
+  },
+  "rad1-2612270049eeb-025": {
+   "status": "used",
+   "question": "step1-261227040107e59f-17",
+   "fact": "intrathecal-ziconotide-pump-af5b74"
+  },
+  "rad1-2612270122ba6-058": {
+   "status": "used",
+   "question": "step1-261227040107e59f-03",
+   "fact": "bone-cement-leak-into-a-disc-a9ab01"
+  },
+  "rad1-2612261525fd4-083": {
+   "status": "used",
+   "question": "step1-261227040107e59f-10",
+   "fact": "eosinophilic-granuloma-with-vertebra-pla-0436d3"
+  },
+  "rad1-26122621577a8-081": {
+   "status": "used",
+   "question": "step1-261227040107e59f-08",
+   "fact": "osteoporotic-compression-fractures-4c166f"
+  },
+  "rad1-2612262030e14-033": {
+   "status": "used",
+   "question": "step1-261227040107e59f-04",
+   "fact": "thoracic-fracture-dislocation-8d5de6"
+  },
+  "rad1-261227014814c-034": {
+   "status": "used",
+   "question": "step1-261227040107e59f-18",
+   "fact": "ponticulus-posticus-b4fda2"
+  },
+  "rad1-2612270043fbd-067": {
+   "status": "used",
+   "question": "step1-261227040107e59f-05",
+   "fact": "atlantoaxial-subluxation-d268de"
   }
  }
 }

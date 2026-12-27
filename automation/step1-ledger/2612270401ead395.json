@@ -1,67 +1,102 @@
 {
  "run": "2612270401ead395",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-261227001218c-061": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-094": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-001": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-082": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-045": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-019": {
-   "status": "claimed"
+  "rad1-2612270148932-056": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes T2 lesions of cranial nerves and brain stem, image is a contrast scan higher up"
   },
   "rad1-26122701224d4-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "spots are too small and faint for a student"
   },
   "rad1-2612270129fbf-043": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter disease with no cause"
   },
   "rad1-2612270034181-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "sulcal enhancement with no cause"
   },
-  "rad1-261227014804b-031": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-036": {
-   "status": "claimed"
+  "rad1-2612262037211-040": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst with no cause"
   },
   "rad1-26122619297a9-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 55; also defensible: Young neurons stop short of the cortex; finding not visible; Image is too poor to tell callosal agenesis from lissencephaly: the cortex also looks smooth, so failed neuronal migration is defensible"
+  },
+  "rad1-2612261815c73-045": {
+   "status": "failed",
+   "note": "also defensible: Pus full of live and dead neutrophils"
+  },
+  "rad1-2612262356905-019": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612262143ed4-016": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-2612270004f09-007": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 35%"
+  },
+  "rad1-2612262319dac-001": {
+   "status": "used",
+   "question": "step1-2612270401ead395-05",
+   "fact": "pachygyria-7b1951"
+  },
+  "rad1-261226202563a-010": {
+   "status": "used",
+   "question": "step1-2612270401ead395-11",
+   "fact": "molar-tooth-sign-daaea7"
+  },
+  "rad1-2612262124a08-094": {
+   "status": "used",
+   "question": "step1-2612270401ead395-01",
+   "fact": "tongue-abscess-e55514"
+  },
+  "rad1-26122617150d7-036": {
+   "status": "used",
+   "question": "step1-2612270401ead395-18",
+   "fact": "invasive-pituitary-adenoma-f75de0"
+  },
+  "rad1-2612262157df4-042": {
+   "status": "used",
+   "question": "step1-2612270401ead395-12",
+   "fact": "susac-syndrome-d18c4b"
+  },
+  "rad1-2612262157df4-015": {
+   "status": "used",
+   "question": "step1-2612270401ead395-14",
+   "fact": "cerebral-cryptococcosis-b7d5bc"
+  },
+  "rad1-261227014804b-031": {
+   "status": "used",
+   "question": "step1-2612270401ead395-17",
+   "fact": "butterfly-shaped-medulla-42527b"
+  },
+  "rad1-2612262354cff-052": {
+   "status": "used",
+   "question": "step1-2612270401ead395-15",
+   "fact": "pantothenate-kinase-associated-neurodege-381bca"
+  },
+  "rad1-2612270045296-082": {
+   "status": "used",
+   "question": "step1-2612270401ead395-06",
+   "fact": "encephalomalacia-with-gliosis-37c409"
+  },
+  "rad1-261227001218c-061": {
+   "status": "used",
+   "question": "step1-2612270401ead395-00",
+   "fact": "widened-fluid-space-around-the-optic-ner-203269"
   }
  }
 }

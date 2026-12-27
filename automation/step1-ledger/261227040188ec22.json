@@ -1,67 +1,85 @@
 {
  "run": "261227040188ec22",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612270148d27-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-023": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-075": {
-   "status": "claimed"
-  },
-  "rad1-26122617150d7-063": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-087": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "joint destruction with no cause in the caption"
   },
   "rad1-2612270128199-099": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "periosteal reaction with no cause in the caption"
   },
-  "rad1-2612270045296-057": {
-   "status": "claimed"
+  "rad1-2612262139bb0-082": {
+   "status": "failed",
+   "note": "text alone: right at 42% and 26%"
   },
-  "rad1-2612270003e25-052": {
-   "status": "claimed"
+  "rad1-261227000374e-071": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
   },
-  "rad1-2612270033928-086": {
-   "status": "claimed"
+  "rad1-2612262037211-023": {
+   "status": "used",
+   "question": "step1-261227040188ec22-03",
+   "fact": "proximal-femur-fracture-c62ddd"
+  },
+  "rad1-2612270122ba6-023": {
+   "status": "used",
+   "question": "step1-261227040188ec22-05",
+   "fact": "bony-skier-s-thumb-6eab16"
   },
   "rad1-2612270005409-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040188ec22-16",
+   "fact": "malunited-ankle-fracture-298aff"
   },
-  "rad1-2612262356905-028": {
-   "status": "claimed"
+  "rad1-2612270045296-057": {
+   "status": "used",
+   "question": "step1-261227040188ec22-13",
+   "fact": "subacromial-osteolysis-after-hook-plate-3a618b"
+  },
+  "rad1-2612262237589-075": {
+   "status": "used",
+   "question": "step1-261227040188ec22-06",
+   "fact": "proximal-humerus-fracture-0fabb9"
   },
   "rad1-26122621565ef-019": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040188ec22-18",
+   "fact": "posterior-hip-dislocation-f6f6a7"
   },
-  "rad1-26122701223d8-031": {
-   "status": "claimed"
+  "rad1-26122621274b9-087": {
+   "status": "used",
+   "question": "step1-261227040188ec22-10",
+   "fact": "posterior-dislocation-of-the-right-hip-10be6e"
+  },
+  "rad1-26122617150d7-063": {
+   "status": "used",
+   "question": "step1-261227040188ec22-07",
+   "fact": "sternoclavicular-joint-dislocation-ee8999"
+  },
+  "rad1-2612270021d9c-079": {
+   "status": "used",
+   "question": "step1-261227040188ec22-04",
+   "fact": "bony-bump-on-the-inner-side-of-the-heel-c49584"
+  },
+  "rad1-2612262356905-028": {
+   "status": "used",
+   "question": "step1-261227040188ec22-17",
+   "fact": "bony-mallet-thumb-154b4a"
+  },
+  "rad1-2612270003e25-052": {
+   "status": "used",
+   "question": "step1-261227040188ec22-14",
+   "fact": "paddle-shaped-ribs-6425f5"
+  },
+  "rad1-2612270148d27-057": {
+   "status": "used",
+   "question": "step1-261227040188ec22-00",
+   "fact": "subcutaneous-emphysema-of-the-hand-32e3e1"
   }
  }
 }

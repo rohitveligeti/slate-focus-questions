@@ -1,67 +1,78 @@
 {
  "run": "261227040196e840",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:30+00:00",
  "questions": {
-  "rad1-261226201373d-041": {
-   "status": "claimed"
-  },
   "rad1-2612270034e74-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fluid around the liver, caption gives no cause"
   },
   "rad1-2612270148474-079": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick sigmoid colon, caption gives no cause"
   },
   "rad1-261227014804b-088": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-075": {
-   "status": "claimed"
-  },
-  "rad1-26122619297a9-010": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 66; also defensible: Sheets of malignant lymphoid cells; On this unenhanced slice the gas pockets cannot be clearly placed in the bowel wall rather than in stool or a necrotic mass"
   },
   "rad1-261226215676c-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-045": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
   },
   "rad1-26122700216cd-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-048": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 24% and 38%"
   },
   "rad1-26122622286c6-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 70; also defensible: Stores and concentrates bile; The gallbladder wall is also thick and no arrow is given, so the gallbladder option is defensible; \"Clears old red cells from the blood\" is a second true option, because liver macrophages (Kupffer cells) also remove aged and damaged red cells; the explanation wrongly treats this as a job of the spleen and not of the liver."
+  },
+  "rad1-261226201373d-041": {
+   "status": "used",
+   "question": "step1-261227040196e840-00",
+   "fact": "splenic-abscess-56d4eb"
   },
   "rad1-26122701049c3-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040196e840-18",
+   "fact": "gas-in-the-portal-veins-1ee0fe"
   },
-  "rad1-2612261620821-064": {
-   "status": "claimed"
+  "rad1-2612261630c29-026": {
+   "status": "used",
+   "question": "step1-261227040196e840-03",
+   "fact": "bleeding-into-a-pancreatic-pseudocyst-55562b"
+  },
+  "rad1-26122621254a9-048": {
+   "status": "used",
+   "question": "step1-261227040196e840-15",
+   "fact": "splenic-infarction-965956"
+  },
+  "rad1-2612262220634-058": {
+   "status": "used",
+   "question": "step1-261227040196e840-12",
+   "fact": "gallbladder-fistula-with-gastric-outlet-a26f8e"
+  },
+  "rad1-261227001218c-047": {
+   "status": "used",
+   "question": "step1-261227040196e840-16",
+   "fact": "surgical-gauze-left-in-the-colon-645153"
+  },
+  "rad1-2612262143ed4-057": {
+   "status": "used",
+   "question": "step1-261227040196e840-10",
+   "fact": "bowel-perforation-8c82d1"
+  },
+  "rad1-2612270055545-045": {
+   "status": "used",
+   "question": "step1-261227040196e840-13",
+   "fact": "greatly-dilated-stomach-ac5c23"
+  },
+  "rad1-2612270013f13-002": {
+   "status": "used",
+   "question": "step1-261227040196e840-09",
+   "fact": "lymphoma-of-the-bowel-648599"
   }
  }
 }

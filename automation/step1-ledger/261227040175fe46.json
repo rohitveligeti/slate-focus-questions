@@ -1,67 +1,84 @@
 {
  "run": "261227040175fe46",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612262220634-010": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-078": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-096": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-075": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-059": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-035": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-058": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-003": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-028": {
-   "status": "claimed"
+  "rad1-2612261815c73-062": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "hip effusion, no cause given"
   },
   "rad1-26122616126cf-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nerve tumor, type not named in the caption"
   },
-  "rad1-261226182173b-012": {
-   "status": "claimed"
+  "rad1-26122621264f7-078": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two separate findings, small and hard to see"
   },
-  "rad1-2612262126cee-032": {
-   "status": "claimed"
+  "rad1-2612262220634-010": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Blood pools without a vessel lining; finding not visible; Site and implant cannot be recognized on this single image; aneurysmal bone cyst with a fluid level is as defensible as a metal reaction"
   },
-  "rad1-2612261815c73-062": {
-   "status": "claimed"
+  "rad1-26122622286c6-035": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 33%"
   },
   "rad1-26122621274b9-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68"
+  },
+  "rad1-26122701102e7-012": {
+   "status": "used",
+   "question": "step1-261227040175fe46-02",
+   "fact": "prepatellar-bursal-fluid-220e10"
+  },
+  "rad1-261226182173b-012": {
+   "status": "used",
+   "question": "step1-261227040175fe46-16",
+   "fact": "lateral-patellar-dislocation-ac5d82"
+  },
+  "rad1-26122616190a6-090": {
+   "status": "used",
+   "question": "step1-261227040175fe46-08",
+   "fact": "osgood-schlatter-disease-20fecb"
+  },
+  "rad1-26122615209e0-028": {
+   "status": "used",
+   "question": "step1-261227040175fe46-14",
+   "fact": "flexor-tenosynovitis-at-the-wrist-05394d"
+  },
+  "rad1-2612261618136-003": {
+   "status": "used",
+   "question": "step1-261227040175fe46-13",
+   "fact": "baker-cyst-a1802f"
+  },
+  "rad1-2612262156138-058": {
+   "status": "used",
+   "question": "step1-261227040175fe46-09",
+   "fact": "anterior-talofibular-ligament-sprain-423f7f"
+  },
+  "rad1-2612260900aaa-026": {
+   "status": "used",
+   "question": "step1-261227040175fe46-10",
+   "fact": "aneurysmal-bone-cyst-fc9847"
+  },
+  "rad1-26122621269c7-059": {
+   "status": "used",
+   "question": "step1-261227040175fe46-06",
+   "fact": "lunotriquetral-coalition-8841a8"
+  },
+  "rad1-2612262126cee-032": {
+   "status": "used",
+   "question": "step1-261227040175fe46-17",
+   "fact": "shoulder-dislocation-with-greater-tubero-5c3e35"
+  },
+  "rad1-2612261530834-080": {
+   "status": "used",
+   "question": "step1-261227040175fe46-04",
+   "fact": "osteomyelitis-of-the-calcaneus-a980ca"
   }
  }
 }

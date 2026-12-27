@@ -1,67 +1,69 @@
 {
  "run": "26122704011e47db",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
   "rad1-2612270122988-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-041": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262340ee7-001": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-004": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-059": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-075": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-094": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-013": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-013": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-044": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dense bands with no cause in the caption"
   },
   "rad1-2612270022437-060": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "flat vertebrae with no cause in the caption"
   },
   "rad1-26122700481b8-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "flat vertebrae with no cause in the caption"
+  },
+  "rad1-2612270033928-082": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262340ee7-001": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 34%"
+  },
+  "rad1-2612262120163-059": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Carotid artery bifurcation; finding not visible; Punctate calcifications in the anterior neck are also visible and could be read as carotid plaque, so the intended finding is unclear"
+  },
+  "rad1-2612270027dcf-013": {
+   "status": "used",
+   "question": "step1-26122704011e47db-15",
+   "fact": "broken-spinal-fixation-rods-a39aa6"
+  },
+  "rad1-2612270012386-030": {
+   "status": "used",
+   "question": "step1-26122704011e47db-06",
+   "fact": "cervical-ribs-51b79c"
   },
   "rad1-26122621264f7-052": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704011e47db-19",
+   "fact": "congenital-scoliosis-with-hemivertebrae-25ec6c"
+  },
+  "rad1-2612270122af5-075": {
+   "status": "used",
+   "question": "step1-26122704011e47db-10",
+   "fact": "atlantoaxial-instability-d91f0f"
+  },
+  "rad1-2612270012386-089": {
+   "status": "used",
+   "question": "step1-26122704011e47db-07",
+   "fact": "retained-surgical-swab-3085ce"
+  },
+  "rad1-26122621274b9-097": {
+   "status": "used",
+   "question": "step1-26122704011e47db-09",
+   "fact": "scheuermann-disease-46eb37"
+  },
+  "rad1-261226182173b-094": {
+   "status": "used",
+   "question": "step1-26122704011e47db-11",
+   "fact": "vertebral-collapse-in-acute-lymphoblasti-724a1c"
   }
  }
 }

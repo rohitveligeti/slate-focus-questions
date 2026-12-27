@@ -1,67 +1,74 @@
 {
  "run": "2612270401bccd3e",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612262354373-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-016": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-018": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-086": {
-   "status": "claimed"
-  },
   "rad1-2612270122d52-072": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-089": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small liver nodule, no diagnosis in the caption"
   },
   "rad1-26122700552ed-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-003": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-081": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not name pancreatitis"
   },
   "rad1-26122700545a0-097": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-071": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "colon thickening with no cause; arrow is hard to place"
   },
   "rad1-2612270116d5a-034": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mesenteric stranding with no cause"
   },
   "rad1-26122700481b8-069": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 28%"
   },
-  "rad1-2612261620373-051": {
-   "status": "claimed"
+  "rad1-2612261613755-081": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Fluid spread to the subphrenic space; Raised unconjugated bilirubin from a resorbing hematoma and spread of fluid to the subphrenic space can both be defended for a right upper abdominal bleed."
+  },
+  "rad1-2612262037211-014": {
+   "status": "failed",
+   "note": "The explanation goes beyond and misreads the caption: the caption says only that the fistula lies anteriorly and names no organ, and the source article (PMC3512245, Bouveret syndrome) describes a cholecystoduodenal fistula with the stone in the duodenum, not 'an opening at the front of the gallbladd"
+  },
+  "rad1-26122701102e7-016": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-12",
+   "fact": "narrowed-splenic-vein-with-a-gastroepipl-f3acf5"
+  },
+  "rad1-2612262354373-001": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-00",
+   "fact": "subcutaneous-emphysema-of-the-neck-fc59bb"
+  },
+  "rad1-2612270042188-045": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-16",
+   "fact": "bezoar-e670ec"
+  },
+  "rad1-2612262125fd6-016": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-01",
+   "fact": "pneumatosis-cystoides-intestinalis-3271a7"
+  },
+  "rad1-26122620291d5-018": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-02",
+   "fact": "acute-appendicitis-with-an-abscess-0df059"
+  },
+  "rad1-261227000374e-028": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-09",
+   "fact": "nodular-liver-with-ascites-ab7e00"
+  },
+  "rad1-2612262037211-071": {
+   "status": "used",
+   "question": "step1-2612270401bccd3e-14",
+   "fact": "superior-mesenteric-vein-thrombosis-ad2fba"
   }
  }
 }

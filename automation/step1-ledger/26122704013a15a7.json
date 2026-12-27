@@ -1,67 +1,77 @@
 {
  "run": "26122704013a15a7",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612262354cff-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-056": {
-   "status": "claimed"
-  },
   "rad1-2612270034e74-040": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-065": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "right kidney does not excrete contrast, no cause given"
   },
   "rad1-2612270055a38-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "knotted stent"
   },
   "rad1-26122700571c6-008": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-007": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-040": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "migrated stent"
   },
   "rad1-2612270011c2d-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "wire in the bladder"
   },
   "rad1-2612270122d52-001": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "magnets in the bladder and urethra"
   },
-  "rad1-2612270004f09-099": {
-   "status": "claimed"
+  "rad1-26122621262b3-056": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 26%"
+  },
+  "rad1-2612270012386-065": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Fibrous polyp covered by urothelium"
+  },
+  "rad1-26122621269c7-040": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Ureter segment without peristalsis; Dilated ureter above a narrowed distal segment also fits an adynamic (obstructed megaureter) segment, so two options are defensible; text alone: right at 38% and 35%; The caption describes a girl with bladder and bowel dysfunction and a spinning top urethra from incomplete sphincter relaxation, which points to reflux promoted by h"
+  },
+  "rad1-26122621577a8-026": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 45%; The explanation says the two collecting systems meet near the arrow, but the caption says the arrow marks pelvo-ureteric junction obstruction of the lower moiety and reports no junction of the ureters there."
+  },
+  "rad1-26122616126cf-071": {
+   "status": "failed",
+   "note": "confidence 65; finding not visible"
+  },
+  "rad1-26122617295da-007": {
+   "status": "used",
+   "question": "step1-26122704013a15a7-07",
+   "fact": "bladder-stone-c22a09"
   },
   "rad1-261226215676c-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704013a15a7-19",
+   "fact": "bladder-hernia-39afbd"
+  },
+  "rad1-261226215690a-038": {
+   "status": "used",
+   "question": "step1-26122704013a15a7-08",
+   "fact": "ureteropelvic-junction-obstruction-f695ac"
+  },
+  "rad1-2612270148bae-011": {
+   "status": "used",
+   "question": "step1-26122704013a15a7-03",
+   "fact": "patent-urachus-759503"
+  },
+  "rad1-2612270110f8b-075": {
+   "status": "used",
+   "question": "step1-26122704013a15a7-13",
+   "fact": "fibroepithelial-polyps-of-the-ureter-e846c4"
   }
  }
 }

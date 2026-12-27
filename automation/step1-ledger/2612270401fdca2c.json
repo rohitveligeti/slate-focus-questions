@@ -1,67 +1,76 @@
 {
  "run": "2612270401fdca2c",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-26122616190a6-054": {
-   "status": "claimed"
+  "rad1-2612270012860-058": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only inflammatory soft tissue signal, no cause"
   },
   "rad1-26122617209fb-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-058": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-036": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262315cd8-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-093": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-042": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-062": {
-   "status": "claimed"
-  },
-  "rad1-26122616158d9-057": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-068": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Fibrocartilage pad that spreads load; Several colored asterisks mark different structures and the stem does not say which one is meant"
   },
   "rad1-2612270110f7f-076": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 22% and 36%"
+  },
+  "rad1-26122616158d9-057": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262233d3e-058": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
+  },
+  "rad1-26122621150eb-068": {
+   "status": "failed",
+   "note": "tester chose Muscle between the ischium and femur; finding not visible; Marrow edema in the proximal femur is as striking as the muscle edema and no arrow marks the target, so two answers can be defended"
+  },
+  "rad1-26122621274b9-033": {
+   "status": "failed",
+   "note": "confidence 66; also defensible: Membrane that secretes hyaluronan; Three arrows mark different things; the band at the long black arrow could be read as a medial plica (synovium), making option 4 defensible, and the stem does not say which arrow is meant"
+  },
+  "rad1-26122621274b9-005": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-06",
+   "fact": "lipoma-50bede"
+  },
+  "rad1-261226215690a-037": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-04",
+   "fact": "ureter-herniated-into-the-sciatic-forame-791098"
+  },
+  "rad1-2612262315cd8-023": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-10",
+   "fact": "ischiofemoral-impingement-ed6cf2"
+  },
+  "rad1-2612262003b9f-036": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-08",
+   "fact": "retrocalcaneal-bursitis-39a6a0"
+  },
+  "rad1-26122616190a6-054": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-00",
+   "fact": "hip-synovitis-with-muscle-inflammation-c2cfec"
   },
   "rad1-26122621264f7-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401fdca2c-18",
+   "fact": "tuberculous-osteomyelitis-of-the-calcane-06673c"
   },
   "rad1-2612262155a7d-100": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401fdca2c-19",
+   "fact": "tuberculous-arthritis-c128e1"
+  },
+  "rad1-2612262157ca5-042": {
+   "status": "used",
+   "question": "step1-2612270401fdca2c-13",
+   "fact": "mycetoma-cb428c"
   }
  }
 }

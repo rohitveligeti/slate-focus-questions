@@ -1,67 +1,74 @@
 {
  "run": "2612270401a7543c",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-26122622286c6-049": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-092": {
-   "status": "claimed"
-  },
   "rad1-2612270055545-057": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-052": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "speckled thick wall, no cause in the caption"
   },
   "rad1-2612262125a3b-079": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 38%"
+  },
+  "rad1-2612270042188-077": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Embolism to the brain; finding not visible; Unlabeled echo view with two different arrows; the finding cannot be identified reliably, and embolism to the brain is also defensible"
+  },
+  "rad1-26122700136a0-099": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
   },
   "rad1-261226202563a-016": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a7543c-15",
+   "fact": "pericardial-effusion-d1b79c"
   },
   "rad1-26122622286c6-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a7543c-16",
+   "fact": "aneurysm-of-a-sinus-of-valsalva-fda05e"
   },
   "rad1-261226161402e-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a7543c-17",
+   "fact": "deep-vein-thrombosis-58224b"
   },
-  "rad1-26122700571c6-071": {
-   "status": "claimed"
+  "rad1-2612270049603-068": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-03",
+   "fact": "thickened-heart-septum-dae793"
   },
   "rad1-2612262337178-070": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a7543c-19",
+   "fact": "right-ventricular-thrombus-8632ce"
+  },
+  "rad1-2612270148d27-080": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-10",
+   "fact": "excess-trabeculations-of-the-left-ventri-99389f"
+  },
+  "rad1-2612270003ea2-082": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-09",
+   "fact": "severe-atrioventricular-valve-regurgitat-d81c82"
+  },
+  "rad1-2612270148d27-027": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-01",
+   "fact": "thickened-heart-septum-dae793"
+  },
+  "rad1-2612270148fb2-006": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-13",
+   "fact": "aortic-arch-atheroma-76f203"
+  },
+  "rad1-26122622286c6-049": {
+   "status": "used",
+   "question": "step1-2612270401a7543c-00",
+   "fact": "vegetations-on-the-aortic-valve-2d050e"
   }
  }
 }

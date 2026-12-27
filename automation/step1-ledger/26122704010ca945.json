@@ -1,67 +1,79 @@
 {
  "run": "26122704010ca945",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-261226182996d-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-031": {
-   "status": "claimed"
-  },
   "rad1-2612261625c75-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-046": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-056": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the little finger joint cannot be made out on this small, overlapping view"
   },
   "rad1-26122617209fb-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-028": {
-   "status": "claimed"
-  },
-  "rad1-261227001077c-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "a number, sex and age field are printed on the film"
   },
   "rad1-261226161402e-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-003": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-049": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal pin only"
   },
   "rad1-261227002793e-069": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "implant failure with no cause"
+  },
+  "rad1-2612262017f26-046": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Dead bone and marrow"
+  },
+  "rad1-2612262009a3c-049": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Dead bone and marrow; Second right option: 'Dead bone and marrow' is also expected in tissue from chronic osteomyelitis (necrotic bone, sequestrum), so limiting it to osteonecrosis is wrong and the image does not exclude it."
+  },
+  "rad1-261227014804b-069": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Dead bone and marrow; Appearance is not specific; osteomyelitis or a bone-forming tumor cannot be excluded from this film"
+  },
+  "rad1-2612270148932-014": {
+   "status": "used",
+   "question": "step1-26122704010ca945-18",
+   "fact": "heterotopic-ossification-around-a-knee-i-6771c3"
+  },
+  "rad1-2612261815c73-074": {
+   "status": "used",
+   "question": "step1-26122704010ca945-09",
+   "fact": "subtrochanteric-femur-fracture-d813c2"
+  },
+  "rad1-26122621150eb-010": {
+   "status": "used",
+   "question": "step1-26122704010ca945-15",
+   "fact": "lipoma-50bede"
+  },
+  "rad1-261226212503b-027": {
+   "status": "used",
+   "question": "step1-26122704010ca945-05",
+   "fact": "patella-fracture-a76566"
+  },
+  "rad1-261226182996d-063": {
+   "status": "used",
+   "question": "step1-26122704010ca945-00",
+   "fact": "radial-neck-fracture-448808"
+  },
+  "rad1-2612262125a3b-003": {
+   "status": "used",
+   "question": "step1-26122704010ca945-14",
+   "fact": "scaphoid-nonunion-with-osteonecrosis-a41d48"
+  },
+  "rad1-2612270110410-038": {
+   "status": "used",
+   "question": "step1-26122704010ca945-03",
+   "fact": "osteoarthritis-of-the-wrist-4c137e"
+  },
+  "rad1-2612262003b9f-031": {
+   "status": "used",
+   "question": "step1-26122704010ca945-01",
+   "fact": "calcaneal-avulsion-fracture-463352"
   }
  }
 }

@@ -1,67 +1,77 @@
 {
  "run": "2612270401c04508",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612261613755-087": {
-   "status": "claimed"
-  },
   "rad1-2612270042b20-047": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-027": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick descending colon with no cause in the caption"
   },
   "rad1-2612261630c29-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-014": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-059": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270148b85-011": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-002": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-026": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick duodenum with no cause in the caption"
   },
   "rad1-2612270029119-083": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "fluid beside a wound"
+  },
+  "rad1-261227002808b-084": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 42%"
   },
   "rad1-261226201373d-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: A tumor that expresses KIT grows"
+  },
+  "rad1-2612262237589-026": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-2612262355772-063": {
+   "status": "failed",
+   "note": "'Clears old red blood cells' is also a normal job of the liver, whose Kupffer cells clear senescent and damaged erythrocytes (Kmiec 2001, doi 10.1007/978-3-642-56553-3), so there is a second right option and the reason that this is the spleen's job is incomplete."
+  },
+  "rad1-261226202563a-029": {
+   "status": "failed",
+   "note": "text alone: right at 22% and 30%"
+  },
+  "rad1-2612270148b85-011": {
+   "status": "used",
+   "question": "step1-2612270401c04508-12",
+   "fact": "inflamed-descending-colon-23341f"
   },
   "rad1-2612262017f26-045": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401c04508-18",
+   "fact": "thickened-appendix-53e7fe"
   },
-  "rad1-26122621274b9-063": {
-   "status": "claimed"
+  "rad1-26122620151fe-059": {
+   "status": "used",
+   "question": "step1-2612270401c04508-10",
+   "fact": "splenic-laceration-199061"
+  },
+  "rad1-2612262045e18-058": {
+   "status": "used",
+   "question": "step1-2612270401c04508-06",
+   "fact": "splenic-hydatid-cyst-7a8b9f"
+  },
+  "rad1-2612270005409-043": {
+   "status": "used",
+   "question": "step1-2612270401c04508-14",
+   "fact": "ascites-from-cirrhosis-e9f2cb"
+  },
+  "rad1-261226161402e-063": {
+   "status": "used",
+   "question": "step1-2612270401c04508-02",
+   "fact": "midline-abdominal-wall-hernia-a11cac"
+  },
+  "rad1-2612262156138-070": {
+   "status": "used",
+   "question": "step1-2612270401c04508-08",
+   "fact": "pneumatosis-cystoides-intestinalis-in-sc-741568"
   }
  }
 }

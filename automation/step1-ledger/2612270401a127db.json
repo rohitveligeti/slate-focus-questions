@@ -1,67 +1,85 @@
 {
  "run": "2612270401a127db",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612270122d52-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-066": {
-   "status": "claimed"
-  },
   "rad1-2612270013f13-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives no cause for the thick eye wall"
   },
   "rad1-2612262155a7d-018": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives no type for the cyst"
   },
   "rad1-2612270128199-043": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-078": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 28%"
   },
   "rad1-26122621577a8-077": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 26%"
   },
-  "rad1-2612270011c2d-074": {
-   "status": "claimed"
+  "rad1-2612261915812-008": {
+   "status": "used",
+   "question": "step1-2612270401a127db-08",
+   "fact": "artery-dissection-in-the-upper-neck-333108"
   },
-  "rad1-261227004912c-035": {
-   "status": "claimed"
+  "rad1-26122621269c7-031": {
+   "status": "used",
+   "question": "step1-2612270401a127db-06",
+   "fact": "optic-neuritis-e28ab5"
   },
-  "rad1-2612262215b45-058": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-051": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-061": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-057": {
-   "status": "claimed"
+  "rad1-2612270122d52-021": {
+   "status": "used",
+   "question": "step1-2612270401a127db-00",
+   "fact": "thickened-medial-rectus-muscle-72e39d"
   },
   "rad1-261226215676c-037": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a127db-18",
+   "fact": "lymphatic-malformation-9e8357"
+  },
+  "rad1-2612270148474-078": {
+   "status": "used",
+   "question": "step1-2612270401a127db-09",
+   "fact": "displaced-lateral-rectus-muscles-d34c81"
+  },
+  "rad1-26122617295da-061": {
+   "status": "used",
+   "question": "step1-2612270401a127db-15",
+   "fact": "dacryoadenitis-inflamed-lacrimal-gland-3f2a3e"
+  },
+  "rad1-2612270122af5-066": {
+   "status": "used",
+   "question": "step1-2612270401a127db-01",
+   "fact": "widened-optic-nerve-sheath-104651"
+  },
+  "rad1-261226212503b-054": {
+   "status": "used",
+   "question": "step1-2612270401a127db-04",
+   "fact": "preseptal-cellulitis-a02069"
   },
   "rad1-26122700286f3-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401a127db-19",
+   "fact": "ethmoid-sinus-disease-af0e73"
+  },
+  "rad1-261227004912c-035": {
+   "status": "used",
+   "question": "step1-2612270401a127db-12",
+   "fact": "dilated-superior-ophthalmic-vein-6f657e"
+  },
+  "rad1-2612262215b45-058": {
+   "status": "used",
+   "question": "step1-2612270401a127db-13",
+   "fact": "encephalocele-9f9ea3"
+  },
+  "rad1-2612261614554-036": {
+   "status": "used",
+   "question": "step1-2612270401a127db-16",
+   "fact": "adenocarcinoma-of-the-maxillary-sinus-ebda9b"
   }
  }
 }

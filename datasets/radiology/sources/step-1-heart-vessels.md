@@ -1216,3 +1216,571 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227034198d936-00
 - Among aneurysms of the visceral arteries, those of the common hepatic artery have one of the highest rates of rupture. Meyer et al., Visceral artery aneurysms, 2010 <https://pubmed.ncbi.nlm.nih.gov/20976644/>
 - Image from rad1-2612262220634-045: Image: Kakinuma D et al. (2021), CC BY, via PubMed Central (PMC7988026). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7988026>. Published caption: "Abdominal computed tomography findings on the fifth day after surgical sigmoid colon resection and colostomy construction. An aneurysm in the common hepatic artery (white arrow) and extravasation (white triangles) are observed"
+
+## step1-2612270401a7543c-15
+- Excess pericardial fluid comes from increased production, such as in inflammation, or from impaired reabsorption or drainage. Puwanant et al. Idiopathic pericardial effusion in patients with hypertrophic cardiomyopathy <https://pmc.ncbi.nlm.nih.gov/articles/PMC8888481/>
+- Image from rad1-261226202563a-016: Image: Neves MBM et al. (2021), CC BY, via PubMed Central (PMC8555127). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8555127>. Published caption: "Transthoracic echocardiogram showing pericardial effusion (calipers)"
+
+## step1-2612270401a7543c-16
+- Aneurysms of the noncoronary sinus of Valsalva tend to rupture into the right atrium. PMC7537488, on ruptured sinus of Valsalva aneurysm <https://pmc.ncbi.nlm.nih.gov/articles/PMC7537488/>
+- Image from rad1-26122622286c6-068: Image: Matta A et al. (2020), CC BY, via PubMed Central (PMC7537488). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7537488>. Published caption: "TEE image at mid-esophageal aortic valve short axis view. The arrow showing SVA arising from the noncoronary sinus.TEE, transesophageal echocardiogram; SVA, sinus of Valsalva aneurysm; RA, right atrium; NCS, noncoronary sinus; LCS, left coronary sinus; RCS, right coronary sinus."
+
+## step1-2612270401a7543c-17
+- Thrombi from patients with venous thromboembolism contain mainly red blood cells and fibrin, with some platelets and leukocytes. Thrombus Structural Composition in Cardiovascular Disease (review) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8384252/>
+- Image from rad1-261226161402e-025: Image: Amaqdouf S et al. (2022), CC BY, via PubMed Central (PMC8626156). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8626156>. Published caption: "Venous Doppler ultrasound showed a thrombus in the left common femoral vein."
+
+## step1-2612270401a7543c-03
+- Cardiac hypertrophy is marked by enlargement of the heart muscle cells. Colliva A et al. Cardiomyocyte fusion contributes to cardiac hypertrophy in adult hearts <https://pubmed.ncbi.nlm.nih.gov/42192292/>
+- Image from rad1-2612270049603-068: Image: Choukair MO et al. (2020), CC BY, via PubMed Central (PMC7723428). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7723428>. Published caption: "Parasternal long axis view echocardiography showing septal hypertrophy. Red line: Septal hypertrophy"
+
+## step1-2612270401a7543c-19
+- Right heart thrombi in transit occur in the setting of acute pulmonary embolism and carry a high mortality. Acute pulmonary embolism with coexisting right heart thrombi in transit <https://pubmed.ncbi.nlm.nih.gov/36661312/>
+- Image from rad1-2612262337178-070: Image: Kenny JF et al. (2015), CC BY, via PubMed Central (PMC4307712). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307712>. Published caption: "Parasternal long view of the heart with the free-floating clot (arrow) visualized in the dilated right ventricle (RV).LA, left atrium; LV, left ventricle; AO, aortic outflow"
+
+## step1-2612270401a7543c-10
+- Ventricular noncompaction results from an arrest of normal endomyocardial development and leaves a prominent trabecular meshwork with deep spaces between the strands. Noncompaction of the left ventricular myocardium (review) <https://pubmed.ncbi.nlm.nih.gov/19488092/>
+- Image from rad1-2612270148d27-080: Image: Wang XX et al. (2009), CC BY, via PubMed Central (PMC2662788). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2662788>. Published caption: "Apical short-axis view shows numerous, excessively prominent trabeculations associated with intertrabecular recesses by two-dimensional echocardiography."
+
+## step1-2612270401a7543c-09
+- When the valve between the left atrium and the ventricle leaks, blood flows backward from the ventricle into the atrium during systole. StatPearls, Mitral Regurgitation <https://www.ncbi.nlm.nih.gov/books/NBK553135/>
+- Image from rad1-2612270003ea2-082: Image: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295526). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295526>. Published caption: "Color Doppler showed severe MR with an eccentric jet with severe tricuspid regurgitation."
+
+## step1-2612270401a7543c-01
+- Cardiac hypertrophy is marked by enlargement of the heart muscle cells. Colliva A et al. Cardiomyocyte fusion contributes to cardiac hypertrophy in adult hearts <https://pubmed.ncbi.nlm.nih.gov/42192292/>
+- Image from rad1-2612270148d27-027: Image: Germain DP (2010), CC BY, via PubMed Central (PMC3009617). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3009617>. Published caption: "Echocardiography: parasternal long axis showing diffuse left ventricular hypertrophy with increased septal thickness. Courtesy: Pr Albert A. HAGEGE, University René Descartes, Paris, France."
+
+## step1-2612270401a7543c-13
+- In a fibroatheroma, macrophages that take up oxidized lipoproteins form a lipid-rich necrotic core, which is covered by a fibrous cap of collagen. The Role of Inflammation in Cardiovascular Disease (review) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9658900/>
+- Image from rad1-2612270148fb2-006: Image: Viedma-Guiard E et al. (2020), CC BY, via PubMed Central (PMC7843443). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7843443>. Published caption: "Transesophageal echography of the aortic arch showing protruding AAA."
+
+## step1-2612270401a7543c-00
+- In infective endocarditis, platelets, fibrin and circulating bacteria adhere to the damaged endocardium and build a germ-laden vegetation. He et al. Integrated plasma and vegetation proteomic characterization of infective endocarditis <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125238/>
+- Endocarditis vegetations are built from platelets and fibrin with inflammatory cells. <https://pubmed.ncbi.nlm.nih.gov/16979032/>
+- Image from rad1-26122622286c6-049: Image: Vicent L et al. (2022), CC BY, via PubMed Central (PMC9181776). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9181776>. Published caption: "A 16-year-old male with native tricuspid valve infective endocarditis due to Viridans Streptococcus. Previous history of CHD with restrictive perimembranous ventricular septal defect, secondary moderate–severe tricuspid regurgitation, and septic pulmonary embolisms."
+
+## step1-26122704015ea291-10
+- A large V wave in a pulmonary capillary wedge pressure tracing is characteristic of mitral regurgitation, although it can also occur without it. Pulmonary capillary wedge V wave and flow velocity patterns (study) <https://pubmed.ncbi.nlm.nih.gov/8891860/>
+- Image from rad1-261227004912c-032: Image: Kawabata A et al. (2021), CC BY, via PubMed Central (PMC8287556). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8287556>. Published caption: "Transthoracic echocardiography with Doppler revealed a severe mitral valve regurgitation from the apical four chamber view"
+
+## step1-26122704015ea291-08
+- Marked stasis of blood in a dilated left atrium leads to left atrial thrombus. Left Atrial Thrombus in the Setting of Mitral Stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC10453952/>
+- Image from rad1-2612262021965-039: Image: Bautista-Rodriguez C et al. (2018), CC BY, via PubMed Central (PMC6212474). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6212474>. Published caption: "Transthoracic echocardiography showing an extensive LA thrombus. LA, left atrium; LV, left ventricle; AoV, aortic valve; *thrombus."
+
+## step1-26122704015ea291-03
+- Thrombi are composed of fibrin, red blood cells, platelets, leukocytes and neutrophil extracellular traps. Thrombus Structural Composition in Cardiovascular Disease (review) <https://pmc.ncbi.nlm.nih.gov/articles/PMC8384252/>
+- Image from rad1-2612262215b45-068: Image: Drake A et al. (2022), CC BY, via PubMed Central (PMC8885218). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8885218>. Published caption: "Longitudinal view of the distal brachial artery at the bifurcation into ulnar artery (deep, blue) and radial artery (superficial, red). Note the occlusive thrombus to the right of the color flow just distal to the origin of the radial artery (arrow)."
+
+## step1-26122704015ea291-05
+- Chronic severe aortic regurgitation is accompanied by systolic hypertension and a wide pulse pressure, which explain bounding pulses. Valvular heart disease: aortic regurgitation. Circulation 2005 <https://pubmed.ncbi.nlm.nih.gov/15998697/>
+- Image from rad1-2612270128a91-097: Image: Okoro KU et al. (2017), CC BY, via PubMed Central (PMC5471576). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5471576>. Published caption: "Transesophageal echocardiogram with color flow Doppler showing the aortic regurgitant jet (blue color) contacting the septal wall of the left ventricular outflow tract at the attachment site of the mass (red arrow). Ao = aorta and AV = aortic valve."
+
+## step1-26122704015ea291-06
+- Damage to the lining of the heart exposes collagen, which lets platelets, fibrin and circulating bacteria stick and form a vegetation. He et al. Integrated plasma and vegetation proteomic characterization of infective endocarditis <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125238/>
+- Image from rad1-2612270045296-059: Image: Hashmi AT et al. (2018), CC BY, via PubMed Central (PMC6016002). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6016002>. Published caption: "Transthoracic echocardiogram showing vegetations on aortic valve."
+
+## step1-261227040164537a-09
+- The superior vena cava forms from the proximal right anterior cardinal vein, the right common cardinal vein and the right sinus venosus horn. Developmental anomalies of the superior vena cava and its tributaries <https://pmc.ncbi.nlm.nih.gov/articles/PMC7934304/>
+- Image from rad1-2612262158f09-026: Image: Haider MS et al. (2022), CC BY, via PubMed Central (PMC9172051). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9172051>. Published caption: "CT of the chest/abdomen/pelvis (coronal view). The red arrow shows soft tissue density in the SVC with contrast flowing around the periphery consistent with acute SVC thrombosis.CT: computed tomography; SVC: superior vena cava"
+
+## step1-261227040164537a-07
+- Mural thrombus of the aorta is a source of arterial embolism, and most patients in one series presented with acute lower limb ischemia. Primary Aortic Mural Thrombus: Clinical Presentation, Embolization Patterns, and Early Outcomes <https://pubmed.ncbi.nlm.nih.gov/42562225/>
+- Image from rad1-26122700211e5-011: Image: Moynihan H et al. (2021), CC BY, via PubMed Central (PMC8417098). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8417098>. Published caption: "CT abdomen and pelvis with contrast demonstrating a large filling defect inferior to the renal arteries which extends to the level of the proximal superficial femoral artery bilaterally (Green Arrow). Image courtesy of Kristian O. Loveridge, D.O."
+
+## step1-261227040164537a-08
+- When a hepatic artery pseudoaneurysm ruptures, it can cause severe hemoperitoneum. Post-Cholecystectomy Right Hepatic Artery Pseudoaneurysm, case report <https://pubmed.ncbi.nlm.nih.gov/35629985/>
+- Image from rad1-2612262155a7d-064: Image: Sandelis-Pérez JE et al. (2020), CC BY, via PubMed Central (PMC7499336). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7499336>. Published caption: "Axial view of CT abdomen and pelvis with IV contrast. There is a pseudoaneurysm from the left hepatic artery going to the segment II, measuring approximately 1.4 cm × 1.8 cm × 1.9 cm. Also, pertinent for an extensive hemoperitoneum particularly around the liver, around the spleen, through right and left paracolic gutter, and in the pelvis."
+
+## step1-261227040164537a-19
+- Rupture of the diseased descending thoracic aorta can cause massive bleeding into the left pleural cavity. Chernova DV et al. Acute thoracoabdominal aortic dissection complicated by haemothorax <https://pubmed.ncbi.nlm.nih.gov/34528598/>
+- Image from rad1-2612262157df4-088: Image: Palas J et al. (2014), CC BY, via PubMed Central (PMC4175749). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4175749>. Published caption: "Thoracic aortic pseudoaneurysm in the context of blunt chest trauma. Sagittal reconstruction of arterial phase MDCT demonstrates an abnormal contour of the thoracic aorta. A sacculation filled with iodinated contrast material involving the anterior aspect of transition of the aortic arch with the descending aorta, immediately after the emergency of the left subclavian artery, consistent with aortic pseudoaneurysm (arrow)."
+
+## step1-261227040164537a-15
+- The semilunar valves and great arteries derive from the truncus arteriosus and the aortic sac. Embryological observations on double-outlet left ventricle <https://pubmed.ncbi.nlm.nih.gov/9323818/>
+- Image from rad1-2612262125a3b-072: Image: Apitzsch JC et al. (2014), CC BY, via PubMed Central (PMC3997340). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3997340>. Published caption: "Axial view of the chest, mediastinal windowing.Haematomas in the thorax. The exiting of contrast medium from the aortic root can be very well depicted (white arrow). Autposy later confirmed suture insufficiency of the aortic root."
+
+## step1-261227040164537a-06
+- Venous air embolism does harm mainly by obstructing the right ventricular outflow tract and pulmonary vessels, which blocks blood flow from the right heart to the left. O'Quin and Lakshminarayan, Venous air embolism, 1982 <https://pubmed.ncbi.nlm.nih.gov/7138162/>
+- Venous air can obstruct the right ventricular outflow tract by an air lock. <https://pubmed.ncbi.nlm.nih.gov/15237683/>
+- Image from rad1-26122617150d7-035: Image: Dá Mesquita Faustino F et al. (2022), CC BY, via PubMed Central (PMC9464420). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9464420>. Published caption: "Thoracic computed tomography angiography image in the axial plane at the level of the right ventricle, identifying the air-fluid level in the right ventricular lumen (arrow), compatible with gas embolism."
+
+## step1-261227040164537a-02
+- Areas that trigger ventricular tachycardia lie mostly in the transition zone between living muscle and a left ventricular aneurysm. Anti-tachycardia surgery in ventricular arrhythmia (review) <https://pubmed.ncbi.nlm.nih.gov/2188892/>
+- Image from rad1-2612261815c73-070: Image: Kong A et al. (2021), CC BY, via PubMed Central (PMC8592315). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8592315>. Published caption: "Cardiac computed tomography with angiography showing a large 46 x 45 x 47 mm infero-basal aneurysm with a chronic thrombus and calcified wall."
+
+## step1-2612270401f4b53f-15
+- Atrioventricular septal defect results from abnormal development of the endocardial cushions. Morphogenetic alterations during endocardial cushion development in the trisomy 16 (Down syndrome) mouse <https://pubmed.ncbi.nlm.nih.gov/8778697/>
+- Malaligned endocardial cushions contribute to atrioventricular septal defect. <https://pubmed.ncbi.nlm.nih.gov/10222336/>
+- Image from rad1-2612270013f13-052: Image: Shah S et al. (2016), CC BY, via PubMed Central (PMC5028338). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5028338>. Published caption: "Atrioventricular (AV) canal defect. Four-chamber steady-state free precession (SSFP) image in a patient with AV canal defect shows a common AV valve (straight arrow)"
+
+## step1-2612270401f4b53f-03
+- NOTCH1 mutations cause developmental aortic valve anomalies, including a bicuspid aortic valve, and severe valve calcification in some families. Mutations in NOTCH1 cause aortic valve disease. Nature 2005 <https://pubmed.ncbi.nlm.nih.gov/16025100/>
+- Image from rad1-26122621274b9-056: Image: Bucciarelli-Ducci C et al. (2020), CC BY, via PubMed Central (PMC7520984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520984>. Published caption: "Bicuspid valve. Balanced steady-state, free precession cine CMR in the short-axis plane demonstrating a bicuspid aortic valve in a young woman with Turner syndrome. Echocardiography is first-line modality for assessment of cardiac valves. However, CMR can corroborate the valve morphology in case of suboptimal image quality with echocardiography. RA, right atrium; LA, left atrium; RV, right ventricle"
+
+## step1-2612270401f4b53f-11
+- Antibodies and T cells that react to heart antigens are found in many patients with myocarditis, which points to autoimmunity as a mechanism of heart injury. Autoimmunity in myocarditis: relevance of animal models. Clin Immunol Immunopathol 1997 <https://pubmed.ncbi.nlm.nih.gov/9143370/>
+- Image from rad1-26122617295da-072: Image: Markousis-Mavrogenis G et al. (2021), CC BY, via PubMed Central (PMC8314875). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8314875>. Published caption: "Short axis T1-W image showing subepicardial LGE in the lateral wall of LV, due to autoimmune myocarditis."
+
+## step1-2612270401f4b53f-00
+- Aortic dissection is linked to medial degeneration, with mucoid buildup, broken elastic fibers and loss of smooth muscle cells. Aortic Dissection, StatPearls <https://www.ncbi.nlm.nih.gov/books/NBK441963/>
+- Image from rad1-2612262125a3b-052: Image: Dormand H et al. (2013), CC BY, via PubMed Central (PMC3651373). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3651373>. Published caption: "SSFP sagittal oblique image following emergency repair of type A dissection- residual dissection in proximal arch extending into right common carotid artery. Communication between true and false lumens in proximal descending aorta is evident. Dissection flap highlighted by arrow."
+
+## step1-2612270401f4b53f-07
+- Loss of the leftward flow made by cilia at the embryonic node is a major cause of left-right placement defects. Recessive DNAH9 Loss-of-Function Mutations Cause Laterality Defects and Subtle Respiratory Ciliary-Beating Defects <https://pubmed.ncbi.nlm.nih.gov/30471718/>
+- Image from rad1-2612270013f13-047: Image: Aherrera JA et al. (2015), CC BY, via PubMed Central (PMC5295551). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295551>. Published caption: "The pulmonary veins drain into the morphologic left atrium located on the right side (atrial situs inversus)."
+
+## step1-2612270401f4b53f-19
+- Left ventricular thrombus forms through Virchow's triad: endothelial injury, stasis of blood from poor ventricular function, and hypercoagulability. Review of the Etiology, Diagnosis, and Management of Left Ventricular Thrombus. Cardiol Rev <https://pubmed.ncbi.nlm.nih.gov/37326429/>
+- Image from rad1-2612261525fd4-098: Image: Mohamed A et al. (2021), CC BY, via PubMed Central (PMC8085638). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8085638>. Published caption: "Cardiac magnetic resonance image in short axis view performed on the second day of admission demonstrating a thrombus in the left ventricle"
+
+## step1-2612270401f4b53f-01
+- Marfan syndrome is caused by mutations in the fibrillin-1 gene (FBN1) and often leads to progressive dilatation of the ascending aorta. Robinson PN et al., The molecular genetics of Marfan syndrome and related disorders, J Med Genet 2006 <https://pubmed.ncbi.nlm.nih.gov/16571647/>
+- Image from rad1-26122616178d9-032: Image: Monda E et al. (2022), CC BY, via PubMed Central (PMC9222193). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222193>. Published caption: "Cardiac magnetic resonance imaging showing a severe aortic root dilation in a patient with Marfan syndrome."
+
+## step1-2612270401f4b53f-08
+- Chronic severe aortic regurgitation is accompanied by systolic hypertension and a wide pulse pressure, which explain bounding pulses. Valvular heart disease: aortic regurgitation. Circulation 2005 <https://pubmed.ncbi.nlm.nih.gov/15998697/>
+- Image from rad1-2612270017c2a-065: Image: Myerson SG (2012), CC BY, via PubMed Central (PMC3305609). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305609>. Published caption: "LVOT view in diastole showing turbulent jet of aortic regurgitation (arrow) and position for through-plane velocity mapping image (dashed lines) to quantify aortic flow."
+
+## step1-2612270401f4b53f-17
+- In replacement fibrosis, damaged or dead myocytes are replaced by fibrosis made mainly of type I collagen. Assessment of Myocardial Fibrosis with Cardiac Magnetic Resonance, J Am Coll Cardiol 2011 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3081658/>
+- Image from rad1-2612262041548-095: Image: Atzeni F et al. (2018), CC BY, via PubMed Central (PMC5819573). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5819573>. Published caption: "CRMI: a patient with previous anterior myocardial infarction. Late enhancement imaging showed transmural infarction in the left anterior descending artery."
+
+## step1-2612270401f4b53f-14
+- Ventricular noncompaction results from an arrest of normal endomyocardial development and leaves a prominent trabecular meshwork with deep spaces between the strands. Noncompaction of the left ventricular myocardium (review) <https://pubmed.ncbi.nlm.nih.gov/19488092/>
+- Image from rad1-2612270148b85-059: Image: Botto N et al. (2010), CC BY, via PubMed Central (PMC2859370). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2859370>. Published caption: "Cardiac magnetic resonance of III-10 subject showing a sponge-like appearance and trabeculated fibres in the lateral wall."
+
+## step1-2612270401f4b53f-05
+- A left atrial thrombus removed at surgery was built of several layers, with small platelet aggregates and fibrin clots in the fresh surface layers. Warfarin-intractable, intraatrial thrombogenesis in a 52-year-old woman with mitral stenosis and chronic atrial fibrillation. Tohoku J Exp Med 2004 <https://pubmed.ncbi.nlm.nih.gov/15185973/>
+- Image from rad1-2612262139bb0-052: Image: Bartus K et al. (2020), CC BY, via PubMed Central (PMC7731837). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7731837>. Published caption: "Cross-sectional magnetic resonance imaging of the thorax. Four-chamber projection. Giant intracardiac thrombus (arrow) whose base is attached to left atrial wall in suture lines between the recipient’s (R) left atrium and the donor’s (D) left atrium."
+
+## step1-2612270401f4b53f-10
+- Loss-of-function mutations in the BMPR2 gene are the most common genetic cause of pulmonary arterial hypertension. BMPR2 Mutation and Metabolic Reprogramming in Pulmonary Arterial Hypertension. Circ Res 2023 <https://pubmed.ncbi.nlm.nih.gov/36603064/>
+- Image from rad1-2612262319dac-064: Image: Bucciarelli-Ducci C et al. (2020), CC BY, via PubMed Central (PMC7520984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7520984>. Published caption: "Pulmonary arterial hypertension. Short axis balanced steady state free precession cine image in patient with precapillary pulmonary hypertension in diastole demonstrating right ventricular dilatation and hypertrophy as well as bulging of the interventricular septum into the small left ventricle as a sign of high pulmonary arterial pressure. The septal flattening can easily be demonstrated by echocardiography, but the biventricular mass, volumetric, and functional quantification using CMR is superior to echocardiographic estimates"
+
+## step1-26122704019c91b4-17
+- Noncompaction cardiomyopathy is attributed to arrest of myocardial compaction before birth, which leaves prominent trabeculae and deep recesses. Noncompaction cardiomyopathy: a current view. Arq Bras Cardiol 2011 <https://pubmed.ncbi.nlm.nih.gov/21894393/>
+- Image from rad1-2612270122ba6-032: Image: Shams P et al. (2022), CC BY, via PubMed Central (PMC9283803). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9283803>. Published caption: "Cardiac magnetic resonance imaging steady-state free precession still-frame 4-chamber view showing left ventricle non-compaction (arrow). LV left ventricle, RV right ventricle."
+
+## step1-26122704019c91b4-04
+- In coarctation of the aorta, blood bypasses the narrowing through enlarged intercostal arteries, whose pulsations notch the lower borders of the ribs. The chest x-ray in delayed presentation of coarctation of the aorta <https://pmc.ncbi.nlm.nih.gov/articles/PMC4521329/>
+- Image from rad1-2612270048fb6-023: Image: Marin A et al. (2015), CC BY, via PubMed Central (PMC4509713). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4509713>. Published caption: "Sagittal oblique cine SSFP image of a 55-year-old TS patient showing a high-riding aorta (white arrow), residual coarctation after surgical repair (white arrowhead), and dilatation of ascending aorta (white dashed arrow), with the ASI >2.5."
+
+## step1-26122704019c91b4-13
+- Arrhythmogenic right ventricular cardiomyopathy is linked to genes for desmosome proteins, including plakophilin-2, plakoglobin, desmoplakin and desmoglein-2. Arrhythmogenic right ventricular cardiomyopathy/dysplasia: a review and update. Clin Res Cardiol 2011 <https://pubmed.ncbi.nlm.nih.gov/21360243/>
+- Image from rad1-2612262158f09-092: Image: Cainap SS et al. (2021), CC BY, via PubMed Central (PMC8392323). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8392323>. Published caption: "Pediatric ARVC in a 10-year-old male confirmed by Cardiac MRI. The right ventricle has a thin wall with fibro-fatty infiltration and development of an aneurysm; the RV volume is increased [72]. (Case courtesy of Dr Vlad Barskiy, Radiopaedia.org, rID: 69431)."
+
+## step1-26122704019c91b4-01
+- A defect between the right pulmonary veins behind and the superior vena cava or right atrium in front results in a sinus venosus defect. The morphogenesis and associated anomalous pulmonary venous drainage in sinus venosus defect. Pediatr Neonatol 2020 <https://pubmed.ncbi.nlm.nih.gov/31362863/>
+- Image from rad1-2612270110fdf-065: Image: Donovan MS et al. (2015), CC BY, via PubMed Central (PMC4326212). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4326212>. Published caption: "Sagittal 3-dimensional steady state free precession (SSFP) magnetic resonance image demonstrating a large sinus venosus defect (circle). SVC: superior vena cava; RPa: right pulmonary artery; RA: right atrium; LA: left atrium."
+
+## step1-26122704019c91b4-18
+- Pathogenic variants in LDLR, the LDL receptor gene, cause familial hypercholesterolemia, which is marked by premature coronary artery disease. Familial Hypercholesterolemia: Update and Review. Endocr Metab Immune Disord Drug Targets 2022 <https://pubmed.ncbi.nlm.nih.gov/33563162/>
+- Image from rad1-2612261620373-030: Image: Desch S et al. (2011), CC BY, via PubMed Central (PMC3182906). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3182906>. Published caption: "Late enhancement CMR imaging showing infarcted myocardium (red contours) in a patient with inferior/inferoseptal STEMI due to occluded right coronary artery."
+
+## step1-26122704019c91b4-12
+- The right ventricle ejects blood through the pulmonic valve into the pulmonary artery. StatPearls chapter NBK470256, heart anatomy <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-26122615209e0-091: Image: Saghi G et al. (2013), CC BY, via PubMed Central (PMC3810222). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3810222>. Published caption: "Cardiac magnetic resonance image, heart four chambers view showing right ventricle thrombus (arrow)"
+
+## step1-2612270401d49804-07
+- When the celiac axis is narrowed, the pancreaticoduodenal arcades are the most important collateral route from the superior mesenteric artery. Collateral pathways in patients with celiac axis stenosis: angiographic-spiral CT correlation. Radiographics 2002 <https://pubmed.ncbi.nlm.nih.gov/12110717/>
+- Image from rad1-2612270129bb7-067: Image: Khiatah B et al. (2020), CC BY, via PubMed Central (PMC7422076). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422076>. Published caption: "Arteriogram of the SMA demonstrates the brisk collateral flow to celiac branches including the hepatic artery proper (white arrowhead) and splenic artery (black arrowhead) via multiple pancreaticoduodenal collaterals (small white arrows)."
+
+## step1-2612270401d49804-01
+- Popliteal artery thrombosis can abolish the dorsalis pedis and posterior tibial pulses. Popliteal Artery Aneurysm Thrombosis Diagnosed with Point-of-Care Ultrasound <https://pmc.ncbi.nlm.nih.gov/articles/PMC13517977/>
+- Image from rad1-2612270034e74-001: Image: Fujimoto Y et al. (2021), CC BY, via PubMed Central (PMC7788143). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7788143>. Published caption: "Computed tomography angiography image of the lower extremities taken at acute limb ischemia onset. The upper arrow indicates that the left popliteal artery is occluded, and the lower arrow indicates that the left dorsalis pedis artery cannot be seen clearly"
+
+## step1-2612270401d49804-17
+- The vagus nerve leaves the skull through the jugular foramen and descends in the neck with the carotid artery and internal jugular vein. The physiology, anatomy and stimulation of the vagus nerve in epilepsy <https://pmc.ncbi.nlm.nih.gov/articles/PMC12013799/>
+- Image from rad1-26122701223de-050: Image: Wu BC et al. (2020), CC BY, via PubMed Central (PMC7458174). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7458174>. Published caption: "A filling defect (arrow) in left carotid bulb region by magnetic resonance angiography."
+
+## step1-2612270401d49804-16
+- Sections through the area below the clavicle show the lateral cord above the axillary artery, and the posterior and medial cords behind it. Vertical infraclavicular brachial plexus block: needle redirection after elicitation of elbow flexion. Reg Anesth Pain Med 2009 <https://pubmed.ncbi.nlm.nih.gov/19587622/>
+- Image from rad1-261227004211d-057: Image: Altoijry A et al. (2019), CC BY, via PubMed Central (PMC6436770). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6436770>. Published caption: "Angiogram showing contrast extravasations from the left axillary artery."
+
+## step1-2612270401d49804-19
+- Most adults in a series of isolated peripheral pulmonary artery stenosis had a raised right ventricular pressure at catheterization. Isolated peripheral pulmonary artery stenoses in the adult. Circulation 1996 <https://pubmed.ncbi.nlm.nih.gov/8641032/>
+- Image from rad1-261227012805a-022: Image: Reardon L et al. (2009), CC BY, via PubMed Central (PMC2729320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2729320>. Published caption: "Left main pulmonary angiogram demonstrating extensive distal peripheral arterial stenoses (indicated by arrows) and areas of pulmonary hypovascularity."
+
+## step1-2612270401d49804-06
+- Nearly half of dialysis patients treated for brachiocephalic vein obstruction had severe swelling of the arm on the access side. Most complex brachiocephalic vein occlusion in hemodialysis patients can be treated with simple endovascular techniques. J Vasc Surg Venous Lymphat Disord 2023 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12433814/>
+- Image from rad1-2612262233d3e-064: Image: Muhamad T et al. (2022), CC BY, via PubMed Central (PMC8894663). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8894663>. Published caption: "Central venography from the left approach demonstrates complete occlusion at the confluence of the left internal jugular and left subclavian veins (arrow). No contrast flow is seen in the left brachiocephalic vein. Collateral vessels are present."
+
+## step1-2612270401d49804-12
+- Jejunal and ileal arteries are major branches of the superior mesenteric artery, which supplies the whole jejunum and ileum. Review of superior mesenteric artery anatomy and thrombosis, PMC4263800 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
+- Image from rad1-261226182224c-046: Image: Vidjak V et al. (2011), CC BY, via PubMed Central (PMC3350133). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3350133>. Published caption: "Coronal MPR MSCT angiography showing pseudoaneurysm and occlusion of part of SMA."
+
+## step1-2612270401d49804-15
+- In moderate or severe coarctation, pulses in the legs may be faint or absent, with higher blood pressure in the arms than in the legs. Coarctation of the Aorta: Modern Paradigms across the Lifespan <https://pmc.ncbi.nlm.nih.gov/articles/PMC10530495/>
+- Image from rad1-26122700546c0-080: Image: Luo W et al. (2020), CC BY, via PubMed Central (PMC7607745). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7607745>. Published caption: "Angiogram demonstrating aortic coarctation (the proximal ascending aorta was slightly narrowed and the proximal descending aorta was severed)"
+
+## step1-2612270401d49804-09
+- The nutrient arteries of the femur usually arise from the deep femoral artery or its perforating branches. Kawasaki, Anatomic characterization of the femoral nutrient artery, Clin Anat 2020 <https://pubmed.ncbi.nlm.nih.gov/31008535/>
+- Image from rad1-2612262354373-076: Image: Orchard P et al. (2013), CC BY, via PubMed Central (PMC3637401). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3637401>. Published caption: "Selective right femoral angiography and superior selective images of the profunda femoris branches showing two small bleeding sources (arrows)."
+
+## step1-2612270401d49804-05
+- A raised difference in blood pressure between the arms is a clinical sign of subclavian artery stenosis. The Relation Between Inter Arm Blood Pressure Difference and Presence of Cardiovascular Disease: A Review of Current Findings. Curr Probl Cardiol 2022 <https://pubmed.ncbi.nlm.nih.gov/34936907/>
+- Image from rad1-26122700286f3-086: Image: Alwattar W et al. (2021), CC BY, via PubMed Central (PMC8459506). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8459506>. Published caption: "Conventional angiography showing narrowing of the right subclavian artery (yellow arrow)"
+
+## step1-2612270401d49804-04
+- A fistula from a systemic artery such as the internal mammary artery to the pulmonary veins drains to the left atrium and makes a left-to-left shunt. Congenital anomalous/aberrant systemic artery to pulmonary venous fistula. Indian Heart J 2014 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4054825/>
+- Image from rad1-261227014814c-082: Image: Shi YP et al. (2018), CC BY, via PubMed Central (PMC5841999). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5841999>. Published caption: "Aortic angiography revealed fistulae (red arrows show the range) between the internal mammary artery and pulmonary vein."
+
+## step1-2612270401196d92-15
+- Lipomas are benign tumors made of mature adipocytes. An exceptionally large giant lipoma of the hand (PubMed) <https://pubmed.ncbi.nlm.nih.gov/23839616/>
+- Image from rad1-2612261621f7b-037: Image: Grech R et al. (2013), CC BY, via PubMed Central (PMC3747420). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3747420>. Published caption: "Axial CT image with intravenous contrast, showing the interatrial septal lipoma (encapsulated)."
+
+## step1-2612270401196d92-11
+- Calcification in coronary atherosclerosis builds up in the intimal plaque and often accompanies death of smooth muscle cells and macrophages. Otsuka et al., Has our understanding of calcification in human coronary atherosclerosis progressed?, 2014 <https://pubmed.ncbi.nlm.nih.gov/24558104/>
+- Image from rad1-261227012805a-006: Image: Chu ZG et al. (2010), CC BY, via PubMed Central (PMC2992482). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2992482>. Published caption: "This image shows many calcified plaques, the density of which is significantly higher than contrast-enhanced lumen."
+
+## step1-2612270401196d92-00
+- The inferior vena cava ascends to the right of the spine and passes through the central tendon of the diaphragm at the level of T8. The inferior vena cava: anatomical variants and acquired pathologies, Insights into Imaging 2021 <https://pmc.ncbi.nlm.nih.gov/articles/PMC8405820/>
+- Image from rad1-2612261815c73-039: Image: Barnawi RM et al. (2022), CC BY, via PubMed Central (PMC8857318). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8857318>. Published caption: "CT abdominal angiography shows a filling defect (arrow) in the inferior vena cava representing a thrombus.CT: computed tomography"
+
+## step1-2612270401196d92-03
+- Pulsus paradoxus, a drop of 10 mm Hg or more in systolic pressure during inspiration, is found in cardiac tamponade. Khan et al., Cardiac tamponade caused by effusive-constrictive pericarditis, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13602799/>
+- Image from rad1-2612262237589-031: Image: Elmusa E et al. (2022), CC BY, via PubMed Central (PMC9552853). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9552853>. Published caption: "CT chest angiogram demonstrating complex hyperattenuating pericardial effusion, with contrast seen adjacent to the right (red arrow). A focal filling defect was also appreciated within the right atrium, measuring 1.9 cm (blue arrow). A moderate-sized left-sided pleural effusion was also noted (white arrow)."
+
+## step1-2612270401196d92-17
+- An aortic arch aneurysm can press on the left recurrent laryngeal nerve and cause hoarseness (Ortner syndrome). Ortner's syndrome in interdisciplinary collaboration (PubMed 39772722) <https://pubmed.ncbi.nlm.nih.gov/39772722/>
+- Image from rad1-2612261525fd4-035: Image: Leong LK et al. (2022), CC BY, via PubMed Central (PMC9070058). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9070058>. Published caption: "Computed tomography angiogram showing a ruptured aortic arch saccular aneurysm (arrow)."
+
+## step1-2612270401196d92-06
+- The right gonadal vein usually drains into the inferior vena cava, while the left one drains into the left renal vein. Unusual Right Gonadal Vein Drainage: A Journey Into Rarity <https://pubmed.ncbi.nlm.nih.gov/38186443/>
+- Image from rad1-26122621274b9-067: Image: DeBoer RE et al. (2021), CC BY, via PubMed Central (PMC7893676). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7893676>. Published caption: "Right ovarian vein with a filling defect (black arrow) consistent with right ovarian vein thrombosis."
+
+## step1-2612270401196d92-16
+- The superior mesenteric artery supplies the jejunum, ileum, cecum, ascending colon and most of the transverse colon. Multidetector computed tomography of mesenteric ischaemia <https://pmc.ncbi.nlm.nih.gov/articles/PMC4263800/>
+- Image from rad1-26122617209fb-042: Image: Au-Yong I et al. (2010), CC BY, via PubMed Central (PMC2843665). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2843665>. Published caption: "Axial CT images demonstrating the SMA pseudoaneurysm compressing the fourth part of the duodenum (arrow)."
+
+## step1-2612270401196d92-12
+- A sternal cleft results from failure of sternal fusion and may occur with ectopia cordis. Aronson and Martin, Anesthesia and bifid sternum repair in an infant, 2013 <https://pubmed.ncbi.nlm.nih.gov/23830065/>
+- Image from rad1-2612262125a3b-064: Image: Alshamiri KM et al. (2022), CC BY, via PubMed Central (PMC8818283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8818283>. Published caption: "An enhanced computed tomography scan of the chest was performed to evaluate shortness of breath and chest pain. This shows partial ectopia cordis with right ventricular outflow tract herniation. The heart is seen extending through a midline defect in the sternum and lying outside the thorax, covered only by the skin. Atrial septal defect is also noted"
+
+## step1-261227040157798b-15
+- Aortic dissection is one of the aortic diseases that can cause ischemia of the spinal cord. Masson, Ischemic spinal cord disorders (review), Presse Med <https://pubmed.ncbi.nlm.nih.gov/7831257/>
+- Image from rad1-26122700570b5-009: Image: Murugan K et al. (2008), CC BY, via PubMed Central (PMC2768645). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768645>. Published caption: "Axial T2W image shows an intimal flap in the descending aorta (arrow) and central cord hyperintensity (arrowhead)"
+
+## step1-261227040157798b-02
+- Somatic mutations in TEK, the gene for the endothelial receptor TIE2, cause more than half of sporadic single venous malformations. Limaye et al., Somatic Activating PIK3CA Mutations Cause Venous Malformation, 2015 <https://pubmed.ncbi.nlm.nih.gov/26637981/>
+- Image from rad1-26122621582d0-012: Image: Goldann C et al. (2020), CC BY, via PubMed Central (PMC7471964). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7471964>. Published caption: "Extensive venous malformation in a 39-year old female patient. The composed T2-weighted STIR image in the coronal plane shows a subparaneurial involvement of the sciatic nerve (n), the gluteal (m) and hamstring (h) muscles, the rectum (r), the genital area (g) and the subcutis of the right thigh (ellipse)."
+
+## step1-261227040157798b-11
+- After a myocardial infarction, dead heart muscle is replaced by extracellular matrix such as collagen, made mainly by cardiac fibroblasts. Fibroblast contributions to ischemic cardiac remodeling <https://pubmed.ncbi.nlm.nih.gov/33144186/>
+- Image from rad1-26122620291d5-053: Image: Amano Y et al. (2012), CC BY, via PubMed Central (PMC3304748). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3304748>. Published caption: "Navigator-gated 3D fat-suppressed DE-CMR shows myocardial scar following infarction."
+
+## step1-26122704013e0273-19
+- A left atrial myxoma can cause a tumor plop, a low-pitched sound early in diastole just after S2. Incidental Finding of an Exceptionally Large Left Atrial Myxoma, Cureus <https://pmc.ncbi.nlm.nih.gov/articles/PMC8523365/>
+- Image from rad1-26122617209fb-025: Image: Mazzei JC et al. (2018), CC BY, via PubMed Central (PMC5965125). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965125>. Published caption: "Apical four-chamber view of left atrial myxoma (arrow)."
+
+## step1-26122704013e0273-04
+- Most fast rhythms in Ebstein anomaly come from accessory atrioventricular pathways along the edge of the tricuspid valve. Walsh, Ebstein's Anomaly of the Tricuspid Valve: A Natural Laboratory for Re-Entrant Tachycardias, 2018 <https://pubmed.ncbi.nlm.nih.gov/30336873/>
+- Image from rad1-2612270116d5a-039: Image: Moradi B et al. (2017), CC BY, via PubMed Central (PMC5409949). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5409949>. Published caption: "Apical four-chamber view in transthoracic echocardiography, showing an enlarged and pliable anterior tricuspid leaflet with mild tethering (horizontal arrow) and septal tricuspid leaflet with significant apical displacement (vertical arrow)"
+
+## step1-26122704013e0273-17
+- Sarcomere gene mutations are the most common known genetic cause of noncompaction cardiomyopathy in adults, and MYH7 is the gene most often involved. van Waning et al., Systematic Review of Genotype-Phenotype Correlations in Noncompaction Cardiomyopathy, 2019 <https://pubmed.ncbi.nlm.nih.gov/31771441/>
+- Image from rad1-2612262246b51-045: Image: Gerecke BJ et al. (2021), CC BY, via PubMed Central (PMC8199228). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199228>. Published caption: "An echocardiographical apical 4-chamber view in a patient with NCCM. LV shows mild dilatation. The arrows mark the deep recesses in the noncompacted layer of the apical and lateral LV wall. LV—left ventricle; LA—left atrium; RV—right ventricle; RA—right atrium."
+
+## step1-26122704013e0273-07
+- Prominent V waves in the jugular venous pulse are a clinical sign of moderate or severe tricuspid regurgitation. Shapira et al., Evaluation of tricuspid regurgitation severity: echocardiographic and clinical correlation, 1998 <https://pubmed.ncbi.nlm.nih.gov/9657405/>
+- Image from rad1-2612270049603-043: Image: Nkoke C et al. (2022), CC BY, via PubMed Central (PMC9250667). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9250667>. Published caption: "transthoracic echocardiography showing severe tricuspid regurgitation on apical four chamber view"
+
+## step1-26122704013e0273-13
+- The murmur of mitral regurgitation grows louder with handgrip and during transient arterial occlusion. Lembo et al., Bedside diagnosis of systolic murmurs, N Engl J Med 1988 <https://pubmed.ncbi.nlm.nih.gov/2897627/>
+- Image from rad1-2612270122d52-098: Image: Wallis J et al. (2022), CC BY, via PubMed Central (PMC9564693). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9564693>. Published caption: "Transesophageal echocardiogram in color Doppler mode demonstrating mitral valve regurgitation."
+
+## step1-26122704019e634f-05
+- A dual-chamber (DDD) pacemaker can deliver an atrial spike and then, at the end of the programmed atrioventricular interval, a ventricular spike. Carbone V et al. Competitive pacing in a patient with DDD pacemaker. G Ital Cardiol 2008 <https://pubmed.ncbi.nlm.nih.gov/19058670/>
+- Image from rad1-26122701104e8-002: Image: Faraj R et al. (2022), CC BY, via PubMed Central (PMC9210766). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210766>. Published caption: "A transvenous dual-chamber permanent pacemaker implanted through the right subclavian vein"
+
+## step1-26122704019e634f-10
+- Loss of the leftward flow made by cilia at the embryonic node is a major cause of left-right placement defects. Recessive DNAH9 Loss-of-Function Mutations Cause Laterality Defects and Subtle Respiratory Ciliary-Beating Defects <https://pubmed.ncbi.nlm.nih.gov/30471718/>
+- Image from rad1-2612270004f09-076: Image: Kasai Y et al. (2021), CC BY, via PubMed Central (PMC7981727). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7981727>. Published caption: "Chest radiograph shows cardiac apex points to the right, indicating situs inversus totalis. Insertable cardiac monitor can be seen in the right margin of the 3rd to 6th intercostal sternum along the long axis shadow of the heart"
+
+## step1-26122704019e634f-11
+- In dextrocardia the P wave is inverted in lead I. Ogunlade et al., The role of electrocardiogram in the diagnosis of dextrocardia, J Med Case Rep 2015 <https://pubmed.ncbi.nlm.nih.gov/26411880/>
+- Image from rad1-261226182224c-097: Image: Karki S et al. (2022), CC BY, via PubMed Central (PMC9200005). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9200005>. Published caption: "Chest X-ray showing dextrocardia."
+
+## step1-26122704019e634f-14
+- A persistent left superior vena cava forms when the left anterior cardinal vein does not regress into the ligament of Marshall. Persistent Left-Sided Superior Vena Cava: A Case Report <https://pubmed.ncbi.nlm.nih.gov/39328610/>
+- Image from rad1-261227004912c-057: Image: Antonelli D et al. (2007), CC BY, via PubMed Central (PMC2018737). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2018737>. Published caption: "AP projection: the left ventricular lead runs via the PLSVC - coronary sinus to the postero lateral vein."
+
+## step1-26122704019e634f-09
+- Reversible T-wave inversion with a prolonged corrected QT interval is a characteristic ECG feature of takotsubo syndrome. Y-Hassan S. The pathogenesis of reversible T-wave inversions. Int J Cardiol 2015 <https://pubmed.ncbi.nlm.nih.gov/25981361/>
+- Image from rad1-26122701481a3-065: Image: Al-Tkrit A et al. (2020), CC BY, via PubMed Central (PMC7714725). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7714725>. Published caption: "Coronary angiogram showing apical ballooning."
+
+## step1-26122704019e634f-13
+- The left brachiocephalic vein develops in the eighth week from the anastomosis between the two precardinal (anterior cardinal) veins. Dong et al. MR imaging of subaortic and retroesophageal anomalous courses of the left brachiocephalic vein in the fetus <https://pmc.ncbi.nlm.nih.gov/articles/PMC6170443/>
+- Image from rad1-2612261621f7b-051: Image: Skandalou EI et al. (2017), CC BY, via PubMed Central (PMC5671706). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5671706>. Published caption: "Vascular access angiography: stenosis of the left brachiocephalic vein close to the superior vena cava."
+
+## step1-26122704019e634f-07
+- The celiac and superior mesenteric arteries come from persisting vitelline arteries, and incomplete regression of the links between them explains a hepatic artery that arises from the superior mesenteric artery. Walker, Mesenteric Vasculature and Collateral Pathways, 2009 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3036491>
+- Image from rad1-261227004912c-067: Image: Miyazaki M et al. (2011), CC BY, via PubMed Central (PMC3164626). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3164626>. Published caption: "Celiac angiogram showing the replaced left hepatic artery (arrow) arising from the left gastric artery."
+
+## step1-26122704019e634f-18
+- P pulmonale, a P wave of at least 2 mm in lead II, is a fairly specific but insensitive ECG sign of right atrial enlargement in patients with pulmonary hypertension. Allison JD et al. Correlation of right atrial enlargement on ECG to right atrial volume. J Electrocardiol 2017 <https://pubmed.ncbi.nlm.nih.gov/28511781/>
+- Image from rad1-2612262027b41-014: Image: Anzouan-Kacou JB et al. (2011), CC BY, via PubMed Central (PMC4007781). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4007781>. Published caption: "Chest radiography with a marked cardiomegaly suggesting massively dilated right atrium (RA). Cardio thoracic ratio was 89%."
+
+## step1-26122704019e634f-06
+- A leading hypothesis for takotsubo cardiomyopathy is that high circulating epinephrine switches beta-2 receptor signaling from Gs to Gi protein, which weakens contraction, most of all at the apex. Lyon AR et al. Stress (Takotsubo) cardiomyopathy: a novel pathophysiological hypothesis. Nat Clin Pract Cardiovasc Med 2008 <https://pubmed.ncbi.nlm.nih.gov/18094670/>
+- Image from rad1-2612270110f7f-090: Image: Jayawardena S et al. (2008), CC BY, via PubMed Central (PMC2503962). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2503962>. Published caption: "Left ventriculography during end-systole showing systolic dysfunction of the left ventricular apex and mid-ventricle, with hyperkinesis of the basal left ventricular segments (A). This finding on left ventriculography resembles the look of a Japanese takotsubo pot which was traditionally used for catching octopus."
+
+## step1-26122704017359ef-19
+- In Ebstein anomaly the tricuspid leaflets fail to delaminate from the underlying myocardium, which displaces the septal leaflet toward the apex. Ebstein Anomaly in the Adult Patient, Ann Thorac Surg (review) <https://pubmed.ncbi.nlm.nih.gov/32622490/>
+- Image from rad1-26122700274d4-018: Image: Kumar P et al. (2015), CC BY, via PubMed Central (PMC5295571). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295571>. Published caption: "Ebstein anomaly, 2.3 cm apical displacement of septal leaflet (arrow head showing STL, septal leaflet of TV) and massively dilated RA."
+
+## step1-26122704017359ef-03
+- Disturbed blood flow inside the developing heart, such as reduced flow through the mitral valve, is considered an important causal factor in the poor left heart growth of hypoplastic left heart syndrome. Rahman et al. Flow-Mediated Factors in the Pathogenesis of Hypoplastic Left Heart Syndrome. J Cardiovasc Dev Dis 2022 <https://pubmed.ncbi.nlm.nih.gov/35621865/>
+- Image from rad1-2612262125fd6-022: Image: Wenners A et al. (2013), CC BY, via PubMed Central (PMC3917422). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3917422>. Published caption: "Postnatal transthoracal echocardiography (four chamber view): severe hypoplasia of the left ventricle with endocardial fibroelastosis and hypoplasia of the left atrium are seen. Abbreviations: LA, Left atrium; LV, Left ventricle; RA, Right atrium; RV, Right ventricle."
+
+## step1-26122704017359ef-05
+- A pseudoaneurysm forms where blood leaks from an injured artery and is held by a wall of clotting products, unlike a true aneurysm, in which the vessel wall itself bulges. StatPearls, Pseudoaneurysm <https://www.ncbi.nlm.nih.gov/books/NBK542244/>
+- Image from rad1-2612261513248-004: Image: Gregory M et al. (2021), CC BY, via PubMed Central (PMC8390601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8390601>. Published caption: "Duplex ultrasound image of the pseudoaneurysm (*) arising from the radial artery (RA), in the transverse plane. The neck of the pseudoaneurysm (+) has no measurable length."
+
+## step1-26122704017359ef-07
+- Scimitar syndrome is a congenital anomaly in which some or all right pulmonary veins drain to the inferior vena cava or hepatic vein, with a small right lung. The role of advanced imaging in the diagnosis and management of scimitar syndrome in pediatric patients, 2026 <https://pubmed.ncbi.nlm.nih.gov/42094078/>
+- Image from rad1-2612270128a91-042: Image: Durongpisitkul K et al. (2022), CC BY, via PubMed Central (PMC9584733). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9584733>. Published caption: "Echocardiography showing a four-chamber view with partial anomalous right pulmonary venous drainage with blood flow from the right lower pulmonary vein to inferior vena cava. LA: left atrium; RA: right atrium; RPV: right pulmonary vein."
+
+## step1-26122704017359ef-16
+- Severe aortic regurgitation can cause an early diastolic decrescendo murmur at the left sternal border. Acute severe mitral and aortic regurgitation associated with adult-onset Still disease <https://pubmed.ncbi.nlm.nih.gov/43214849/>
+- Image from rad1-2612270021d9c-046: Image: Ghosh R et al. (2020), CC BY, via PubMed Central (PMC9297338). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297338>. Published caption: "Parasternal long axis view using color Doppler flow imaging of aortic valve showing severe aortic regurgitation with vena contract width of 7 mm"
+
+## step1-26122704017359ef-08
+- Severe mitral regurgitation can give a holosystolic murmur at the apex that radiates to the axilla. Papamanoli A et al. Streptococcus oralis MitraClip endocarditis: a case report <https://pubmed.ncbi.nlm.nih.gov/34454421/>
+- Image from rad1-2612270048b26-007: Image: Aknouk M et al. (2022), CC BY, via PubMed Central (PMC8860702). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8860702>. Published caption: "Mitral Regurgitation (two-chamber view on echocardiogram)"
+
+## step1-26122704017359ef-18
+- Double-chambered right ventricle is a rare congenital heart defect in which an anomalous muscle bundle is linked to obstruction inside the right ventricle. Yuan. Double-chambered Right Ventricle in Children. J Coll Physicians Surg Pak 2019 <https://pubmed.ncbi.nlm.nih.gov/31839094/>
+- Image from rad1-26122701105c1-096: Image: Bhambi NS et al. (2019), CC BY, via PubMed Central (PMC6510006). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6510006>. Published caption: "Transesophageal echocardiogram showing the right ventricle with a proximal chamber (PC) and distal chamber (DC) separated by a muscular band"
+
+## step1-26122704017359ef-11
+- In a left ventricular aneurysm, infarcted muscle is replaced by fibrous scar, which leads to a persistent paradoxical bulge of the wall. Wang et al., A case of giant left ventricular aneurysm resulting in LAD compression, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13039096/>
+- Image from rad1-261226182224c-065: Image: Arboix A et al. (2012), CC BY, via PubMed Central (PMC3394108). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3394108>. Published caption: "Transthoracic echocardiography shows a left ventricular aneurysm (VI) in a patient with history of acute myocardial infarction."
+
+## step1-26122704017359ef-10
+- In infective endocarditis, platelets, fibrin and circulating bacteria adhere to the damaged endocardium and build a germ-laden vegetation. He et al. Integrated plasma and vegetation proteomic characterization of infective endocarditis <https://pmc.ncbi.nlm.nih.gov/articles/PMC12125238/>
+- Endocarditis vegetations are built from platelets and fibrin with inflammatory cells. <https://pubmed.ncbi.nlm.nih.gov/16979032/>
+- Image from rad1-2612270122d52-076: Image: Katragadda S et al. (2022), CC BY, via PubMed Central (PMC9336115). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9336115>. Published caption: "Parasternal short axis view showing mitral valve vegetation (yellow arrow)"
+
+## step1-26122704015dc007-11
+- Aortic dissection commonly runs in the outer third of the aortic media. StatPearls: Aortic Dissection <https://www.ncbi.nlm.nih.gov/books/NBK441963/>
+- Image from rad1-2612262034a81-029: Image: Pfortmueller CA et al. (2014), CC BY, via PubMed Central (PMC4122413). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4122413>. Published caption: "52 year old man presenting with acute chest pain.Contrast enhanced CTA showed a type-b aortic dissection."
+
+## step1-26122704015dc007-12
+- Occlusion of the left anterior descending artery causes ST elevation in the precordial leads, with V1 to V4 involved. StatPearls: Anterior Myocardial Infarction <https://www.statpearls.com/point-of-care/695>
+- Image from rad1-2612261621f7b-054: Image: Wang G et al. (2021), CC BY, via PubMed Central (PMC8130404). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8130404>. Published caption: "Coronary angiography displays severe stenosis of the opening of the anterior descending artery"
+
+## step1-26122704015dc007-18
+- Amaurosis fugax is brief vision loss in one eye, most often caused by an embolus from the carotid artery on the same side. Amaurosis fugax: risk factors and prevalence of significant carotid stenosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC5096748/>
+- Image from rad1-2612262315cd8-012: Image: Mittal R et al. (2022), CC BY, via PubMed Central (PMC8957896). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8957896>. Published caption: "CT angiogram of the head and neck shows showing irregular calcified atherosclerotic plaques."
+
+## step1-26122704015dc007-10
+- In a series of left internal mammary artery bypass grafts, diffuse graft narrowing (string sign) was always associated with competitive flow. Kolozsvari et al. Various clinical scenarios leading to development of the string sign of the internal thoracic artery. J Cardiothorac Surg 2012 <https://pubmed.ncbi.nlm.nih.gov/22289632/>
+- Image from rad1-2612270055a38-058: Image: Kolozsvari R et al. (2012), CC BY, via PubMed Central (PMC3292475). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3292475>. Published caption: "String sign of the left internal mammary artery graft (black arrow)."
+
+## step1-26122704015dc007-08
+- In arterial thoracic outlet syndrome, emboli arising from a narrowed or aneurysmal subclavian artery cause symptoms of arterial ischemia. Sanders RJ et al. Diagnosis of thoracic outlet syndrome. J Vasc Surg 2007 <https://pubmed.ncbi.nlm.nih.gov/17826254/>
+- Image from rad1-2612270045296-080: Image: Gill I et al. (2013), CC BY, via PubMed Central (PMC4098608). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4098608>. Published caption: "Computed tomography angiography showing the medial clavicle (C) compressing the subclavian artery (S) with significantly reduced volume (arrow)"
+
+## step1-26122704015dc007-14
+- Deep vein thrombosis typically results from Virchow's triad of venous stasis, hypercoagulability and endothelial injury. Albaraq and Hamam, Extensive Iliofemoral Deep Vein Thrombosis, 2026 <https://pmc.ncbi.nlm.nih.gov/articles/PMC13560896/>
+- Image from rad1-2612262024b44-042: Image: Badesha AS et al. (2021), CC BY, via PubMed Central (PMC8460557). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8460557>. Published caption: "Scan on admission – CT venogram (coronal view)White arrow: thrombus in the left common iliac vein; black arrow: patent right common iliac vein"
+
+## step1-261227040134e971-02
+- A left-to-right shunt through a patent ductus arteriosus, driven by the pressure difference between the aorta and the pulmonary artery, causes too much blood flow to the lungs. Backes et al., Patent Ductus Arteriosus: A Contemporary Perspective (PMC9496432) <https://pmc.ncbi.nlm.nih.gov/articles/PMC9496432/>
+- Image from rad1-2612270122988-013: Image: Lee D et al. (2021), CC BY, via PubMed Central (PMC8396283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8396283>. Published caption: "A case of PDA in a 56 -year-old female patient (group 2) missed on both the initial CT report and by the two blind readers. On axial post-contrast images with 3 mm slice-thickness at the level of tracheal carina, a small linear enhancing structure (arrow) connecting the left main pulmonary artery (P) and aortic isthmus (A) is subtly noted, but was missed on the initial CT reading."
+
+## step1-261227040134e971-12
+- Mural thrombus of the aorta is a source of arterial embolism, and most patients in one series presented with acute lower limb ischemia. Primary Aortic Mural Thrombus: Clinical Presentation, Embolization Patterns, and Early Outcomes <https://pubmed.ncbi.nlm.nih.gov/42562225/>
+- Image from rad1-2612262124a08-037: Image: Aslam H et al. (2022), CC BY, via PubMed Central (PMC8918115). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918115>. Published caption: "CT abdomen showing thrombus along the wall of abdominal aorta."
+
+## step1-261227040134e971-18
+- Medial hypertrophy and intimal thickening of the pulmonary arteries are seen in pulmonary hypertension. Pulmonary vascular alterations in explanted lung after transplantation <https://pubmed.ncbi.nlm.nih.gov/34706520/>
+- Image from rad1-2612262246b51-037: Image: Baratella E et al. (2021), CC BY, via PubMed Central (PMC7813732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7813732>. Published caption: "Pulmonary hypertension: the main pulmonary arterial diameter measured at the level of its bifurcation on the axial CT scan is 38 mm and the ratio of the diameter of the main pulmonary artery to the diameter of the ascending aorta is greater than 1:1"
+
+## step1-261227040134e971-17
+- In a pulmonary artery sling the left pulmonary artery arises from the right pulmonary artery and runs between the trachea and esophagus, which compresses the airway. Liu et al., Surgical management of pulmonary artery sling, 2024 <https://pubmed.ncbi.nlm.nih.gov/39095976/>
+- Image from rad1-2612270055545-001: Image: Mok Q (2017), CC BY, via PubMed Central (PMC5371593). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5371593>. Published caption: "CT angiogram showing left pulmonary artery sling."
+
+## step1-261227040134e971-01
+- False aneurysms of the thoracic aorta have fewer than three wall layers and are contained by the adventitia or periadventitial tissue. Agarwal PP et al. Multidetector CT of thoracic aortic aneurysms <https://pubmed.ncbi.nlm.nih.gov/19325064/>
+- Image from rad1-2612262132f08-026: Image: Rajiah P (2013), CC BY, via PubMed Central (PMC3874367). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3874367>. Published caption: "Pseudoaneurysm—coronal reconstructed CT image in a 53-year-old male following aortic surgery shows a pseudoaneurysm with narrow neck originating from the lateral aspect of the ascending aorta."
+
+## step1-261227040134e971-08
+- The inner germinal membrane of a hydatid cyst produces brood capsules that contain protoscolices. Human Echinococcosis: A Neglected Disease (PMC2939407) <https://pmc.ncbi.nlm.nih.gov/articles/PMC2939407/>
+- Image from rad1-26122621262b3-075: Image: Şimşek S et al. (2022), CC BY, via PubMed Central (PMC8993172). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8993172>. Published caption: "A 32-year-old female patient with a hydatid cyst of unknown origin. Contrast-enhanced CT of the chest, showing a lesion consistent with a hydatid cyst in the left ventricular apex (arrow)."
+
+## step1-261227040134e971-13
+- A pseudoaneurysm of the aortic arch can compress the left recurrent laryngeal nerve and cause hoarseness. Aortic Pseudoaneurysm-Related Acute Ortner's Syndrome Presenting as Sudden Hoarseness (PMC11332956) <https://pmc.ncbi.nlm.nih.gov/articles/PMC11332956/>
+- Image from rad1-2612261513248-072: Image: Gomibuchi T et al. (2015), CC BY, via PubMed Central (PMC4635580). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4635580>. Published caption: "Dye stains are found inside the pseudoaneurysm of the aortic arch"
+
+## step1-261227040134e971-00
+- Histology of a giant left ventricular lipoma showed mature adipocytes with some trapped heart muscle cells. Giant Intracardiac Lipoma: A Case Report and the Role of Multimodality Cardiac Imaging <https://pmc.ncbi.nlm.nih.gov/articles/PMC9595577/>
+- Image from rad1-2612261815c73-067: Image: Langenaeken T et al. (2021), CC BY, via PubMed Central (PMC8335990). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8335990>. Published caption: "CT image of the LV lipoma"
+
+## step1-261227040134e971-06
+- A large coronary arteriovenous fistula causes a continuous murmur because blood flows through it in both systole and diastole. Coronary Arteriovenous Fistulae: A Review. Int J Angiol 2014 <https://pmc.ncbi.nlm.nih.gov/articles/PMC4051882/>
+- Image from rad1-26122700211e5-022: Image: Ali A et al. (2016), CC BY, via PubMed Central (PMC6243370). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6243370>. Published caption: "Coronal image demonstrating the communication between the fistula and the pulmonary trunk (white arrow) just above the pulmonary valve (black arrow) and the communicating vessel (red arrows) extending to the right coronary artery."
+
+## step1-261227040134e971-05
+- The mill-wheel murmur of pneumopericardium is a churning or splashing sound made as the heart beats in a sac that holds air and fluid. Tension Pneumopericardium after Pericardiocentesis <https://pmc.ncbi.nlm.nih.gov/articles/PMC4779876/>
+- Image from rad1-26122702027e8-094: Image: Adhikary AB et al. (2021), CC BY, via PubMed Central (PMC8473938). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8473938>. Published caption: "CASE 12: pneumopericardium on CT image"
+
+## step1-2612270401e3b31c-07
+- In moderate or severe coarctation, pulses in the legs may be faint or absent, with higher blood pressure in the arms than in the legs. Coarctation of the Aorta: Modern Paradigms across the Lifespan <https://pmc.ncbi.nlm.nih.gov/articles/PMC10530495/>
+- Image from rad1-2612270021c89-010: Image: Levene R et al. (2018), CC BY, via PubMed Central (PMC5840949). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5840949>. Published caption: "Color Doppler showing narrowing (arrow) with marked flow acceleration in descending aorta. AAo: ascending aorta; DAo: descending aorta."
+
+## step1-2612270401e3b31c-10
+- Aortic dissection commonly runs in the outer third of the aortic media. StatPearls: Aortic Dissection <https://www.ncbi.nlm.nih.gov/books/NBK441963/>
+- Image from rad1-2612262135cc8-069: Image: Dwyer KH et al. (2017), CC BY, via PubMed Central (PMC5965237). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5965237>. Published caption: "Suprasternal notch short-axis view performed on point-of-care ultrasound in elderly patient presenting to the emergency department after a syncopal event; aortic arch (arrow) with dissection flap (stars)."
+
+## step1-2612270401e3b31c-03
+- Blood passes from the left atrium through the mitral valve into the left ventricle. StatPearls chapter NBK470256, heart anatomy <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-2612261925fa9-053: Image: Gu ZC et al. (2018), CC BY, via PubMed Central (PMC5962821). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5962821>. Published caption: "Transesophageal echocardiogram showed the large left atrial thrombus."
+
+## step1-2612270401e3b31c-12
+- Severe aortic stenosis can give a systolic crescendo-decrescendo murmur that radiates to the carotids. Beyond Acquired Von Willebrand Deficiency: Exploring Alternative Mechanisms of Heyde's Syndrome (PMC10404466) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10404466/>
+- Image from rad1-2612261513248-087: Image: Kagalwalla M et al. (2017), CC BY, via PubMed Central (PMC5493466). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5493466>. Published caption: "Transthoracic echocardiogram (parasternal long axis view) showing severe aortic stenosis (arrow)RV - right ventricle, LV - left ventricle, Ao - aorta, LA - left atrium."
+
+## step1-2612270401e3b31c-05
+- The holosystolic murmur of tricuspid regurgitation grows louder on inspiration, because lower chest pressure draws more blood back to the right side of the heart. Professor Dr. José Manuel Rivero Carvallo: a universal and Mexican giant of cardiovascular semiology (PMC10161811) <https://pmc.ncbi.nlm.nih.gov/articles/PMC10161811/>
+- Image from rad1-261227002793e-083: Image: Nwokediuko SC et al. (2010), CC BY, via PubMed Central (PMC5139840). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5139840>. Published caption: "Two dimensional echocardiography showed a hyperactive, dilated right ventricle with rigid immobile tricuspid valve leaflets and moderately severe tricuspid regurgitation, dilated right atrium and normal aortic and pulmonary valves."
+
+## step1-2612270401e3b31c-01
+- The aortic valve opens and closes to keep blood flowing one way, from the left ventricle to the aorta. Bäck M et al. Biomechanical factors in the biology of aortic wall and aortic valve diseases <https://pubmed.ncbi.nlm.nih.gov/23459103/>
+- Image from rad1-2612270042b20-050: Image: Mishra K et al. (2021), CC BY, via PubMed Central (PMC8369973). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369973>. Published caption: "Mid Esophageal Long Axis View at Zero Degrees of Aortic Valve Vegetation."
+
+## step1-2612270401e3b31c-09
+- Venous gas emboli are often seen in divers, even when they follow proper decompression procedures. Diving-induced venous gas emboli do not increase pulmonary artery pressure <https://pubmed.ncbi.nlm.nih.gov/16158366/>
+- Image from rad1-26122621274b9-038: Image: Karimpour K et al. (2022), CC BY, via PubMed Central (PMC9222333). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9222333>. Published caption: "Example frame from four-chamber trans-thoracic echocardiography showing venous gas emboli circulating in the right atrium and ventricle. These appear as bright spots against the dark background that is the blood inside the chambers. The dashed ellipse outlines the venous chambers where venous gas emboli are typically seen when present."
+
+## step1-2612270401eff2aa-10
+- A left inferior vena cava is mainly caused by disappearance of the right supracardinal vein and persistence of the left one. Yano et al., A case of left inferior vena cava <https://pubmed.ncbi.nlm.nih.gov/11806147/>
+- Image from rad1-2612270034f1f-024: Image: Szary C et al. (2021), CC BY, via PubMed Central (PMC7865955). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7865955>. Published caption: "The coronal plane of a CT-V scan in a patient with left-sided inferior vena cava (IVC)."
+
+## step1-2612270401eff2aa-08
+- Relative stasis in the left atrial appendage, due to its shape and the trabeculations within it, is thought to play a major role in clot formation there. Left atrial appendage: structure, function, and role in thromboembolism <https://pmc.ncbi.nlm.nih.gov/articles/PMC1760793/>
+- Image from rad1-26122615209e0-039: Image: Rivera-Morales MD et al. (2021), CC BY, via PubMed Central (PMC8449517). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449517>. Published caption: "Computed tomography pulmonary angiography showing a left atrial appendage thrombus (yellow arrow)."
+
+## step1-2612270401eff2aa-18
+- Antero-cephalad deviation of the outlet septum leads to a subaortic malalignment ventricular septal defect. Wallet et al., Ventricular septal defect characteristics and septal anatomical isthmuses, 2024 <https://pmc.ncbi.nlm.nih.gov/articles/PMC11646654/>
+- Image from rad1-261227012805a-055: Image: Kulkarni DV et al. (2014), CC BY, via PubMed Central (PMC4279784). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4279784>. Published caption: "Coronal CT pulmonary angiography reveals a large subaortic VSD with overriding of the aorta (thick arrow)."
+
+## step1-2612270401eff2aa-17
+- A mycotic pseudoaneurysm is an infectious arteritis that destroys the arterial wall and leaves a saccular outpouching joined to the lumen. Sharma PK et al. Mycotic (Infected) Pseudoaneurysm, a Diagnostic Challenge - Case Series <https://pubmed.ncbi.nlm.nih.gov/33408961/>
+- Image from rad1-26122616178d9-004: Image: Azhar AS et al. (2016), CC BY, via PubMed Central (PMC5078629). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5078629>. Published caption: "Coronal maximum intensity projection computed tomography of the aorta (Ao) showing a paravalvular mycotic pseudoaneurysm stemming from the aortic root (arrow)."
+
+## step1-2612270401eff2aa-11
+- When the heart herniates through a pericardial tear, the edges of the tear can strangulate it and cause sudden cardiac failure. Fasol et al., Traumatic herniation of the heart into the right pleura <https://pubmed.ncbi.nlm.nih.gov/2291239/>
+- Image from rad1-261226215676c-084: Image: Glotzer OS et al. (2014), CC BY, via PubMed Central (PMC4145743). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4145743>. Published caption: "This CT study was performed shortly after arrival to the emergency room and shows the pericardium in an unnatural shape with the left ventricle herniating through the tear that runs vertically up the lateral aspect of the sac (white arrows)."
+
+## step1-2612270401eff2aa-06
+- Left ventricular free wall rupture is often fatal because blood fills the pericardium and causes tamponade. Self-limiting left ventricular wall rupture following myocardial infarction: case report and literature review <https://pubmed.ncbi.nlm.nih.gov/24783477/>
+- Image from rad1-2612262037211-086: Image: Ramirez Damera R et al. (2022), CC BY, via PubMed Central (PMC8994673). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8994673>. Published caption: "Coronal view of computed tomography with angiography of the chest showing a ventricular free wall rupture with extravasation of contrast from the left ventricle to the pericardial space (red arrow)."
+
+## step1-2612270401504fb9-18
+- Trauma and inflammation from central vein catheters, and pacemaker or defibrillator wires, are thought to cause small clots, intimal hyperplasia and a fibrotic response that narrow the vein. Agarwal AK, Central vein stenosis: current concepts, Adv Chronic Kidney Dis 2009 <https://pubmed.ncbi.nlm.nih.gov/19695504/>
+- Image from rad1-2612262215b45-031: Image: Timal RJ et al. (2022), CC BY, via PubMed Central (PMC9401088). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9401088>. Published caption: "Venography: Patient (ICD 195) undergoing venography at follow-up.* Implantable cardioverter-defibrillator; black arrow: right atrial and right ventricular leads;+ indicates extensive collateral veins; white arrow: central vein stenosis."
+
+## step1-2612270401504fb9-05
+- A pulmonary arteriovenous malformation connects a pulmonary artery to a pulmonary vein, bypasses the capillary bed and causes a right-to-left shunt. Pulmonary arteriovenous malformations, review <https://pubmed.ncbi.nlm.nih.gov/24008954/>
+- Image from rad1-2612270021e10-032: Image: McFarland JR et al. (2020), CC BY, via PubMed Central (PMC7500744). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7500744>. Published caption: "Pulmonary Arteriogram Showing Three Separate AVMs and Respective Supplying Arterial BranchesThe initial arteriogram from the main pulmonary artery demonstrates three separate AVMs in the medial segment of the right middle lobe, a lateral segment of the left lower lobe, and an anteromedial segment of the left lower lobe (red circles). The two larger AVMs correlated with the observed findings on the initial CT of the chest. An occult AVM (red circle, bottom right of image) was only definitively visualized on CT of the chest, after meticulous retrospective analysis. The yellow arrows demonstrate the pulmonary artery branches that supply the identified AVMs. The blue arrows show the sheath accessing the main pulmonary artery, with the tip of the wire displayed by the purple arrow. The trachea can be seen outlined in black for visual reference."
+
+## step1-2612270401504fb9-08
+- The axillary artery is the continuation of the subclavian artery and runs from the outer border of the first rib to the lower border of the teres major. Unusual branching pattern of axillary artery associated with the high origin of ulnar artery, 2013 <https://pubmed.ncbi.nlm.nih.gov/23919202/>
+- Image from rad1-2612261620821-007: Image: Bravman JT et al. (2008), CC BY, via PubMed Central (PMC2637899). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2637899>. Published caption: "Same case as in figure 1. Angiography demonstrates a traumatic axillary artery pseudoaneurysm (arrow)."
+
+## step1-2612270401504fb9-00
+- Thrombi formed in rapid flow in the heart, aorta or veins typically show layers of platelets, fibrin and red cells, called lines of Zahn. Yun et al., Thrombus composition and distribution patterns in acute ischemic stroke, 2025 <https://pmc.ncbi.nlm.nih.gov/articles/PMC12358443/>
+- Image from rad1-26122619297a9-033: Image: Goedemé J et al. (2021), CC BY, via PubMed Central (PMC8489990). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8489990>. Published caption: "Sagittal reformatted arterial-phase chest computed tomography scan centered on the thoracic aorta. The floating thrombus can be delineated in the aortic arch, distal from the origin of the left subclavian artery."
+
+## step1-2612270401504fb9-19
+- The circumflex artery runs in the left atrioventricular groove and gives off the obtuse marginal branches. Comprehensive Review of Coronary Artery Anatomy Relevant to Cardiac Surgery <https://pmc.ncbi.nlm.nih.gov/articles/PMC12060931/>
+- Image from rad1-261226182996d-096: Image: Khan Z et al. (2022), CC BY, via PubMed Central (PMC9286320). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9286320>. Published caption: "Severe stenosis at the level of ostium in the obtuse marginal branch of the left circumflex artery"
+
+## step1-2612270401504fb9-11
+- The common hepatic artery divides into the gastroduodenal artery and the proper hepatic artery, which continues toward the liver. McDaniel et al., The Absence of a Proper Hepatic Artery, Am J Case Rep 2022 <https://pubmed.ncbi.nlm.nih.gov/35702000/>
+- Image from rad1-2612262156138-035: Image: Samaras P et al. (2008), CC BY, via PubMed Central (PMC2478651). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2478651>. Published caption: "Celiac angiogram. The celiac angiogram shows a pseudoaneurysm (arrow) of the proper hepatic artery located next to the origin of the gastroduodenal artery, which is occluded by the chemotherapy infusion catheter (arrowheads). The right hepatic artery is missing after hemihepatectomy."
+
+## step1-2612270401504fb9-04
+- Specimens of thoracic aortic aneurysms show medial degeneration, which includes elastic fiber fragmentation and buildup of mucoid extracellular matrix. Insights From the Histopathologic Analysis of Acquired and Genetic Thoracic Aortic Aneurysms and Dissections <https://pubmed.ncbi.nlm.nih.gov/38345902/>
+- Image from rad1-2612261616ac3-081: Image: Shah SH et al. (2021), CC BY, via PubMed Central (PMC8598312). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8598312>. Published caption: "Coronary angiogram showing giant calcified ascending aortic aneurysm."
+
+## step1-2612270401504fb9-01
+- An aneurysm is a disease of the arterial media in which proteases, including matrix metalloproteinases, destroy matrix proteins, especially elastin. Physiopathology of aortic aneurysm (review, PubMed 12107925) <https://pubmed.ncbi.nlm.nih.gov/12107925/>
+- Image from rad1-2612262027b41-023: Image: Swed S et al. (2021), CC BY, via PubMed Central (PMC8449019). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8449019>. Published caption: "Multislice CT scan showing the dimensions of the aneurysm; 13 × 8 cm."
+
+## step1-2612270401504fb9-10
+- When a major coronary artery is blocked, a steep pressure gradient across preexisting anastomoses raises flow and shear stress in them, so collaterals grow. The collateral circulation of the heart, BMC Medicine 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3689049/>
+- Image from rad1-26122700552ed-073: Image: Mohmand B et al. (2021), CC BY, via PubMed Central (PMC8051553). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8051553>. Published caption: "Well-established collateral arteries from right coronary artery supplying the midsegment of the left anterior descending artery"
+
+## step1-2612270401940f0c-01
+- The right coronary artery and its branches supply the right atrium, the right ventricle and the inferior wall of the left ventricle. StatPearls: Anatomy, Thorax, Heart <https://www.ncbi.nlm.nih.gov/books/NBK470256/>
+- Image from rad1-26122621150eb-029: Image: Obagi A et al. (2021), CC BY, via PubMed Central (PMC8255049). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8255049>. Published caption: "AP/LAO view showing 100% occlusion mid-RCA (arrow)AP: anterior-posterior; LAO: left anterior oblique; RCA: right coronary artery"
+
+## step1-2612270401940f0c-07
+- The arteries to the lateral medulla usually arise from the vertebral artery and the posterior inferior cerebellar artery. Djukic et al., Medullary branches of the vertebral artery, Acta Neurochir 2023 <https://pubmed.ncbi.nlm.nih.gov/37162608/>
+- Image from rad1-261227002793e-038: Image: Ryabtsev B et al. (2020), CC BY, via PubMed Central (PMC7676773). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7676773>. Published caption: "Axial computed tomography image showing decreased vertebral artery flow bilaterally at the level of the third cervical vertebra."
+
+## step1-2612270401940f0c-04
+- Apical ballooning syndrome is a reversible cardiomyopathy: the mid and apical left ventricle moves poorly without obstructive coronary lesions, and nearly all patients recover quickly. Prasad et al., Apical ballooning syndrome, Am Heart J 2008 <https://pubmed.ncbi.nlm.nih.gov/18294473/>
+- Image from rad1-2612270035faf-024: Image: Sabzwari SRA et al. (2018), CC BY, via PubMed Central (PMC6075635). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6075635>. Published caption: "Left ventriculogram showing apical ballooning (red line)."
+
+## step1-2612270401940f0c-02
+- Advanced aortoiliac occlusive disease may cause claudication of the buttocks and thighs, erectile dysfunction and weak or absent femoral pulses on both sides. Initial Management and Recognition of Aortoiliac Occlusive Disease, A Case Report, 2023 <https://pubmed.ncbi.nlm.nih.gov/37483394/>
+- Image from rad1-26122620151fe-016: Image: Tigkiropoulos K et al. (2018), CC BY, via PubMed Central (PMC5952497). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5952497>. Published caption: "CT angiography depicted occlusion of infrarenal aorta and aortoiliac bifurcation."
+
+## step1-2612270401940f0c-00
+- Obstruction of the pulmonary arteries creates dead space ventilation, because alveolar ventilation exceeds capillary blood flow. Pulmonary embolism (PMC3665123) <https://pmc.ncbi.nlm.nih.gov/articles/PMC3665123/>
+- Image from rad1-26122616126cf-067: Image: Alipourparsa S et al. (2014), CC BY, via PubMed Central (PMC4124836). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4124836>. Published caption: "Selective pulmonary angiography revealed proximal occlusion of right pulmonary."
+
+## step1-2612270401940f0c-15
+- When a major coronary artery is blocked, a steep pressure gradient across preexisting anastomoses raises flow and shear stress in them, so collaterals grow. The collateral circulation of the heart, BMC Medicine 2013 <https://pmc.ncbi.nlm.nih.gov/articles/PMC3689049/>
+- Image from rad1-2612262355530-044: Image: Hohri Y et al. (2022), CC BY, via PubMed Central (PMC9387505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9387505>. Published caption: "Results of preoperative coronary angiography in Case 4. The left coronary artery could not be catheterized directly because the left main coronary artery was occluded. When we catheterized the right coronary artery, the left coronary artery was lightly contrasted. LCA: left coronary artery."
+
+## step1-2612270401940f0c-11
+- A coronary arteriovenous fistula sends coronary blood into a low-pressure structure, bypassing the myocardial capillaries and causing coronary steal. StatPearls: Coronary Arteriovenous Fistula <https://www.statpearls.com/point-of-care/86596>
+- Image from rad1-2612262027b41-016: Image: An X et al. (2021), CC BY, via PubMed Central (PMC8176730). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8176730>. Published caption: "Coronary angiography identified a coronary artery to pulmonary artery fistula with giant aneurysmal dilation through Left Anterior Oblique angulation"
+
+## step1-261227040177388f-02
+- An aortoenteric fistula is a communication between the aorta and nearby bowel and often causes severe gastrointestinal bleeding. Recurrent aortoduodenal fistula <https://pubmed.ncbi.nlm.nih.gov/21269799/>
+- Image from rad1-2612270148d27-019: Image: Ichita C et al. (2021), CC BY, via PubMed Central (PMC7851914). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7851914>. Published caption: "Contrast computed tomography image after an upper endoscopy (case 5). Arrow (solid red)/arrowhead (red): extravascular leakage from the aorta to the duodenum is observed. Arrow (dotted orange): image of air seen in the aorta"
+
+## step1-261227040177388f-00
+- The superior vena cava forms from the proximal right anterior cardinal vein, the right common cardinal vein and the right sinus venosus horn. Developmental anomalies of the superior vena cava and its tributaries <https://pmc.ncbi.nlm.nih.gov/articles/PMC7934304/>
+- Image from rad1-2612262237589-060: Image: Bisbee CA et al. (2022), CC BY, via PubMed Central (PMC9302553). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9302553>. Published caption: "Axial view of a CT chest showing an eccentric, partially calcified, hypodense nodule (1.1 x 1.4 cm, white arrow) abutting and encroaching into the lower SVCCT: Computed Tomography, SVC: Superior Vena Cava"
+
+## step1-261227040177388f-03
+- A left atrial myxoma can cause a tumor plop, a low-pitched sound early in diastole just after S2. Incidental Finding of an Exceptionally Large Left Atrial Myxoma, Cureus <https://pmc.ncbi.nlm.nih.gov/articles/PMC8523365/>
+- Image from rad1-2612262124fa1-033: Image: Kuchynka P et al. (2015), CC BY, via PubMed Central (PMC4508386). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4508386>. Published caption: "Contrast-enhanced CT image depicting left atrial myxoma attached to the interatrial septum."
+
+## step1-261227040177388f-06
+- A right-sided aorta with an aberrant left subclavian artery indicates regression of the left fourth aortic arch in the embryo. Hua et al., Successful Prediction of a Left Nonrecurrent Laryngeal Nerve in a Patient With Right-Sided Aorta, Ann Otol Rhinol Laryngol 2018 <https://pubmed.ncbi.nlm.nih.gov/29199443/>
+- Image from rad1-26122700353e0-035: Image: Tapia GP et al. (2015), CC BY, via PubMed Central (PMC4603058). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4603058>. Published caption: "CT scan image. Axial view. RALS. (Blue arrow, aberrant left subclavian artery; red arrow, trachea; yellow arrow, right aortic arch.) CT = computed tomography, RALS = right aortic arch with aberrant left subclavian artery."
+
+## step1-261227040177388f-11
+- Atherosclerosis starts with endothelial dysfunction and retention of LDL in the arterial intima. Pathophysiology of Atherosclerosis <https://pmc.ncbi.nlm.nih.gov/articles/PMC8954705/>
+- Image from rad1-26122701049c3-013: Image: Yongguang G et al. (2022), CC BY, via PubMed Central (PMC8933876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933876>. Published caption: "CCTA and curved planar reconstruction results. An atherosclerotic plaque was indicated by red arrow"
+
+## step1-261227040177388f-08
+- Floating aortic thrombus is thought to arise from the parts of Virchow's triad: endothelial injury, hypercoagulability and abnormal flow. Floating Thrombus on the Ascending Aorta and/or Aortic Arch: Two Case Reports and a Literature Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC12295192/>
+- Image from rad1-26122616178d9-026: Image: Yet Kwong Horman J et al. (2022), CC BY, via PubMed Central (PMC8944936). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8944936>. Published caption: "CT angiography of the ascending aorta with the white arrowing pointing at the large 15mm free-floating thrombus"
+
+## step1-261227040177388f-19
+- Nutcracker syndrome is compression of the left renal vein, most often between the aorta and the superior mesenteric artery, and its symptoms include hematuria. Gulleroglu et al., Nutcracker syndrome, World J Nephrol 2014 <https://pubmed.ncbi.nlm.nih.gov/25374822/>
+- Image from rad1-2612262315cd8-054: Image: Agarwal A et al. (2021), CC BY, via PubMed Central (PMC8364742). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8364742>. Published caption: "Sagittal CECT shows the aortomesenteric angle (green lines) of 11 degrees. Note resultant compression of the LRV (yellow arrow) between the aorta (1) and the SMA (2).CECT - Contrast-enhanced computed tomography; LRV - left renal vein; SMA - superior mesenteric artery"
+
+## step1-261227040177388f-14
+- The descending aorta forms from the midline dorsal aorta, made when the paired dorsal aortae fuse in the fourth week. Thoracic Aorta: Anatomy and Pathology <https://pmc.ncbi.nlm.nih.gov/articles/PMC10340427/>
+- Image from rad1-2612262156138-012: Image: Jadav RS et al. (2020), CC BY, via PubMed Central (PMC7449614). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7449614>. Published caption: "Abdominal CT scan with contrast. Coronal view: showing irregular noncalcified thrombus in the distal infrarenal segment of the vessel significantly narrowing the effective lumen of the abdominal aorta. CT: computed tomography"
+
+## step1-261227040177388f-17
+- Blockage of the superior vena cava raises venous pressure in the upper body and can cause swelling of the head, neck and arms. Lepper et al., Superior vena cava syndrome in thoracic malignancies <https://pubmed.ncbi.nlm.nih.gov/21276318/>
+- Image from rad1-2612261815c73-066: Image: Shaikh I et al. (2013), CC BY, via PubMed Central (PMC3806322). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3806322>. Published caption: "CT scan showing a thrombus extending from the internal jugular vein to the right atrium."
+
+## step1-261227040177388f-01
+- Cells of the first heart field form the linear heart tube and future left ventricle, and the second heart field gives the right ventricle, atria and outflow tract. Wnt/Ctnnb1 signaling and the mesenchymal precursor pools of the heart <https://pubmed.ncbi.nlm.nih.gov/22902180/>
+- Image from rad1-2612270003e25-040: Image: Bolaji T et al. (2022), CC BY, via PubMed Central (PMC9586743). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9586743>. Published caption: "Computed Tomography (CT) Chest Obtained on Post-Operative Day 1 Figure 2 shows Computed tomography (CT) chest obtained on post-operative day 1, revealing missile (see arrow) lodged in the epicardial wall of the right ventricular outflow tract."
+
+## step1-261227040177388f-05
+- False aneurysms of the thoracic aorta have fewer than three wall layers and are contained by the adventitia or periadventitial tissue. Agarwal PP et al. Multidetector CT of thoracic aortic aneurysms <https://pubmed.ncbi.nlm.nih.gov/19325064/>
+- Image from rad1-2612261625c75-043: Image: Durhan G et al. (2020), CC BY, via PubMed Central (PMC7658283). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7658283>. Published caption: "Axial chest CT image in the mediastinal window shows pseudoaneurysm formation and wall erosion in ascending aorta (red arrow)"

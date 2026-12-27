@@ -1,67 +1,84 @@
 {
  "run": "2612270401832423",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612261625c75-013": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-047": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-007": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-004": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-050": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-021": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-007": {
-   "status": "claimed"
-  },
   "rad1-2612270028b94-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270148932-087": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-100": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-056": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-094": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "perinephric stranding with no cause in the caption"
   },
   "rad1-2612262246b51-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-075": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-019": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "leaked contrast with no source given in the caption"
   },
   "rad1-2612270110f8b-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says air in the lumen, image shows gas in the wall"
+  },
+  "rad1-26122616126cf-007": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 29%"
+  },
+  "rad1-261227011001a-065": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: A stone lodges where a ureter narrows; A dense focus near the left distal ureter makes the ureteral stone option defensible"
+  },
+  "rad1-2612261625c75-013": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 38%"
+  },
+  "rad1-2612270129bb7-007": {
+   "status": "used",
+   "question": "step1-2612270401832423-06",
+   "fact": "fused-pelvic-kidneys-c97142"
+  },
+  "rad1-261227004211d-019": {
+   "status": "used",
+   "question": "step1-2612270401832423-18",
+   "fact": "urine-leak-from-the-kidney-f7e9e6"
+  },
+  "rad1-26122621582d0-014": {
+   "status": "used",
+   "question": "step1-2612270401832423-11",
+   "fact": "hydatid-cysts-of-the-liver-c139e1"
+  },
+  "rad1-2612270129bb7-040": {
+   "status": "used",
+   "question": "step1-2612270401832423-12",
+   "fact": "ureter-stone-add588"
+  },
+  "rad1-261226215690a-004": {
+   "status": "used",
+   "question": "step1-2612270401832423-03",
+   "fact": "polycystic-kidney-and-liver-disease-43c16f"
+  },
+  "rad1-2612270148932-087": {
+   "status": "used",
+   "question": "step1-2612270401832423-08",
+   "fact": "gas-in-the-kidneys-c62789"
+  },
+  "rad1-261226215690a-075": {
+   "status": "used",
+   "question": "step1-2612270401832423-15",
+   "fact": "retroperitoneal-fibrosis-7a3141"
+  },
+  "rad1-26122621582d0-056": {
+   "status": "used",
+   "question": "step1-2612270401832423-13",
+   "fact": "renal-replacement-lipomatosis-9688cf"
+  },
+  "rad1-26122621274b9-050": {
+   "status": "used",
+   "question": "step1-2612270401832423-04",
+   "fact": "abscess-in-the-back-muscles-fe8902"
+  },
+  "rad1-2612261621f7b-047": {
+   "status": "used",
+   "question": "step1-2612270401832423-01",
+   "fact": "hemorrhagic-adrenal-cyst-239cfd"
   }
  }
 }

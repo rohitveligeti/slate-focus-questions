@@ -1,67 +1,78 @@
 {
  "run": "2612270401504fb9",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-26122619297a9-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-023": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-011": {
-   "status": "claimed"
-  },
   "rad1-2612270122205-031": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-032": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-036": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-011": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-073": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-035": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "leak is a very small blush"
   },
   "rad1-2612270049603-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-073": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "no cause or named artery in the caption"
   },
   "rad1-2612262237589-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: External iliac artery; finding not visible; Arrows mark several vessels (common iliac, external iliac, distal artery), so the abnormal artery and its parent are ambiguous; The caption marks two diseased arteries, a severely stenosed left common iliac and an occluded left external iliac, so 'the abnormal one' is ambiguous: the parent of the common iliac is the aorta (not offered), "
+  },
+  "rad1-2612270122ba6-011": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612261630c29-081": {
+   "status": "failed",
+   "note": "text alone: right at 36% and 42%"
+  },
+  "rad1-2612261618136-040": {
+   "status": "failed",
+   "note": "tester chose Blood bypasses the lung capillaries; also defensible: Scar tissue thickens a vein's lining; finding not visible; A single catheter frame shows no recognizable lesion, so the diagnosis cannot be made from the image; text alone: right at 40% and 40%"
   },
   "rad1-2612262215b45-031": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401504fb9-18",
+   "fact": "central-vein-stenosis-affb93"
+  },
+  "rad1-2612270021e10-032": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-05",
+   "fact": "pulmonary-arteriovenous-malformation-3bf74c"
+  },
+  "rad1-2612261620821-007": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-08",
+   "fact": "pseudoaneurysm-of-the-axillary-artery-28b9da"
+  },
+  "rad1-26122619297a9-033": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-00",
+   "fact": "blood-clot-in-the-right-ventricle-a4c7d7"
   },
   "rad1-261226182996d-096": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401504fb9-19",
+   "fact": "circumflex-coronary-artery-fistula-44e396"
+  },
+  "rad1-2612262156138-035": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-11",
+   "fact": "hepatic-artery-pseudoaneurysm-fbb4b0"
+  },
+  "rad1-2612261616ac3-081": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-04",
+   "fact": "calcified-thoracic-aortic-aneurysm-5d7837"
+  },
+  "rad1-2612262027b41-023": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-01",
+   "fact": "large-partly-clotted-aneurysm-dcdbb3"
+  },
+  "rad1-26122700552ed-073": {
+   "status": "used",
+   "question": "step1-2612270401504fb9-10",
+   "fact": "coronary-collateral-vessels-d22308"
   }
  }
 }

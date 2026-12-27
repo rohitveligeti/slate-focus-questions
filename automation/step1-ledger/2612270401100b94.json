@@ -1,67 +1,62 @@
 {
  "run": "2612270401100b94",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-261227000374e-052": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-029": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-082": {
-   "status": "claimed"
-  },
   "rad1-2612261915812-057": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-082": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-011": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-078": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-041": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-029": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-056": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-029": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
   },
   "rad1-2612262041548-057": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Mucus built up behind a blocked opening"
   },
-  "rad1-2612262356905-009": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-037": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270148474-010": {
-   "status": "claimed"
-  },
-  "rad1-26122616126cf-078": {
-   "status": "claimed"
+  "rad1-261227011003d-082": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Mucus built up behind a blocked opening; finding not visible; Posterior ethmoid opacity can also be read as obstructed sinus or mucocele; no trauma in the stem and the fracture is subtle"
   },
   "rad1-26122621274b9-020": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 74; also defensible: Thyroglossal duct; finding not visible; Midline rim-enhancing neck collections are easily read as an infected thyroglossal duct cyst; the image does not clearly say which structure is meant"
+  },
+  "rad1-2612262157ca5-091": {
+   "status": "failed",
+   "note": "also defensible: Germinal centers full of B cells"
+  },
+  "rad1-2612262356905-009": {
+   "status": "used",
+   "question": "step1-2612270401100b94-13",
+   "fact": "papillary-thyroid-cancer-fd2462"
+  },
+  "rad1-26122617209fb-041": {
+   "status": "used",
+   "question": "step1-2612270401100b94-07",
+   "fact": "fractured-upper-molar-tooth-047e66"
+  },
+  "rad1-2612270003ea2-039": {
+   "status": "used",
+   "question": "step1-2612270401100b94-09",
+   "fact": "tonsillar-abscess-da5f7d"
+  },
+  "rad1-2612261915812-029": {
+   "status": "used",
+   "question": "step1-2612270401100b94-11",
+   "fact": "zygomatic-fracture-4ad97f"
+  },
+  "rad1-26122616178d9-078": {
+   "status": "used",
+   "question": "step1-2612270401100b94-06",
+   "fact": "axillary-lymph-node-3a9ad0"
+  },
+  "rad1-26122616126cf-078": {
+   "status": "used",
+   "question": "step1-2612270401100b94-18",
+   "fact": "material-filling-the-internal-jugular-ve-c270ca"
+  },
+  "rad1-261227000374e-052": {
+   "status": "used",
+   "question": "step1-2612270401100b94-00",
+   "fact": "swollen-parotid-glands-dc60d0"
   }
  }
 }

@@ -1,67 +1,92 @@
 {
  "run": "2612270401daf561",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
   "rad1-26122701049c3-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Hazy mesenteric fat, disease not named in the caption"
   },
   "rad1-2612270110f8b-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Loss of colon folds without a named disease"
   },
   "rad1-2612262355796-037": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-070": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-040": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-057": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-053": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-064": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Colon dilatation without a cause"
   },
   "rad1-2612270122205-096": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Duodenal inflammation without a cause"
   },
   "rad1-261227002243c-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-081": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-051": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-041": {
-   "status": "claimed"
-  },
-  "rad1-261226182173b-052": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Enlarged nodes without a cause"
   },
   "rad1-26122620291d5-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Colon wall edema without a cause"
+  },
+  "rad1-261227014804b-064": {
+   "status": "failed",
+   "note": "also defensible: Inflamed wall erodes into nearby gut"
+  },
+  "rad1-26122700211e5-070": {
+   "status": "failed",
+   "note": "tester chose Cellulose resists digestion and clumps; also defensible: Inflamed wall erodes into nearby gut; finding not visible"
+  },
+  "rad1-2612270003e25-038": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-261226182173b-052": {
+   "status": "failed",
+   "note": "also defensible: Inflamed wall erodes into nearby gut"
   },
   "rad1-2612261925fa9-038": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The explanation states \"a ventral hernia with a bowel perforation\", but the caption reports only a small amount of free air next to small bowel in the hernia with inflammatory changes; perforation is an inference and should be worded as suspected, not stated as the diagnosis."
+  },
+  "rad1-2612270034181-053": {
+   "status": "used",
+   "question": "step1-2612270401daf561-07",
+   "fact": "air-in-the-bile-ducts-f81d22"
+  },
+  "rad1-26122615209e0-041": {
+   "status": "used",
+   "question": "step1-2612270401daf561-16",
+   "fact": "splenomegaly-b75f8d"
+  },
+  "rad1-261226202563a-040": {
+   "status": "used",
+   "question": "step1-2612270401daf561-05",
+   "fact": "epiploic-appendagitis-6d3909"
+  },
+  "rad1-26122702027e8-078": {
+   "status": "used",
+   "question": "step1-2612270401daf561-09",
+   "fact": "cholecystoduodenal-fistula-b88c0b"
+  },
+  "rad1-2612262132f08-033": {
+   "status": "used",
+   "question": "step1-2612270401daf561-10",
+   "fact": "subcapsular-liver-hematoma-796a57"
+  },
+  "rad1-2612270055a38-081": {
+   "status": "used",
+   "question": "step1-2612270401daf561-13",
+   "fact": "active-abdominal-bleeding-bedffc"
+  },
+  "rad1-2612262020e1a-057": {
+   "status": "used",
+   "question": "step1-2612270401daf561-06",
+   "fact": "renal-cell-carcinoma-80d375"
   }
  }
 }

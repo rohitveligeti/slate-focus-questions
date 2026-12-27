@@ -1,67 +1,66 @@
 {
  "run": "261227040148f06a",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-261227012805a-046": {
-   "status": "claimed"
-  },
-  "rad1-26122700545a0-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-061": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-008": {
-   "status": "claimed"
-  },
   "rad1-2612270110410-083": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-099": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-066": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
   },
   "rad1-2612270110410-095": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose The dental lamina buds an extra germ; finding not visible; The main finding cannot be identified with confidence on this unmarked film, and fused teeth or an extra tooth could both be argued"
   },
-  "rad1-261227000371d-003": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-054": {
-   "status": "claimed"
+  "rad1-2612262333cd6-062": {
+   "status": "failed",
+   "note": "The caption reports only a radiolucent area in the crown of the molar, not caries; the explanation states \"This is tooth decay\", which goes beyond it, since pre-eruptive intracoronal resorption or a developmental enamel defect can look the same in a 9-year-old."
   },
   "rad1-261226232471b-004": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The image line puts the canine 'below the roots of the lower front teeth', which is the type 2 pattern, but the caption says type 4, in which the tooth lies below the apices of the opposite premolars or molars (Mupparapu classification, PMC8601488)."
+  },
+  "rad1-26122700592be-099": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Two developing tooth germs unite; finding not visible; The main finding is ambiguous: an atrophic edentulous upper ridge and an apparently fused lower molar are both present with no marker, so two options can be defended"
+  },
+  "rad1-261227000371d-003": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-26122701105c1-008": {
+   "status": "used",
+   "question": "step1-261227040148f06a-06",
+   "fact": "air-under-the-skin-of-the-neck-cc2c21"
+  },
+  "rad1-2612262319dac-061": {
+   "status": "used",
+   "question": "step1-261227040148f06a-05",
+   "fact": "peri-implant-bone-loss-4e5d45"
   },
   "rad1-2612270042188-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040148f06a-17",
+   "fact": "cervical-osteophytes-1a2650"
   },
   "rad1-26122617209fb-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040148f06a-19",
+   "fact": "periapical-bone-loss-e80c37"
+  },
+  "rad1-26122700545a0-068": {
+   "status": "used",
+   "question": "step1-261227040148f06a-01",
+   "fact": "condylar-hypoplasia-2b33c5"
+  },
+  "rad1-261227012805a-046": {
+   "status": "used",
+   "question": "step1-261227040148f06a-00",
+   "fact": "unerupted-maxillary-canine-df1f2a"
+  },
+  "rad1-2612270148148-054": {
+   "status": "used",
+   "question": "step1-261227040148f06a-15",
+   "fact": "inverted-upper-third-molar-1cf7d5"
   }
  }
 }

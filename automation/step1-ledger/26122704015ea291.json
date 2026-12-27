@@ -1,67 +1,57 @@
 {
  "run": "26122704015ea291",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612261616ac3-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-073": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-068": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-097": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-091": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-039": {
-   "status": "claimed"
+  "rad1-261226232471b-034": {
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "animal scan: right parasternal view, 30 cm deep"
   },
   "rad1-2612270012e3a-064": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-032": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700546c0-061": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Fibrin and blood cells plug the lumen; also defensible: Foam cells gather in the intima; finding not visible; The still grayscale image does not separate mural thrombus from a dissection flap or plaque, and all three are options."
   },
   "rad1-26122620151fe-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 31%"
   },
-  "rad1-26122700216cd-067": {
-   "status": "claimed"
+  "rad1-2612270035d77-073": {
+   "status": "failed",
+   "note": "confidence 45; also defensible: Blocked lung arteries strain the heart; finding not visible"
   },
-  "rad1-2612270021e10-093": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-034": {
-   "status": "claimed"
+  "rad1-26122621588e7-051": {
+   "status": "failed",
+   "note": "also defensible: Fibrin and blood cells plug the lumen"
   },
   "rad1-2612270122d52-051": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Tall v waves in lung wedge pressure"
+  },
+  "rad1-261227004912c-032": {
+   "status": "used",
+   "question": "step1-26122704015ea291-10",
+   "fact": "mitral-regurgitation-736649"
+  },
+  "rad1-2612262021965-039": {
+   "status": "used",
+   "question": "step1-26122704015ea291-08",
+   "fact": "left-atrial-thrombus-a7abc1"
+  },
+  "rad1-2612262215b45-068": {
+   "status": "used",
+   "question": "step1-26122704015ea291-03",
+   "fact": "radial-artery-thrombosis-46d7e2"
+  },
+  "rad1-2612270128a91-097": {
+   "status": "used",
+   "question": "step1-26122704015ea291-05",
+   "fact": "aortic-regurgitation-1bf211"
+  },
+  "rad1-2612270045296-059": {
+   "status": "used",
+   "question": "step1-26122704015ea291-06",
+   "fact": "infective-endocarditis-of-the-tricuspid-fab13a"
   }
  }
 }

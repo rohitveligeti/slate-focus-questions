@@ -1,67 +1,68 @@
 {
  "run": "26122704013e0273",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612270012386-070": {
-   "status": "claimed"
-  },
   "rad1-26122621565ef-029": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-086": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-043": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-069": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-098": {
-   "status": "claimed"
-  },
-  "rad1-2612270033928-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-098": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-056": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-042": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Blood flows in and out through a neck"
   },
   "rad1-2612270148b85-100": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 29%"
   },
-  "rad1-2612262246b51-045": {
-   "status": "claimed"
+  "rad1-2612262337178-098": {
+   "status": "failed",
+   "note": "tester chose Blood split the media into two channels; finding not visible; Thick hypoechoic wall on one still frame does not separate dissection from soft plaque; The explanation says the plaque is in the (common) carotid artery, but the caption names no artery; the key is unaffected, but the site needs confirming from the source."
+  },
+  "rad1-26122701104e8-063": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Systolic murmur louder on handgrip; finding not visible; No labels or view on this single Doppler frame, so aortic and mitral regurgitation cannot be reliably separated"
+  },
+  "rad1-261226161402e-042": {
+   "status": "failed",
+   "note": "The caption reports only 'a large thrombus' on a 4-chamber view and names no chamber, yet the explanation places it at the left ventricular tip and the key (leg embolism) depends on that left-sided site."
+  },
+  "rad1-2612270202110-043": {
+   "status": "failed",
+   "note": "confidence 70; finding not visible"
   },
   "rad1-2612262041548-018": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 35% and 42%"
+  },
+  "rad1-26122621264f7-086": {
+   "status": "failed",
+   "note": "confidence 65; A small round aortic valve mass with palpitations and no fever is just as likely a papillary fibroelastoma; the image alone does not establish endocarditis"
+  },
+  "rad1-26122617295da-056": {
+   "status": "failed",
+   "note": "also defensible: The media lost muscle and elastic tissue"
   },
   "rad1-26122617209fb-025": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704013e0273-19",
+   "fact": "left-atrial-myxoma-2f460d"
+  },
+  "rad1-2612270116d5a-039": {
+   "status": "used",
+   "question": "step1-26122704013e0273-04",
+   "fact": "ebstein-anomaly-low-set-septal-tricuspid-f12708"
+  },
+  "rad1-2612262246b51-045": {
+   "status": "used",
+   "question": "step1-26122704013e0273-17",
+   "fact": "noncompaction-cardiomyopathy-5d96fb"
+  },
+  "rad1-2612270049603-043": {
+   "status": "used",
+   "question": "step1-26122704013e0273-07",
+   "fact": "tricuspid-regurgitation-3136a9"
+  },
+  "rad1-2612270122d52-098": {
+   "status": "used",
+   "question": "step1-26122704013e0273-13",
+   "fact": "mitral-regurgitation-2b10c7"
   }
  }
 }

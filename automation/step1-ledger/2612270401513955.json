@@ -1,67 +1,86 @@
 {
  "run": "2612270401513955",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-261227002793e-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270034181-081": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-083": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-062": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-003": {
-   "status": "claimed"
-  },
   "rad1-2612270035d77-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "disconnected feeding or infusion port, only a device problem"
   },
   "rad1-2612270003ea2-058": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-056": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-027": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide bile ducts with no cause in the caption"
   },
   "rad1-2612270110f8b-013": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-027": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-038": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas-filled colon, and the pericardial loop is not explained"
   },
   "rad1-2612270013f13-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption does not say what the cast is made of"
+  },
+  "rad1-261227002793e-019": {
+   "status": "failed",
+   "note": "also defensible: Air leaks into the peritoneum; text alone: right at 28% and 26%; Second right option: 'Air leaks into the peritoneum' is also defensible, because stercoral perforation with peritonitis is the most feared and most lethal complication of massive fecal impaction, and the stem asks for the 'main danger'."
+  },
+  "rad1-2612270122988-082": {
+   "status": "failed",
+   "note": "also defensible: Low iron stores; text alone: right at 28% and 25%; Second right option: 'Low iron stores' is also closely linked to a swallowed endoscopy capsule, since obscure bleeding and iron deficiency anemia are leading reasons for the test, and the reason given against it (pica, stones in the colon) does not address this."
+  },
+  "rad1-2612270034181-081": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Infection of the bile ducts; finding not visible; A single film does not show which organs the tract joins, so bicarbonate loss and bile duct infection are both arguable"
+  },
+  "rad1-261227002808b-043": {
+   "status": "failed",
+   "note": "tester chose Pressure kills part of the colon wall; 'Air leaks into the peritoneum' is a second defensible answer, because perforation is a main danger of obstructed, distended bowel, and it is rejected only because free air is not present yet, which does not answer a question about what the finding endangers."
+  },
+  "rad1-2612270027dcf-012": {
+   "status": "failed",
+   "note": "The reason for 'Acidosis from bicarbonate loss' says 'no fistula is filled here', but the scan shows barium passing from the duodenum into the bile ducts, and the question's own source is about a choledochoduodenal fistula."
+  },
+  "rad1-2612270122d52-038": {
+   "status": "failed",
+   "note": "tester chose Air leaks into the peritoneum"
+  },
+  "rad1-26122702027e8-003": {
+   "status": "used",
+   "question": "step1-2612270401513955-06",
+   "fact": "swallowed-drug-packets-5cc5ba"
+  },
+  "rad1-2612270022437-057": {
+   "status": "used",
+   "question": "step1-2612270401513955-18",
+   "fact": "chilaiditi-sign-3283e2"
+  },
+  "rad1-2612270129bb7-011": {
+   "status": "used",
+   "question": "step1-2612270401513955-03",
+   "fact": "swallowed-rocks-in-the-colon-73a69f"
+  },
+  "rad1-26122701228ad-083": {
+   "status": "used",
+   "question": "step1-2612270401513955-02",
+   "fact": "giant-stomach-ulcer-4c39d7"
+  },
+  "rad1-2612270034f1f-027": {
+   "status": "used",
+   "question": "step1-2612270401513955-11",
+   "fact": "swallowed-batteries-43e0dd"
+  },
+  "rad1-2612270002330-008": {
+   "status": "used",
+   "question": "step1-2612270401513955-16",
+   "fact": "very-long-and-widened-colon-megacolon-a07a6a"
+  },
+  "rad1-2612262224c4e-062": {
+   "status": "used",
+   "question": "step1-2612270401513955-05",
+   "fact": "obstruction-of-the-duodenum-d5d7d6"
   }
  }
 }

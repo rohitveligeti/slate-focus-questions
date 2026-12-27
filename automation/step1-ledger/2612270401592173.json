@@ -1,67 +1,84 @@
 {
  "run": "2612270401592173",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-261226182224c-089": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-019": {
-   "status": "claimed"
-  },
   "rad1-2612270034181-013": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-080": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-027": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-077": {
-   "status": "claimed"
-  },
-  "rad1-dx-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "Caption describes only the sausage shape and names no disease"
   },
   "rad1-26122700216cd-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Fat stranding only, no cause in the caption"
   },
   "rad1-26122622286c6-036": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-039": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Tumor type not given in the caption"
   },
   "rad1-2612270054d22-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Free pelvic fluid without a cause"
   },
   "rad1-2612262021965-036": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-040": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701049c3-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Midline cyst of unstated origin"
   },
   "rad1-26122700274d4-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Material not identified in the caption"
   },
   "rad1-2612270017c2a-017": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Primary tumor and cause of the thick bowel not given"
+  },
+  "rad1-261226182224c-089": {
+   "status": "failed",
+   "note": "confidence 74"
+  },
+  "rad1-26122621150eb-039": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262125fd6-080": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 27%"
+  },
+  "rad1-26122621239dc-077": {
+   "status": "used",
+   "question": "step1-2612270401592173-08",
+   "fact": "narrow-angle-between-the-aorta-and-sma-4e78f5"
+  },
+  "rad1-2612262132f08-040": {
+   "status": "used",
+   "question": "step1-2612270401592173-15",
+   "fact": "diaphragmatic-hernia-5c80b2"
+  },
+  "rad1-2612261925fa9-019": {
+   "status": "used",
+   "question": "step1-2612270401592173-03",
+   "fact": "fatty-replacement-of-the-pancreas-76add9"
+  },
+  "rad1-dx-010": {
+   "status": "used",
+   "question": "step1-2612270401592173-09",
+   "fact": "inguinoscrotal-hernia-047961"
+  },
+  "rad1-261226182996d-027": {
+   "status": "used",
+   "question": "step1-2612270401592173-07",
+   "fact": "pneumobilia-a53af4"
+  },
+  "rad1-26122621269c7-078": {
+   "status": "used",
+   "question": "step1-2612270401592173-01",
+   "fact": "hepatic-hemangioma-94fed0"
   }
  }
 }

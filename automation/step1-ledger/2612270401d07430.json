@@ -1,67 +1,89 @@
 {
  "run": "2612270401d07430",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
   "rad1-26122701228ad-051": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-060": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-034": {
-   "status": "claimed"
-  },
-  "rad1-2612270110410-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal position of a feeding tube"
   },
   "rad1-261227012805a-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-047": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-053": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "free fluid was found to be bile only on later tests"
   },
   "rad1-261227004912c-087": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-062": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "the fold of the gallbladder tip is hard to see"
   },
   "rad1-26122700592be-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick gallbladder wall with no cause given"
   },
   "rad1-261226212503b-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick wall and fluid with no diagnosis in the caption"
+  },
+  "rad1-261227001218c-086": {
+   "status": "failed",
+   "note": "also defensible: A blocked duct inflames its organ"
+  },
+  "rad1-2612270110410-087": {
+   "status": "failed",
+   "note": "confidence 72; finding not visible"
+  },
+  "rad1-2612262139bb0-050": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-261226232471b-060": {
+   "status": "used",
+   "question": "step1-2612270401d07430-01",
+   "fact": "ascites-7d5716"
+  },
+  "rad1-2612270035d77-034": {
+   "status": "used",
+   "question": "step1-2612270401d07430-03",
+   "fact": "ascites-ab8aa5"
+  },
+  "rad1-2612270148bae-022": {
+   "status": "used",
+   "question": "step1-2612270401d07430-17",
+   "fact": "acute-appendicitis-with-an-abscess-0df059"
+  },
+  "rad1-2612261513248-042": {
+   "status": "used",
+   "question": "step1-2612270401d07430-07",
+   "fact": "gallbladder-polyp-5a5e09"
+  },
+  "rad1-2612262215b45-051": {
+   "status": "used",
+   "question": "step1-2612270401d07430-05",
+   "fact": "gallbladder-perforation-385f86"
+  },
+  "rad1-2612270129bb7-051": {
+   "status": "used",
+   "question": "step1-2612270401d07430-15",
+   "fact": "gallbladder-adenomyomatosis-b2ff5d"
+  },
+  "rad1-261226182996d-068": {
+   "status": "used",
+   "question": "step1-2612270401d07430-12",
+   "fact": "acalculous-cholecystitis-b71f5a"
+  },
+  "rad1-261226202563a-062": {
+   "status": "used",
+   "question": "step1-2612270401d07430-14",
+   "fact": "intussusception-ddd5ca"
+  },
+  "rad1-26122621269c7-075": {
+   "status": "used",
+   "question": "step1-2612270401d07430-02",
+   "fact": "sludge-in-the-bile-ducts-5e3319"
   }
  }
 }

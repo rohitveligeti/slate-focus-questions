@@ -1,67 +1,77 @@
 {
  "run": "26122704012e4856",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612262037211-075": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-068": {
-   "status": "claimed"
-  },
   "rad1-261226182173b-092": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tumor type not stated"
   },
   "rad1-26122700216cd-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-049": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air in the kidney, no cause stated"
   },
   "rad1-2612262319dac-045": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-068": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262355796-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "pouch at the bladder dome, type not stated"
   },
   "rad1-2612270148fb2-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no diagnosis"
   },
   "rad1-2612270012860-024": {
-   "status": "claimed"
-  },
-  "rad1-261226212503b-089": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-092": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "retained contrast with no cause"
   },
   "rad1-2612262215b45-013": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 35%"
+  },
+  "rad1-2612262355796-038": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 45%"
+  },
+  "rad1-2612262027b41-068": {
+   "status": "failed",
+   "note": "confidence 62; finding not visible; Hydronephrosis is subtle on this small unenhanced image"
+  },
+  "rad1-2612262155a7d-068": {
+   "status": "failed",
+   "note": "The key and explanation say the tear reaches the collecting system, but the caption gives only 'grade IV', a grade that also covers vascular injury and infarction without a collecting system tear, so this goes beyond the caption."
+  },
+  "rad1-261226212503b-089": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 36%"
+  },
+  "rad1-2612262124fa1-053": {
+   "status": "used",
+   "question": "step1-26122704012e4856-01",
+   "fact": "kidney-tumor-growing-into-the-vena-cava-068986"
   },
   "rad1-2612262155a7d-030": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704012e4856-18",
+   "fact": "renal-tuberculosis-e53638"
   },
-  "rad1-26122701105c1-077": {
-   "status": "claimed"
+  "rad1-26122617295da-008": {
+   "status": "used",
+   "question": "step1-26122704012e4856-04",
+   "fact": "absent-left-kidney-d503da"
+  },
+  "rad1-2612262037211-075": {
+   "status": "used",
+   "question": "step1-26122704012e4856-00",
+   "fact": "bladder-hernia-39afbd"
+  },
+  "rad1-2612262157ca5-071": {
+   "status": "used",
+   "question": "step1-26122704012e4856-09",
+   "fact": "erdheim-chester-disease-bb6946"
   }
  }
 }

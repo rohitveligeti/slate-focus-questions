@@ -1,67 +1,81 @@
 {
  "run": "26122704010c9f1e",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262003b9f-053": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-039": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-025": {
-   "status": "claimed"
+  "rad1-2612270148fb2-015": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bright striatum with no cause in the caption"
   },
   "rad1-26122701481a3-036": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72; also defensible: Turning the eye outward; The reasons for two wrong options are false: hearing loss does not need cochlear damage (the cochlear nerve or nuclei, or an anterior inferior cerebellar artery infarct, can cause it), and weak outward gaze does not need damage to the nerve in the cavernous sinus (a pontine lesion can cause it); bot"
   },
-  "rad1-2612262315cd8-033": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-015": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-015": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-008": {
-   "status": "claimed"
-  },
-  "rad1-2612270122ba6-017": {
-   "status": "claimed"
-  },
-  "rad1-2612270025f03-073": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-002": {
-   "status": "claimed"
-  },
-  "rad1-261227014804b-014": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-044": {
-   "status": "claimed"
+  "rad1-2612262003b9f-053": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
   },
   "rad1-2612262220634-014": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Water builds up in brain tissue"
   },
   "rad1-2612262027b41-055": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Numbness on the left side; The reason against 'Change in personality' is false: it need not come from the frontal lobes, since right temporal lobe damage can also change personality and behavior, which leaves a second defensible option (the sentence itself cites frontal and temporal atrophy)."
+  },
+  "rad1-261226215690a-025": {
+   "status": "failed",
+   "note": "finding not visible; The reason for 'Swallowing solid food' is false: trouble swallowing does not need damage to the lateral medulla, as lesions of cranial nerves IX and X or of the pharynx or esophagus also cause it."
   },
   "rad1-261226182996d-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for 'Change in personality' is false: it does not need frontal lobe damage, because thalamic lesions can themselves change personality, as the question's own source states (Schmahmann, PMID 12933968)."
   },
-  "rad1-26122700570b5-043": {
-   "status": "claimed"
+  "rad1-2612270005409-039": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-02",
+   "fact": "intracranial-lipoma-33a01d"
+  },
+  "rad1-261226215676c-008": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-08",
+   "fact": "acute-on-chronic-subdural-hematoma-e15f64"
+  },
+  "rad1-2612270122ba6-017": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-09",
+   "fact": "air-in-the-cochlea-dbef03"
+  },
+  "rad1-2612270002330-044": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-14",
+   "fact": "brain-metastases-836f61"
+  },
+  "rad1-261227011003d-002": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-11",
+   "fact": "hydrocephalus-07cc14"
+  },
+  "rad1-2612262315cd8-033": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-05",
+   "fact": "small-cerebellum-with-vermis-hypoplasia-f312aa"
+  },
+  "rad1-261227014804b-014": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-12",
+   "fact": "multifocal-ischemic-stroke-2746a8"
   },
   "rad1-26122701481a3-077": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704010c9f1e-19",
+   "fact": "cerebral-microbleeds-c72e22"
+  },
+  "rad1-26122700570b5-043": {
+   "status": "used",
+   "question": "step1-26122704010c9f1e-18",
+   "fact": "frontal-and-temporal-lobe-atrophy-ceeabe"
   }
  }
 }

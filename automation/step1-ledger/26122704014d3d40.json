@@ -1,67 +1,82 @@
 {
  "run": "26122704014d3d40",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-261226161402e-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-007": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-025": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-052": {
-   "status": "claimed"
-  },
   "rad1-26122702027e8-070": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-081": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-098": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules in both lungs, cause not in the caption"
   },
   "rad1-26122620291d5-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-019": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270045296-068": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "patchy opacities, only suggestive of atypical or viral pneumonia"
   },
   "rad1-261227002820a-013": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-077": {
-   "status": "claimed"
-  },
-  "rad1-2612262354cff-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-023": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavitary nodules, cause not in the caption"
   },
   "rad1-26122701104e8-004": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white left lung, cause not in the caption"
   },
   "rad1-2612262355530-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick-walled cavities, cause not in the caption"
+  },
+  "rad1-2612262354cff-075": {
+   "status": "failed",
+   "note": "tester chose Organs pushed up through a muscle gap; also defensible: Infection behind a blocked bronchus; finding not visible; The film does not separate herniated bowel from cavitating infection or large bullae, and all three are options."
+  },
+  "rad1-261226161402e-020": {
+   "status": "failed",
+   "note": "finding not visible; The sentence for 'It holds caseous necrosis' says 'here an abscess that widens the mediastinum', which is left over from another question; this scan shows collapse of the right lung with the mediastinum pulled to the right, and no abscess."
+  },
+  "rad1-2612270122988-050": {
+   "status": "failed",
+   "note": "The reason given for \"It holds caseous necrosis\" says \"here an abscess that widens the mediastinum\", which reads as a finding in this patient or a leftover from another question; the caption shows only air in the mediastinum and retropharyngeal space, with no abscess or tuberculosis."
+  },
+  "rad1-2612262158f09-098": {
+   "status": "failed",
+   "note": "tester chose Its protein level helps sort its causes; also defensible: Blood passes it without gaining oxygen; finding not visible; No convincing abnormality can be identified on this low-quality chest X-ray, so the finding that the question depends on is not visible"
+  },
+  "rad1-2612270045296-068": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 33%"
+  },
+  "rad1-26122701487e4-018": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-17",
+   "fact": "pneumomediastinum-66ce59"
+  },
+  "rad1-2612261815c73-007": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-01",
+   "fact": "foreign-body-in-a-bronchus-9f2379"
+  },
+  "rad1-2612261620373-023": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-16",
+   "fact": "diaphragmatic-hernia-ac3005"
+  },
+  "rad1-26122615209e0-025": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-02",
+   "fact": "hydropneumothorax-f1ff29"
+  },
+  "rad1-2612262215b45-019": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-09",
+   "fact": "pneumonia-with-consolidation-b20749"
+  },
+  "rad1-2612270048fb6-037": {
+   "status": "used",
+   "question": "step1-26122704014d3d40-10",
+   "fact": "pneumomediastinum-f19cd4"
   }
  }
 }

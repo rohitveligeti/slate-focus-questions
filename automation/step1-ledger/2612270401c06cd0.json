@@ -1,67 +1,71 @@
 {
  "run": "2612270401c06cd0",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612262233d3e-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-042": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-023": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-078": {
-   "status": "claimed"
-  },
-  "rad1-2612261618136-086": {
-   "status": "claimed"
-  },
   "rad1-2612270042b20-020": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "many small nodules, no cause in the caption"
   },
   "rad1-2612262045e18-007": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-039": {
-   "status": "claimed"
-  },
-  "rad1-26122621274b9-047": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption describes cysts but never names the disease"
   },
   "rad1-261226232956d-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "spiky nodule, no diagnosis in the caption"
   },
   "rad1-2612270122205-048": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-078": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-079": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-035": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-063": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "areas of infection, no organism or type"
   },
   "rad1-261227011003d-008": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "several cavities, no cause in the caption"
+  },
+  "rad1-2612262157df4-063": {
+   "status": "failed",
+   "note": "text alone: right at 35% and 36%"
+  },
+  "rad1-2612261618136-086": {
+   "status": "failed",
+   "note": "confidence 60; also defensible: Inflammatory cells fill the alveoli; finding not visible; One slice does not separate chronic mold destruction from necrotizing pneumonia; two options are defensible"
+  },
+  "rad1-26122621577a8-019": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 38%"
+  },
+  "rad1-2612262237589-059": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 32%; The explanation names a 'left lower lobe' pneumonia, but the caption says only left segmental consolidation and places the lower-zone change in the right lung, so the lobe goes beyond the caption."
+  },
+  "rad1-2612270003ea2-035": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 45%"
+  },
+  "rad1-26122621565ef-078": {
+   "status": "failed",
+   "note": "confidence 74; also defensible: Years of tobacco smoke"
+  },
+  "rad1-2612262135cc8-039": {
+   "status": "used",
+   "question": "step1-2612270401c06cd0-09",
+   "fact": "hodgkin-lymphoma-e17967"
+  },
+  "rad1-261226182996d-078": {
+   "status": "used",
+   "question": "step1-2612270401c06cd0-13",
+   "fact": "hemopneumothorax-177fb5"
+  },
+  "rad1-2612262220634-071": {
+   "status": "used",
+   "question": "step1-2612270401c06cd0-08",
+   "fact": "granulomatosis-with-polyangiitis-2d687a"
   }
  }
 }

@@ -186,3 +186,78 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227034132757a-00
 - Up to 50% of penile cancers are estimated to be driven by human papillomavirus, and HPV-16 is the type isolated most often. Ventimiglia E et al., Human Papillomavirus Infection and Vaccination in Males <https://pubmed.ncbi.nlm.nih.gov/28723467/>
 - Image from rad1-26122621269c7-098: Image: Galgano SJ et al. (2022), CC BY, via PubMed Central (PMC8774300). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774300>. Published caption: "55-year-old male with newly diagnosed penile cancer presents for initial staging CT of the abdomen and pelvis. Axial contrast enhanced CT through the level of the pelvis demonstrates an abnormally rounded, enlarged right inguinal lymph node (arrow) that was confirmed to be metastatic at time of surgery."
+
+## step1-261227040186e4e2-13
+- In vasa previa, fetal vessels run within the membranes over the cervix, unprotected by Wharton jelly or placenta. Ross N, Evidence-based Diagnosis and Treatment of Vasa Previa, Clin Obstet Gynecol 2025 <https://pubmed.ncbi.nlm.nih.gov/39846882/>
+- Image from rad1-261227002808b-018: Image: Neuhausser WM et al. (2013), CC BY, via PubMed Central (PMC4103493). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4103493>. Published caption: "Doppler images showing blood flow through a vasa previa vessel over the internal os between the anterior placental cord insertion and the posterior succenturiate lobe (arrow)."
+
+## step1-261227040186e4e2-19
+- Open spina bifida results from failure of primary neurulation, the process that closes the neural tube. Copp AJ, Neural tube defects: recent advances, unsolved questions, and controversies, Lancet Neurol 2013 <https://pubmed.ncbi.nlm.nih.gov/23790957/>
+- Scalloping of the frontal bones (lemon sign) was seen in fetuses with open spina bifida. <https://pubmed.ncbi.nlm.nih.gov/2425202/>
+- Image from rad1-26122700429ad-042: Image: Cavalheiro S et al. (2017), CC BY, via PubMed Central (PMC5496971). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496971>. Published caption: "Two-dimensional ultrasonography. The “lemon sign”—the skull in a shape of a lemon due frontal scalloping bone caused by intracranial hypotension"
+
+## step1-261227040186e4e2-11
+- Hydatidiform mole is characterized by atypical trophoblastic hyperplasia and hydropic chorionic villi. Salima S et al., Recurrent Partial Hydatidiform Mole: A Case Report of Seven Consecutive Molar Pregnancies <https://pubmed.ncbi.nlm.nih.gov/37554967/>
+- Image from rad1-26122701228ad-016: Image: Aguilera M et al. (2012), CC BY, via PubMed Central (PMC3424659). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3424659>. Published caption: "Ultrasound image of twin pregnancy with molar component presenting as a placenta previa and coexisting normal twin at 14 + 1 weeks' gestation."
+
+## step1-261227040186e4e2-12
+- A paraovarian cyst is a cyst in the broad ligament or mesosalpinx. Singh S, The burden of paraovarian cysts, Menopause Review 2023 <https://pubmed.ncbi.nlm.nih.gov/37674926/>
+- Image from rad1-26122621588e7-067: Image: Sayasneh A et al. (2015), CC BY, via PubMed Central (PMC4277251). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4277251>. Published caption: "A paraovarian cyst with a normal ovary seen separate to it."
+
+## step1-261227040186e4e2-08
+- In polycystic ovary syndrome, excess androgen leaves many small growing follicles stalled at the antral stage, and no dominant follicle develops. Wang K et al., Androgen excess: a hallmark of polycystic ovary syndrome <https://pmc.ncbi.nlm.nih.gov/articles/PMC10751361/>
+- Image from rad1-2612270034181-069: Image: Gyliene A et al. (2022), CC BY, via PubMed Central (PMC9210988). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9210988>. Published caption: "Transverse US image of the left ovary demonstrates the “string of pearls” sign."
+
+## step1-261227040186e4e2-07
+- In ectopic pregnancy, embryo retention in the fallopian tube is thought to result from impaired smooth muscle contractility and an altered tubal environment. Shaw JL et al., Cotinine exposure increases Fallopian tube PROKR1 expression. Am J Pathol 2010 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2966807/>
+- Image from rad1-2612270033928-079: Image: Restaino S et al. (2022), CC BY, via PubMed Central (PMC9408466). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9408466>. Published caption: "Ultrasound examination demonstrating a 10 + 4 weeks’ tubal pregnancy with a fetal heartbeat."
+
+## step1-261227040186e4e2-14
+- Pseudoaneurysms result from arterial wall disruption, where blood leakage is contained by surrounding tissue or remaining arterial layers. Pseudoaneurysm case report, Ann Med Surg 2025 <https://pubmed.ncbi.nlm.nih.gov/40787543/>
+- Image from rad1-2612261620821-039: Image: Buonomo F et al. (2022), CC BY, via PubMed Central (PMC8774433). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8774433>. Published caption: "Acquired pseudoaneurysm from the ascending branch of the left uterine artery. Note the to-and-fro sign and the yin-yang image."
+
+## step1-261227040186e4e2-04
+- Hydrops fetalis occurs when capillary filtration makes interstitial fluid faster than the lymphatic vessels return it. Apkon M, Pathophysiology of hydrops fetalis, Semin Perinatol 1995 <https://pubmed.ncbi.nlm.nih.gov/8822328/>
+- Image from rad1-26122621577a8-083: Image: Kino E et al. (2018), CC BY, via PubMed Central (PMC5985985). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5985985>. Published caption: "Ultrasound examinations on day 21 after FLP showed severe hydrops fetalis with skin edema, pericardial effusion, and ascites in fetus A (ex‐donor). Edematous placenta was also noted."
+
+## step1-26122704015bd4e2-12
+- Conjoined twins occur when the embryonic disc divides incompletely after day 13 after conception. Miceli F, Dicephalus dipus dibrachius: conjoined twins through the ages, Australas J Ultrasound Med 2014 <https://pubmed.ncbi.nlm.nih.gov/28191207/>
+- Image from rad1-2612270110f8b-017: Image: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 26-week fetus with thoracopagus conjoined twins. Fetal CMR SSTSE four-chamber view image shows the two adjacent unshared fetal heart and shared pericardium (arrow)"
+
+## step1-26122704015bd4e2-09
+- Mature cystic teratomas of the ovary contain skin and other ectodermal tissue in almost all cases and are typically filled with sebaceous material, keratin and hair. Mature Cystic Teratoma: An Integrated Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC10093990/>
+- Image from rad1-2612262125fd6-061: Image: Sahin H et al. (2017), CC BY, via PubMed Central (PMC5359144). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5359144>. Published caption: "Sagittal T2-weighted MR image of a 56-year-old female (same case as in Fig. 15) with mature cystic teratoma shows chemical shift artefact (arrowheads) in the interface of two different hyperintense layers. Note that the complete gravity-dependent layering of the fatty component in the cranial part is not formed regarding the high viscosity. A floating rounded structure is also seen in the cystic lumen (arrow)"
+
+## step1-26122704015bd4e2-16
+- In a cesarean scar ectopic pregnancy, the pregnancy implants into a myometrial defect caused by a cesarean scar. Nijjar et al., Definition and diagnosis of cesarean scar ectopic pregnancies <https://pubmed.ncbi.nlm.nih.gov/37356119/>
+- Image from rad1-2612262354cff-065: Image: Jameel K et al. (2021), CC BY, via PubMed Central (PMC8118189). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8118189>. Published caption: "MRI pelvis T2W FAT-SAT sagittal image showing empty gestational sac located in lower uterine segment partially attached to the previous cesarean (blue arrow) within the endometrium (yellow arrow). The myometrium between the sac and bladder wall appears very thin (red arrow). Bladder wall appears intact and smooth (green arrow).T2W FAT-SAT, T2-weighted fat-saturation."
+
+## step1-26122704015bd4e2-00
+- A serous cystadenoma is a cyst with a single-layer lining of ciliated epithelium. Khalbuss WE, Massive ovarian edema associated with ovarian serous cystadenoma, Int J Gynecol Cancer 2006 <https://pubmed.ncbi.nlm.nih.gov/16515615/>
+- A unilocular serous cystadenoma was lined with ciliated cuboidal epithelium. <https://pubmed.ncbi.nlm.nih.gov/15892006/>
+- Image from rad1-2612261620821-094: Image: Oliveira JD et al. (2020), CC BY, via PubMed Central (PMC7545728). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545728>. Published caption: "Serous cystadenoma of the broad ligament in a 19-year-old woman. Axial T2-weighted imaging showing a unilocular cystic tumor (asterisk) clearly demarked from the left ovary (arrow) and the uterus (triangle)."
+
+## step1-26122704015bd4e2-14
+- Placenta previa follows implantation in the lower uterine segment, so that the placenta covers the internal cervical os. StatPearls, Placenta Previa <https://www.ncbi.nlm.nih.gov/sites/books/NBK539818/>
+- Image from rad1-26122700552ed-055: Image: Agostini TCF et al. (2020), CC BY, via PubMed Central (PMC7545732). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545732>. Published caption: "Sagittal T2-weighted MRI sequence showing placental protrusion into the internal cervical os."
+
+## step1-26122704015bd4e2-05
+- In ectopic pregnancy, embryo retention in the fallopian tube is thought to result from impaired smooth muscle contractility and an altered tubal environment. Shaw JL et al., Cotinine exposure increases Fallopian tube PROKR1 expression. Am J Pathol 2010 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2966807/>
+- Image from rad1-26122700136a0-064: Image: Ashrafganjoei T et al. (2014), CC BY, via PubMed Central (PMC4330658). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4330658>. Published caption: "AbdominoPelvic MRI showing a large mass containing fetus in right adnexa in close contact with uterus."
+
+## step1-26122704015bd4e2-15
+- Pulmonary sequestration is most plausibly explained by an accessory lung bud that forms from the foregut below the normal lung bud. StatPearls, Pulmonary Sequestration <https://www.statpearls.com/point-of-care/28050>
+- Image from rad1-2612270116d5a-087: Image: Aksoy Ozcan U et al. (2012), CC BY, via PubMed Central (PMC3522375). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522375>. Published caption: "A 24-week-old fetus with BPS on the right side. Homogeneous hyperintense lesion with regular contours with direct branching vessel from the thoracic aorta can be observed on axial HASTE image (arrow)."
+
+## step1-26122704015bd4e2-02
+- Fetus in fetu is a monozygotic parasitic twin enclosed within the body of its host twin. Osama MA, Twin Fetus-in-Fetu: The Story of an Encaged Twin, Fetal Pediatr Pathol 2023 <https://pubmed.ncbi.nlm.nih.gov/36331519/>
+- Image from rad1-2612261815c73-083: Image: Sun RC et al. (2022), CC BY, via PubMed Central (PMC8931197). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8931197>. Published caption: "Oblique sagittal T2 weighted fetal MR images demonstrate the large FIF spanning the host twin perineum, with markedly edematous legs of the parasitic twin within the abdominal cavity of the host."
+
+## step1-2612270401915ffa-03
+- Uterocutaneous fistula is a rare postoperative complication, for example after abdominal myomectomy. Wang Y, Uterocutaneous fistula after abdominal myomectomy, J Obstet Gynaecol Res 2021 <https://pubmed.ncbi.nlm.nih.gov/34229365/>
+- A tract between the uterus and the abdominal wall developed in a woman with earlier cesarean sections and hysterotomy. <https://pubmed.ncbi.nlm.nih.gov/36597313/>
+- Image from rad1-26122700136a0-004: Image: Ilyas M et al. (2019), CC BY, via PubMed Central (PMC6637778). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637778>. Published caption: "Post-contrast magnetic resonance image showing the enhancing fistulous tract (arrow) from the right end of the abdominal incision traversing through the abdominal cavity to the uterine wall"
+
+## step1-2612270401915ffa-02
+- In isolated fallopian tube torsion, the tube twists around its own axis, which blocks venous and lymphatic flow and can lead to ischemia. Sivasubramanian D, Isolated fallopian tube torsion with hydrosalpinx, Int J Surg Case Rep 2025 <https://pubmed.ncbi.nlm.nih.gov/39809055/>
+- Image from rad1-26122702027e8-086: Image: Güney C et al. (2019), CC BY, via PubMed Central (PMC6787606). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6787606>. Published caption: "Magnetic resonance image (MRI) of a patient diagnosed with preoperative isolated fallopian tube torsion. T1A sections show blue arrow torsion, red arrow indicates hydrohematosalpinx."

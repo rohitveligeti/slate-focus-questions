@@ -1,67 +1,76 @@
 {
  "run": "2612270401bc043b",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262157df4-038": {
-   "status": "claimed"
+  "rad1-2612261616ac3-089": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fasciitis and myositis with no cause in the caption"
   },
   "rad1-261227001077c-055": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-025": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-041": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-081": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-044": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-089": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-088": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-044": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-098": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Blood supply to the marrow is lost; finding not visible; Marrow edema on one image is not specific; the arrow marks the joint/a bony variant rather than the edema, so the stem and image do not firmly support one answer; text alone: right at 34% and 34%"
   },
   "rad1-2612262233d3e-070": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%; The stem gives a 66-year-old woman, but the caption describes an 89-year-old woman (with a total knee arthroplasty)."
+  },
+  "rad1-2612270128a91-081": {
+   "status": "failed",
+   "note": "Open growth plates at the distal femur and proximal tibia show a child, which contradicts the stated age of 37"
+  },
+  "rad1-2612262125a3b-080": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Repeated load outpaces bone repair; Stem says pain in one limb but the MRI shows bilateral disease"
+  },
+  "rad1-2612270012e3a-044": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 45%"
   },
   "rad1-26122701481a3-080": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
   },
-  "rad1-26122617256b0-086": {
-   "status": "claimed"
+  "rad1-26122617295da-041": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-03",
+   "fact": "plantar-fascia-rupture-3de846"
+  },
+  "rad1-2612270002330-018": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-10",
+   "fact": "obturator-internus-muscle-strain-893cd6"
+  },
+  "rad1-26122617256b0-025": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-02",
+   "fact": "medial-collateral-ligament-tear-697878"
+  },
+  "rad1-26122621254a9-041": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-05",
+   "fact": "shoulder-dislocation-with-greater-tubero-5c3e35"
+  },
+  "rad1-2612262045e18-054": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-06",
+   "fact": "sarcoma-of-the-abdomen-36d31e"
+  },
+  "rad1-2612262009a3c-034": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-08",
+   "fact": "meniscal-cyst-a64334"
+  },
+  "rad1-2612261613755-030": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-14",
+   "fact": "abscess-in-the-back-muscles-fe8902"
+  },
+  "rad1-2612270129bb7-044": {
+   "status": "used",
+   "question": "step1-2612270401bc043b-07",
+   "fact": "thickened-healed-achilles-tendon-e44dfe"
   }
  }
 }

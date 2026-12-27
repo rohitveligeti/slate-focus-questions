@@ -1,67 +1,64 @@
 {
  "run": "26122704017d23ba",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612261618136-082": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-071": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-015": {
-   "status": "claimed"
-  },
-  "rad1-2612262045e18-088": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-080": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-088": {
-   "status": "claimed"
-  },
   "rad1-2612270110f8b-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "crazy paving with no cause"
   },
   "rad1-26122700286f3-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
   "rad1-2612270122988-062": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270003e25-031": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-029": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
   "rad1-2612270122205-006": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "object piercing the chest"
   },
   "rad1-2612270005409-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes with no cause"
+  },
+  "rad1-2612261618136-082": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122621588e7-039": {
+   "status": "failed",
+   "note": "tester chose Fluid with a low pH and low glucose"
+  },
+  "rad1-2612262224c4e-065": {
+   "status": "failed",
+   "note": "also defensible: A blocked pulmonary artery branch"
   },
   "rad1-2612261618136-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704017d23ba-19",
+   "fact": "invasive-pulmonary-aspergillosis-2f5f7f"
+  },
+  "rad1-2612270003ea2-080": {
+   "status": "used",
+   "question": "step1-26122704017d23ba-05",
+   "fact": "diaphragmatic-hernia-with-bowel-in-the-c-9bee78"
+  },
+  "rad1-2612270055545-063": {
+   "status": "used",
+   "question": "step1-26122704017d23ba-09",
+   "fact": "empyema-7a3896"
+  },
+  "rad1-261226202563a-071": {
+   "status": "used",
+   "question": "step1-26122704017d23ba-01",
+   "fact": "pulmonary-infarct-0de942"
   }
  }
 }

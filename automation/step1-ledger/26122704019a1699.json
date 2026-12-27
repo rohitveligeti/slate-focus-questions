@@ -1,67 +1,58 @@
 {
  "run": "26122704019a1699",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-2612261625c75-016": {
-   "status": "claimed"
-  },
   "rad1-2612270042f42-078": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-039": {
-   "status": "claimed"
-  },
-  "rad1-2612270055a38-071": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270122af5-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-058": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-058": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-041": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "square vertebrae with no cause in the caption"
   },
   "rad1-2612270004f09-027": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Extra strain on discs next to it"
   },
   "rad1-26122701481a3-061": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 33%"
+  },
+  "rad1-2612261625c75-016": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 36%"
+  },
+  "rad1-2612270012386-047": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Reduced vital capacity of the lungs; finding not visible; Several devices and spinal degeneration compete; the stem of back pain does not point to a bladder stimulator, and fused-spine disease could be defended"
+  },
+  "rad1-2612270012e3a-005": {
+   "status": "used",
+   "question": "step1-26122704019a1699-04",
+   "fact": "lumbar-spondylolisthesis-54b302"
+  },
+  "rad1-2612270122af5-072": {
+   "status": "used",
+   "question": "step1-26122704019a1699-08",
+   "fact": "atlantoaxial-subluxation-d268de"
   },
   "rad1-2612270148474-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704019a1699-18",
+   "fact": "fused-cervical-spine-fd6923"
   },
-  "rad1-26122700216cd-019": {
-   "status": "claimed"
+  "rad1-26122700216cd-058": {
+   "status": "used",
+   "question": "step1-26122704019a1699-10",
+   "fact": "partly-absent-sacrum-scimitar-sacrum-d07a56"
+  },
+  "rad1-2612270055a38-071": {
+   "status": "used",
+   "question": "step1-26122704019a1699-06",
+   "fact": "cervical-rib-28d31d"
+  },
+  "rad1-2612262157df4-095": {
+   "status": "used",
+   "question": "step1-26122704019a1699-02",
+   "fact": "ankylosing-spondylitis-b539a2"
   }
  }
 }

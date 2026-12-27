@@ -1,67 +1,63 @@
 {
  "run": "2612270401d8fa50",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612270013fb3-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-068": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-039": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-079": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-100": {
-   "status": "claimed"
-  },
   "rad1-2612262356905-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-005": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "widened ducts with no cause"
   },
   "rad1-2612270043fbd-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "narrowing of the ascending colon with no cause"
   },
   "rad1-2612262246b51-073": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "stricture with no cause"
   },
-  "rad1-2612262125a3b-038": {
-   "status": "claimed"
+  "rad1-2612262030e14-039": {
+   "status": "failed",
+   "note": "confidence 72"
   },
-  "rad1-2612262027b41-064": {
-   "status": "claimed"
+  "rad1-2612262220634-079": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Pancreatic juice enters the bile duct"
   },
-  "rad1-26122700484c0-026": {
-   "status": "claimed"
+  "rad1-261226215690a-070": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612262037211-054": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 30%"
+  },
+  "rad1-261226163458a-001": {
+   "status": "used",
+   "question": "step1-2612270401d8fa50-04",
+   "fact": "meckel-diverticulitis-f8bd32"
+  },
+  "rad1-2612270042b20-005": {
+   "status": "used",
+   "question": "step1-2612270401d8fa50-08",
+   "fact": "periampullary-growth-blocking-the-common-ceb978"
   },
   "rad1-2612262020e1a-033": {
-   "status": "claimed"
-  },
-  "rad1-2612270005409-049": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d8fa50-15",
+   "fact": "cecal-volvulus-b3fa6f"
   },
   "rad1-2612262024b44-073": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d8fa50-17",
+   "fact": "primary-sclerosing-cholangitis-e88966"
   },
-  "rad1-2612262027b41-060": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-006": {
-   "status": "claimed"
+  "rad1-2612270013fb3-020": {
+   "status": "used",
+   "question": "step1-2612270401d8fa50-00",
+   "fact": "large-cold-area-in-the-right-lobe-of-the-63593b"
   }
  }
 }

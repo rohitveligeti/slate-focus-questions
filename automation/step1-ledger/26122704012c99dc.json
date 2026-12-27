@@ -1,67 +1,80 @@
 {
  "run": "26122704012c99dc",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262020e1a-066": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-100": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-062": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-089": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-099": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-056": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-045": {
-   "status": "claimed"
-  },
   "rad1-2612270110410-092": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-015": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-087": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-098": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-007": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-030": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "normal brain"
   },
   "rad1-26122615209e0-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: Sends cerebellar output to the thalamus; finding not visible; The arrow points to a cyst beside the left atrium and posterior thalamus, not clearly to a single named structure, so the marked area is ambiguous"
+  },
+  "rad1-2612262124fa1-056": {
+   "status": "failed",
+   "note": "The caption says only 'infarcted area' and names no site, so the cerebellar diagnosis on which the key depends goes beyond the caption and must be confirmed from the image or source."
+  },
+  "rad1-26122621577a8-067": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-01",
+   "fact": "thalamic-glioma-with-obstructive-hydroce-972ea1"
+  },
+  "rad1-2612270049eeb-008": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-08",
+   "fact": "globus-pallidus-injury-in-methemoglobine-3e786e"
   },
   "rad1-261226232956d-007": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704012c99dc-19",
+   "fact": "bright-signal-in-both-dentate-nuclei-0d8af8"
+  },
+  "rad1-261226182224c-045": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-11",
+   "fact": "frontal-lobe-hemorrhage-7295a6"
+  },
+  "rad1-26122700552ed-004": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-06",
+   "fact": "bright-signal-in-the-right-putamen-and-c-8e803d"
+  },
+  "rad1-26122700552ed-051": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-07",
+   "fact": "bright-signal-in-the-globus-pallidus-2928d3"
+  },
+  "rad1-2612270021e10-048": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-03",
+   "fact": "perinatal-stroke-443204"
+  },
+  "rad1-26122700592be-089": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-05",
+   "fact": "raised-intracranial-pressure-c48d0b"
+  },
+  "rad1-2612262020e1a-066": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-00",
+   "fact": "brain-abscess-beade0"
+  },
+  "rad1-26122700570b5-099": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-09",
+   "fact": "filling-defects-in-the-transverse-and-si-1090c1"
+  },
+  "rad1-26122621239dc-100": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-02",
+   "fact": "hematoma-of-the-splenium-9985ea"
+  },
+  "rad1-26122621264f7-098": {
+   "status": "used",
+   "question": "step1-26122704012c99dc-15",
+   "fact": "joubert-syndrome-5064bf"
   }
  }
 }

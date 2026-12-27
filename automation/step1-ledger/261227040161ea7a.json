@@ -1,67 +1,88 @@
 {
  "run": "261227040161ea7a",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:30+00:00",
  "questions": {
-  "rad1-2612262157df4-058": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262333cd6-017": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-070": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-037": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270035d77-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-079": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-089": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-039": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-089": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270013fb3-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-091": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged nodes, caption gives no cause"
   },
   "rad1-2612270013f13-060": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-032": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "unspecified foreign bodies in the stomach"
   },
   "rad1-2612262158f09-042": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "recurrent tumor, caption gives no type"
+  },
+  "rad1-26122620151fe-054": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 32%"
+  },
+  "rad1-2612270148bae-079": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Left colic artery; finding not visible"
+  },
+  "rad1-261226215676c-089": {
+   "status": "failed",
+   "note": "confidence 50; also defensible: Noncaseating granulomas; finding not visible; The mass is nonspecific; a necrotic or granulomatous portacaval node or a foregut cyst cannot be excluded from this one slice"
   },
   "rad1-2612270042188-083": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Splenic artery"
+  },
+  "rad1-261226215690a-026": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-10",
+   "fact": "pelvic-floor-hernia-after-abdominoperine-459982"
+  },
+  "rad1-2612270035d77-011": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-07",
+   "fact": "portal-venous-gas-40d3e5"
+  },
+  "rad1-2612262333cd6-017": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-02",
+   "fact": "colon-and-rectum-packed-with-stool-ba592d"
+  },
+  "rad1-2612261815c73-037": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-05",
+   "fact": "ventral-hernia-with-an-abscess-8727aa"
+  },
+  "rad1-2612262337178-076": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-04",
+   "fact": "balloon-in-the-abdominal-aorta-c3b089"
+  },
+  "rad1-26122700552ed-032": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-17",
+   "fact": "torsion-of-the-falciform-ligament-append-a85973"
+  },
+  "rad1-2612262124fa1-070": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-03",
+   "fact": "renal-and-splenic-infarcts-d8f8a4"
+  },
+  "rad1-2612270148fb2-091": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-15",
+   "fact": "splenic-hydatid-cyst-dd9e0d"
+  },
+  "rad1-2612261613755-089": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-09",
+   "fact": "spigelian-hernia-9721cb"
+  },
+  "rad1-2612262237589-039": {
+   "status": "used",
+   "question": "step1-261227040161ea7a-11",
+   "fact": "ciliated-hepatic-foregut-cyst-bd4501"
   }
  }
 }

@@ -1,67 +1,83 @@
 {
  "run": "2612270401d49804",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612262315cd8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-001": {
-   "status": "claimed"
-  },
   "rad1-2612262333cd6-082": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption says only a proximal lesion of the pulmonary arteries"
   },
-  "rad1-2612261925fa9-079": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-082": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270129bb7-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-035": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-039": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-033": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-046": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-005": {
-   "status": "claimed"
+  "rad1-2612262315cd8-020": {
+   "status": "failed",
+   "note": "Printed labels RPVs, LPVs and RA on the image state the anomalous connection and give the answer away"
   },
   "rad1-261226161402e-097": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122700546c0-080": {
-   "status": "claimed"
+  "rad1-26122701223de-005": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 40%"
   },
-  "rad1-261227004211d-057": {
-   "status": "claimed"
+  "rad1-261226212896b-033": {
+   "status": "failed",
+   "note": "tester chose Shaft of the femur; text alone: right at 30% and 32%"
+  },
+  "rad1-2612270129bb7-067": {
+   "status": "used",
+   "question": "step1-2612270401d49804-07",
+   "fact": "collateral-flow-to-the-celiac-branches-c38fbc"
+  },
+  "rad1-2612270034e74-001": {
+   "status": "used",
+   "question": "step1-2612270401d49804-01",
+   "fact": "popliteal-artery-occlusion-65a09c"
   },
   "rad1-26122701223de-050": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d49804-17",
+   "fact": "vagus-nerve-stimulator-56dd57"
   },
-  "rad1-2612270022437-054": {
-   "status": "claimed"
+  "rad1-261227004211d-057": {
+   "status": "used",
+   "question": "step1-2612270401d49804-16",
+   "fact": "bleeding-from-the-axillary-artery-c1c3fc"
   },
   "rad1-261227012805a-022": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401d49804-19",
+   "fact": "peripheral-pulmonary-artery-stenoses-8ef642"
+  },
+  "rad1-2612262233d3e-064": {
+   "status": "used",
+   "question": "step1-2612270401d49804-06",
+   "fact": "left-brachiocephalic-vein-occlusion-d1a199"
+  },
+  "rad1-261226182224c-046": {
+   "status": "used",
+   "question": "step1-2612270401d49804-12",
+   "fact": "twisted-mesentery-with-small-bowel-obstr-dfe6ae"
+  },
+  "rad1-26122700546c0-080": {
+   "status": "used",
+   "question": "step1-2612270401d49804-15",
+   "fact": "coarctation-of-the-aorta-3cf2b6"
+  },
+  "rad1-2612262354373-076": {
+   "status": "used",
+   "question": "step1-2612270401d49804-09",
+   "fact": "femoral-shaft-fracture-25f182"
+  },
+  "rad1-26122700286f3-086": {
+   "status": "used",
+   "question": "step1-2612270401d49804-05",
+   "fact": "narrow-right-subclavian-artery-154279"
+  },
+  "rad1-261227014814c-082": {
+   "status": "used",
+   "question": "step1-2612270401d49804-04",
+   "fact": "internal-mammary-artery-to-pulmonary-vei-da3913"
   }
  }
 }

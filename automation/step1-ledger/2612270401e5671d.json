@@ -1,67 +1,81 @@
 {
  "run": "2612270401e5671d",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-2612262125a3b-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-003": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-068": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-097": {
-   "status": "claimed"
-  },
   "rad1-2612270148fb2-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-032": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-039": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-091": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-050": {
-   "status": "claimed"
-  },
-  "rad1-26122621254a9-077": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-066": {
-   "status": "claimed"
-  },
-  "rad1-261227011003d-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-021": {
-   "status": "claimed"
-  },
-  "rad1-2612262155a7d-074": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "skull bone defect with no cause"
   },
   "rad1-261226232956d-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "small cerebellum with no cause"
   },
-  "rad1-26122700570b5-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262143ed4-034": {
-   "status": "claimed"
+  "rad1-26122621254a9-077": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 30%"
   },
   "rad1-2612270042b20-039": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The glioma distractor says the scan 'would show a mass, here along the optic pathway', a sentence left over from another question, since this scan shows agyria and no optic pathway mass."
+  },
+  "rad1-26122700570b5-026": {
+   "status": "failed",
+   "note": "The distractor sentence 'a glioma, which would show a mass, here along the optic pathway' is left over from an optic glioma question; nothing on this scan involves the optic pathway."
+  },
+  "rad1-2612262003b9f-003": {
+   "status": "failed",
+   "note": "The distractor sentence 'a glioma, which would show a mass, here along the optic pathway' is left over from an optic glioma question; nothing on this scan involves the optic pathway."
+  },
+  "rad1-2612262143ed4-034": {
+   "status": "failed",
+   "note": "text alone: right at 24% and 30%"
+  },
+  "rad1-261227011003d-056": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
+  },
+  "rad1-2612262024b44-066": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-11",
+   "fact": "small-poorly-formed-right-eye-and-socket-0f5286"
+  },
+  "rad1-2612262125a3b-034": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-00",
+   "fact": "hemolymphangioma-e62f94"
+  },
+  "rad1-2612270048fb6-047": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-10",
+   "fact": "intestinal-malrotation-1e30db"
+  },
+  "rad1-2612262155a7d-074": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-14",
+   "fact": "esophageal-atresia-0c4c30"
+  },
+  "rad1-2612262135cc8-040": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-15",
+   "fact": "transverse-vaginal-septum-e4ec71"
+  },
+  "rad1-2612262158f09-039": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-06",
+   "fact": "multicystic-dysplastic-kidney-a5b5e4"
+  },
+  "rad1-26122616178d9-050": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-08",
+   "fact": "vein-of-galen-malformation-886106"
+  },
+  "rad1-26122700286f3-091": {
+   "status": "used",
+   "question": "step1-2612270401e5671d-07",
+   "fact": "intralobar-pulmonary-sequestration-fad13b"
   }
  }
 }

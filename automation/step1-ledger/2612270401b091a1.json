@@ -1,67 +1,82 @@
 {
  "run": "2612270401b091a1",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-26122619297a9-042": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-054": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-055": {
-   "status": "claimed"
-  },
   "rad1-261227014804b-068": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-055": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "swelling with no cause in the caption"
   },
   "rad1-2612270110f8b-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-080": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-008": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-020": {
-   "status": "claimed"
-  },
-  "rad1-dx-080": {
-   "status": "claimed"
-  },
-  "rad1-2612270148d27-050": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dark areas in the pancreas with no diagnosis"
   },
   "rad1-2612262126cee-031": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-074": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "mass of unknown type"
   },
   "rad1-261226182996d-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; finding not visible"
   },
-  "rad1-2612270012e3a-032": {
-   "status": "claimed"
+  "rad1-26122619297a9-042": {
+   "status": "failed",
+   "note": "'Proper hepatic artery' is a defensible second answer, because it usually gives off the right gastric artery to the lesser curvature of the stomach, and the explanation wrongly treats it as feeding only the liver."
   },
-  "rad1-2612270122988-057": {
-   "status": "claimed"
+  "rad1-26122620151fe-074": {
+   "status": "failed",
+   "note": "confidence 65; also defensible: Superior mesenteric artery; finding not visible; Widespread gas also lies along other bowel loops, so the diseased organ cannot be identified with confidence and the superior mesenteric artery is defensible; The explanation diagnoses 'perforated diverticulitis', but the caption reports only free air around the sigmoid colon and diverticulosis, so the inflammation go"
+  },
+  "rad1-261226232471b-064": {
+   "status": "failed",
+   "note": "also defensible: A stone crosses a fistula into the bowel"
+  },
+  "rad1-26122616190a6-075": {
+   "status": "failed",
+   "note": "The explanation states \"a lipoma of the bowel\", but the caption says only \"lipoma\" and gives no organ or site, so the diagnosis goes beyond the caption."
+  },
+  "rad1-26122616190a6-008": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-08",
+   "fact": "gallstone-ileus-935888"
+  },
+  "rad1-dx-080": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-10",
+   "fact": "emphysematous-cholecystitis-4db710"
+  },
+  "rad1-2612262354373-020": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-09",
+   "fact": "cancer-spread-to-the-liver-f0259f"
   },
   "rad1-26122700592be-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401b091a1-18",
+   "fact": "liver-injury-with-abdominal-bleeding-4b86e2"
   },
-  "rad1-26122701223de-097": {
-   "status": "claimed"
+  "rad1-2612270148d27-050": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-11",
+   "fact": "dextrocardia-with-a-right-sided-stomach-cd2091"
+  },
+  "rad1-2612270110fdf-055": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-02",
+   "fact": "small-bowel-volvulus-c04fd5"
+  },
+  "rad1-2612270012e3a-032": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-16",
+   "fact": "pancreatic-stone-compressing-the-bile-du-398712"
+  },
+  "rad1-26122621565ef-080": {
+   "status": "used",
+   "question": "step1-2612270401b091a1-07",
+   "fact": "retained-appendicoliths-1c6bc6"
   }
  }
 }

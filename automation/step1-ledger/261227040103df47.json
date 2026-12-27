@@ -1,67 +1,79 @@
 {
  "run": "261227040103df47",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-26122701481a3-007": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261915812-086": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-032": {
-   "status": "claimed"
-  },
   "rad1-26122700274d4-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700481b8-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270013f13-075": {
-   "status": "claimed"
-  },
-  "rad1-26122700570b5-076": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-097": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-076": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "inflamed ascending colon with no cause in the caption"
   },
   "rad1-2612270129bb7-034": {
-   "status": "claimed"
-  },
-  "rad1-2612261920338-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-072": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-048": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "caption gives only streaky fat and fluid around the pancreas"
   },
   "rad1-2612270148b85-093": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended stomach and colon with no cause in the caption"
   },
   "rad1-2612262355796-084": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "metastasis with no primary tumor named"
+  },
+  "rad1-2612261915812-086": {
+   "status": "failed",
+   "note": "confidence 72; The defect lies at the lateral edge of the left rectus, typical of a Spigelian hernia, and neither the stem nor the image shows prior surgery, so the surgical-gap option is reached only by elimination."
+  },
+  "rad1-2612262024b44-072": {
+   "status": "failed",
+   "note": "tester chose Atypical smooth muscle cells; text alone: right at 35% and 27%"
+  },
+  "rad1-2612262020e1a-032": {
+   "status": "failed",
+   "note": "also defensible: Loud, hyperactive bowel sounds; 'Loud, hyperactive bowel sounds' is a defensible second answer, because the caption describes dilated small bowel loops trapped in a narrow-necked hernia (possible obstruction), and the explanation concedes this instead of giving a reason that it is wrong."
+  },
+  "rad1-26122701481a3-007": {
+   "status": "used",
+   "question": "step1-261227040103df47-00",
+   "fact": "porcelain-gallbladder-e72a3e"
+  },
+  "rad1-26122700355ad-076": {
+   "status": "used",
+   "question": "step1-261227040103df47-12",
+   "fact": "free-air-under-the-diaphragm-4c0d30"
   },
   "rad1-dx-041": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-261227040103df47-19",
+   "fact": "aortic-and-iliac-artery-aneurysms-54843e"
+  },
+  "rad1-2612262157df4-097": {
+   "status": "used",
+   "question": "step1-261227040103df47-11",
+   "fact": "air-in-the-bowel-wall-pneumatosis-1f9cfc"
+  },
+  "rad1-26122615209e0-048": {
+   "status": "used",
+   "question": "step1-261227040103df47-16",
+   "fact": "leiomyosarcoma-c493e8"
+  },
+  "rad1-2612261920338-089": {
+   "status": "used",
+   "question": "step1-261227040103df47-14",
+   "fact": "lymphocele-918a38"
+  },
+  "rad1-2612261613755-020": {
+   "status": "used",
+   "question": "step1-261227040103df47-10",
+   "fact": "small-bowel-obstruction-in-a-hernia-28b751"
+  },
+  "rad1-2612270013f13-075": {
+   "status": "used",
+   "question": "step1-261227040103df47-08",
+   "fact": "necrotizing-pancreatitis-5abff6"
   }
  }
 }

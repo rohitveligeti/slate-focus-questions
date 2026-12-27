@@ -1,67 +1,71 @@
 {
  "run": "2612270401839a6b",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-26122622286c6-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270054d22-090": {
-   "status": "claimed"
-  },
   "rad1-26122700353e0-026": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-035": {
-   "status": "claimed"
-  },
-  "rad1-261227002808b-056": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-073": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-080": {
-   "status": "claimed"
-  },
-  "rad1-26122622286c6-056": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-064": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause"
   },
   "rad1-26122621262b3-046": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-26122701481a3-073": {
+   "status": "failed",
+   "note": "confidence 68; also defensible: Neutrophils with liquefied dead tissue; finding not visible; Cavity with irregular internal debris also fits a necrotizing abscess; the abnormal area is not marked and disease is bilateral, so two options are defensible"
+  },
+  "rad1-26122622286c6-056": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Blood collects near the thoracic duct; finding not visible; The arrow marks a retrosternal mass or collection rather than the bone; hematoma, abscess and tumor are not separable on one slice, so the keyed answer is not secure"
   },
   "rad1-2612262319dac-040": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 60; finding not visible; The open vertebral synchondroses and body proportions suggest an infant, who cannot report chest pain as the stem states"
   },
-  "rad1-26122617209fb-031": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-040": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-021": {
-   "status": "claimed"
-  },
-  "rad1-26122616190a6-053": {
-   "status": "claimed"
+  "rad1-26122622286c6-076": {
+   "status": "failed",
+   "note": "also defensible: Tumor blocks lymph flow from the pleura"
   },
   "rad1-26122700211e5-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-073": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Airway walls lack elastic tissue; The red arrow marks cystic left lung changes that could be read as bronchiectasis, a separate option"
   },
   "rad1-2612262155a7d-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401839a6b-18",
+   "fact": "pleural-plaques-ad820e"
+  },
+  "rad1-2612262355a03-063": {
+   "status": "used",
+   "question": "step1-2612270401839a6b-16",
+   "fact": "metal-streaks-from-a-bullet-148b05"
+  },
+  "rad1-26122621582d0-064": {
+   "status": "used",
+   "question": "step1-2612270401839a6b-08",
+   "fact": "sarcoidosis-bd5a90"
+  },
+  "rad1-261226215676c-021": {
+   "status": "used",
+   "question": "step1-2612270401839a6b-13",
+   "fact": "mounier-kuhn-syndrome-d73acf"
+  },
+  "rad1-261227002808b-056": {
+   "status": "used",
+   "question": "step1-2612270401839a6b-04",
+   "fact": "malignant-pleural-effusion-bd0005"
   },
   "rad1-2612261616ac3-078": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401839a6b-19",
+   "fact": "lymph-vessels-emptying-into-cavities-in-8673e7"
+  },
+  "rad1-26122616190a6-053": {
+   "status": "used",
+   "question": "step1-2612270401839a6b-14",
+   "fact": "chest-wall-abscess-24289f"
   }
  }
 }

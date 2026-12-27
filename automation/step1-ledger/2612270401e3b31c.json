@@ -1,67 +1,66 @@
 {
  "run": "2612270401e3b31c",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612270033928-066": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-053": {
-   "status": "claimed"
+  "rad1-2612270122d52-080": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 27%"
   },
   "rad1-26122700274d4-042": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-083": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270021c89-010": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Holosystolic murmur at the left sternum; finding not visible"
   },
   "rad1-26122617295da-091": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 62; also defensible: Fibrin and platelets with bacteria; No chamber or valve can be identified, so a large vegetation cannot be separated from a myxoma; text alone: right at 30% and 36%"
   },
-  "rad1-26122621274b9-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-069": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-080": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-087": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-097": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-066": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-071": {
-   "status": "claimed"
+  "rad1-2612270033928-066": {
+   "status": "failed",
+   "note": "confidence 52; also defensible: Blood splitting the muscular media; finding not visible; A thin linear echo with a small mass on one still frame could be a dissection flap or a vegetation, and the stem gives only fainting, so two options are defensible"
   },
   "rad1-26122616190a6-091": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Right ventricle; also defensible: Ascending aorta; The valve is not identifiable from this unlabeled off-axis echo view, so the next chamber cannot be determined; several options are defensible; The caption says only 'mobile thrombus' in a right ventricular inflow view, which shows the right atrium, tricuspid valve and right ventricle, so placing the clot in the right ventricle goes b"
   },
   "rad1-2612261513248-082": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 27%"
   },
-  "rad1-26122621582d0-092": {
-   "status": "claimed"
+  "rad1-2612270021c89-010": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-07",
+   "fact": "coarctation-of-the-aorta-3cf2b6"
+  },
+  "rad1-2612262135cc8-069": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-10",
+   "fact": "aortic-root-aneurysm-with-dissection-5615e7"
+  },
+  "rad1-2612261925fa9-053": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-03",
+   "fact": "left-atrial-thrombus-9688a4"
+  },
+  "rad1-2612261513248-087": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-12",
+   "fact": "aortic-stenosis-35e105"
+  },
+  "rad1-261227002793e-083": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-05",
+   "fact": "septic-emboli-from-the-tricuspid-valve-b1a77e"
+  },
+  "rad1-2612270042b20-050": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-01",
+   "fact": "aortic-valve-vegetation-c0606a"
+  },
+  "rad1-26122621274b9-038": {
+   "status": "used",
+   "question": "step1-2612270401e3b31c-09",
+   "fact": "gas-bubbles-in-the-right-side-of-the-hea-c39c31"
   }
  }
 }

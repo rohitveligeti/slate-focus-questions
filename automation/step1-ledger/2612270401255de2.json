@@ -1,67 +1,80 @@
 {
  "run": "2612270401255de2",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612261620821-050": {
-   "status": "claimed"
-  },
-  "rad1-2612260900aaa-018": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-087": {
-   "status": "claimed"
-  },
-  "rad1-2612270128199-002": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-091": {
-   "status": "claimed"
-  },
-  "rad1-2612270021e10-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-023": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-048": {
-   "status": "claimed"
-  },
-  "rad1-2612270110fdf-002": {
-   "status": "claimed"
-  },
   "rad1-2612262124a08-090": {
-   "status": "claimed"
-  },
-  "rad1-2612270148bae-035": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-079": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "caption gives only an unnamed foreign body"
   },
   "rad1-261227011003d-011": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "three needles, no cause or site in the bowel"
   },
-  "rad1-2612270027dcf-052": {
-   "status": "claimed"
+  "rad1-261227001218c-087": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gastric distension with no cause"
   },
-  "rad1-26122701487e4-013": {
-   "status": "claimed"
+  "rad1-26122701481a3-091": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "distended colon with no cause"
   },
   "rad1-261227002793e-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption names only the sign, not volvulus"
   },
-  "rad1-2612270002330-015": {
-   "status": "claimed"
+  "rad1-26122701487e4-013": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: Blocked enzyme of heme synthesis; also defensible: Redundant, overlong loops of colon; finding not visible; Lateral scout does not clearly separate free gas from massively distended bowel loops, so more than one option is defensible; text alone: right at 28% and 27%"
+  },
+  "rad1-2612262132f08-048": {
+   "status": "failed",
+   "note": "text alone: right at 26% and 25%; The explanation describes 'contrast-filled small bowel loops', but the caption says this is a plain erect abdominal X-ray, so no contrast was given."
+  },
+  "rad1-2612270128199-002": {
+   "status": "used",
+   "question": "step1-2612270401255de2-03",
+   "fact": "swallowed-batteries-in-the-stomach-241472"
   },
   "rad1-26122617256b0-078": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401255de2-17",
+   "fact": "giant-fecal-stone-in-the-bowel-51fc81"
   },
-  "rad1-2612270148b85-022": {
-   "status": "claimed"
+  "rad1-2612260900aaa-018": {
+   "status": "used",
+   "question": "step1-2612270401255de2-01",
+   "fact": "bowel-obstruction-caused-by-a-stone-c6f1da"
+  },
+  "rad1-2612270027dcf-052": {
+   "status": "used",
+   "question": "step1-2612270401255de2-13",
+   "fact": "narrow-angle-between-the-aorta-and-sma-4e78f5"
+  },
+  "rad1-2612270110fdf-002": {
+   "status": "used",
+   "question": "step1-2612270401255de2-08",
+   "fact": "retained-bullet-e38502"
+  },
+  "rad1-2612270002330-015": {
+   "status": "used",
+   "question": "step1-2612270401255de2-16",
+   "fact": "chilaiditi-sign-9dcd31"
+  },
+  "rad1-26122700484c0-079": {
+   "status": "used",
+   "question": "step1-2612270401255de2-11",
+   "fact": "giant-sigmoid-diverticulum-f9fc83"
   },
   "rad1-2612262224c4e-050": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401255de2-19",
+   "fact": "soft-tissue-tuberculosis-with-osteomyeli-3681b5"
   }
  }
 }

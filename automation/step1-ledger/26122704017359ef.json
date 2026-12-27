@@ -1,67 +1,72 @@
 {
  "run": "26122704017359ef",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612262215b45-085": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-056": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-022": {
-   "status": "claimed"
+  "rad1-26122700286f3-044": {
+   "status": "failed",
+   "note": "The patient is not a woman: this figure comes from a case report of a six-year-old Saanen goat (PMC6164705, Figure 2), so the 45-year-old woman in the stem is false and the human embolism data are applied to an animal scan."
   },
   "rad1-2612261530834-060": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-004": {
-   "status": "claimed"
-  },
-  "rad1-26122700286f3-044": {
-   "status": "claimed"
-  },
-  "rad1-2612270128a91-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270048b26-007": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-055": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-076": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-065": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-033": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%; The reason given against 'Arteries of the lower leg' ('lie downstream of the femoral artery in the groin') does not address a right atrial clot and appears left over from a femoral artery question; it should say that the clot would need a right-to-left shunt to reach the leg."
   },
   "rad1-261227001218c-043": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
   },
   "rad1-261226201373d-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 30%"
   },
-  "rad1-26122701102e7-095": {
-   "status": "claimed"
-  },
-  "rad1-2612270021d9c-046": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-029": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-096": {
-   "status": "claimed"
+  "rad1-2612262215b45-085": {
+   "status": "failed",
+   "note": "tester chose Arteries of the lungs"
   },
   "rad1-26122700274d4-018": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704017359ef-19",
+   "fact": "ebstein-anomaly-619bf7"
+  },
+  "rad1-2612262125fd6-022": {
+   "status": "used",
+   "question": "step1-26122704017359ef-03",
+   "fact": "hypoplastic-left-heart-syndrome-0d9356"
+  },
+  "rad1-2612261513248-004": {
+   "status": "used",
+   "question": "step1-26122704017359ef-05",
+   "fact": "aortic-pseudoaneurysm-ace002"
+  },
+  "rad1-2612270128a91-042": {
+   "status": "used",
+   "question": "step1-26122704017359ef-07",
+   "fact": "scimitar-sign-with-a-small-right-lung-5bdcca"
+  },
+  "rad1-2612270021d9c-046": {
+   "status": "used",
+   "question": "step1-26122704017359ef-16",
+   "fact": "aortic-regurgitation-45e19f"
+  },
+  "rad1-2612270048b26-007": {
+   "status": "used",
+   "question": "step1-26122704017359ef-08",
+   "fact": "mitral-valve-regurgitation-844f16"
+  },
+  "rad1-26122701105c1-096": {
+   "status": "used",
+   "question": "step1-26122704017359ef-18",
+   "fact": "double-chambered-right-ventricle-059410"
+  },
+  "rad1-261226182224c-065": {
+   "status": "used",
+   "question": "step1-26122704017359ef-11",
+   "fact": "left-ventricular-aneurysm-361838"
+  },
+  "rad1-2612270122d52-076": {
+   "status": "used",
+   "question": "step1-26122704017359ef-10",
+   "fact": "vegetations-on-the-aortic-valve-2d050e"
   }
  }
 }

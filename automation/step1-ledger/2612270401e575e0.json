@@ -1,67 +1,88 @@
 {
  "run": "2612270401e575e0",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262156138-093": {
-   "status": "claimed"
-  },
-  "rad1-26122700552ed-061": {
-   "status": "claimed"
-  },
   "rad1-2612270055545-020": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick meninges, no cause in caption"
   },
   "rad1-2612270049603-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262356905-048": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-042": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262003b9f-063": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-047": {
-   "status": "claimed"
-  },
-  "rad1-2612270148148-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270003ea2-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "dural and nerve enhancement, no cause in caption"
   },
   "rad1-2612270028b94-012": {
-   "status": "claimed"
-  },
-  "rad1-261226163458a-012": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-026": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-005": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-075": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-016": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter changes, no cause"
   },
   "rad1-2612270122ba6-078": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "white matter changes, no cause"
+  },
+  "rad1-2612262027b41-005": {
+   "status": "unusable",
+   "reason": "patient-details",
+   "note": "word that may be a patient's name is printed at the lower right"
+  },
+  "rad1-2612270012860-034": {
+   "status": "failed",
+   "note": "text alone: right at 40% and 36%"
+  },
+  "rad1-2612270148148-026": {
+   "status": "failed",
+   "note": "also defensible: Linking the two cerebral hemispheres; Corpus callosum also looks absent on this midline image, so the option on linking the hemispheres is defensible; text alone: right at 35% and 40%"
+  },
+  "rad1-2612262233d3e-075": {
+   "status": "failed",
+   "note": "confidence 68; The caption describes a 25-year-old woman, but the stem gives the patient as a 31-year-old woman."
+  },
+  "rad1-2612262156138-093": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Whorls and psammoma bodies; finding not visible; The arrows mark distended optic nerve sheaths, which fits raised intracranial pressure rather than a tumor; no option clearly matches the image"
+  },
+  "rad1-2612270012860-016": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-18",
+   "fact": "glioblastoma-ef2ee0"
+  },
+  "rad1-26122700571c6-047": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-09",
+   "fact": "shrunken-hippocampi-fbea3f"
+  },
+  "rad1-2612270202110-026": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-14",
+   "fact": "porencephaly-2762da"
+  },
+  "rad1-26122700552ed-061": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-01",
+   "fact": "midbrain-hemorrhage-45b908"
+  },
+  "rad1-2612262356905-048": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-05",
+   "fact": "thin-corpus-callosum-8154c3"
+  },
+  "rad1-2612262003b9f-063": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-08",
+   "fact": "agenesis-of-the-corpus-callosum-494d0a"
+  },
+  "rad1-26122621239dc-042": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-06",
+   "fact": "invasive-pituitary-adenoma-f75de0"
+  },
+  "rad1-261226163458a-012": {
+   "status": "used",
+   "question": "step1-2612270401e575e0-13",
+   "fact": "meningioma-29d8e5"
   }
  }
 }

@@ -1,67 +1,77 @@
 {
  "run": "26122704016dceca",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-261226215676c-009": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-006": {
-   "status": "claimed"
-  },
-  "rad1-26122621588e7-057": {
-   "status": "claimed"
-  },
   "rad1-261226182996d-059": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-049": {
-   "status": "claimed"
-  },
-  "rad1-2612262017f26-020": {
-   "status": "claimed"
-  },
-  "rad1-2612262157ca5-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262135cc8-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621577a8-063": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-047": {
-   "status": "claimed"
-  },
-  "rad1-261226232471b-045": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-049": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-098": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-037": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "metal object only; no disease process"
   },
   "rad1-2612262224c4e-047": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 42%"
   },
-  "rad1-2612261925fa9-085": {
-   "status": "claimed"
+  "rad1-261227002793e-058": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 40%"
+  },
+  "rad1-2612262139bb0-049": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 30%"
+  },
+  "rad1-26122621588e7-057": {
+   "status": "failed",
+   "note": "The caption says these infarcts were caused by air embolism, so the option 'Outside air reached the brain's spaces' is a defensible second answer, and the explanation rejects it only as 'none is the main finding here' without ever mentioning the air embolism."
+  },
+  "rad1-26122621577a8-063": {
+   "status": "failed",
+   "note": "confidence 70; also defensible: Clumsy right arm and leg; The scan is shown rotated a quarter turn with no side marker, yet the answer depends on which side is affected"
+  },
+  "rad1-261226215676c-009": {
+   "status": "used",
+   "question": "step1-26122704016dceca-00",
+   "fact": "cerebellar-hemorrhage-6c67cc"
+  },
+  "rad1-2612262354373-049": {
+   "status": "used",
+   "question": "step1-26122704016dceca-05",
+   "fact": "pneumocephalus-1ca823"
+  },
+  "rad1-2612262135cc8-054": {
+   "status": "used",
+   "question": "step1-26122704016dceca-08",
+   "fact": "small-cerebellum-with-vermis-hypoplasia-f312aa"
   },
   "rad1-261227014824b-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704016dceca-18",
+   "fact": "large-right-sided-brain-hemorrhage-7b3049"
+  },
+  "rad1-2612262017f26-020": {
+   "status": "used",
+   "question": "step1-26122704016dceca-06",
+   "fact": "bleeding-into-the-ventricles-c6e29e"
+  },
+  "rad1-261226232471b-045": {
+   "status": "used",
+   "question": "step1-26122704016dceca-11",
+   "fact": "cholesterol-granuloma-of-the-petrous-ape-47d621"
   },
   "rad1-2612270048b26-053": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704016dceca-19",
+   "fact": "superior-sagittal-sinus-thrombosis-22bad7"
+  },
+  "rad1-2612270129fbf-047": {
+   "status": "used",
+   "question": "step1-26122704016dceca-10",
+   "fact": "deep-vein-thrombosis-dc7017"
+  },
+  "rad1-2612261925fa9-085": {
+   "status": "used",
+   "question": "step1-26122704016dceca-17",
+   "fact": "brainstem-infarct-0f7686"
   }
  }
 }

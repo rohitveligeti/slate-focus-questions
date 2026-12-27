@@ -1,67 +1,69 @@
 {
  "run": "2612270401bd9a4d",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:31+00:00",
  "questions": {
-  "rad1-2612261613755-025": {
-   "status": "claimed"
-  },
   "rad1-261227000371d-031": {
-   "status": "claimed"
-  },
-  "rad1-26122701488a3-071": {
-   "status": "claimed"
-  },
-  "rad1-26122621582d0-054": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-036": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-082": {
-   "status": "claimed"
-  },
-  "rad1-26122615209e0-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-033": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-036": {
-   "status": "claimed"
-  },
-  "rad1-26122701481a3-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-019": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-066": {
-   "status": "claimed"
-  },
-  "rad1-261226182996d-026": {
-   "status": "claimed"
-  },
-  "rad1-26122620291d5-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262139bb0-033": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "bleeding vessel, no cause or vessel named"
   },
   "rad1-2612270148d27-059": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick stomach remnant, no cause"
   },
-  "rad1-2612262157ca5-052": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-100": {
-   "status": "claimed"
+  "rad1-2612261620821-036": {
+   "status": "failed",
+   "note": "The explanation says these are cysts 'of the liver', but the caption names no organ; the key still fits daughter cysts, but the site needs confirming from the source."
   },
   "rad1-261227002793e-031": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 65; also defensible: Turns liquid waste into stool; Arrows mark different thickened loops and one could be read as right colon, so the organ is not clearly identified and the colon option is defensible"
+  },
+  "rad1-2612262157ca5-052": {
+   "status": "failed",
+   "note": "also defensible: Poorly healed scar in the fascia"
+  },
+  "rad1-2612261530834-043": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-10",
+   "fact": "dilated-common-bile-duct-and-pancreatic-9e3766"
+  },
+  "rad1-26122701481a3-045": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-09",
+   "fact": "poorly-enhancing-small-bowel-e2726a"
+  },
+  "rad1-2612262139bb0-033": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-15",
+   "fact": "large-midline-abdominal-wall-hernia-1c02eb"
+  },
+  "rad1-2612262041548-033": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-07",
+   "fact": "fecal-impaction-63710a"
+  },
+  "rad1-26122702027e8-100": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-18",
+   "fact": "thickened-gallbladder-with-fluid-around-a0a9cb"
+  },
+  "rad1-26122615209e0-053": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-06",
+   "fact": "blood-clot-in-the-inferior-vena-cava-851295"
+  },
+  "rad1-2612261614554-019": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-11",
+   "fact": "colitis-9f8ac9"
+  },
+  "rad1-2612262355530-036": {
+   "status": "used",
+   "question": "step1-2612270401bd9a4d-08",
+   "fact": "fistula-from-the-stomach-to-the-pleural-5452ef"
   }
  }
 }

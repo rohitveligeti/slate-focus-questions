@@ -1,67 +1,67 @@
 {
  "run": "26122704019a9fbb",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612270122af5-051": {
-   "status": "claimed"
-  },
-  "rad1-2612270148fb2-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270122205-016": {
-   "status": "claimed"
-  },
-  "rad1-2612270042188-025": {
-   "status": "claimed"
-  },
-  "rad1-261227012805a-012": {
-   "status": "claimed"
-  },
-  "rad1-261226232956d-001": {
-   "status": "claimed"
-  },
-  "rad1-26122701104e8-076": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-008": {
-   "status": "claimed"
-  },
-  "rad1-26122701223de-064": {
-   "status": "claimed"
-  },
-  "rad1-26122700592be-007": {
-   "status": "claimed"
-  },
-  "rad1-26122700484c0-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270049603-085": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-014": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-012": {
-   "status": "claimed"
-  },
-  "rad1-261226215690a-019": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-043": {
-   "status": "claimed"
+  "rad1-2612270013fb3-019": {
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives no cause for the dark lesion"
   },
   "rad1-261227004211d-028": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Caption gives no cause for the air cavity"
   },
-  "rad1-2612270013fb3-019": {
-   "status": "claimed"
+  "rad1-26122700484c0-005": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Inferior alveolar nerve"
   },
-  "rad1-26122700484c0-024": {
-   "status": "claimed"
+  "rad1-26122617209fb-043": {
+   "status": "failed",
+   "note": "text alone: right at 33% and 42%"
+  },
+  "rad1-26122700592be-007": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 55%"
+  },
+  "rad1-261226215690a-019": {
+   "status": "failed",
+   "note": "text alone: right at 45% and 42%"
+  },
+  "rad1-2612270034f1f-014": {
+   "status": "failed",
+   "note": "\"Macrophages fuse into giant cells\" is arguably a second right option, because osteoclasts are multinucleated giant cells formed by fusion of monocyte-macrophage precursors and they cause this bone loss; the reason given (giant cells form around foreign material) is therefore incomplete."
+  },
+  "rad1-26122701104e8-076": {
+   "status": "used",
+   "question": "step1-26122704019a9fbb-06",
+   "fact": "zenker-diverticulum-0ebcd3"
+  },
+  "rad1-2612270012386-012": {
+   "status": "used",
+   "question": "step1-26122704019a9fbb-13",
+   "fact": "dental-implants-215b57"
+  },
+  "rad1-2612270122205-016": {
+   "status": "used",
+   "question": "step1-26122704019a9fbb-02",
+   "fact": "salivary-stone-in-the-submandibular-duct-8b9b27"
   },
   "rad1-26122700355ad-028": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704019a9fbb-19",
+   "fact": "generalized-alveolar-bone-loss-a76610"
+  },
+  "rad1-2612270042188-025": {
+   "status": "used",
+   "question": "step1-26122704019a9fbb-03",
+   "fact": "foreign-body-in-soft-tissue-d6df71"
+  },
+  "rad1-2612270122af5-051": {
+   "status": "used",
+   "question": "step1-26122704019a9fbb-00",
+   "fact": "killian-jamieson-diverticulum-04d804"
   }
  }
 }

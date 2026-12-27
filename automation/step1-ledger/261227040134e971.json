@@ -1,67 +1,81 @@
 {
  "run": "261227040134e971",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612261815c73-067": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-026": {
-   "status": "claimed"
-  },
-  "rad1-2612270122988-013": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-022": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-086": {
-   "status": "claimed"
-  },
-  "rad1-26122702027e8-094": {
-   "status": "claimed"
-  },
-  "rad1-26122700211e5-022": {
-   "status": "claimed"
-  },
-  "rad1-26122701102e7-013": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-075": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-034": {
-   "status": "claimed"
-  },
   "rad1-2612270011c2d-056": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for the 'Arterial emboli to the legs' option is false: it says this 'needs clot on the inside wall of the aorta', but emboli to the legs very often come from the heart (e.g. atrial fibrillation), so aortic wall clot is not required."
   },
   "rad1-2612262340ee7-065": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-037": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-072": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Lung vein blood skips the left atrium"
   },
   "rad1-2612262041548-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Low circulating blood volume"
   },
-  "rad1-2612262125fd6-057": {
-   "status": "claimed"
+  "rad1-26122701102e7-013": {
+   "status": "failed",
+   "note": "The caption says only 'anomalous vein drainage into suprahepatic IVC', so calling it a vein from the (right) lung goes beyond the caption; this is the likely meaning but needs confirming from the source."
   },
-  "rad1-261226161402e-096": {
-   "status": "claimed"
-  },
-  "rad1-2612270055545-001": {
-   "status": "claimed"
-  },
-  "rad1-2612262246b51-037": {
-   "status": "claimed"
+  "rad1-2612262037211-022": {
+   "status": "failed",
+   "note": "The reason for 'Arterial emboli to the legs' is false: they do not need clot on the inside wall of the aorta, because most come from the heart, as in atrial fibrillation."
   },
   "rad1-2612270148bae-032": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "The reason for 'Hoarse voice' is false: it does not need a mass at the aortic arch, because the recurrent laryngeal nerve can be injured anywhere along its course, as in thyroid surgery or by a neck or lung tumor."
+  },
+  "rad1-2612270122988-013": {
+   "status": "used",
+   "question": "step1-261227040134e971-02",
+   "fact": "patent-ductus-arteriosus-27a852"
+  },
+  "rad1-2612262124a08-037": {
+   "status": "used",
+   "question": "step1-261227040134e971-12",
+   "fact": "clot-in-the-abdominal-aorta-3d95bb"
+  },
+  "rad1-2612262246b51-037": {
+   "status": "used",
+   "question": "step1-261227040134e971-18",
+   "fact": "pulmonary-hypertension-2448b5"
+  },
+  "rad1-2612270055545-001": {
+   "status": "used",
+   "question": "step1-261227040134e971-17",
+   "fact": "left-pulmonary-artery-sling-80caaa"
+  },
+  "rad1-2612262132f08-026": {
+   "status": "used",
+   "question": "step1-261227040134e971-01",
+   "fact": "pseudoaneurysm-of-the-thoracic-aorta-38a44e"
+  },
+  "rad1-26122621262b3-075": {
+   "status": "used",
+   "question": "step1-261227040134e971-08",
+   "fact": "hydatid-cyst-of-the-liver-aac4db"
+  },
+  "rad1-2612261513248-072": {
+   "status": "used",
+   "question": "step1-261227040134e971-13",
+   "fact": "pseudoaneurysm-of-the-aortic-arch-ffed84"
+  },
+  "rad1-2612261815c73-067": {
+   "status": "used",
+   "question": "step1-261227040134e971-00",
+   "fact": "lipoma-of-the-left-ventricle-2c05ec"
+  },
+  "rad1-26122700211e5-022": {
+   "status": "used",
+   "question": "step1-261227040134e971-06",
+   "fact": "coronary-arteriovenous-fistula-c5c1e7"
+  },
+  "rad1-26122702027e8-094": {
+   "status": "used",
+   "question": "step1-261227040134e971-05",
+   "fact": "pneumopericardium-with-pneumothorax-0449f0"
   }
  }
 }

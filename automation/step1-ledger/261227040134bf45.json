@@ -1,67 +1,87 @@
 {
  "run": "261227040134bf45",
- "state": "working",
- "started": "2026-12-27T04:01:50+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262156138-094": {
-   "status": "claimed"
-  },
-  "rad1-26122617256b0-057": {
-   "status": "claimed"
-  },
-  "rad1-2612261613755-038": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-058": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-044": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-035": {
-   "status": "claimed"
-  },
   "rad1-26122700484c0-032": {
-   "status": "claimed"
-  },
-  "rad1-26122616178d9-054": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
   "rad1-26122701104e8-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
   "rad1-2612270021d9c-009": {
-   "status": "claimed"
-  },
-  "rad1-2612262034a81-057": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tracheal lump with no cause"
   },
   "rad1-2612270122988-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262237589-040": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "Aspergillus only suspected"
   },
   "rad1-2612261613755-099": {
-   "status": "claimed"
-  },
-  "rad1-26122621239dc-074": {
-   "status": "claimed"
-  },
-  "rad1-261226201373d-051": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-082": {
-   "status": "claimed"
-  },
-  "rad1-2612270012386-018": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung cysts with no cause"
   },
   "rad1-2612270110f7f-055": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause"
+  },
+  "rad1-2612262237589-040": {
+   "status": "failed",
+   "note": "tester chose Wheeze of one pitch in one spot; finding not visible; Material in a central airway could give either a localized single-pitch wheeze or stridor, and one slice does not show whether it lies in the trachea or a main bronchus."
+  },
+  "rad1-26122617256b0-057": {
+   "status": "failed",
+   "note": "also defensible: Wheeze of one pitch in one spot; text alone: right at 35% and 29%; The explanation diagnoses 'a cavitating pneumonia', and repeats it for every distractor, but the caption says only 'cavitating consolidation', which can also be tuberculosis, infarct, vasculitis or tumor."
+  },
+  "rad1-261226161402e-035": {
+   "status": "failed",
+   "note": "confidence 60"
+  },
+  "rad1-2612262030e14-058": {
+   "status": "failed",
+   "note": "The explanation says the arrow marks the gap in the left diaphragm, while the caption uses the arrow for the air-fluid level in the herniated fundus; as written, a sample 'at the arrow' would be the edge of the diaphragm and not gastric glands (the caption also gives no side)."
+  },
+  "rad1-261226201373d-051": {
+   "status": "failed",
+   "note": "The explanation says the gallbladder was displaced \"along with bowel\", but the caption reports only the gallbladder with three stones in the chest; the key (bowel sounds over the chest) depends on that uncaptioned bowel."
+  },
+  "rad1-2612262158f09-018": {
+   "status": "used",
+   "question": "step1-261227040134bf45-08",
+   "fact": "lymphangioleiomyomatosis-d73a2c"
+  },
+  "rad1-2612262156138-094": {
+   "status": "used",
+   "question": "step1-261227040134bf45-00",
+   "fact": "retained-surgical-gauze-680a96"
+  },
+  "rad1-2612262034a81-057": {
+   "status": "used",
+   "question": "step1-261227040134bf45-11",
+   "fact": "large-thigh-hematoma-a84f75"
+  },
+  "rad1-2612261613755-038": {
+   "status": "used",
+   "question": "step1-261227040134bf45-02",
+   "fact": "aspergilloma-of-the-lung-51a2cf"
+  },
+  "rad1-26122621239dc-074": {
+   "status": "used",
+   "question": "step1-261227040134bf45-15",
+   "fact": "cavitating-pneumonia-7dca8b"
+  },
+  "rad1-2612262215b45-082": {
+   "status": "used",
+   "question": "step1-261227040134bf45-17",
+   "fact": "pericardial-effusion-ca2a0c"
   }
  }
 }

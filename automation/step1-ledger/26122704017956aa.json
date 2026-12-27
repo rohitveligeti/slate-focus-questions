@@ -1,67 +1,87 @@
 {
  "run": "26122704017956aa",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-26122702027e8-011": {
-   "status": "claimed"
-  },
-  "rad1-261227004211d-051": {
-   "status": "claimed"
-  },
   "rad1-2612262041548-036": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "caption-mismatch",
+   "note": "caption says only extra-axial hematoma, not epidural"
   },
   "rad1-2612262024b44-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270012e3a-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262355a03-075": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cysts with no cause in the caption"
   },
   "rad1-2612270002330-042": {
-   "status": "claimed"
-  },
-  "rad1-2612262220634-005": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-020": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-026": {
-   "status": "claimed"
-  },
-  "rad1-26122621565ef-012": {
-   "status": "claimed"
-  },
-  "rad1-2612262030e14-016": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-046": {
-   "status": "claimed"
-  },
-  "rad1-26122617209fb-070": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air bubbles with no cause"
   },
   "rad1-2612270042188-022": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-012": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "midline shift with no cause"
   },
   "rad1-2612270122af5-031": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cortical swelling with no cause"
   },
-  "rad1-2612270004f09-084": {
-   "status": "claimed"
+  "rad1-26122702027e8-011": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 30%"
+  },
+  "rad1-2612262030e14-016": {
+   "status": "failed",
+   "note": "The key depends on the clot being in the right middle cerebral artery, but the caption gives no side; if it is the left one, 'Choosing words and speaking' would be right and the key wrong, and the source figure could not be found to confirm the side."
+  },
+  "rad1-2612262220634-005": {
+   "status": "failed",
+   "note": "The key (right arm) depends on a right-sided cerebellar bleed, but the caption gives no side, so the side must be confirmed from the image or source; a left-sided bleed would make the key wrong."
+  },
+  "rad1-2612270012e3a-042": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262355a03-075": {
+   "status": "failed",
+   "note": "text alone: right at 25% and 34%"
+  },
+  "rad1-2612261513248-020": {
+   "status": "used",
+   "question": "step1-26122704017956aa-09",
+   "fact": "frontal-lobe-tumor-ea0111"
+  },
+  "rad1-2612262126cee-076": {
+   "status": "used",
+   "question": "step1-26122704017956aa-04",
+   "fact": "filling-defect-in-the-basilar-artery-77c966"
   },
   "rad1-2612262237589-013": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704017956aa-19",
+   "fact": "absent-septum-pellucidum-9de981"
+  },
+  "rad1-2612262124fa1-046": {
+   "status": "used",
+   "question": "step1-26122704017956aa-13",
+   "fact": "diffuse-axonal-injury-1fce48"
+  },
+  "rad1-261227004211d-051": {
+   "status": "used",
+   "question": "step1-26122704017956aa-01",
+   "fact": "encephalomalacia-with-gliosis-37c409"
+  },
+  "rad1-26122617209fb-070": {
+   "status": "used",
+   "question": "step1-26122704017956aa-14",
+   "fact": "left-middle-cerebral-artery-occlusion-b942de"
+  },
+  "rad1-2612270004f09-084": {
+   "status": "used",
+   "question": "step1-26122704017956aa-18",
+   "fact": "ischemic-infarct-c772e3"
   }
  }
 }

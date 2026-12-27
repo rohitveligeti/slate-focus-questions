@@ -1,67 +1,80 @@
 {
  "run": "26122704018a5eea",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-26122700429ad-026": {
-   "status": "claimed"
-  },
   "rad1-2612270042188-010": {
-   "status": "claimed"
-  },
-  "rad1-2612262037211-077": {
-   "status": "claimed"
-  },
-  "rad1-261226215676c-069": {
-   "status": "claimed"
-  },
-  "rad1-2612262020e1a-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-025": {
-   "status": "claimed"
-  },
-  "rad1-2612262009a3c-017": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-061": {
-   "status": "claimed"
-  },
-  "rad1-261227014824b-010": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with fluid level, no cause in the caption"
   },
   "rad1-2612270021d9c-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-068": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-002": {
-   "status": "claimed"
-  },
-  "rad1-2612262233d3e-067": {
-   "status": "claimed"
-  },
-  "rad1-26122700136a0-076": {
-   "status": "claimed"
-  },
-  "rad1-2612270042f42-058": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "lung nodule, no cause in the caption"
   },
   "rad1-2612270012e3a-014": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-fluid levels, no diagnosis in the caption"
+  },
+  "rad1-2612262020e1a-089": {
+   "status": "failed",
+   "note": "tester chose Flat mesothelial cells"
+  },
+  "rad1-2612261616ac3-061": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 32%"
   },
   "rad1-2612270012386-002": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704018a5eea-16",
+   "fact": "fistula-between-the-esophagus-and-a-bron-9dd210"
   },
   "rad1-26122619297a9-068": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-26122704018a5eea-17",
+   "fact": "hydropneumothorax-9a250b"
   },
-  "rad1-2612262340ee7-025": {
-   "status": "claimed"
+  "rad1-26122700136a0-076": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-13",
+   "fact": "subcutaneous-emphysema-c0ef4e"
   },
-  "rad1-2612262125fd6-098": {
-   "status": "claimed"
+  "rad1-2612261621f7b-068": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-10",
+   "fact": "dextrocardia-0d7dc2"
+  },
+  "rad1-2612262009a3c-017": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-06",
+   "fact": "diaphragmatic-hernia-with-bowel-in-the-c-9fa2b2"
+  },
+  "rad1-261227014824b-010": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-08",
+   "fact": "aspirated-contrast-in-the-bronchi-0d0664"
+  },
+  "rad1-2612262037211-077": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-02",
+   "fact": "acute-respiratory-distress-syndrome-3afcbf"
+  },
+  "rad1-2612262224c4e-025": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-05",
+   "fact": "squamous-cell-lung-cancer-54e655"
+  },
+  "rad1-261226215676c-069": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-03",
+   "fact": "pleural-effusion-ce892f"
+  },
+  "rad1-2612270042f42-058": {
+   "status": "used",
+   "question": "step1-26122704018a5eea-14",
+   "fact": "tumor-in-a-main-bronchus-cf9c03"
   }
  }
 }

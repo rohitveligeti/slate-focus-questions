@@ -245,3 +245,100 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-2612270341fc36ad-12
 - In a pediatric series, end-tidal carbon dioxide was below 5 mmHg with no typical respiratory pattern after inadvertent esophageal intubation, compared with 10 to 80 mmHg after correct tracheal intubation. Detection of airway CO2 partial pressure to avoid esophageal intubation <https://pubmed.ncbi.nlm.nih.gov/8372677/>
 - Image from rad1-2612270202110-041: Image: Anderson JL et al. (2015), CC BY, via PubMed Central (PMC4530918). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4530918>. Published caption: "Infant with endotracheal tube in the esophagus; nasogastric tube present in the stomach. White arrow indicates endotracheal tube tip. Black arrow indicates low lung volumes."
+
+## step1-2612270401faceb4-07
+- Congenital nasal pyriform aperture stenosis is caused by bony overgrowth of the nasal process of the maxilla. Brown et al., Congenital nasal pyriform aperture stenosis <https://pubmed.ncbi.nlm.nih.gov/2909825/>
+- Image from rad1-26122700429ad-027: Image: Thomas EM et al. (2010), CC BY, via PubMed Central (PMC3056623). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3056623>. Published caption: "Axial CT scan shows medial approximation of the nasal processes of the maxilla (arrows) causing marked pyriform aperture narrowing"
+
+## step1-2612270401faceb4-10
+- Fetus in fetu most likely represents a monozygotic diamniotic twin that implants and grows within the body of its sibling. Kajbafzadeh AM, Fetus in fetu, 2006 <https://pubmed.ncbi.nlm.nih.gov/17076951/>
+- Image from rad1-2612270033928-063: Image: Daga BV et al. (2009), CC BY, via PubMed Central (PMC2766876). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2766876>. Published caption: "Axial contrast-enhanced CT scan shows the spine (arrow) and sacrococcyx (arrowhead) of the bigger fetus surrounded by fat and enclosed in a capsule (curved arrow). A soft-tissue plug is seen (double arrow). Ascites (*) is also seen"
+
+## step1-2612270401faceb4-03
+- Lung granulomas are the hallmark of human Mycobacterium tuberculosis infection, and caseous necrosis is present in them during active disease. Reece ST et al. Serine protease activity in hypoxic lung granulomas. J Clin Invest 2010 <https://pubmed.ncbi.nlm.nih.gov/20679732/>
+- Image from rad1-2612262132f08-023: Image: Concepcion NDP et al. (2017), CC BY, via PubMed Central (PMC5574960). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5574960>. Published caption: "Primary progressive tuberculous disease in a 15-month-old boy. Axial contrast-enhanced CT image shows progressive Ghon focus (asterisk) in the right middle lobe and progressive hilar lymphadenopathy (arrow). The enlarged lymph node demonstrates the characteristic central necrosis with peripheral enhancement (rim sign)"
+
+## step1-2612270401faceb4-13
+- In a pulmonary artery sling the left pulmonary artery arises from the right pulmonary artery and runs between the trachea and esophagus, which compresses the airway. Liu et al., Surgical management of pulmonary artery sling, 2024 <https://pubmed.ncbi.nlm.nih.gov/39095976/>
+- Image from rad1-2612262337178-065: Image: Xu Y et al. (2021), CC BY, via PubMed Central (PMC7837816). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7837816>. Published caption: "The chest computer tomography angiographic shows that the left pulmonary artery originates from the right pulmonary artery and goes around behind the trachea to the left (white arrow). The mediastinum is slightly pushed to the right of the chest."
+
+## step1-2612270401faceb4-04
+- A cystic hygroma generally results when lymph sacs do not connect with the jugular lymph channels or the veins they drain into. Torres-Palomino G et al., Airway obstruction due to cystic hygroma in a newborn, 2014 <https://pubmed.ncbi.nlm.nih.gov/29421256/>
+- Image from rad1-2612262030e14-049: Image: Figaro N et al. (2020), CC BY, via PubMed Central (PMC7512093). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7512093>. Published caption: "Coronal computed tomography showing left cervical cystic hygroma."
+
+## step1-2612270401faceb4-06
+- A lactobezoar is a compact mass of undigested milk concretions and mucous secretions in the gastrointestinal tract. Gambart M, Gastric perforation caused by a lactobezoar in an infant, Arch Pediatr 2012 <https://pubmed.ncbi.nlm.nih.gov/22884743/>
+- Image from rad1-2612270013f13-045: Image: Chuang YH et al. (2020), CC BY, via PubMed Central (PMC7770137). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7770137>. Published caption: "The coronal section of abdominal computed tomography (CT) discloses a prominent dilated bowel loop with air bubble-interspersed feces (lactobezoar) at the left lower quadrant (white arrow)."
+
+## step1-2612270401faceb4-19
+- In bronchiectasis the bronchi widen because their walls lose elastin, and more advanced disease also destroys muscle and cartilage. King PT, The pathophysiology of bronchiectasis, 2009 <https://pmc.ncbi.nlm.nih.gov/articles/PMC2793069>
+- Image from rad1-26122616190a6-061: Image: Gallucci M et al. (2017), CC BY, via PubMed Central (PMC5747121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5747121>. Published caption: "HRCT of a 3-year-old child showing several cylindrical bronchiectasis of the lower left lobe. The arrow indicates the classic “signet ring sign”"
+
+## step1-2612270401faceb4-01
+- Congenital lobar emphysema arises from a ball valve effect with bronchial blockage and inadequate bronchial cartilage, which overinflates the lobe. Mukhtar S et al., Congenital Lobar Emphysema, StatPearls 2024 <https://pubmed.ncbi.nlm.nih.gov/32809437/>
+- Image from rad1-2612270049603-040: Image: Datta AK et al. (2009), CC BY, via PubMed Central (PMC2635121). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2635121>. Published caption: "CT scan showed a hyperluscent, hyper extended lobe attenuated but intact pattern of organized vascularity."
+
+## step1-2612270401faceb4-11
+- Neuroblastoma originates from neural crest-derived cells, most often in the adrenal medulla or paraspinal ganglia. Ponzoni M, Recent advances in the developmental origin of neuroblastoma, J Exp Clin Cancer Res 2022 <https://pubmed.ncbi.nlm.nih.gov/35277192/>
+- Image from rad1-2612261616ac3-060: Image: Schiavon JL et al. (2016), CC BY, via PubMed Central (PMC5238411). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5238411>. Published caption: "Axial CT scan with intravenous and oral contrast at the level of the adrenal gland contralateral to the mass (arrow), showing anterior displacement of the abdominal aorta and confirming the diagnosis of neuroblastoma"
+
+## step1-2612270401faceb4-17
+- A pleural effusion is called empyema when large numbers of neutrophils form a thick, turbid exudate in the pleural cavity. Domej W, From pneumonic infiltration to parapneumonic effusion, Wien Med Wochenschr 2003 <https://pubmed.ncbi.nlm.nih.gov/13677257/>
+- Image from rad1-26122622286c6-053: Image: Abbasi R et al. (2021), CC BY, via PubMed Central (PMC8630417). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8630417>. Published caption: "Emergency Chest High resolution computed tomography scan cut, showing severe empyema and complete collapse of the left lung in a 12-year-old patient with coronavirus disease"
+
+## step1-2612270401e5671d-11
+- SOX2 is a major causative gene for anophthalmia and microphthalmia. Verma and Fitzpatrick, Anophthalmia and microphthalmia <https://pubmed.ncbi.nlm.nih.gov/18039390/>
+- Image from rad1-2612262024b44-066: Image: Kera J et al. (2021), CC BY, via PubMed Central (PMC8362864). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8362864>. Published caption: "Axial T2 weighted images confirm absence of globes bilaterally (black stars), compatible with diagnosis of anophthalmia."
+
+## step1-2612270401e5671d-00
+- Hemolymphangioma is a rare benign congenital malformation composed of cystically dilated lymphatic and blood vessels. Wang M, Hemolymphangioma with multiple hemangiomas in liver, World J Clin Cases 2021 <https://pubmed.ncbi.nlm.nih.gov/34877335/>
+- Image from rad1-2612262125a3b-034: Image: Uresti MA et al. (2017), CC BY, via PubMed Central (PMC5224755). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5224755>. Published caption: "Figure 2: Magnetic resonance angiography that shows mass with characteristics of a hemolymphangioma."
+
+## step1-2612270401e5671d-10
+- Intestinal malrotation is nonrotation or incomplete rotation of the midgut around the superior mesenteric artery. Vural, Incidental midgut malrotation detected during second laparotomy, 2015 <https://pubmed.ncbi.nlm.nih.gov/25533325/>
+- Image from rad1-2612270048fb6-047: Image: Arcus C et al. (2019), CC BY, via PubMed Central (PMC6393701). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6393701>. Published caption: "MRI imaging of 39 week fetus showing the bowel non-rotation in a coronal plane. SB = small bowel. LB = large bowel. LT = left side of the fetus. RT = right side of the fetus."
+
+## step1-2612270401e5671d-14
+- The trachea and esophagus arise from the ventral and dorsal anterior foregut, and abnormal separation of the two leads to esophageal atresia with or without a tracheoesophageal fistula. Isl1 regulation of Nkx2.1 in the early foregut epithelium is required for trachea-esophageal separation <https://pubmed.ncbi.nlm.nih.gov/31813798/>
+- Image from rad1-2612262155a7d-074: Image: Cassart M (2017), CC BY, via PubMed Central (PMC6251471). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6251471>. Published caption: "Oesophageal atresia. Sagittal T2-weighted sequence on the midline of a foetus referred for hydramnios. The fMRI demonstrates the proximal blind pouch (arrow) and the long distal oesophagus (arrow head). This examination allows predicting an end to end surgical anastomosis."
+
+## step1-2612270401e5671d-15
+- A transverse vaginal septum results from failure of canalization of the vaginal plate where the urogenital sinus meets the mullerian duct. Dogan A, Asymptomatic microperforated transverse vaginal septum, 2019 <https://pubmed.ncbi.nlm.nih.gov/31360591/>
+- Image from rad1-2612262135cc8-040: Image: Murthy V et al. (2013), CC BY, via PubMed Central (PMC3728535). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3728535>. Published caption: "Neonate B: Sagittal T2W image through the abdomen and pelvis demonstrates a fluid-distended vagina between urinary bladder and compressed rectum. The distal vaginal canal is abnormally narrow with only a subtle channel identified. Suspicious for vaginal stenosis versus transverse muscular septum given the soft tissue signal which is isointense to muscle."
+
+## step1-2612270401e5671d-06
+- Multicystic dysplastic kidney is attributed to a disturbed connection between the ureteric bud and the renal blastema, with abnormal metanephros differentiation. Gupta et al., Multicystic renal dysplasia, a histomorphological spectrum <https://pubmed.ncbi.nlm.nih.gov/38427756/>
+- Image from rad1-2612262158f09-039: Image: Karaosmanoglu AD et al. (2020), CC BY, via PubMed Central (PMC7406601). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7406601>. Published caption: "A 12-day-old newborn with prenatally diagnosed right kidney cysts underwent an abdominal MRI examination. Coronal plane T2W MR image shows multiple cysts completely replacing the right kidney parenchyma (arrows). There was no discernible renal parenchyma aside from the cysts. The left kidney was normal"
+
+## step1-2612270401e5671d-08
+- A vein of Galen malformation arises when the median prosencephalic vein of Markowski fails to involute early in gestation. Clarke, Vein of Galen Aneurysmal Malformation: A Case Report, Healthcare 2024 <https://pubmed.ncbi.nlm.nih.gov/38610139/>
+- Image from rad1-26122616178d9-050: Image: Dagklis T et al. (2013), CC BY, via PubMed Central (PMC3590505). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3590505>. Published caption: "Fetal MRI imaging of aneurysm of vein of Galen."
+
+## step1-2612270401e5671d-07
+- Pulmonary sequestration is supplied by systemic arteries, most often from the descending thoracic aorta, and not by the pulmonary circulation. StatPearls, Pulmonary Sequestration <https://www.statpearls.com/point-of-care/28050>
+- Image from rad1-26122700286f3-091: Image: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 24-week fetus with BPS. Fetal CMR SSTSE four-chamber view image shows that bronchopulmonary sequestration in left lung (arrow) pushes the heart to the right side (open arrow)"
+
+## step1-26122704011eb416-01
+- Swallowed magnets attract each other across bowel walls, which can cause pressure necrosis, perforation, fistula or obstruction. Cauchi and Shawis, Multiple magnet ingestion and gastrointestinal morbidity, Arch Dis Child 2002 <https://pubmed.ncbi.nlm.nih.gov/12456561/>
+- Multiple magnets may attract each other through intestinal walls and cause pressure necrosis, perforation and fistula. <https://pubmed.ncbi.nlm.nih.gov/17336176/>
+- Image from rad1-2612270202110-011: Image: Jin Y et al. (2022), CC BY, via PubMed Central (PMC9316800). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9316800>. Published caption: "The x-ray showed that the foreign bodies were in the middle and lower abdomen. The patient had obvious symptoms of abdominal pain and vomiting. After laparotomy, it was found that the foreign bodies were in the stomach and small intestine, which attracted each other and caused injury"
+
+## step1-26122704011eb416-08
+- Mutations and duplications of the ZRS enhancer cause ectopic Sonic Hedgehog expression in the limb bud and usually result in preaxial polydactyly. Al-Qattan MM, ZRS Mutations/Duplications with Preaxial Polydactyly, 2018 <https://pubmed.ncbi.nlm.nih.gov/29651423/>
+- Image from rad1-261227000374e-007: Image: Piette N et al. (2017), CC BY, via PubMed Central (PMC5662410). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5662410>. Published caption: "Foot radiographs revealed the presence of 7 complete rays (oblique plane)."
+
+## step1-26122704011eb416-03
+- In anorectal malformation the hindgut stays attached to the urogenital sinus, which forms a rectourethral fistula. Kluth, Embryology of anorectal malformations, Semin Pediatr Surg 2010 <https://pubmed.ncbi.nlm.nih.gov/20610193/>
+- Image from rad1-26122701105c1-028: Image: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto- (bulbar) urethral fistula. The DC shows that the distal rectum is communicating with bulbar urethra and distal urethra is opacified. The urethra is kinked acutely at the site of fistula (marked by an arrow). This is an intermediate type of ARM"
+
+## step1-26122704011eb416-18
+- In pneumatosis intestinalis, mucosal disruption lets intraluminal gas under pressure percolate into the layers of the bowel wall. Pneumatosis intestinalis: a review (PubMed 9530294) <https://pubmed.ncbi.nlm.nih.gov/9530294/>
+- Image from rad1-2612262124fa1-065: Image: Glasser JG (2021), CC BY, via PubMed Central (PMC8606709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606709>. Published caption: "Pneumatosis (arrow)."
+
+## step1-26122704011eb416-00
+- Hydrops fetalis occurs when capillary filtration makes interstitial fluid faster than the lymphatic vessels return it. Apkon M, Pathophysiology of hydrops fetalis, Semin Perinatol 1995 <https://pubmed.ncbi.nlm.nih.gov/8822328/>
+- Image from rad1-26122615209e0-072: Image: He Y et al. (2022), CC BY, via PubMed Central (PMC9280888). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9280888>. Published caption: "Radiograph of the neonate’s chest and abdomen showing generalized edema and tense distended abdomen with a mount of ascites."
+
+## step1-26122704011eb416-07
+- In newborns with respiratory distress, excessive alveolar distention was suggested as the mechanism of the air leak behind pneumothorax. Hall RT, Pneumothorax and pneumomediastinum in infants with idiopathic respiratory distress syndrome, 1975 <https://pubmed.ncbi.nlm.nih.gov/236534/>
+- Image from rad1-2612262021965-014: Image: Khan AN et al. (2009), CC BY, via PubMed Central (PMC2700481). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2700481>. Published caption: "Bilateral pneumothorax seen in the neonate with meconium aspiration"

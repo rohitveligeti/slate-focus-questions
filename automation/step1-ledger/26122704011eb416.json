@@ -1,67 +1,81 @@
 {
  "run": "26122704011eb416",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:35+00:00",
  "questions": {
-  "rad1-26122615209e0-072": {
-   "status": "claimed"
-  },
-  "rad1-2612270202110-011": {
-   "status": "claimed"
-  },
-  "rad1-2612270042b20-062": {
-   "status": "claimed"
-  },
-  "rad1-26122701105c1-028": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-061": {
-   "status": "claimed"
-  },
   "rad1-2612270202110-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612262021965-014": {
-   "status": "claimed"
-  },
-  "rad1-261227000374e-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "two bone findings with no cause"
   },
   "rad1-2612270110f7f-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-095": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-086": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-048": {
-   "status": "claimed"
-  },
-  "rad1-2612262355772-065": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-084": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-072": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wide hand bones with no cause"
   },
   "rad1-26122701105c1-100": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "narrow chest with no cause"
   },
   "rad1-26122616158d9-088": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "femoral head dysplasia with no cause"
   },
-  "rad1-2612262124fa1-065": {
-   "status": "claimed"
+  "rad1-2612261530834-048": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Airways branch abnormally before birth; Total right opacity with ipsilateral shift in an infant could equally be lung agenesis or hypoplasia, so option 3 is defensible from this film."
+  },
+  "rad1-2612261621f7b-043": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: The caudal mesoderm develops abnormally; finding not visible"
   },
   "rad1-2612270148d27-096": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Dermatan sulfate builds up in lysosomes"
+  },
+  "rad1-26122700355ad-072": {
+   "status": "failed",
+   "note": "confidence 60; finding not visible"
+  },
+  "rad1-2612261826e3b-084": {
+   "status": "failed",
+   "note": "confidence 72"
+  },
+  "rad1-2612262337178-086": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-2612270202110-011": {
+   "status": "used",
+   "question": "step1-26122704011eb416-01",
+   "fact": "swallowed-magnets-8a15f1"
+  },
+  "rad1-261227000374e-007": {
+   "status": "used",
+   "question": "step1-26122704011eb416-08",
+   "fact": "polydactyly-efa088"
+  },
+  "rad1-26122701105c1-028": {
+   "status": "used",
+   "question": "step1-26122704011eb416-03",
+   "fact": "rectobulbar-fistula-d3a2e7"
+  },
+  "rad1-2612262124fa1-065": {
+   "status": "used",
+   "question": "step1-26122704011eb416-18",
+   "fact": "air-in-the-bowel-wall-pneumatosis-1f9cfc"
+  },
+  "rad1-26122615209e0-072": {
+   "status": "used",
+   "question": "step1-26122704011eb416-00",
+   "fact": "hydrops-fetalis-f60a88"
+  },
+  "rad1-2612262021965-014": {
+   "status": "used",
+   "question": "step1-26122704011eb416-07",
+   "fact": "neonatal-pneumothorax-20f88c"
   }
  }
 }

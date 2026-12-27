@@ -326,3 +326,83 @@ The diagnosis comes from the published caption of the figure. The tested fact co
 ## step1-261227034145e0c0-10
 - In ankylosing spondylitis, bone formation next to inflammation is increased, with ossifying enthesitis that can fuse the sacroiliac joints and the vertebrae. Geusens P, Lems WF. Osteoimmunology and osteoporosis <https://pubmed.ncbi.nlm.nih.gov/21996023/>
 - Image from rad1-dx-095: Image: Abilash K et al. (2017), CC BY, via PubMed Central (PMC5630057). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5630057>. Published caption: "Plain radiograph showing “bamboo spine.”"
+
+## step1-261227040107e59f-17
+- Ziconotide given into the spinal fluid blocks N-type voltage-sensitive calcium channels, which are present in the dorsal horn. Ziconotide, an intrathecally administered N-type calcium channel antagonist for the treatment of chronic pain <https://pubmed.ncbi.nlm.nih.gov/16207099/>
+- Image from rad1-2612270049eeb-025: Image: Holden R et al. (2022), CC BY, via PubMed Central (PMC9056654). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9056654>. Published caption: "X-ray image of the pelvis depicting intrathecal pump delivering Ziconotide."
+
+## step1-261227040107e59f-03
+- Vertebroplasty injects polymethyl methacrylate into a vertebral body, and the cement can leak into the disc. Vertebroplasty (review) <https://pubmed.ncbi.nlm.nih.gov/15152532/>
+- Image from rad1-2612270122ba6-058: Image: Wang M et al. (2022), CC BY, via PubMed Central (PMC9337957). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337957>. Published caption: "Cement leakage into the intervertebral disc on direct postoperative radiograph."
+
+## step1-261227040107e59f-10
+- Langerhans cell histiocytosis is caused by clonal expansion of myeloid precursors that become CD1a+/CD207+ cells in the lesions. Langerhans cell histiocytosis <https://pubmed.ncbi.nlm.nih.gov/32106306/>
+- Image from rad1-2612261525fd4-083: Image: Riahi H et al. (2018), CC BY, via PubMed Central (PMC6032692). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6032692>. Published caption: "Eosinophilic granuloma (solitary form of Langerhans’ cell histiocytosis). Lateral radiograph shows collapse of the vertebral body L1 (vertebra plana)."
+
+## step1-261227040107e59f-08
+- Osteoporosis results from an imbalance of bone turnover between resorption and formation. Hormone-Related and Drug-Induced Osteoporosis: A Cellular and Molecular Overview <https://pubmed.ncbi.nlm.nih.gov/36982891/>
+- Image from rad1-26122621577a8-081: Image: Yang B et al. (2022), CC BY, via PubMed Central (PMC9259101). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9259101>. Published caption: "(A) An 85-year-old woman with osteoporosis presented with lumbar pain for 2 days. DR revealed compression fractures of the L1 and L3. (B) T1-weighted image indicated low signal intensity within L1 and L3. (C) T2-STIR image indicated high signal intensity within L1 and L3. (E) PKP was implemented in L1 and L3 in our medical institution, and L2, a sandwich vertebrae was also formed, as shown in (D) and (E). (G) One month after the initial treatment, the patient again sought medical attention due to low back pain. T1-weighted image manifested low signal intensity and T2-STIR image indicated high signal intensity in L2, a sandwich vertebral body, As shown in (F) and (G)."
+
+## step1-261227040107e59f-04
+- In spinal fracture-dislocations, all three columns of the spine fail. Denis, Spinal instability as defined by the three-column spine concept <https://pubmed.ncbi.nlm.nih.gov/6478705/>
+- Image from rad1-2612262030e14-033: Image: Jiang B et al. (2014), CC BY, via PubMed Central (PMC4202694). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4202694>. Published caption: "Anteroposterior thoracic spine plain X-ray showed spinal fracture-dislocation of T6 to T7."
+
+## step1-261227040107e59f-18
+- When a bony bridge forms a foramen arcuale on the atlas, the vertebral artery travels through it after leaving the transverse foramen and before entering the skull. Foramen arcuale: anatomical study and review of the literature <https://pubmed.ncbi.nlm.nih.gov/17233288/>
+- Image from rad1-261227014814c-034: Image: Xu X et al. (2022), CC BY, via PubMed Central (PMC8980277). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980277>. Published caption: "A 44-year-old female with migraine and normal neurologic examination. Lateral radiograph showed the right-sided partial ponticulus posticus, an anomalous bony bridge formed from the superior articulating surface of the atlas but not fused to the posterior arch of the atlas."
+
+## step1-261227040107e59f-05
+- Failure of the transverse ligament lets the atlas translate forward on the axis, and the space available for the spinal cord at C1-C2 is limited. The effect of translation of the C1-C2 on the spinal canal <https://pubmed.ncbi.nlm.nih.gov/9646766/>
+- Image from rad1-2612270043fbd-067: Image: Mukerji N et al. (2011), CC BY, via PubMed Central (PMC3238417). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3238417>. Published caption: "Lateral cervical radiograph of a patient demonstrating AA subluxation in flexion."
+
+## step1-26122704019a1699-04
+- Degenerative spondylolisthesis is slippage of one vertebral body over the one below that results in spinal stenosis and produces neurogenic claudication. Degenerative Spondylolisthesis: A Narrative Review <https://pmc.ncbi.nlm.nih.gov/articles/PMC8823594/>
+- Image from rad1-2612270012e3a-005: Image: Trinh GM et al. (2022), CC BY, via PubMed Central (PMC9501139). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9501139>. Published caption: "Lumbar spondylolisthesis. L: lumbar vertebra, S: sacral vertebra, A: slip distance between two vertebrae, B: width of the superior vertebra."
+
+## step1-26122704019a1699-08
+- Failure of the transverse ligament lets the atlas translate forward on the axis, and the space available for the spinal cord at C1-C2 is limited. The effect of translation of the C1-C2 on the spinal canal <https://pubmed.ncbi.nlm.nih.gov/9646766/>
+- Image from rad1-2612270122af5-072: Image: Kotecki M et al. (2021), CC BY, via PubMed Central (PMC8704570). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8704570>. Published caption: "Lateral radiograph in neutral position in a 12-year-old boy (the same patient as in Figure 2) showing anterior atlantoaxial subluxation 6 mm (white line)."
+
+## step1-26122704019a1699-18
+- Cervical fusion increases motion and intradiscal pressure at adjacent levels. Biomechanical study on the effect of cervical spine fusion on adjacent-level intradiscal pressure and segmental motion <https://pubmed.ncbi.nlm.nih.gov/12435970/>
+- Image from rad1-2612270148474-063: Image: Saini R et al. (2021), CC BY, via PubMed Central (PMC8414687). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8414687>. Published caption: "X ray showing fused cervical spine"
+
+## step1-26122704019a1699-10
+- Currarino syndrome is the triad of hemisacrum, anorectal malformation and presacral mass, and MNX1 mutations are its main genetic background. Currarino syndrome: does the presence of a genetic anomaly correlate with a more severe phenotype? A multicentre study <https://pubmed.ncbi.nlm.nih.gov/28689883/>
+- Image from rad1-26122700216cd-058: Image: Wasnik AP et al. (2007), CC BY, via PubMed Central (PMC2981900). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2981900>. Published caption: "Frontal radiograph showing absence of left sacrum(Scimitar sacrum)-Case 2"
+
+## step1-26122704019a1699-06
+- A cervical rib or its fibrous band can compress the T1 root or lower trunk of the brachial plexus, which weakens the thenar muscles, including the abductor pollicis brevis. Higashihara, Neurological Signs and Symptoms of True Neurogenic Thoracic Outlet Syndrome, 2016 <https://pubmed.ncbi.nlm.nih.gov/27156505/>
+- Image from rad1-2612270055a38-071: Image: Jengojan S et al. (2021), CC BY, via PubMed Central (PMC8847387). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8847387>. Published caption: "Radiograph of the cervical spine shows a stump rib on both sides (white arrow)."
+
+## step1-26122704019a1699-02
+- Secukinumab, a monoclonal antibody that blocks interleukin-17A, is approved to treat ankylosing spondylitis. Secukinumab: a review in ankylosing spondylitis <https://pubmed.ncbi.nlm.nih.gov/30793255/>
+- Image from rad1-2612262157df4-095: Image: Reed S et al. (2022), CC BY, via PubMed Central (PMC8896950). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8896950>. Published caption: "Plain film radiograph of the patient. Anteroposterior plain-film radiograph of the patient performed prior to his initial presentation. Significant sacroiliitis is seen with sclerosis and partial ankylosis of the sacroiliac joints demonstrated bilaterally."
+
+## step1-26122704011e47db-15
+- Analysis of broken spinal rods showed that fracture is caused by fatigue from repeated bending. Fracture mechanisms in Ti and Co-Cr growing rods and impact on clinical practice <https://pubmed.ncbi.nlm.nih.gov/34119814/>
+- Image from rad1-2612270027dcf-013: Image: Grönroos M et al. (2021), CC BY, via PubMed Central (PMC8369709). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8369709>. Published caption: "Destruction of the fixation materials on chest x-ray"
+
+## step1-26122704011e47db-06
+- A cervical rib can cause compression neuropathy of the lower trunk of the brachial plexus. Lower trunk brachial plexus compression neuropathy due to cervical rib in young athletes <https://pubmed.ncbi.nlm.nih.gov/3344885/>
+- Image from rad1-2612270012386-030: Image: Yadav AK et al. (2021), CC BY, via PubMed Central (PMC8636984). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8636984>. Published caption: "X-ray showing residual right cervical rib (postoperative) and left cervical rib.(shown by arrowhead)."
+
+## step1-26122704011e47db-19
+- A hemivertebra forms when a single chondrification center of the vertebral body fails to migrate medially. Butterfly Vertebrae: A Systematic Review of the Literature and Analysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC6693069/>
+- Image from rad1-26122621264f7-052: Image: Ghiță RA et al. (2015), CC BY, via PubMed Central (PMC4392099). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4392099>. Published caption: "Compensated congenital scoliosis – 2 alternant hemivertebrae: T6 and T9 with 2 normal vertebrae between them"
+
+## step1-26122704011e47db-10
+- The stability of the atlantoaxial joint depends on the odontoid process and its ligaments, mainly the transverse ligament and the alar and apical ligaments. The effect of translation of the C1-C2 on the spinal canal <https://pubmed.ncbi.nlm.nih.gov/9646766/>
+- Image from rad1-2612270122af5-075: Image: Liu YM et al. (2022), CC BY, via PubMed Central (PMC9178478). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9178478>. Published caption: "False-negative. Note: The widened right transverse ADI was not detected (white double-headed arrow). This was considered a ‘subtle, clinically significant’ error since it indicates atlanto-axial instability and warrants further cross-sectional imaging."
+
+## step1-26122704011e47db-07
+- Surgical textile material left in tissue forms a textiloma, with an inflammatory reaction that includes giant cells and granulomas. Textiloma (gossypiboma) mimicking recurrent intracranial tumor <https://pubmed.ncbi.nlm.nih.gov/15214828/>
+- Image from rad1-2612270012386-089: Image: Naidoo NG et al. (2014), CC BY, via PubMed Central (PMC4198782). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4198782>. Published caption: "Magnified image showing swab between T12 and L1 vertebral levels (arrow)."
+
+## step1-26122704011e47db-09
+- Schmorl nodes are herniations of disc material into the vertebral endplate, and Scheuermann disease weakens the endplate and predisposes to them. Magnetic resonance imaging of acute symptomatic Schmorl's node formation <https://pubmed.ncbi.nlm.nih.gov/1754491/>
+- Image from rad1-26122621274b9-097: Image: Weiss HR et al. (2009), CC BY, via PubMed Central (PMC2761858). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2761858>. Published caption: "Scheuermann signs on a lateral X-ray in the thoracolumbar region. The Schmorl's nodes and endplate irregularity may be so severe that lumbar Scheuermann's disease can be confused with infection, tumor, or other conditions [8]."
+
+## step1-26122704011e47db-11
+- Childhood acute lymphoblastic leukemia can present with diffuse bone marrow infiltration and extensive vertebral compression fractures. Extensive vertebral compression fractures as the initial manifestation of childhood B-cell acute lymphoblastic leukemia <https://pmc.ncbi.nlm.nih.gov/articles/PMC13696464/>
+- Image from rad1-261226182173b-094: Image: Shahnazi M et al. (2012), CC BY, via PubMed Central (PMC3522339). <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3522339>. Published caption: "A 4-year-old girl with ALL presenting with back pain and pancytopenia. Lateral thoracolumbar X-ray reveals multiple collapsed vertebrae."

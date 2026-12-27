@@ -1,67 +1,52 @@
 {
  "run": "26122704019c1c69",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612270013f13-093": {
-   "status": "claimed"
-  },
-  "rad1-2612270148433-035": {
-   "status": "claimed"
-  },
-  "rad1-2612270034e74-046": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-018": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-008": {
-   "status": "claimed"
-  },
-  "rad1-26122700353e0-054": {
-   "status": "claimed"
-  },
-  "rad1-26122701228ad-004": {
-   "status": "claimed"
-  },
-  "rad1-2612262156138-050": {
-   "status": "claimed"
-  },
-  "rad1-2612270004f09-025": {
-   "status": "claimed"
-  },
-  "rad1-2612270022437-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-002": {
-   "status": "claimed"
-  },
   "rad1-26122620291d5-007": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 40% and 29%"
   },
   "rad1-2612270148fb2-084": {
-   "status": "claimed"
-  },
-  "rad1-2612270012860-018": {
-   "status": "claimed"
-  },
-  "rad1-261226202563a-081": {
-   "status": "claimed"
-  },
-  "rad1-2612261513248-050": {
-   "status": "claimed"
-  },
-  "rad1-2612262024b44-059": {
-   "status": "claimed"
-  },
-  "rad1-2612262132f08-007": {
-   "status": "claimed"
-  },
-  "rad1-2612262242a77-024": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 58; also defensible: More pleural fluid forms than drains; finding not visible; On one lateral view a dome-shaped opacity could be eventration or subpulmonic/loculated effusion, so two options are defensible"
   },
   "rad1-26122701102e7-006": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 28% and 42%"
+  },
+  "rad1-2612262224c4e-002": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 36%"
+  },
+  "rad1-2612270013f13-093": {
+   "status": "failed",
+   "note": "confidence 48; also defensible: More pleural fluid forms than drains; finding not visible; Right basal haze with thickened fissure can be read as pleural effusion as well as tuberculous infiltrate; two options are defensible"
+  },
+  "rad1-2612262156138-018": {
+   "status": "used",
+   "question": "step1-26122704019c1c69-03",
+   "fact": "large-pleural-effusion-89a69e"
+  },
+  "rad1-26122701228ad-004": {
+   "status": "used",
+   "question": "step1-26122704019c1c69-06",
+   "fact": "pneumopericardium-with-pneumothorax-0449f0"
+  },
+  "rad1-2612270004f09-025": {
+   "status": "used",
+   "question": "step1-26122704019c1c69-08",
+   "fact": "pleural-effusion-6a41a6"
+  },
+  "rad1-2612262156138-050": {
+   "status": "used",
+   "question": "step1-26122704019c1c69-07",
+   "fact": "pulmonary-edema-64ebe9"
+  },
+  "rad1-2612270148433-035": {
+   "status": "used",
+   "question": "step1-26122704019c1c69-01",
+   "fact": "material-filling-the-internal-jugular-ve-c270ca"
   }
  }
 }

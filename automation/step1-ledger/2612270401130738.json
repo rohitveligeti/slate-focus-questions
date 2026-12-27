@@ -1,67 +1,49 @@
 {
  "run": "2612270401130738",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-26122700136a0-084": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-020": {
-   "status": "claimed"
-  },
-  "rad1-2612270049eeb-019": {
-   "status": "claimed"
-  },
-  "rad1-2612262337178-064": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f7f-053": {
-   "status": "claimed"
-  },
-  "rad1-2612270048fb6-040": {
-   "status": "claimed"
+  "rad1-26122700571c6-068": {
+   "status": "failed",
+   "note": "finding not visible"
   },
   "rad1-2612270148148-016": {
-   "status": "claimed"
-  },
-  "rad1-261227000371d-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-030": {
-   "status": "claimed"
-  },
-  "rad1-2612270034f1f-078": {
-   "status": "claimed"
-  },
-  "rad1-26122700355ad-022": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 25% and 35%"
   },
   "rad1-2612270028b94-087": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 30% and 38%"
+  },
+  "rad1-261227000371d-006": {
+   "status": "used",
+   "question": "step1-2612270401130738-07",
+   "fact": "elongated-styloid-process-74f274"
   },
   "rad1-26122701228ad-035": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401130738-12",
+   "fact": "elongated-styloid-processes-2bfc82"
   },
-  "rad1-26122615209e0-076": {
-   "status": "claimed"
+  "rad1-26122700355ad-022": {
+   "status": "used",
+   "question": "step1-2612270401130738-10",
+   "fact": "impacted-extra-tooth-2d9b96"
   },
-  "rad1-26122701487e4-040": {
-   "status": "claimed"
-  },
-  "rad1-26122700571c6-068": {
-   "status": "claimed"
-  },
-  "rad1-2612270027dcf-073": {
-   "status": "claimed"
+  "rad1-2612270034f1f-078": {
+   "status": "used",
+   "question": "step1-2612270401130738-09",
+   "fact": "esophageal-web-180d7d"
   },
   "rad1-2612270004f09-067": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401130738-17",
+   "fact": "odontogenic-keratocyst-00a8d7"
   },
-  "rad1-261227011003d-087": {
-   "status": "claimed"
-  },
-  "rad1-261227001218c-052": {
-   "status": "claimed"
+  "rad1-26122615209e0-076": {
+   "status": "used",
+   "question": "step1-2612270401130738-13",
+   "fact": "mucous-retention-cyst-of-the-maxillary-s-4a3859"
   }
  }
 }

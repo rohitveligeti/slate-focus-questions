@@ -1,67 +1,78 @@
 {
  "run": "261227040181e57e",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:33+00:00",
  "questions": {
-  "rad1-2612262143ed4-023": {
-   "status": "claimed"
-  },
   "rad1-26122701481a3-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270122d52-018": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-072": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-094": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "air-filled cavity in contused lung, no named diagnosis"
   },
   "rad1-261227000371d-063": {
-   "status": "claimed"
-  },
-  "rad1-2612262124fa1-061": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodule with no cause"
   },
   "rad1-2612262246b51-066": {
-   "status": "claimed"
-  },
-  "rad1-2612262125fd6-056": {
-   "status": "claimed"
-  },
-  "rad1-261226182224c-064": {
-   "status": "claimed"
-  },
-  "rad1-2612262215b45-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "nodules with no cause"
   },
   "rad1-26122621588e7-007": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cystic lungs with no cause"
   },
   "rad1-26122620151fe-034": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-091": {
-   "status": "claimed"
-  },
-  "rad1-2612261815c73-087": {
-   "status": "claimed"
-  },
-  "rad1-2612261616ac3-028": {
-   "status": "claimed"
-  },
-  "rad1-2612261620821-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cyst type not stated"
   },
   "rad1-2612270054d22-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "cavity with no cause"
   },
-  "rad1-2612270110fdf-062": {
-   "status": "claimed"
+  "rad1-2612262124a08-091": {
+   "status": "failed",
+   "note": "Second right option: 'Trouble swallowing' is a classic bulbar symptom of myasthenia gravis, which the caption states the patient has, so the explanation is wrong to link it only to an esophageal mass."
+  },
+  "rad1-2612261620821-051": {
+   "status": "failed",
+   "note": "confidence 42; also defensible: Epithelial cells mixed with thymocytes; A nonspecific giant chest mass; one CT slice cannot separate thymoma, angiosarcoma or a chronic hematoma"
   },
   "rad1-2612262126cee-067": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Inflammation of the small airways; Nonspecific consolidation and nodular opacities; the image cannot establish COVID-19 over bacterial or other pneumonia, and bronchiolar inflammation is arguable"
+  },
+  "rad1-261226182224c-064": {
+   "status": "failed",
+   "note": "tester chose Noncaseating granulomas; Nonspecific bilateral perihilar opacities; sarcoidosis and diffuse alveolar hemorrhage are both defensible with no discriminating history"
+  },
+  "rad1-2612261616ac3-028": {
+   "status": "used",
+   "question": "step1-261227040181e57e-15",
+   "fact": "bilateral-pneumothorax-52ccc4"
+  },
+  "rad1-2612262143ed4-023": {
+   "status": "used",
+   "question": "step1-261227040181e57e-00",
+   "fact": "splenic-hydatid-cyst-7a8b9f"
+  },
+  "rad1-2612262215b45-062": {
+   "status": "used",
+   "question": "step1-261227040181e57e-10",
+   "fact": "esophageal-cancer-cdebd1"
+  },
+  "rad1-2612261630c29-072": {
+   "status": "used",
+   "question": "step1-261227040181e57e-03",
+   "fact": "hemothorax-9605ae"
+  },
+  "rad1-2612270110fdf-062": {
+   "status": "used",
+   "question": "step1-261227040181e57e-18",
+   "fact": "tree-in-bud-pattern-016b83"
   }
  }
 }

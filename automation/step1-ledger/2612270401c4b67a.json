@@ -1,67 +1,88 @@
 {
  "run": "2612270401c4b67a",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:30+00:00",
  "questions": {
-  "rad1-2612262156138-054": {
-   "status": "claimed"
-  },
-  "rad1-26122621264f7-061": {
-   "status": "claimed"
-  },
   "rad1-2612262356905-037": {
-   "status": "claimed"
-  },
-  "rad1-2612270116d5a-065": {
-   "status": "claimed"
-  },
-  "rad1-261226212896b-043": {
-   "status": "claimed"
-  },
-  "rad1-2612261621f7b-045": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-041": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-062": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in soft tissues, no cause in caption"
   },
   "rad1-2612270128199-048": {
-   "status": "claimed"
-  },
-  "rad1-2612261620373-056": {
-   "status": "claimed"
-  },
-  "rad1-2612270002330-029": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-048": {
-   "status": "claimed"
-  },
-  "rad1-261227011001a-077": {
-   "status": "claimed"
-  },
-  "rad1-26122621269c7-050": {
-   "status": "claimed"
-  },
-  "rad1-26122700429ad-040": {
-   "status": "claimed"
-  },
-  "rad1-261227004912c-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas lines round the stomach, no diagnosis in caption"
   },
   "rad1-2612270034f1f-038": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-025": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "thick bowel wall, no cause"
   },
   "rad1-2612270049603-054": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "tissue round the aorta, no diagnosis"
   },
-  "rad1-2612270122205-008": {
-   "status": "claimed"
+  "rad1-2612261620373-041": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 27%"
+  },
+  "rad1-2612262041548-062": {
+   "status": "failed",
+   "note": "The caption places the abscess in the liver, but the explanation says it 'presses on the outer edge of the liver' and repeatedly calls it a collection 'beside the liver', which contradicts the caption."
+  },
+  "rad1-261227011001a-077": {
+   "status": "failed",
+   "note": "confidence 58; also defensible: Pus with liquefied dead tissue; finding not visible; Diverticulitis versus abscess or perforated cecal lesion is not clear on this slice; pus with liquefied tissue is also defensible"
+  },
+  "rad1-2612270002330-029": {
+   "status": "failed",
+   "note": "confidence 72; also defensible: Lost percussion dullness over the liver"
+  },
+  "rad1-261227004912c-046": {
+   "status": "failed",
+   "note": "confidence 62; also defensible: Pus with liquefied dead tissue; Image cannot separate a necrotic tumor or metastasis from a liver abscess: an irregular hypodense liver lesion with small satellites beside a biliary stent fits pus as well as metastasis, and the stem gives no history to decide"
+  },
+  "rad1-2612261621f7b-045": {
+   "status": "failed",
+   "note": "tester chose Sheets of malignant lymphoid cells; The arrow points at an inflamed-looking appendix, not at the mass, so neutrophils invading the muscle layer (option 3) is as defensible as lymphoma"
+  },
+  "rad1-26122621150eb-025": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 28%"
+  },
+  "rad1-261226212896b-043": {
+   "status": "failed",
+   "note": "confidence 70"
+  },
+  "rad1-2612261620373-056": {
+   "status": "failed",
+   "note": "The key and explanation state that the contents have left the canal through the superficial inguinal ring, but the caption says only 'right-sided inguinal hernia'; an incomplete hernia (bubonocele) stays inside the canal, and the cited fact covers only hernias that reach the scrotum."
+  },
+  "rad1-2612262156138-054": {
+   "status": "used",
+   "question": "step1-2612270401c4b67a-00",
+   "fact": "swollen-gallbladder-and-wide-bile-duct-5b3f3a"
+  },
+  "rad1-26122700429ad-040": {
+   "status": "used",
+   "question": "step1-2612270401c4b67a-14",
+   "fact": "liver-laceration-074de7"
+  },
+  "rad1-2612261614554-048": {
+   "status": "used",
+   "question": "step1-2612270401c4b67a-11",
+   "fact": "cavernous-transformation-of-the-portal-v-6601ea"
+  },
+  "rad1-26122621269c7-050": {
+   "status": "used",
+   "question": "step1-2612270401c4b67a-13",
+   "fact": "omental-lymphangioma-3b7368"
+  },
+  "rad1-26122621264f7-061": {
+   "status": "used",
+   "question": "step1-2612270401c4b67a-01",
+   "fact": "ovarian-endometrioid-carcinoma-deposits-f374ba"
   }
  }
 }

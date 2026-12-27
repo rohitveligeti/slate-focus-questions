@@ -1,67 +1,84 @@
 {
  "run": "2612270401f82af7",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-2612261616ac3-090": {
-   "status": "claimed"
-  },
-  "rad1-2612262124a08-078": {
-   "status": "claimed"
-  },
   "rad1-261227000371d-027": {
-   "status": "claimed"
-  },
-  "rad1-2612261625c75-082": {
-   "status": "claimed"
-  },
-  "rad1-26122621262b3-041": {
-   "status": "claimed"
-  },
-  "rad1-26122617295da-085": {
-   "status": "claimed"
-  },
-  "rad1-2612261530834-045": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "wedge-shaped defects with no cause in the caption"
   },
   "rad1-261227001218c-008": {
-   "status": "claimed"
-  },
-  "rad1-2612261925fa9-030": {
-   "status": "claimed"
-  },
-  "rad1-2612262158f09-024": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "enlarged adrenal glands, only probably metastases"
   },
   "rad1-2612270025f03-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261630c29-038": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "gas in the bladder and ureters with no cause in the caption"
   },
   "rad1-2612261614554-053": {
-   "status": "claimed"
-  },
-  "rad1-2612262224c4e-086": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Smooth muscle and thick-walled vessels"
   },
   "rad1-2612262132f08-062": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "finding not visible"
   },
-  "rad1-26122700571c6-035": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-032": {
-   "status": "claimed"
-  },
-  "rad1-26122701487e4-095": {
-   "status": "claimed"
+  "rad1-2612262224c4e-086": {
+   "status": "failed",
+   "note": "confidence 68; finding not visible"
   },
   "rad1-261227011003d-063": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401f82af7-18",
+   "fact": "vena-cava-filter-limb-outside-the-vena-c-bf5cc7"
   },
   "rad1-2612261616ac3-021": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401f82af7-19",
+   "fact": "tumor-thrombus-in-the-inferior-vena-cava-92bf3e"
+  },
+  "rad1-2612262158f09-024": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-09",
+   "fact": "angiomyolipoma-aa0946"
+  },
+  "rad1-26122701487e4-095": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-17",
+   "fact": "ureteropelvic-junction-obstruction-f695ac"
+  },
+  "rad1-261227002793e-032": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-16",
+   "fact": "contrast-leak-from-the-kidney-s-collecti-0ed32c"
+  },
+  "rad1-2612262124a08-078": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-01",
+   "fact": "emphysematous-cystitis-69fc28"
+  },
+  "rad1-26122700571c6-035": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-15",
+   "fact": "appendiceal-abscess-1e7dad"
+  },
+  "rad1-2612261625c75-082": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-03",
+   "fact": "kidney-abscess-018e16"
+  },
+  "rad1-2612261616ac3-090": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-00",
+   "fact": "subcapsular-kidney-hematoma-2cf381"
+  },
+  "rad1-2612261630c29-038": {
+   "status": "used",
+   "question": "step1-2612270401f82af7-11",
+   "fact": "horseshoe-kidney-fd5371"
   }
  }
 }

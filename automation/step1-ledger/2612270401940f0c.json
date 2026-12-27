@@ -1,67 +1,88 @@
 {
  "run": "2612270401940f0c",
- "state": "working",
- "started": "2026-12-27T04:01:51+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:34+00:00",
  "questions": {
-  "rad1-26122616126cf-067": {
-   "status": "claimed"
-  },
-  "rad1-26122621150eb-029": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-016": {
-   "status": "claimed"
-  },
-  "rad1-2612261525fd4-070": {
-   "status": "claimed"
-  },
-  "rad1-2612270035faf-024": {
-   "status": "claimed"
-  },
-  "rad1-2612262354373-068": {
-   "status": "claimed"
-  },
-  "rad1-26122620151fe-025": {
-   "status": "claimed"
-  },
-  "rad1-261227002793e-038": {
-   "status": "claimed"
-  },
-  "rad1-2612261614554-047": {
-   "status": "claimed"
-  },
-  "rad1-26122700216cd-078": {
-   "status": "claimed"
-  },
-  "rad1-261227014814c-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262027b41-016": {
-   "status": "claimed"
-  },
-  "rad1-261226161402e-014": {
-   "status": "claimed"
-  },
-  "rad1-2612261826e3b-047": {
-   "status": "claimed"
-  },
-  "rad1-2612262120163-006": {
-   "status": "claimed"
-  },
-  "rad1-2612262355530-044": {
-   "status": "claimed"
-  },
   "rad1-2612270122988-085": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "no-step1-angle",
+   "note": "misplaced catheter"
   },
   "rad1-26122622286c6-081": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "two blocked branches are hard to tell apart"
   },
-  "rad1-261226161402e-061": {
-   "status": "claimed"
+  "rad1-2612261614554-047": {
+   "status": "failed",
+   "note": "also defensible: Inferior wall of the heart"
+  },
+  "rad1-261226161402e-014": {
+   "status": "failed",
+   "note": "Two different arteries are arrowed as abnormal (occluded brachiocephalic trunk and narrowed left common carotid, a third-arch vessel), but the stem asks about one 'abnormal artery'"
   },
   "rad1-26122701049c3-058": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "tester chose Vitelline arteries"
+  },
+  "rad1-2612262120163-006": {
+   "status": "failed",
+   "note": "text alone: right at 58% and 32%"
+  },
+  "rad1-2612261525fd4-070": {
+   "status": "failed",
+   "note": "The explanation attributes the stenosis to device leads ('beside device leads', 'injury from the wires'), but the caption reports only subclavian vein stenosis with collaterals and mentions no device or cause."
+  },
+  "rad1-2612261826e3b-047": {
+   "status": "failed",
+   "note": "text alone: right at 28% and 33%"
+  },
+  "rad1-261226161402e-061": {
+   "status": "failed",
+   "note": "also defensible: Blood around the heart; The reason for 'Blood in the urine' is false: it does not need a link between an artery and the urinary tract, since emboli from this same aortic thrombus can infarct a kidney and cause hematuria (21 of 39 patients with renal emboli, PMID 15342973), so the option is also not properly excluded."
+  },
+  "rad1-26122620151fe-025": {
+   "status": "failed",
+   "note": "also defensible: Intersegmental arteries"
+  },
+  "rad1-2612262354373-068": {
+   "status": "failed",
+   "note": "finding not visible"
+  },
+  "rad1-26122621150eb-029": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-01",
+   "fact": "right-coronary-artery-stenosis-2c6baa"
+  },
+  "rad1-261227002793e-038": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-07",
+   "fact": "bilateral-vertebral-artery-occlusion-9a3c6f"
+  },
+  "rad1-2612270035faf-024": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-04",
+   "fact": "ballooning-of-the-tip-of-the-left-ventri-0c9ab2"
+  },
+  "rad1-26122620151fe-016": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-02",
+   "fact": "aortoiliac-occlusion-leriche-syndrome-2f5ae2"
+  },
+  "rad1-26122616126cf-067": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-00",
+   "fact": "pulmonary-embolism-47889b"
+  },
+  "rad1-2612262355530-044": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-15",
+   "fact": "coronary-collateral-vessels-d22308"
+  },
+  "rad1-2612262027b41-016": {
+   "status": "used",
+   "question": "step1-2612270401940f0c-11",
+   "fact": "coronary-arteriovenous-fistula-81e212"
   }
  }
 }

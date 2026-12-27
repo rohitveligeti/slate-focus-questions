@@ -1,67 +1,89 @@
 {
  "run": "2612270401c5b2cb",
- "state": "working",
- "started": "2026-12-27T04:01:52+00:00",
+ "state": "done",
+ "finished": "2026-12-27T04:34:32+00:00",
  "questions": {
-  "rad1-2612262139bb0-077": {
-   "status": "claimed"
-  },
   "rad1-2612270003ea2-081": {
-   "status": "claimed"
-  },
-  "rad1-dx-005": {
-   "status": "claimed"
-  },
-  "rad1-2612270110f8b-089": {
-   "status": "claimed"
-  },
-  "rad1-2612262319dac-017": {
-   "status": "claimed"
-  },
-  "rad1-dx-076": {
-   "status": "claimed"
-  },
-  "rad1-2612262125a3b-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262157df4-074": {
-   "status": "claimed"
-  },
-  "rad1-2612270129fbf-039": {
-   "status": "claimed"
-  },
-  "rad1-2612262126cee-046": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "vague-answer",
+   "note": "fascial inflammation with no cause in the caption"
   },
   "rad1-2612270045296-087": {
-   "status": "claimed"
-  },
-  "rad1-2612262041548-030": {
-   "status": "claimed"
-  },
-  "rad1-26122701223d8-051": {
-   "status": "claimed"
+   "status": "unusable",
+   "reason": "not-visible",
+   "note": "several knee deformities together, no single clear finding"
   },
   "rad1-2612261920338-090": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "also defensible: Extends the wrist toward the thumb; finding not visible"
   },
-  "rad1-26122621274b9-079": {
-   "status": "claimed"
+  "rad1-2612262125a3b-087": {
+   "status": "failed",
+   "note": "text alone: right at 32% and 33%"
   },
-  "rad1-2612261530834-069": {
-   "status": "claimed"
-  },
-  "rad1-26122700274d4-066": {
-   "status": "claimed"
+  "rad1-dx-005": {
+   "status": "failed",
+   "note": "text alone: right at 38% and 35%"
   },
   "rad1-2612262155a7d-065": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "text alone: right at 38% and 40%"
+  },
+  "rad1-26122700274d4-066": {
+   "status": "failed",
+   "note": "also defensible: Weak bone cracks under the cartilage"
+  },
+  "rad1-dx-076": {
+   "status": "failed",
+   "note": "confidence 55; also defensible: Larval heads of a tapeworm; Two defensible answers: cluster of small vesicles in bone fits hydatid daughter cysts as well as aneurysmal bone cyst, and no fluid-fluid levels are shown; text alone: right at 25% and 35%"
   },
   "rad1-2612262139bb0-084": {
-   "status": "claimed"
+   "status": "failed",
+   "note": "confidence 68; also defensible: Blood-filled spaces with giant cells; Nonspecific synovitis; low-signal foci in the synovium could suggest pigmented villonodular synovitis, so option 2 may be argued"
+  },
+  "rad1-26122701223d8-051": {
+   "status": "failed",
+   "note": "text alone: right at 30% and 25%"
+  },
+  "rad1-2612262319dac-017": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-04",
+   "fact": "fatty-atrophy-of-the-abductor-digiti-qui-83f486"
+  },
+  "rad1-2612270129fbf-039": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-08",
+   "fact": "narrowed-ischiofemoral-space-1ac4b9"
+  },
+  "rad1-2612261530834-069": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-15",
+   "fact": "subdeltoid-bursitis-1b70e7"
+  },
+  "rad1-26122621274b9-079": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-14",
+   "fact": "right-iliopsoas-myositis-ee6950"
   },
   "rad1-26122617295da-048": {
-   "status": "claimed"
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-19",
+   "fact": "hydatid-cyst-of-the-pelvic-and-thigh-mus-4d9518"
+  },
+  "rad1-2612262157df4-074": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-07",
+   "fact": "medial-subluxation-of-the-biceps-tendon-1c163d"
+  },
+  "rad1-2612262139bb0-077": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-00",
+   "fact": "partial-tear-of-the-anterior-cruciate-li-5e552c"
+  },
+  "rad1-2612270110f8b-089": {
+   "status": "used",
+   "question": "step1-2612270401c5b2cb-03",
+   "fact": "avulsed-second-dorsal-compartment-tendon-b08a59"
   }
  }
 }
