@@ -235,6 +235,7 @@ def grade(OUT):
         if len(sure) == 2 or any(x >= BAR["text_only"] for x in sure): y.append(("answerable from text", f"text alone: right at {' and '.join(f'{x}%' for x in sure)}"))
         elif a.get("answerable_without_image"): y.append(("answerable from text", "tester says the image is not needed"))
         if v.get("error"): y.append(("error found by reviewer", str(v["error"])[:300]))
+        if (pathlib.Path(W) / "veto.txt").exists() and str(i) in (pathlib.Path(W) / "veto.txt").read_text("utf-8").split(): y.append(("withdrawn", "withdrawn by the main chat after a writer's warning"))  # can only drop a question
         if a.get("patient_details"): y.append(("patient details", "patient details visible"))
         if y: res[W]["failed"][i] = "; ".join(m for _, m in y); why.update({r for r, _ in y}); print("OUT", k, q["dx"], "|", res[W]["failed"][i])
         else: res[W]["passed"].append(dict(q, confidence=a["confidence"], text_only=[[x["answer"] == key, x["confidence"]] for x in (t, t2)]))
