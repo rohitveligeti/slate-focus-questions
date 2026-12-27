@@ -3040,3 +3040,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-087
 - Image rocov2-train-054443: Pacheco AJ et al. (2009), CC BY, via PubMed Central (PMC2684313) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684313>. Published caption: "Image in T2 which revealed an intratesticular lesion of 8 mm and a small satellite nodule of 5 mm, hypointense in comparison with the testicular parenchyma. Both were situated in the superior pole of the left testicle."
+
+## rad1-2612270110410-013
+- Image rocov2-train-048600: Ahsaini M et al. (2013), CC BY, via PubMed Central (PMC3909696) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3909696>. Published caption: "Computed tomography scan of the pelvic shows air bubbles at the level of the vesical wall"
+
+## rad1-2612270110410-023
+- Image rocov2-train-019913: Manzella A et al. (2013), CC BY, via PubMed Central (PMC4045537) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4045537>. Published caption: "NHL. Axial contrast-enhanced CT reveals soft-tissue mass involving the right kidney (long arrows) with lymphomatous infiltration of the renal sinus and encasement of vessels (short arrows)."
+
+## rad1-2612270110410-031
+- Image rocov2-train-033565: Lindblad G et al. (2021), CC BY, via PubMed Central (PMC8025794) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8025794>. Published caption: "Axial view, CTA: showing a well circumscribed, left adrenal mass (red arrow)CTA: computed tomography angiography"
+
+## rad1-2612270110410-086
+- Image rocov2-train-044156: de Oliveira JL et al. (2011), CC BY, via PubMed Central (PMC3110373) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3110373>. Published caption: "Nuclear magnetic resonance showing severe dilation of right pyelocaliceal system and proximal ureter."

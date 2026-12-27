@@ -5965,3 +5965,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-096
 - Image rocov2-train-014196: Gangadhar TC et al. (2008), CC BY, via PubMed Central (PMC2633360) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2633360>. Published caption: "Echocardiograph showing dilatation of the left ventricle in the acute phase."
+
+## rad1-2612270110410-001
+- Image rocov2-train-035568: Taguchi S et al. (2013), CC BY, via PubMed Central (PMC3699433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3699433>. Published caption: "In the same patient as in Figure 1, the guide wire was inserted into the false lumen of the descending aorta through the entry (arrow)."
+
+## rad1-2612270110410-021
+- Image rocov2-test-006824: Amin T et al. (2022), CC BY, via PubMed Central (PMC9481223) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9481223>. Published caption: "Enlarged cardiac silhouette with clear lung fields bilaterally"
+
+## rad1-2612270110410-045
+- Image rocov2-test-008981: Desai VK et al. (2021), CC BY, via PubMed Central (PMC9491399) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9491399>. Published caption: "Coronary angiography (LAO 17*/CRAN 24*) showing severely stenotic ostial left main artery."
+
+## rad1-2612270110410-052
+- Image rocov2-train-054374: Agha AC et al. (2016), CC BY, via PubMed Central (PMC5235653) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5235653>. Published caption: "Four chamber echocardiogram demonstrating a large, mobile echodensity measuring 4.39cm x 4.12cm in the tricuspid valve and anterior atrioventricular wall, extending into the right atrium and ventricle."
+
+## rad1-2612270110410-055
+- Image rocov2-train-050528: Bhogal S et al. (2017), CC BY, via PubMed Central (PMC5470651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5470651>. Published caption: "Left ventriculogram demonstrating akinesis of apical left ventricle wall consistent with Takotsubo cardiomyopathy."
+
+## rad1-2612270110410-056
+- Image rocov2-valid-002756: Mittal N et al. (2022), CC BY, via PubMed Central (PMC8933142) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8933142>. Published caption: "TEE showing lesions on the anterior and septal leaflet of the tricuspid valve. TEE: transesophageal echocardiography"
+
+## rad1-2612270110410-064
+- Image rocov2-train-014962: Tran TT et al. (2009), CC BY, via PubMed Central (PMC2680850) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2680850>. Published caption: "Four chamber long axis view demonstrating an atrial-septal defect with left-to-right shunting."
+
+## rad1-2612270110410-071
+- Image rocov2-train-002490: Ciss AG et al. (2012), CC BY, via PubMed Central (PMC4008395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008395>. Published caption: "Transesophageal image of the left atrial mass."
+
+## rad1-2612270110410-077
+- Image rocov2-train-007965: Dong SZ et al. (2016), CC BY, via PubMed Central (PMC4967070) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4967070>. Published caption: "A 28-week fetus with complete atrioventricular septal defect. Fetal CMR B-TFE four-chamber view image shows the defects in the atrial and ventricular septum at the level of the atrioventricular connections (arrow)"
+
+## rad1-2612270110410-094
+- Image rocov2-train-059093: Sinha SK et al. (2015), CC BY, via PubMed Central (PMC5295524) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5295524>. Published caption: "RAO (right anterior oblique) view of late phase showing abundant intercoronary anastomoses (Rentrop grade 3 intercoronary collateral) communicating with left coronary artery."

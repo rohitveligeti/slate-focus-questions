@@ -1711,3 +1711,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-059
 - Image rocov2-train-009175: Sidlow JS et al. (2018), CC BY, via PubMed Central (PMC6000865) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6000865>. Published caption: "Cervical MRI image revealing slight dysplastic enlargement of the anterior arch of C1 vertebrae (white arrow)."
+
+## rad1-2612270110410-016
+- Image rocov2-train-018932: Bucak A et al. (2014), CC BY, via PubMed Central (PMC3982280) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3982280>. Published caption: "Cock-robin position on anterior-posterior direct cervicography."
+
+## rad1-2612270110410-020
+- Image rocov2-train-058591: Rehman OF et al. (2020), CC BY, via PubMed Central (PMC7805515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7805515>. Published caption: "Axial CT image of a large expansile lytic lesion involving the midline sacrum compressing the bladder and ureters anteriorly. CT: Computed Tomography"
+
+## rad1-2612270110410-074
+- Image rocov2-train-000164: Sogut O et al. (2014), CC BY, via PubMed Central (PMC4427464) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427464>. Published caption: "The atlas was rotated on one articular process with 3-5 mm anterior displacement, compatible with type II subluxation in patient's computed tomography"

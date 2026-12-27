@@ -4354,3 +4354,27 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-076
 - Image rocov2-train-037504: Krapf D et al. (2015), CC BY, via PubMed Central (PMC4456698) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4456698>. Published caption: "Sagittal magnetic resonance imaging of the foot, T2-weighted image showing the calcaneus secundarius (arrow) preoperatively."
+
+## rad1-2612270110410-005
+- Image rocov2-test-008809: Newcomb NL et al. (2022), CC BY, via PubMed Central (PMC8929224) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8929224>. Published caption: "Computed tomography scan of the left shoulder, axial cross-sectional image, demonstrates mild compression, or Bankart lesion, of the anterior glenoid fossa over a 1.1-cm area (upper arrows, anterior) and a Hill-Sachs lesion measuring 1.4 cm × 0.3 cm on the hum"
+
+## rad1-2612270110410-034
+- Image rocov2-train-051290: Balaji G et al. (2016), CC BY, via PubMed Central (PMC5333658) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5333658>. Published caption: "Noncontrast sagittal computer tomography image shows bony excrescence arising from the tibial tubercle with cortical and medullary continuity with the underlying bone."
+
+## rad1-2612270110410-038
+- Image rocov2-train-036380: Di Cesare A et al. (2012), CC BY, via PubMed Central (PMC3398650) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3398650>. Published caption: "Standing anteroposterior XR view of the pelvis showing short femoral necks and severe degenerative changes of the hip joints."
+
+## rad1-2612270110410-039
+- Image rocov2-valid-005091: Alomar AZ (2021), CC BY, via PubMed Central (PMC8652030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8652030>. Published caption: "Sagittal magnetic resonance imaging of the knee. Gradient echo sequence image of the medial compartment of the knee demonstrating a suspicious double ramp lesion. The long arrow indicates the first ramp lesion, and the short arrow indicates the second ramp les"
+
+## rad1-2612270110410-065
+- Image rocov2-train-058908: Alamri WM et al. (2020), CC BY, via PubMed Central (PMC7652352) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652352>. Published caption: "T2-weighted MRI (transverse plane) demonstrating an anterior subluxation of the tibialis posterior tendon over the medial malleolus (green arrow)."
+
+## rad1-2612270110410-079
+- Image rocov2-train-036108: Solduk L et al. (2011), CC BY, via PubMed Central (PMC3140931) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3140931>. Published caption: "Frog-leg lateral left hip graph showing slippage of the capital femoral epiphysis on the proximal femoral metaphysis (black arrow)."
+
+## rad1-2612270110410-084
+- Image rocov2-train-035171: Türkmen F et al. (2014), CC BY, via PubMed Central (PMC4070496) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4070496>. Published caption: "Coronal MR image demonstrates decreased volume of the medial meniscus and a meniscal fragment within the intercondylar notch."
+
+## rad1-2612270110410-093
+- Image rocov2-train-029968: Chen S et al. (2021), CC BY, via PubMed Central (PMC8407998) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8407998>. Published caption: "Injury of the articular part of supraspinatus tendon 3."

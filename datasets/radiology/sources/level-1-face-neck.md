@@ -4210,3 +4210,33 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-093
 - Image rocov2-train-028545: El Kettani NE et al. (2010), CC BY, via PubMed Central (PMC2844739) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2844739>. Published caption: "Axial contrast-enhanced CT scan of the larynx shows regular thickening of the left vocal cord (arrow)"
+
+## rad1-2612270110410-003
+- Image rocov2-test-000757: Russell CR et al. (2022), CC BY, via PubMed Central (PMC9066593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9066593>. Published caption: "Computerized tomography of the neck showing pneumomediastinum with subcutaneous gas throughout the neck soft tissue (red arrows)"
+
+## rad1-2612270110410-009
+- Image rocov2-train-020760: Tuğcu B et al. (2016), CC BY, via PubMed Central (PMC5200836) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5200836>. Published caption: "Bilateral optic disc drusen (arrows) appear white and shiny with smooth borders"
+
+## rad1-2612270110410-017
+- Image rocov2-train-018231: Praveena NM et al. (2018), CC BY, via PubMed Central (PMC6044491) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6044491>. Published caption: "Paranasal sinus view showing the opacification of the left maxillary sinus"
+
+## rad1-2612270110410-022
+- Image rocov2-valid-003287: Ullah A et al. (2022), CC BY, via PubMed Central (PMC8947699) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8947699>. Published caption: "Panoramic X-ray film revealing a 10 cm expansile multilocular radiolucency with poorly demarcated borders in the body of the right mandible."
+
+## rad1-2612270110410-036
+- Image rocov2-train-023350: Widmann G et al. (2020), CC BY, via PubMed Central (PMC7429612) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7429612>. Published caption: "A 1-year-old male patient, with bilateral sensorineural deafness from birth. HRCT axial image shows hypoplastic right petrous bone with a complete absence of the inner ear structures (asterisk), compatible with Michel’s deformity. The medial wall of the middle"
+
+## rad1-2612270110410-080
+- Image rocov2-train-012860: Alves N et al. (2016), CC BY, via PubMed Central (PMC4906182) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4906182>. Published caption: "Panoramic X-ray (2013) showing radioopaque area of the image with the appearance of ground glass in the right hemimandible. Recurrence of the lesion."
+
+## rad1-2612270110410-082
+- Image rocov2-train-058330: Kawaratani H et al. (2013), CC BY, via PubMed Central (PMC3608320) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3608320>. Published caption: "Computed tomography showed enlargement of lymph nodes on the right side of the neck (arrow)."
+
+## rad1-2612270110410-083
+- Image rocov2-train-030972: Suga SS et al. (2016), CC BY, via PubMed Central (PMC4894991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4894991>. Published caption: "Panoramic radiograph of the patient aged 16 years showing the early formation of 3 supernumerary teeth in the right and left mandibular premolar region and in the left maxillary premolar region."
+
+## rad1-2612270110410-089
+- Image rocov2-train-039688: Ravindran R et al. (2013), CC BY, via PubMed Central (PMC3770032) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3770032>. Published caption: "Orthopantomogram (OPG) revealed ill-defined osteolytic region involving body and ascending ramus of mandible."
+
+## rad1-2612270110410-095
+- Image rocov2-train-018094: Goswami M et al. (2017), CC BY, via PubMed Central (PMC5571395) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5571395>. Published caption: "Intraoral periapical radiograph showing fusion of crowns with two separate roots with respect to 41 and 42 with lingual talon cusp"

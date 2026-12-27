@@ -1456,3 +1456,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-091
 - Image rocov2-train-050592: Ologun GO et al. (2017), CC BY, via PubMed Central (PMC5642812) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5642812>. Published caption: "Computed tomography (CT) axial view of the pelvis demonstrating an abnormal mass in the pelvis (outlined) which appears to arise from the uterus with bulbous soft tissue expansion of the organ diffusely measuring approximately 20 x 14.5 x 16.7 cm. There may be"
+
+## rad1-2612270110410-041
+- Image rocov2-train-059546: Olivetti L et al. (2014), CC BY, via PubMed Central (PMC3929982) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3929982>. Published caption: "CT. Mixed mass of the right seminal vesicle (arrow)."
+
+## rad1-2612270110410-051
+- Image rocov2-train-033272: Kinare A (2008), CC BY, via PubMed Central (PMC2747450) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747450>. Published caption: "Anterior placenta previa. The placenta (arrow) has covered the internal os completely (arrowhead)"
+
+## rad1-2612270110410-053
+- Image rocov2-train-021250: Kumar P et al. (2016), CC BY, via PubMed Central (PMC5117273) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5117273>. Published caption: "Figure 1: USG- showing fetal double bubble sign with polyhydramnios."
+
+## rad1-2612270110410-068
+- Image rocov2-test-006543: Deftereos SP et al. (2021), CC BY, via PubMed Central (PMC8760017) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8760017>. Published caption: "Initial image.Depiction of uterus cavity with myometrial vessels (non-filled arrows). Both fallopian tubes were visualized (filled arrows)."
+
+## rad1-2612270110410-075
+- Image rocov2-train-025077: Regino CA et al. (2020), CC BY, via PubMed Central (PMC7814515) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7814515>. Published caption: "Abdominal magnetic resonance. Complex left adnexal mass that contacts the left anterolateral wall of the upper rectum."
+
+## rad1-2612270110410-085
+- Image rocov2-train-016557: Kostamo K et al. (2018), CC BY, via PubMed Central (PMC5817301) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5817301>. Published caption: "CT of the abdomen and pelvis shows a bulky and irregular pelvic mass measuring 7 × 5 × 6 cm (seen at the arrow in Figure 1)."

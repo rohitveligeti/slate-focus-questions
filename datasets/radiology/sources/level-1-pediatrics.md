@@ -1132,3 +1132,15 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-069
 - Image rocov2-train-030818: B GR et al. (2009), CC BY, via PubMed Central (PMC2747421) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2747421>. Published caption: "Single live gestation at 30 weeks. T1W axial MRI image at the level of the lateral ventricles shows tubers as subependymal hyperintense nodules (arrows)."
+
+## rad1-2612270110410-026
+- Image rocov2-train-041343: Laamiri R et al. (2016), CC BY, via PubMed Central (PMC4942435) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4942435>. Published caption: "Figure 1: Showing right CDH, and mediastinal shift."
+
+## rad1-2612270110410-046
+- Image rocov2-train-054627: Khalifa NM et al. (2008), CC BY, via PubMed Central (PMC2253549) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2253549>. Published caption: "Anteroposterior abdominal radiograph demonstrates a soft tissue mass in the right hemiabdomen. The mass contains calcified osseous-appearing structures of varying sizes and shapes (see arrows)"
+
+## rad1-2612270110410-063
+- Image rocov2-train-009850: Azzakhmam M et al. (2018), CC BY, via PubMed Central (PMC6015667) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6015667>. Published caption: "Chest radiography showing large homogeneous mediastinal opacity with mediastinal enlargement."
+
+## rad1-2612270110410-088
+- Image rocov2-train-058032: Bhusal S et al. (2020), CC BY, via PubMed Central (PMC7654452) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7654452>. Published caption: "X-ray infantogram showing bilateral humerus and femur shortening."

@@ -4081,3 +4081,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-094
 - Image rocov2-test-002590: Battah A et al. (2022), CC BY, via PubMed Central (PMC9273174) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9273174>. Published caption: "CT of the head without contrast identified open-lip schizencephaly on the right (red arrow) with possible superimposed periventricular leukomalacia adjacent to the right atria."
+
+## rad1-2612270110410-010
+- Image rocov2-valid-005639: Thamotaran T et al. (2022), CC BY, via PubMed Central (PMC9525245) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9525245>. Published caption: "MRI brain T1-weighted VIBE fat-suppressed axial view. Red arrows show optic nerve enhancement involving the entire length of the intra-orbital optic nerve. The classical "tram-track” sign can be appreciated here.VIBE: Volumetric interpolated breath-hold examin"
+
+## rad1-2612270110410-018
+- Image rocov2-test-005563: Althawadi N et al. (2022), CC BY, via PubMed Central (PMC9107316) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9107316>. Published caption: "Fused transaxial F-18 FDG-PET/CT showing bilateral hypermetabolic involvement of both middle ears without direct extension from one side to the other through the skull-base structures. FDG-PET: fluorodeoxyglucose-positron emission tomography"
+
+## rad1-2612270110410-028
+- Image rocov2-train-039362: Pallangyo P et al. (2016), CC BY, via PubMed Central (PMC5175312) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5175312>. Published caption: "Brain magnetic resonance imaging (fluid-attenuated inversion recovery) displaying an incompletely formed interhemispheric fissure (arrow 1) and partial fusion of the frontal lobe (arrow 2)"
+
+## rad1-2612270110410-029
+- Image rocov2-test-007601: Garcia M et al. (2022), CC BY, via PubMed Central (PMC9358060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9358060>. Published caption: "Repeat CT brain without contrast. CT brain without contrast shows a new ill-defined hypoattenuation intermixed with bandlike curvilinear hyper attenuation in the right medial temporal lobe (red arrows)."
+
+## rad1-2612270110410-035
+- Image rocov2-test-006301: Bin Saqyan TM et al. (2021), CC BY, via PubMed Central (PMC8606019) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8606019>. Published caption: "Magnetic Resonance ImagingMagnetic resonance T2-weighted image demonstrated enlarged ventricles, widening of the Sylvian fissure, and narrow sulci at the vertex."
+
+## rad1-2612270110410-042
+- Image rocov2-train-016366: Demircioğlu S et al. (2018), CC BY, via PubMed Central (PMC5843789) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5843789>. Published caption: "Cranial axial contrast magnetic resonance image before treatment: in the lateral aspect of the right orbit there is a mass lesion that expands and destroys the zygomatic bone and temporal lobe (red arrow). The mass lengthened in the cerebral parenchyma by inva"
+
+## rad1-2612270110410-049
+- Image rocov2-train-039123: Conners LM et al. (2018), CC BY, via PubMed Central (PMC5828416) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5828416>. Published caption: "MRV demonstrates absence of flow in the superior sagittal, right transverse, and right sigmoid sinuses in our patient."
+
+## rad1-2612270110410-081
+- Image rocov2-train-006433: Al Bashapshe A et al. (2010), CC BY, via PubMed Central (PMC2893433) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2893433>. Published caption: "Scan head showing lobar holoproenscephaly"
+
+## rad1-2612270110410-092
+- Image rocov2-train-044564: Kesserwani H (2021), CC BY, via PubMed Central (PMC8032814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8032814>. Published caption: "FLAIR MRI: normal brain.FLAIR-MRI brain: fluid-attenuated inversion recovery magnetic resonance imaging of the brain"

@@ -9886,3 +9886,60 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270110f7f-095
 - Image rocov2-train-019607: Pitiakoudis M et al. (2015), CC BY, via PubMed Central (PMC4457091) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4457091>. Published caption: "Abdominal ultrasonogram. Small bowel loop with thickened wall and round lesion within the intestinal lumen indicates polyp (arrows)."
+
+## rad1-2612270110410-004
+- Image rocov2-train-053615: Lai CC et al. (2020), CC BY, via PubMed Central (PMC7532557) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532557>. Published caption: "Massive extraluminal free air in the peritoneal cavity"
+
+## rad1-2612270110410-007
+- Image rocov2-train-020237: Inayat F et al. (2016), CC BY, via PubMed Central (PMC5045331) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5045331>. Published caption: "CT of the abdomen with contrast in venous phase. The hepatic lesion became progressively isodense in venous phase."
+
+## rad1-2612270110410-008
+- Image rocov2-train-037628: Patel VV et al. (2010), CC BY, via PubMed Central (PMC2970938) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2970938>. Published caption: "Non-contrast enhanced CT scan revealed large heterogenous mass with few chunks of calcifications"
+
+## rad1-2612270110410-025
+- Image rocov2-train-046864: Al-Abbas O et al. (2021), CC BY, via PubMed Central (PMC7906080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7906080>. Published caption: "Large wedge-shaped hypoattenuating area involving the anterior and inferior aspects and partially extended to the hilum of the spleen."
+
+## rad1-2612270110410-032
+- Image rocov2-train-048982: Ratti F et al. (2012), CC BY, via PubMed Central (PMC3305563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3305563>. Published caption: "Hyper-enhanced portal vein during the arterial phase."
+
+## rad1-2612270110410-037
+- Image rocov2-test-005700: Sidhom F et al. (2022), CC BY, via PubMed Central (PMC8867714) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8867714>. Published caption: "CT of the chest without contrast showing left hepatic lobe lesion with heterogeneous enhancement (red arrow).CT: computed tomography"
+
+## rad1-2612270110410-040
+- Image rocov2-train-017523: Chauhan V et al. (2015), CC BY, via PubMed Central (PMC6159134) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159134>. Published caption: "Coronal portal venous phase contrast-enhanced CT: circle represents region of interest measurement tool within left upper quadrant liquefied collection with foci of gas."
+
+## rad1-2612270110410-047
+- Image rocov2-train-019347: Li J et al. (2016), CC BY, via PubMed Central (PMC4940967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4940967>. Published caption: "CT scan image (axial view) showing many swollen lymph nodes adjacent to the abdominal aorta in the retroperitoneal space but no discernible mass"
+
+## rad1-2612270110410-048
+- Image rocov2-train-016728: Sakuma Y et al. (2017), CC BY, via PubMed Central (PMC5223534) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5223534>. Published caption: "Preoperative computed tomography scan of the abdomen shows a 24 cm mass in the left upper quadrant between the spleen and liver, and a single metastatic lesion (1 cm) in the spleen (arrows)"
+
+## rad1-2612270110410-054
+- Image rocov2-valid-007766: Rotramel HE et al. (2021), CC BY, via PubMed Central (PMC8687798) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8687798>. Published caption: "CT abdomen and pelvis with contrast, axial plane showing diffuse colonic wall thickening"
+
+## rad1-2612270110410-057
+- Image rocov2-test-001572: Marie S et al. (2022), CC BY, via PubMed Central (PMC8853651) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8853651>. Published caption: "Abdomen X-ray showing dilated small bowel loops"
+
+## rad1-2612270110410-058
+- Image rocov2-train-010535: Koizumi N et al. (2015), CC BY, via PubMed Central (PMC4378327) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4378327>. Published caption: "An abdominal computed tomography showed a small bowel dilatation with a caliber change (arrowhead)."
+
+## rad1-2612270110410-061
+- Image rocov2-train-044816: Gosein MA et al. (2013), CC BY, via PubMed Central (PMC3599504) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3599504>. Published caption: "Contrast Enhanced CT of the pelvis. Moderate ascites with smooth thickening and strong enhancement of the peritoneum."
+
+## rad1-2612270110410-062
+- Image rocov2-train-046350: Andreuccetti J et al. (2011), CC BY, via PubMed Central (PMC3038905) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3038905>. Published caption: "Computerized tomography (CT) scan shows a characteristic fat pattern. The vascular pedicle extends caudally and enters a large well-circumscribed heterogeneous fatty mass in the right lower quadrant and increased fat density."
+
+## rad1-2612270110410-067
+- Image rocov2-valid-004465: Anwar A et al. (2021), CC BY, via PubMed Central (PMC8614211) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8614211>. Published caption: "Axial abdominal CT image showing midline liver. CT: computed tomography"
+
+## rad1-2612270110410-069
+- Image rocov2-train-033012: Lee ASY et al. (2016), CC BY, via PubMed Central (PMC4812605) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4812605>. Published caption: "Abdominal computed tomography showing distended stomach with large amounts of gastric content in spite of 4 hours of fasting prior to the scan"
+
+## rad1-2612270110410-070
+- Image rocov2-train-016163: Frydman J et al. (2014), CC BY, via PubMed Central (PMC3931282) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3931282>. Published caption: "CTA - Coronal reconstruction with a slab of 1 cm. Abnormal vessel (AVM) (arrow) from a small jejunal branch of SMA."
+
+## rad1-2612270110410-087
+- Image rocov2-train-010092: Nigo MM et al. (2021), CC BY, via PubMed Central (PMC7992822) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7992822>. Published caption: "Ultrasound examination of patient #2, showing shrunken cirrhotic liver with distorted architecture, nodular surface, and heterogeneous echotexture of the parenchyma (red arrow), regenerating nodules (green arrow), and ascites (blue arrow)"
+
+## rad1-2612270110410-096
+- Image rocov2-train-020846: Mounir B et al. (2021), CC BY, via PubMed Central (PMC8017362) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8017362>. Published caption: "abdominal CT revealing pneumo peritoneum (blue arrow), and moderate free fluid (red arrow), and fecal impaction of the large bowel (yellow arrow)"
