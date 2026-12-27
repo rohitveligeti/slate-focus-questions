@@ -6337,3 +6337,39 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-094
 - Image rocov2-test-009256: Khalid A et al. (2022), CC BY, via PubMed Central (PMC9123940) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9123940>. Published caption: "Short axis view showing dilated proximal left coronary artery, measuring 4.2 mm in diameter, with some distal tapering"
+
+## rad1-2612270122205-021
+- Image rocov2-train-044968: Garcia RA et al. (2021), CC BY, via PubMed Central (PMC7962500) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962500>. Published caption: "Computerized tomography of chest with angiography showing filling defect (arrow) at the root of the aorta"
+
+## rad1-2612270122205-024
+- Image rocov2-train-058259: Dudekula A et al. (2014), CC BY, via PubMed Central (PMC4247957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247957>. Published caption: "CECT shows duplicated IVC (arrow) on either side of the abdominal aorta."
+
+## rad1-2612270122205-031
+- Image rocov2-train-057526: Dayananda L et al. (2008), CC BY, via PubMed Central (PMC2768646) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2768646>. Published caption: "Post-angioplasty angiogram of the leg shows extravasation of contrast (arrow) from the angioplasty site"
+
+## rad1-2612270122205-033
+- Image rocov2-train-017812: Fratz S et al. (2013), CC BY, via PubMed Central (PMC3686659) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3686659>. Published caption: "Coronary MR angiography. Patient with anomalous origin of the right coronary artery from the left aortic sinus of Valsalva. Coronary angiography was performed using an ECG and respiratory navigator-gated 3D SSFP sequence with data acquisition timed to the dias"
+
+## rad1-2612270122205-040
+- Image rocov2-train-017720: Arif S et al. (2020), CC BY, via PubMed Central (PMC7538030) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7538030>. Published caption: "Right carotid artery angiogram AP view on DSA brain. Position of catheter is visible in right common carotid artery (thin black arrow). Complete cut-off of contrast flow is noted at origin of right internal carotid artery (thick white arrow); however, contrast"
+
+## rad1-2612270122205-041
+- Image rocov2-train-054478: Patted SV et al. (2010), CC BY, via PubMed Central (PMC3017924) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3017924>. Published caption: "CAVF draining from RCA to PA"
+
+## rad1-2612270122205-043
+- Image rocov2-train-006503: Hamadanchi A et al. (2012), CC BY, via PubMed Central (PMC3507814) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3507814>. Published caption: "TEE showing the flail Posterior Mitral Leaflet (P2), with associated vegetations and a large regurgitant orifice area."
+
+## rad1-2612270122205-045
+- Image rocov2-train-009263: Klinke V et al. (2013), CC BY, via PubMed Central (PMC3707748) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3707748>. Published caption: "Artifact in a cine SSFP sequence caused by ferromagnetic material: Sternotomy wires locally disturb the magnetic field (red arrows). However, it is not considered a significant artifact in this case, since it does not extend onto the LV."
+
+## rad1-2612270122205-049
+- Image rocov2-train-030085: Rymer JA et al. (2013), CC BY, via PubMed Central (PMC4008354) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4008354>. Published caption: "Ultrasound demonstrating fistula connecting right CCA to the right IJV."
+
+## rad1-2612270122205-050
+- Image rocov2-train-028104: Mahajan A et al. (2017), CC BY, via PubMed Central (PMC5703591) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5703591>. Published caption: "Echo showing an oscillating mass along the aortic valve (arrow)"
+
+## rad1-2612270122205-066
+- Image rocov2-valid-002007: Ahmad A et al. (2022), CC BY, via PubMed Central (PMC8988853) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8988853>. Published caption: "TEE showing two separate mobile vegetations (blue arrow).TEE, transesophageal echocardiography"
+
+## rad1-2612270122205-097
+- Image rocov2-train-046393: Ghonge NP et al. (2008), CC BY, via PubMed Central (PMC2684384) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2684384>. Published caption: "MDCT-coronal reformatted image shows significant dilatation of left ovarian vein (arrow). High-contrast density in the left ovarian vein is secondary to reflux of the contrast medium from the left renal vein into left ovarian vein"

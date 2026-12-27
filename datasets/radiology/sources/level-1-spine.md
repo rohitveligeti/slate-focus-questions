@@ -1813,3 +1813,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-058
 - Image rocov2-valid-004469: Wang M et al. (2022), CC BY, via PubMed Central (PMC9337957) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9337957>. Published caption: "Cement leakage into the intervertebral disc on direct postoperative radiograph."
+
+## rad1-2612270122205-042
+- Image rocov2-test-005057: Saliba T et al. (2022), CC BY, via PubMed Central (PMC9075053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9075053>. Published caption: "Sagittal contrast MRI in T1 weighting: Pre-operative MRI showing an epidural collection behind the vertebral body of L5 and within the L5-S1 disk (yellow arrow), fistulising into the vagina (red arrow)."
+
+## rad1-2612270122205-052
+- Image rocov2-train-007026: Min E et al. (2019), CC BY, via PubMed Central (PMC6650191) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6650191>. Published caption: "Coronal CT showing a ventral defect at L3."
+
+## rad1-2612270122205-086
+- Image rocov2-valid-008508: Iftikhar S et al. (2022), CC BY, via PubMed Central (PMC9534341) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9534341>. Published caption: "The sagittal T1-weighted post contrast thoracic MRI shown above illustrated a single enhancing lesion at T7/T8.MRI: Magnetic Resonance Imaging, T: thoracic"

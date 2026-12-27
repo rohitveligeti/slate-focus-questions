@@ -4651,3 +4651,48 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-099
 - Image rocov2-train-009097: Lindor NM et al. (2012), CC BY, via PubMed Central (PMC3492097) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3492097>. Published caption: "Axial T1 image demonstrating the largest right parotid nodule near the anterior edge of the gland with a small nodule in the posterior gland and a nodule in the left anterior parotid gland."
+
+## rad1-2612270122205-010
+- Image rocov2-train-036084: Ku JK et al. (2021), CC BY, via PubMed Central (PMC8234107) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8234107>. Published caption: "Measurement and classification of the impacted third molars in cone-beam computed tomography [12]. The spatial relationship was subcategorized based on the angle between the long axis of the third molar and the adjacent second molar as follows (yellow lines an"
+
+## rad1-2612270122205-016
+- Image rocov2-valid-006458: Aoun G et al. (2022), CC BY, via PubMed Central (PMC9009967) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9009967>. Published caption: "Topographic mandibular occlusal radiograph. Topographic mandibular occlusal radiograph showing an unusually large sialolith (white arrow) on the right side of the floor of the mouth."
+
+## rad1-2612270122205-020
+- Image rocov2-train-016082: Dao A et al. (2017), CC BY, via PubMed Central (PMC5360081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5360081>. Published caption: "Cervical computed tomography scan—axial cup showing a large nodule in right lobe of thyroid, heterodense, dipping into the upper mediastinum and measuring 8 × 4 cm"
+
+## rad1-2612270122205-030
+- Image rocov2-train-059428: Kim JH et al. (2018), CC BY, via PubMed Central (PMC6304863) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6304863>. Published caption: "Axial CT image showing a soft tissue mass centered at the posterior nasal septum with extension into the nasopharynx."
+
+## rad1-2612270122205-032
+- Image rocov2-valid-008746: Rajaram Mohan K et al. (2022), CC BY, via PubMed Central (PMC9356664) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9356664>. Published caption: "The second inverted mesiodens was extended into the floor of the nasal cavity"
+
+## rad1-2612270122205-034
+- Image rocov2-train-018929: Lilja J (2009), CC BY, via PubMed Central (PMC2825060) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2825060>. Published caption: "X-ray of the cleft area where the canine is still covered by a thin layer of bone. This situation when the canine has not yet erupted in to the cleft area is ideal for bone grafting"
+
+## rad1-2612270122205-035
+- Image rocov2-train-036827: Ballivet-de-Régloix S et al. (2017), CC BY, via PubMed Central (PMC5554813) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5554813>. Published caption: "CT-scan: fishbone in the oesophagus, 4 cm below the cricopharynx (case n° 10)"
+
+## rad1-2612270122205-046
+- Image rocov2-train-020560: Mettu S et al. (2013), CC BY, via PubMed Central (PMC3877596) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3877596>. Published caption: "Orthopantomograph showing missing tooth number 21 and tooth number 22."
+
+## rad1-2612270122205-051
+- Image rocov2-train-056439: Buiar PG et al. (2017), CC BY, via PubMed Central (PMC5435810) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5435810>. Published caption: "Orbital CT with the expansive lesion in the right eye."
+
+## rad1-2612270122205-063
+- Image rocov2-train-000422: Arndt A et al. (2017), CC BY, via PubMed Central (PMC5379533) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5379533>. Published caption: "CT with contrast of the neck showing a large laryngeal mass destroying the left thyroid cartilage"
+
+## rad1-2612270122205-065
+- Image rocov2-train-000704: Thakare KS et al. (2013), CC BY, via PubMed Central (PMC3834890) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3834890>. Published caption: "Panoramic radiograph showing “floating teeth appearance.”"
+
+## rad1-2612270122205-072
+- Image rocov2-train-015228: Alkhaldi AS et al. (2021), CC BY, via PubMed Central (PMC8259893) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8259893>. Published caption: "CT image of patient 2 (coronal view)Coronal view shows CB of both middle turbinates that is larger on the left side, CB of the left inferior turbinate (white arrow), and bilateral inferior turbinate hypertrophy. CB: Concha Bullosa"
+
+## rad1-2612270122205-073
+- Image rocov2-train-035448: Zhu M et al. (2012), CC BY, via PubMed Central (PMC3477021) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3477021>. Published caption: "CT scan showing a 3.0 -cm mass of the parapharyngeal space in Case 2 ."
+
+## rad1-2612270122205-083
+- Image rocov2-train-018496: Ansaloni A et al. (2016), CC BY, via PubMed Central (PMC4789053) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4789053>. Published caption: "Esophagogram shows a 2 cm oval wall irregularity on the back slope of the distal cervical esophagus."
+
+## rad1-2612270122205-099
+- Image rocov2-train-035784: Bozkurt M et al. (2015), CC BY, via PubMed Central (PMC4306249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306249>. Published caption: "Panoramic radiograph of the patient's brother showing impacted supernumerary tooth."

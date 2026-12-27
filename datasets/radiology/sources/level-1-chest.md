@@ -10834,3 +10834,54 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-100
 - Image rocov2-train-010548: Al-Mashdali AF et al. (2021), CC BY, via PubMed Central (PMC8428811) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8428811>. Published caption: "CXR shows a new hazy opacity in the left lower zone of the chest"
+
+## rad1-2612270122205-003
+- Image rocov2-test-009861: Gonzalez R et al. (2021), CC BY, via PubMed Central (PMC8714043) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8714043>. Published caption: "Axial chest CT in lung window demonstrating cavitary lesion within consolidated lung parenchyma.CT, computed tomography."
+
+## rad1-2612270122205-005
+- Image rocov2-train-055264: Kobalava B et al. (2021), CC BY, via PubMed Central (PMC7920233) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7920233>. Published caption: "Right-sided tube thoracostomy. White arrow: thoracic drain; blue arrow: pneumomediastinum; green arrows: subcutaneous emphysema; red arrow: cervical emphysema"
+
+## rad1-2612270122205-006
+- Image rocov2-train-059347: Murray LW et al. (2021), CC BY, via PubMed Central (PMC8352576) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8352576>. Published caption: "CT sagittal image showing depth of intrathoracic penetration by solar powered garden light."
+
+## rad1-2612270122205-007
+- Image rocov2-test-000615: Alegre-González D et al. (2021), CC BY, via PubMed Central (PMC8531235) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8531235>. Published caption: "A chest CT showing bilateral ground-glass opacities suggestive of COVID-19."
+
+## rad1-2612270122205-009
+- Image rocov2-test-004000: Oyake M et al. (2022), CC BY, via PubMed Central (PMC8892228) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8892228>. Published caption: "Chest X-ray (day 1).Enlargement of the upper mediastinum (arrowhead) and obscure tracheal shadow can be observed."
+
+## rad1-2612270122205-014
+- Image rocov2-train-007797: Thambidurai L et al. (2017), CC BY, via PubMed Central (PMC6159249) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6159249>. Published caption: "Case 3: Axial CT image of the thorax in lung window shows a mass with irregular margins in the right lower lobe."
+
+## rad1-2612270122205-037
+- Image rocov2-train-033410: Masarapu V et al. (2020), CC BY, via PubMed Central (PMC7547061) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7547061>. Published caption: "Primary achalasia. Forty-eight-year-old male with dysphagia and weight loss. Coronal CT image shows markedly dilated esophagus with an air-debris level (asterisk). An abrupt stricture (arrow) is seen in the lower esophagus (bird beak sign)"
+
+## rad1-2612270122205-044
+- Image rocov2-valid-007922: Torabiyan S et al. (2021), CC BY, via PubMed Central (PMC8585547) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8585547>. Published caption: "Noncontrast thoracic CT scan (axial view) showing bilateral lung infiltrations (black arrows)."
+
+## rad1-2612270122205-048
+- Image rocov2-train-050507: Rashid R et al. (2009), CC BY, via PubMed Central (PMC2655297) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2655297>. Published caption: "September 2005 (CT Thorax): Multifocal areas of infection."
+
+## rad1-2612270122205-055
+- Image rocov2-train-007909: Almafreji I et al. (2020), CC BY, via PubMed Central (PMC7560778) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7560778>. Published caption: "CT - Coronal ViewPeripheral ground-glass opacification within the right upper and lower lobes (red arrow) on coronal view. Combined with the findings on the axial view, these appearances were considered equivocal for COVID-19 infection."
+
+## rad1-2612270122205-056
+- Image rocov2-train-043608: FitzMaurice TS et al. (2020), CC BY, via PubMed Central (PMC7682635) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682635>. Published caption: "Axial view of the superior left lower lobe, demonstrating plugging of the dilated bronchial tree with tree-in-bud appearance."
+
+## rad1-2612270122205-071
+- Image rocov2-train-023946: Abu-Zaid A et al. (2013), CC BY, via PubMed Central (PMC3697234) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3697234>. Published caption: "An axial chest positron emission tomography/computed tomography (PET/CT) scan showing two hypermetabolic fluorodeoxyglucose- (FDG-) avid mass lesions involving the right diaphragmatic pleura, suggestive of neoplastic lesions (white arrows)."
+
+## rad1-2612270122205-074
+- Image rocov2-test-005357: Bani Fawwaz BA et al. (2022), CC BY, via PubMed Central (PMC9217676) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9217676>. Published caption: "CTA chest showing pneumo-mediastinum.CTA: computed tomography angiography"
+
+## rad1-2612270122205-080
+- Image rocov2-train-038285: Ernst G et al. (2015), CC BY, via PubMed Central (PMC4709615) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4709615>. Published caption: "Loss of volume observed with peripheral infiltrates and pleural bilateral involvement."
+
+## rad1-2612270122205-090
+- Image rocov2-train-047910: Hayes GE et al. (2016), CC BY, via PubMed Central (PMC5753080) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5753080>. Published caption: "CFPA of the left lung with associated cavitation and volume loss."
+
+## rad1-2612270122205-091
+- Image rocov2-train-032336: Mohammadi F et al. (2021), CC BY, via PubMed Central (PMC8415695) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8415695>. Published caption: "Computed tomography (CT) scan of the chest of a patient with COVID-19 shows multiple patchy ground-glass opacities"
+
+## rad1-2612270122205-095
+- Image rocov2-train-050304: Ching-López R et al. (2020), CC BY, via PubMed Central (PMC7584292) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7584292>. Published caption: "Chest X-ray image showing enlarged hilar shadow and interstitial infiltrates in the right upper and middle lobes"

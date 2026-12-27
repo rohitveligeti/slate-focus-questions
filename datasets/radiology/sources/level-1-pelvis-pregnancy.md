@@ -1609,3 +1609,12 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-088
 - Image rocov2-train-059149: Wiafe YA et al. (2020), CC BY, via PubMed Central (PMC7532851) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7532851>. Published caption: "showing velamentous vessel overlying internal cervical os"
+
+## rad1-2612270122205-029
+- Image rocov2-train-029016: Park KE et al. (2021), CC BY, via PubMed Central (PMC8159644) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8159644>. Published caption: "Hysterosalpingogram demonstrating two uterine cavities with patent fallopian tubes. It is not possible to differentiate between a septate uterus and a bicornuate uterus from this image because the presence or absence of a fundal indentation cannot be observed."
+
+## rad1-2612270122205-088
+- Image rocov2-train-045664: Shukla P et al. (2009), CC BY, via PubMed Central (PMC2930304) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2930304>. Published caption: "CT scan of the abdomen showing adnexal mass and skin metastasis"
+
+## rad1-2612270122205-098
+- Image rocov2-valid-002294: Kobayashi R et al. (2022), CC BY, via PubMed Central (PMC9297601) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9297601>. Published caption: "Nodule formation. Two nodules measuring 41 × 44 mm and 53 × 47 mm formed a continuous mass from the base of the tongue to the left buccal region"

@@ -4645,3 +4645,30 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-093
 - Image rocov2-train-013995: Pouliart N et al. (2016), CC BY, via PubMed Central (PMC6100640) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6100640>. Published caption: "ALPSA lesion (Anterior labroligamentous periosteal sleeve avulsion). Axial fat-saturated T1 weighted MR arthrographic image displays a chronically torn anteroinferior labrum, avulsed off together with a periosteal sleeve, which is bunched up medially as a fibr"
+
+## rad1-2612270122205-002
+- Image rocov2-train-052474: Takigami I et al. (2010), CC BY, via PubMed Central (PMC2881078) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2881078>. Published caption: "Radionuclide bone scan showing markedly increased uptake affecting the left femur."
+
+## rad1-2612270122205-011
+- Image rocov2-train-023609: Kar BK et al. (2021), CC BY, via PubMed Central (PMC8351254) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8351254>. Published caption: "Preoperative radiograph showing popcorn calcifications on the background of lysis over the left ilium."
+
+## rad1-2612270122205-061
+- Image rocov2-valid-002005: Lee JW et al. (2021), CC BY, via PubMed Central (PMC7830593) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7830593>. Published caption: "Preoperative proton density-weighted sagittal view of magnetic resonance imaging (MRI) shows overall high signal intensity and increased diameter of the anterior cruciate ligament (ACL) without discontinuity."
+
+## rad1-2612270122205-064
+- Image rocov2-train-034645: de Faria LL et al. (2020), CC BY, via PubMed Central (PMC7545731) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545731>. Published caption: "Metastatic calcifications in a gouty tophus. Magnification of an Xray of the feet showing bulging and densification of the subcutaneous tissue in the metacarpophalangeal joint of the hallux, with small foci of calcification, corresponding to a gouty tophus. Th"
+
+## rad1-2612270122205-070
+- Image rocov2-train-003159: Massarotti M et al. (2008), CC BY, via PubMed Central (PMC2516525) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2516525>. Published caption: "Scintigraphy of the chest. 3 hours after inlìjection planar antero-posterior view demonstrated diffuse spots of hyperfixation in the right humeral head and acromion, medial right clavicle, sternum and ribs. Other views confirmed bone localization of metastases"
+
+## rad1-2612270122205-079
+- Image rocov2-train-024257: Kosta PE et al. (2011), CC BY, via PubMed Central (PMC3218898) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3218898>. Published caption: "Coronal T1-weighted fat-suppressed scan shows enhancement of the inflammatory synovium in hand and wrist joints. Repetition time (TR)/500 msec, echo time (TE)/16 msec."
+
+## rad1-2612270122205-081
+- Image rocov2-train-020113: Demiralp B et al. (2009), CC BY, via PubMed Central (PMC2769468) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2769468>. Published caption: "Direct radiography showing dispersed soft tissue calcifications."
+
+## rad1-2612270122205-085
+- Image rocov2-train-012178: Batista JP et al. (2015), CC BY, via PubMed Central (PMC4427770) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4427770>. Published caption: "Accessory muscle (white arrow)."
+
+## rad1-2612270122205-100
+- Image rocov2-train-009009: Wang SI et al. (2020), CC BY, via PubMed Central (PMC7581180) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7581180>. Published caption: "Musculoskeletal ultrasound of a 41-year-old female with right lower extremity pain and swelling. At the medial aspect of the thigh, there was an ill-defined hypoechoic mass-like lesion with peripheral calcification."

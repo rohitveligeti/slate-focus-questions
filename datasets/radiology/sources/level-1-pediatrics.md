@@ -1189,3 +1189,9 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-26122701228ad-036
 - Image rocov2-valid-000811: Rodrigues Santos N et al. (2022), CC BY, via PubMed Central (PMC8918092) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8918092>. Published caption: "Axial CT scan shows a medial approximation of the nasal processes of the maxilla (arrows) causing a marked pyriform aperture narrowing and pyriform sinus hypoplasia (pointed out by white arrows and red ellipse)"
+
+## rad1-2612270122205-019
+- Image rocov2-valid-008312: Liakou P et al. (2022), CC BY, via PubMed Central (PMC9571888) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9571888>. Published caption: "Radiography of the infant on the day of deterioration, with non-specific signal characteristics in abdomen, such as distended abdomen and poor distribution of bowel gas."
+
+## rad1-2612270122205-026
+- Image rocov2-train-020461: Rahalkar MD et al. (2010), CC BY, via PubMed Central (PMC2890919) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2890919>. Published caption: "Recto-prostsatic urethral fistula. The DC shows that the distal colon is opening into the prostatic urethra. The contrast is refluxing proximally into bladder and also getting micturated. This is associated with a high type of ARM. (R: Rectum, B: bladder and a"

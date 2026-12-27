@@ -3208,3 +3208,21 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-092
 - Image rocov2-train-015589: Thakore P et al. (2015), CC BY, via PubMed Central (PMC4646991) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4646991>. Published caption: "CT abdomen with contrast on initial presentation. Arrows showing bilateral hypodense lesions represent leukemic deposits."
+
+## rad1-2612270122205-004
+- Image rocov2-train-017573: Ganji A et al. (2020), CC BY, via PubMed Central (PMC7574996) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574996>. Published caption: "A CT scan of the pelvis and abdomen without contrast indicating abnormal bladder wall thickening that contained air"
+
+## rad1-2612270122205-018
+- Image rocov2-train-042201: Weissman S et al. (2018), CC BY, via PubMed Central (PMC6300388) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6300388>. Published caption: "CT scan of the abdomen and pelvis illustrating fluid collection along with severe inflammation of the left kidney. CT: computed tomography"
+
+## rad1-2612270122205-022
+- Image rocov2-train-047991: Vaidyanathan S et al. (2011), CC BY, via PubMed Central (PMC3205766) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3205766>. Published caption: "Two mL of contrast was then injected through balloon channel of Foley catheter to visualise the balloon. The balloon could be seen lying in the urethra."
+
+## rad1-2612270122205-036
+- Image rocov2-train-030656: Southall TM et al. (2021), CC BY, via PubMed Central (PMC8093109) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8093109>. Published caption: "CT scan shows a large heterogeneous mass in the area of the left adrenal gland (red arrow), with numerous collateral vessels."
+
+## rad1-2612270122205-039
+- Image rocov2-train-004555: Volin S et al. (2013), CC BY, via PubMed Central (PMC3819914) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3819914>. Published caption: "Angiography demonstrating the renal AVM with characteristic early draining vein (arrow)."
+
+## rad1-2612270122205-093
+- Image rocov2-train-055430: Riedhammer KM et al. (2017), CC BY, via PubMed Central (PMC5705563) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5705563>. Published caption: "Ultrasound of the right kidney with a length of 6.2 cm (<1st percentile)."

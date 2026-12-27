@@ -4354,3 +4354,18 @@ Each answer comes from the published caption of the figure.
 
 ## rad1-2612270122ba6-097
 - Image rocov2-valid-002328: Sabbagh B et al. (2022), CC BY, via PubMed Central (PMC8980618) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8980618>. Published caption: "CT head: showed Age-related parenchymal involutional changes including dilated ventricular system."
+
+## rad1-2612270122205-013
+- Image rocov2-train-047427: Johns CE et al. (2020), CC BY, via PubMed Central (PMC7682679) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7682679>. Published caption: "MRI of the pituitary w/wo contrast showed suprasellar mass arising from either the hypothalamus or less likely the chiasm."
+
+## rad1-2612270122205-017
+- Image rocov2-train-022313: Shaikh N et al. (2021), CC BY, via PubMed Central (PMC8067619) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8067619>. Published caption: "Computed tomography on admission showing tension pneumoventricles (red arrow)"
+
+## rad1-2612270122205-023
+- Image rocov2-train-008205: Qamar MS et al. (2020), CC BY, via PubMed Central (PMC7710345) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7710345>. Published caption: "A selected coronal section of the unenhanced CT scan of the head demonstrating prominence of the ventricles (white arrows) and age-related involutional changes"
+
+## rad1-2612270122205-028
+- Image rocov2-train-014182: Nicholas Z et al. (2016), CC BY, via PubMed Central (PMC4895081) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4895081>. Published caption: "T1 MRI post contrast with a contrast-enhancing lesion with the “Open Ring” appearance."
+
+## rad1-2612270122205-084
+- Image rocov2-train-008984: Gen S et al. (2018), CC BY, via PubMed Central (PMC6109485) <https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109485>. Published caption: "Head MRI showing contrast-enhanced nodular lesions on the floor of the third ventricle, aqueduct of the midbrain, and fourth ventricle."
